@@ -1,0 +1,20 @@
+# 只跟踪 ASR 项目的规则文档、脚本、句子清单和训练清单；大数据不动
+/*
+!/.gitignore
+!/ASR微调数据集计划.md
+!/ASR微调方案.md
+!/ASR微调项目交接.md
+!/ASR术语清单.md
+!/ASR评测汇总.md
+!/INDEX.md
+!/asr-finetune/
+/asr-finetune/*
+!/asr-finetune/tools/
+!/asr-finetune/01-sentences/
+!/asr-finetune/03-cs-dialogue/
+!/asr-finetune/03-aishell-read/
+!/asr-finetune/04-train-data/
+!/asr-finetune/05-test/
+__pycache__/
+*.pyc
+.dsh-scratch/

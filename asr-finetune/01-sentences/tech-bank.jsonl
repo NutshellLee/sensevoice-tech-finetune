@@ -1,0 +1,475 @@
+{"id": "tech-0001", "term": "sensevoice", "text_tts": "我用 sensevoice 试了一下，英文还是认错。", "text_label": "我用sensevoice试了一下英文还是认错"}
+{"id": "tech-0002", "term": "sensevoice", "text_tts": "sensevoice 的识别速度还行，准确率一般。", "text_label": "sensevoice的识别速度还行准确率一般"}
+{"id": "tech-0003", "term": "sensevoice", "text_tts": "这版 sensevoice 模型有没有开 itn ？", "text_label": "这版sensevoice模型有没有开itn"}
+{"id": "tech-0004", "term": "sensevoice", "text_tts": "把 sensevoice 换成 int8 以后再测一遍。", "text_label": "把sensevoice换成int8以后再测一遍"}
+{"id": "tech-0005", "term": "sensevoice", "text_tts": "sensevoice 对数字的处理不太稳定。", "text_label": "sensevoice对数字的处理不太稳定"}
+{"id": "tech-0006", "term": "sensevoice", "text_tts": "微调以后 sensevoice 反而把普通话忘了。", "text_label": "微调以后sensevoice反而把普通话忘了"}
+{"id": "tech-0007", "term": "sensevoice", "text_tts": "sensevoice 的 onnx 导出有点麻烦。", "text_label": "sensevoice的onnx导出有点麻烦"}
+{"id": "tech-0008", "term": "sensevoice", "text_tts": "我想看看 sensevoice 在长句上的表现。", "text_label": "我想看看sensevoice在长句上的表现"}
+{"id": "tech-0009", "term": "sensevoice", "text_tts": "sensevoice 的标点符号基本没有。", "text_label": "sensevoice的标点符号基本没有"}
+{"id": "tech-0010", "term": "sensevoice", "text_tts": "用 sensevoice 转写会议录音靠谱吗？", "text_label": "用sensevoice转写会议录音靠谱吗"}
+{"id": "tech-0011", "term": "sensevoice", "text_tts": "sensevoice 和 paraformer 哪个更好用？", "text_label": "sensevoice和paraformer哪个更好用"}
+{"id": "tech-0012", "term": "sensevoice", "text_tts": "这个场景用 sensevoice 够不够？", "text_label": "这个场景用sensevoice够不够"}
+{"id": "tech-0013", "term": "sensevoice", "text_tts": "sensevoice 的模型文件有多大？", "text_label": "sensevoice的模型文件有多大"}
+{"id": "tech-0014", "term": "sensevoice", "text_tts": "部署 sensevoice 需要多少显存？", "text_label": "部署sensevoice需要多少显存"}
+{"id": "tech-0015", "term": "sensevoice", "text_tts": "sensevoice 支持多少种语言？", "text_label": "sensevoice支持多少种语言"}
+{"id": "tech-0016", "term": "sensevoice", "text_tts": "我用 sensevoice 测了十段音频。", "text_label": "我用sensevoice测了十段音频"}
+{"id": "tech-0017", "term": "sensevoice", "text_tts": "sensevoice 对英文单词的识别很差。", "text_label": "sensevoice对英文单词的识别很差"}
+{"id": "tech-0018", "term": "sensevoice", "text_tts": "sensevoice 的推理速度比之前快了。", "text_label": "sensevoice的推理速度比之前快了"}
+{"id": "tech-0019", "term": "sensevoice", "text_tts": "换显卡以后 sensevoice 是不是更快？", "text_label": "换显卡以后sensevoice是不是更快"}
+{"id": "tech-0020", "term": "sensevoice", "text_tts": "sensevoice 的输出要自己加标点。", "text_label": "sensevoice的输出要自己加标点"}
+{"id": "tech-0021", "term": "sensevoice", "text_tts": "sensevoice 对口语的容错比较差。", "text_label": "sensevoice对口语的容错比较差"}
+{"id": "tech-0022", "term": "sensevoice", "text_tts": "这个 sensevoice 版本是量化过的。", "text_label": "这个sensevoice版本是量化过的"}
+{"id": "tech-0023", "term": "sensevoice", "text_tts": "sensevoice 的模型参数有多少？", "text_label": "sensevoice的模型参数有多少"}
+{"id": "tech-0024", "term": "sensevoice", "text_tts": "我把 sensevoice 放在显卡上跑。", "text_label": "我把sensevoice放在显卡上跑"}
+{"id": "tech-0025", "term": "sensevoice", "text_tts": "sensevoice 的长音频会截断。", "text_label": "sensevoice的长音频会截断"}
+{"id": "tech-0026", "term": "sensevoice", "text_tts": "sensevoice 的输出没有大小写。", "text_label": "sensevoice的输出没有大小写"}
+{"id": "tech-0027", "term": "sensevoice", "text_tts": "用 sensevoice 做实时转写会有延迟。", "text_label": "用sensevoice做实时转写会有延迟"}
+{"id": "tech-0028", "term": "sensevoice", "text_tts": "sensevoice 对专有名词几乎全靠猜。", "text_label": "sensevoice对专有名词几乎全靠猜"}
+{"id": "tech-0029", "term": "sensevoice", "text_tts": "sensevoice 的普通话识别不错。", "text_label": "sensevoice的普通话识别不错"}
+{"id": "tech-0030", "term": "sensevoice", "text_tts": "微调 sensevoice 之前要先准备数据。", "text_label": "微调sensevoice之前要先准备数据"}
+{"id": "tech-0031", "term": "sensevoice", "text_tts": "sensevoice 的英文识别是短板。", "text_label": "sensevoice的英文识别是短板"}
+{"id": "tech-0032", "term": "sensevoice", "text_tts": "sensevoice 的模型可以直接换。", "text_label": "sensevoice的模型可以直接换"}
+{"id": "tech-0033", "term": "sensevoice", "text_tts": "我在 sensevoice 上加了热词。", "text_label": "我在sensevoice上加了热词"}
+{"id": "tech-0034", "term": "sensevoice", "text_tts": "sensevoice 和 whisper 哪个准？", "text_label": "sensevoice和whisper哪个准"}
+{"id": "tech-0035", "term": "sensevoice", "text_tts": "sensevoice 对数字的读法有讲究。", "text_label": "sensevoice对数字的读法有讲究"}
+{"id": "tech-0036", "term": "sensevoice", "text_tts": "sensevoice 的日志里有每句耗时。", "text_label": "sensevoice的日志里有每句耗时"}
+{"id": "tech-0037", "term": "sensevoice", "text_tts": "sensevoice 的调用接口很简单。", "text_label": "sensevoice的调用接口很简单"}
+{"id": "tech-0038", "term": "sensevoice", "text_tts": "用 sensevoice 跑一千条要几分钟。", "text_label": "用sensevoice跑一千条要几分钟"}
+{"id": "tech-0039", "term": "sensevoice", "text_tts": "sensevoice 在低配电脑上也能跑。", "text_label": "sensevoice在低配电脑上也能跑"}
+{"id": "tech-0040", "term": "sensevoice", "text_tts": "sensevoice 的模型需要固定版本。", "text_label": "sensevoice的模型需要固定版本"}
+{"id": "tech-0041", "term": "sensevoice", "text_tts": "sensevoice 的识别结果要做后处理。", "text_label": "sensevoice的识别结果要做后处理"}
+{"id": "tech-0042", "term": "sensevoice", "text_tts": "我把 sensevoice 的输出和人工标注比了一遍。", "text_label": "我把sensevoice的输出和人工标注比了一遍"}
+{"id": "tech-0043", "term": "sensevoice", "text_tts": "sensevoice 对情绪变化不敏感。", "text_label": "sensevoice对情绪变化不敏感"}
+{"id": "tech-0044", "term": "sensevoice", "text_tts": "sensevoice 的输入要做重采样。", "text_label": "sensevoice的输入要做重采样"}
+{"id": "tech-0045", "term": "sensevoice", "text_tts": "sensevoice 的标点得靠 itn 开关。", "text_label": "sensevoice的标点得靠itn开关"}
+{"id": "tech-0046", "term": "sensevoice", "text_tts": "sensevoice 在多说话人场景会串音。", "text_label": "sensevoice在多说话人场景会串音"}
+{"id": "tech-0047", "term": "sensevoice", "text_tts": "sensevoice 的模型导出过好几次。", "text_label": "sensevoice的模型导出过好几次"}
+{"id": "tech-0048", "term": "sensevoice", "text_tts": "sensevoice 的错误集中在英文词。", "text_label": "sensevoice的错误集中在英文词"}
+{"id": "tech-0049", "term": "sensevoice", "text_tts": "sensevoice 的训练集要不要加朗读数据？", "text_label": "sensevoice的训练集要不要加朗读数据"}
+{"id": "tech-0050", "term": "sensevoice", "text_tts": "sensevoice 的推理代码是开源的。", "text_label": "sensevoice的推理代码是开源的"}
+{"id": "tech-0051", "term": "sensevoice", "text_tts": "这个 sensevoice 模型是微调过的。", "text_label": "这个sensevoice模型是微调过的"}
+{"id": "tech-0052", "term": "sensevoice", "text_tts": "sensevoice 的准确率还可以再提。", "text_label": "sensevoice的准确率还可以再提"}
+{"id": "tech-0053", "term": "sensevoice", "text_tts": "sensevoice 的模型结构不复杂。", "text_label": "sensevoice的模型结构不复杂"}
+{"id": "tech-0054", "term": "sensevoice", "text_tts": "用 sensevoice 做对比实验很方便。", "text_label": "用sensevoice做对比实验很方便"}
+{"id": "tech-0055", "term": "sensevoice", "text_tts": "sensevoice 对背景噪声比较敏感。", "text_label": "sensevoice对背景噪声比较敏感"}
+{"id": "tech-0056", "term": "sensevoice", "text_tts": "sensevoice 的显存占用不高。", "text_label": "sensevoice的显存占用不高"}
+{"id": "tech-0057", "term": "sensevoice", "text_tts": "我把 sensevoice 的路径改对了。", "text_label": "我把sensevoice的路径改对了"}
+{"id": "tech-0058", "term": "sensevoice", "text_tts": "sensevoice 的版本和 funasr 要对上。", "text_label": "sensevoice的版本和funasr要对上"}
+{"id": "tech-0059", "term": "sensevoice", "text_tts": "sensevoice 的模型文件放在缓存里。", "text_label": "sensevoice的模型文件放在缓存里"}
+{"id": "tech-0060", "term": "sensevoice", "text_tts": "sensevoice 的评测要跑全量才有意义。", "text_label": "sensevoice的评测要跑全量才有意义"}
+{"id": "tech-0061", "term": "aishell", "text_tts": "aishell 是标准普通话朗读数据集。", "text_label": "aishell是标准普通话朗读数据集"}
+{"id": "tech-0062", "term": "aishell", "text_tts": "这次用 aishell 的训练集补朗读数据。", "text_label": "这次用aishell的训练集补朗读数据"}
+{"id": "tech-0063", "term": "aishell", "text_tts": "aishell 的测试集有七千多条。", "text_label": "aishell的测试集有七千多条"}
+{"id": "tech-0064", "term": "aishell", "text_tts": "aishell 和 cs 对话是两种不同的口音。", "text_label": "aishell和cs对话是两种不同的口音"}
+{"id": "tech-0065", "term": "aishell", "text_tts": "我在 aishell 上跑了一遍全量评测。", "text_label": "我在aishell上跑了一遍全量评测"}
+{"id": "tech-0066", "term": "aishell", "text_tts": "aishell 的基线错误率是百分之二点九五。", "text_label": "aishell的基线错误率是百分之二点九五"}
+{"id": "tech-0067", "term": "aishell", "text_tts": "aishell 门槛定在百分之三点二五。", "text_label": "aishell门槛定在百分之三点二五"}
+{"id": "tech-0068", "term": "aishell", "text_tts": "aishell 的录音质量比较干净。", "text_label": "aishell的录音质量比较干净"}
+{"id": "tech-0069", "term": "aishell", "text_tts": "aishell 每个说话人有多少条？", "text_label": "aishell每个说话人有多少条"}
+{"id": "tech-0070", "term": "aishell", "text_tts": "混入 aishell 以后退化就止住了。", "text_label": "混入aishell以后退化就止住了"}
+{"id": "tech-0071", "term": "aishell", "text_tts": "aishell 的训练集要不要再抽两千条？", "text_label": "aishell的训练集要不要再抽两千条"}
+{"id": "tech-0072", "term": "aishell", "text_tts": "用 aishell 的朗读句压住遗忘效果不错。", "text_label": "用aishell的朗读句压住遗忘效果不错"}
+{"id": "tech-0073", "term": "aishell", "text_tts": "aishell 全是朗读腔，跟对话差别大。", "text_label": "aishell全是朗读腔跟对话差别大"}
+{"id": "tech-0074", "term": "aishell", "text_tts": "aishell 的数据能不能直接拿来微调？", "text_label": "aishell的数据能不能直接拿来微调"}
+{"id": "tech-0075", "term": "aishell", "text_tts": "这次 aishell 的结果比基线还低。", "text_label": "这次aishell的结果比基线还低"}
+{"id": "tech-0076", "term": "aishell", "text_tts": "aishell 的标注文本没有标点。", "text_label": "aishell的标注文本没有标点"}
+{"id": "tech-0077", "term": "aishell", "text_tts": "aishell 的采样率是多少？", "text_label": "aishell的采样率是多少"}
+{"id": "tech-0078", "term": "aishell", "text_tts": "我把 aishell 放进了训练集的朗读部分。", "text_label": "我把aishell放进了训练集的朗读部分"}
+{"id": "tech-0079", "term": "aishell", "text_tts": "aishell 上最好的轮次不是最后一轮。", "text_label": "aishell上最好的轮次不是最后一轮"}
+{"id": "tech-0080", "term": "aishell", "text_tts": "aishell 和场景集要分开评估。", "text_label": "aishell和场景集要分开评估"}
+{"id": "tech-0081", "term": "aishell", "text_tts": "aishell 的说话人有四百个。", "text_label": "aishell的说话人有四百个"}
+{"id": "tech-0082", "term": "aishell", "text_tts": "aishell 每条音频五秒左右。", "text_label": "aishell每条音频五秒左右"}
+{"id": "tech-0083", "term": "aishell", "text_tts": "aishell 的训练集有一百多小时。", "text_label": "aishell的训练集有一百多小时"}
+{"id": "tech-0084", "term": "aishell", "text_tts": "aishell 的标注格式很简单。", "text_label": "aishell的标注格式很简单"}
+{"id": "tech-0085", "term": "aishell", "text_tts": "aishell 里的句子都是新闻风格。", "text_label": "aishell里的句子都是新闻风格"}
+{"id": "tech-0086", "term": "aishell", "text_tts": "aishell 和日常说话差别很大。", "text_label": "aishell和日常说话差别很大"}
+{"id": "tech-0087", "term": "aishell", "text_tts": "aishell 的全量评测要三十分钟。", "text_label": "aishell的全量评测要三十分钟"}
+{"id": "tech-0088", "term": "aishell", "text_tts": "aishell 的子集噪声比较大。", "text_label": "aishell的子集噪声比较大"}
+{"id": "tech-0089", "term": "aishell", "text_tts": "aishell 的门槛按基线加零点三算。", "text_label": "aishell的门槛按基线加零点三算"}
+{"id": "tech-0090", "term": "aishell", "text_tts": "aishell 的朗读数据最对症。", "text_label": "aishell的朗读数据最对症"}
+{"id": "tech-0091", "term": "aishell", "text_tts": "aishell 的测试集不能进训练。", "text_label": "aishell的测试集不能进训练"}
+{"id": "tech-0092", "term": "aishell", "text_tts": "aishell 的说话人和测试不重叠。", "text_label": "aishell的说话人和测试不重叠"}
+{"id": "tech-0093", "term": "aishell", "text_tts": "我把 aishell 的朗读句抽了两千条。", "text_label": "我把aishell的朗读句抽了两千条"}
+{"id": "tech-0094", "term": "aishell", "text_tts": "aishell 的音频是十六 k 采样。", "text_label": "aishell的音频是十六k采样"}
+{"id": "tech-0095", "term": "aishell", "text_tts": "aishell 的标注里有数字和英文。", "text_label": "aishell的标注里有数字和英文"}
+{"id": "tech-0096", "term": "aishell", "text_tts": "aishell 的错误率在百分之三左右。", "text_label": "aishell的错误率在百分之三左右"}
+{"id": "tech-0097", "term": "aishell", "text_tts": "aishell 的训练集要不要多抽一点？", "text_label": "aishell的训练集要不要多抽一点"}
+{"id": "tech-0098", "term": "aishell", "text_tts": "aishell 的朗读腔会影响对话场景。", "text_label": "aishell的朗读腔会影响对话场景"}
+{"id": "tech-0099", "term": "aishell", "text_tts": "aishell 的模型泛化到别的语料一般。", "text_label": "aishell的模型泛化到别的语料一般"}
+{"id": "tech-0100", "term": "aishell", "text_tts": "aishell 的评测脚本要固定版本。", "text_label": "aishell的评测脚本要固定版本"}
+{"id": "tech-0101", "term": "aishell", "text_tts": "aishell 的数据下载要十几 g。", "text_label": "aishell的数据下载要十几g"}
+{"id": "tech-0102", "term": "aishell", "text_tts": "aishell 的句子里有专门的测试句。", "text_label": "aishell的句子里有专门的测试句"}
+{"id": "tech-0103", "term": "aishell", "text_tts": "aishell 的说话人分布比较均衡。", "text_label": "aishell的说话人分布比较均衡"}
+{"id": "tech-0104", "term": "aishell", "text_tts": "aishell 的录音设备质量不错。", "text_label": "aishell的录音设备质量不错"}
+{"id": "tech-0105", "term": "aishell", "text_tts": "我把 aishell 的朗读句按长度筛了一遍。", "text_label": "我把aishell的朗读句按长度筛了一遍"}
+{"id": "tech-0106", "term": "aishell", "text_tts": "aishell 的基线是所有比较的锚点。", "text_label": "aishell的基线是所有比较的锚点"}
+{"id": "tech-0107", "term": "aishell", "text_tts": "aishell 的评测要关掉 itn。", "text_label": "aishell的评测要关掉itn"}
+{"id": "tech-0108", "term": "aishell", "text_tts": "aishell 的数字读法对模型是个考验。", "text_label": "aishell的数字读法对模型是个考验"}
+{"id": "tech-0109", "term": "aishell", "text_tts": "aishell 的标点全部去掉再评测。", "text_label": "aishell的标点全部去掉再评测"}
+{"id": "tech-0110", "term": "aishell", "text_tts": "aishell 的子集和全量结论要分开说。", "text_label": "aishell的子集和全量结论要分开说"}
+{"id": "tech-0111", "term": "aishell", "text_tts": "aishell 的训练数据占比不能太低。", "text_label": "aishell的训练数据占比不能太低"}
+{"id": "tech-0112", "term": "aishell", "text_tts": "aishell 的朗读句要占三成以上。", "text_label": "aishell的朗读句要占三成以上"}
+{"id": "tech-0113", "term": "aishell", "text_tts": "aishell 的模型在噪声下会掉点。", "text_label": "aishell的模型在噪声下会掉点"}
+{"id": "tech-0114", "term": "aishell", "text_tts": "aishell 的结果和线上部署要一致。", "text_label": "aishell的结果和线上部署要一致"}
+{"id": "tech-0115", "term": "aishell", "text_tts": "aishell 的评测口径写在计划里。", "text_label": "aishell的评测口径写在计划里"}
+{"id": "tech-0116", "term": "aishell", "text_tts": "aishell 的基线是三套里最硬的。", "text_label": "aishell的基线是三套里最硬的"}
+{"id": "tech-0117", "term": "aishell", "text_tts": "aishell 的句子长度分布偏短。", "text_label": "aishell的句子长度分布偏短"}
+{"id": "tech-0118", "term": "aishell", "text_tts": "aishell 的微调效果最直接。", "text_label": "aishell的微调效果最直接"}
+{"id": "tech-0119", "term": "aishell", "text_tts": "aishell 的全量数字才作数。", "text_label": "aishell的全量数字才作数"}
+{"id": "tech-0120", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 是推理框架，不是训练框架。", "text_label": "sherpa-onnx是推理框架不是训练框架"}
+{"id": "tech-0121", "term": "sherpa-onnx", "text_tts": "我用 sherpa-onnx 加载 int8 模型。", "text_label": "我用sherpa-onnx加载int8模型"}
+{"id": "tech-0122", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 在 cpu 上跑就行了。", "text_label": "sherpa-onnx在cpu上跑就行了"}
+{"id": "tech-0123", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的 tokens 文件要自己准备。", "text_label": "sherpa-onnx的tokens文件要自己准备"}
+{"id": "tech-0124", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 支持 sensevoice 这类模型吗？", "text_label": "sherpa-onnx支持sensevoice这类模型吗"}
+{"id": "tech-0125", "term": "sherpa-onnx", "text_tts": "把 onnx 转成 sherpa-onnx 的格式。", "text_label": "把onnx转成sherpa-onnx的格式"}
+{"id": "tech-0126", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的元数据要抄官方模型。", "text_label": "sherpa-onnx的元数据要抄官方模型"}
+{"id": "tech-0127", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的输入名字要改成 x 和 x length。", "text_label": "sherpa-onnx的输入名字要改成x和xlength"}
+{"id": "tech-0128", "term": "sherpa-onnx", "text_tts": "线上语音插件用的就是 sherpa-onnx。", "text_label": "线上语音插件用的就是sherpa-onnx"}
+{"id": "tech-0129", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的 int8 模型小很多。", "text_label": "sherpa-onnx的int8模型小很多"}
+{"id": "tech-0130", "term": "sherpa-onnx", "text_tts": "用 sherpa-onnx 跑全量要半个小时。", "text_label": "用sherpa-onnx跑全量要半个小时"}
+{"id": "tech-0131", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的结果要和线上保持一致。", "text_label": "sherpa-onnx的结果要和线上保持一致"}
+{"id": "tech-0132", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 报错说找不到模型文件。", "text_label": "sherpa-onnx报错说找不到模型文件"}
+{"id": "tech-0133", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的线程数可以调大。", "text_label": "sherpa-onnx的线程数可以调大"}
+{"id": "tech-0134", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 能不能多进程并行？", "text_label": "sherpa-onnx能不能多进程并行"}
+{"id": "tech-0135", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 加载模型只要几秒。", "text_label": "sherpa-onnx加载模型只要几秒"}
+{"id": "tech-0136", "term": "sherpa-onnx", "text_tts": "这个 sherpa-onnx 模型是量化过的。", "text_label": "这个sherpa-onnx模型是量化过的"}
+{"id": "tech-0137", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 对中文数据支持不错。", "text_label": "sherpa-onnx对中文数据支持不错"}
+{"id": "tech-0138", "term": "sherpa-onnx", "text_tts": "我把 sherpa-onnx 的路径写错了。", "text_label": "我把sherpa-onnx的路径写错了"}
+{"id": "tech-0139", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的版本要固定，不要乱升级。", "text_label": "sherpa-onnx的版本要固定不要乱升级"}
+{"id": "tech-0140", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的模型目录要带 tokens 文件。", "text_label": "sherpa-onnx的模型目录要带tokens文件"}
+{"id": "tech-0141", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的识别器初始化很慢吗？", "text_label": "sherpa-onnx的识别器初始化很慢吗"}
+{"id": "tech-0142", "term": "sherpa-onnx", "text_tts": "用 sherpa-onnx 跑实时音频要开流式。", "text_label": "用sherpa-onnx跑实时音频要开流式"}
+{"id": "tech-0143", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 在 arm 上也能跑。", "text_label": "sherpa-onnx在arm上也能跑"}
+{"id": "tech-0144", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的输入长度是采样点数。", "text_label": "sherpa-onnx的输入长度是采样点数"}
+{"id": "tech-0145", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 需要十六 k 采样率。", "text_label": "sherpa-onnx需要十六k采样率"}
+{"id": "tech-0146", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的模型转换脚本在社区里。", "text_label": "sherpa-onnx的模型转换脚本在社区里"}
+{"id": "tech-0147", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的量化模型更小。", "text_label": "sherpa-onnx的量化模型更小"}
+{"id": "tech-0148", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 报错说元数据缺失。", "text_label": "sherpa-onnx报错说元数据缺失"}
+{"id": "tech-0149", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的识别结果要自己拼。", "text_label": "sherpa-onnx的识别结果要自己拼"}
+{"id": "tech-0150", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 支持多线程解码。", "text_label": "sherpa-onnx支持多线程解码"}
+{"id": "tech-0151", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的日志默认是英文。", "text_label": "sherpa-onnx的日志默认是英文"}
+{"id": "tech-0152", "term": "sherpa-onnx", "text_tts": "我把 sherpa-onnx 装到独立环境里。", "text_label": "我把sherpa-onnx装到独立环境里"}
+{"id": "tech-0153", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的版本和模型要对上。", "text_label": "sherpa-onnx的版本和模型要对上"}
+{"id": "tech-0154", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的模型路径不能有中文。", "text_label": "sherpa-onnx的模型路径不能有中文"}
+{"id": "tech-0155", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 跑全量比 pytorch 快。", "text_label": "sherpa-onnx跑全量比pytorch快"}
+{"id": "tech-0156", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的 int8 模型很省内存。", "text_label": "sherpa-onnx的int8模型很省内存"}
+{"id": "tech-0157", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的识别器要复用一个。", "text_label": "sherpa-onnx的识别器要复用一个"}
+{"id": "tech-0158", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的输出有语言标签。", "text_label": "sherpa-onnx的输出有语言标签"}
+{"id": "tech-0159", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的模型可以直接放进插件。", "text_label": "sherpa-onnx的模型可以直接放进插件"}
+{"id": "tech-0160", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的多进程会争抢线程。", "text_label": "sherpa-onnx的多进程会争抢线程"}
+{"id": "tech-0161", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的精度和 fp32 有差别。", "text_label": "sherpa-onnx的精度和fp32有差别"}
+{"id": "tech-0162", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的测试集要固定。", "text_label": "sherpa-onnx的测试集要固定"}
+{"id": "tech-0163", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的评测脚本要能断点续跑。", "text_label": "sherpa-onnx的评测脚本要能断点续跑"}
+{"id": "tech-0164", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的模型结构改过了。", "text_label": "sherpa-onnx的模型结构改过了"}
+{"id": "tech-0165", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的输入名字必须对。", "text_label": "sherpa-onnx的输入名字必须对"}
+{"id": "tech-0166", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的输出去掉多余张量。", "text_label": "sherpa-onnx的输出去掉多余张量"}
+{"id": "tech-0167", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的元数据里有语言配置。", "text_label": "sherpa-onnx的元数据里有语言配置"}
+{"id": "tech-0168", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的模型是两阶段的吗？", "text_label": "sherpa-onnx的模型是两阶段的吗"}
+{"id": "tech-0169", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的安装需要编译吗？", "text_label": "sherpa-onnx的安装需要编译吗"}
+{"id": "tech-0170", "term": "sherpa-onnx", "text_tts": "用 sherpa-onnx 跑长音频会截断。", "text_label": "用sherpa-onnx跑长音频会截断"}
+{"id": "tech-0171", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的识别速度受线程数影响。", "text_label": "sherpa-onnx的识别速度受线程数影响"}
+{"id": "tech-0172", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的模型加载要拷到本地。", "text_label": "sherpa-onnx的模型加载要拷到本地"}
+{"id": "tech-0173", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的日志里能看到错误率吗？", "text_label": "sherpa-onnx的日志里能看到错误率吗"}
+{"id": "tech-0174", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的 t o k e n s 文件是两列。", "text_label": "sherpa-onnx的tokens文件是两列"}
+{"id": "tech-0175", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的模型要配词表。", "text_label": "sherpa-onnx的模型要配词表"}
+{"id": "tech-0176", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的结果要和线上一致。", "text_label": "sherpa-onnx的结果要和线上一致"}
+{"id": "tech-0177", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的评测要在 cpu 上跑。", "text_label": "sherpa-onnx的评测要在cpu上跑"}
+{"id": "tech-0178", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的模型量化过一次。", "text_label": "sherpa-onnx的模型量化过一次"}
+{"id": "tech-0179", "term": "sherpa-onnx", "text_tts": "sherpa-onnx 的离线识别够用了。", "text_label": "sherpa-onnx的离线识别够用了"}
+{"id": "tech-0180", "term": "funasr", "text_tts": "funasr 是阿里的语音识别框架。", "text_label": "funasr是阿里的语音识别框架"}
+{"id": "tech-0181", "term": "funasr", "text_tts": "微调要用 funasr 的训练脚本。", "text_label": "微调要用funasr的训练脚本"}
+{"id": "tech-0182", "term": "funasr", "text_tts": "funasr 的数据集类要选对，不然报错。", "text_label": "funasr的数据集类要选对不然报错"}
+{"id": "tech-0183", "term": "funasr", "text_tts": "funasr 默认按 loss 保留权重，不对。", "text_label": "funasr默认按loss保留权重不对"}
+{"id": "tech-0184", "term": "funasr", "text_tts": "funasr 的导出脚本在示例目录里。", "text_label": "funasr的导出脚本在示例目录里"}
+{"id": "tech-0185", "term": "funasr", "text_tts": "用 funasr 加载微调后的权重。", "text_label": "用funasr加载微调后的权重"}
+{"id": "tech-0186", "term": "funasr", "text_tts": "funasr 的验证间隔要按步数算。", "text_label": "funasr的验证间隔要按步数算"}
+{"id": "tech-0187", "term": "funasr", "text_tts": "funasr 训练要开混合精度吗？", "text_label": "funasr训练要开混合精度吗"}
+{"id": "tech-0188", "term": "funasr", "text_tts": "funasr 的 checkpoint 有两百多兆。", "text_label": "funasr的checkpoint有两百多兆"}
+{"id": "tech-0189", "term": "funasr", "text_tts": "funasr 支持 cuda 和 cpu 两种设备。", "text_label": "funasr支持cuda和cpu两种设备"}
+{"id": "tech-0190", "term": "funasr", "text_tts": "funasr 的配置写在 config 文件里。", "text_label": "funasr的配置写在config文件里"}
+{"id": "tech-0191", "term": "funasr", "text_tts": "funasr 的数据准备要先生成 jsonl。", "text_label": "funasr的数据准备要先生成jsonl"}
+{"id": "tech-0192", "term": "funasr", "text_tts": "这次 funasr 训练把学习率降到两乘以十的负五次方。", "text_label": "这次funasr训练把学习率降到两乘以十的负五次方"}
+{"id": "tech-0193", "term": "funasr", "text_tts": "funasr 的 warmup 要按总步数算。", "text_label": "funasr的warmup要按总步数算"}
+{"id": "tech-0194", "term": "funasr", "text_tts": "funasr 的日志里能看到每步的 loss。", "text_label": "funasr的日志里能看到每步的loss"}
+{"id": "tech-0195", "term": "funasr", "text_tts": "用 funasr 跑一轮训练要一个小时。", "text_label": "用funasr跑一轮训练要一个小时"}
+{"id": "tech-0196", "term": "funasr", "text_tts": "funasr 的模型可以直接导出 onnx。", "text_label": "funasr的模型可以直接导出onnx"}
+{"id": "tech-0197", "term": "funasr", "text_tts": "funasr 的版本升级以后接口会变。", "text_label": "funasr的版本升级以后接口会变"}
+{"id": "tech-0198", "term": "funasr", "text_tts": "我把 funasr 装在独立的虚拟环境里。", "text_label": "我把funasr装在独立的虚拟环境里"}
+{"id": "tech-0199", "term": "funasr", "text_tts": "funasr 的训练脚本要传一堆参数。", "text_label": "funasr的训练脚本要传一堆参数"}
+{"id": "tech-0200", "term": "funasr", "text_tts": "funasr 的数据加载要开多进程。", "text_label": "funasr的数据加载要开多进程"}
+{"id": "tech-0201", "term": "funasr", "text_tts": "funasr 的训练日志会刷很多行。", "text_label": "funasr的训练日志会刷很多行"}
+{"id": "tech-0202", "term": "funasr", "text_tts": "funasr 的验证集要混三个域。", "text_label": "funasr的验证集要混三个域"}
+{"id": "tech-0203", "term": "funasr", "text_tts": "funasr 的模型配置在 config 里。", "text_label": "funasr的模型配置在config里"}
+{"id": "tech-0204", "term": "funasr", "text_tts": "funasr 的训练脚本要传一堆加加参数。", "text_label": "funasr的训练脚本要传一堆加加参数"}
+{"id": "tech-0205", "term": "funasr", "text_tts": "funasr 的 checkpoint 有几个 g。", "text_label": "funasr的checkpoint有几个g"}
+{"id": "tech-0206", "term": "funasr", "text_tts": "funasr 的导出要用模型的 export 接口。", "text_label": "funasr的导出要用模型的export接口"}
+{"id": "tech-0207", "term": "funasr", "text_tts": "funasr 的 auto model 会检查更新。", "text_label": "funasr的automodel会检查更新"}
+{"id": "tech-0208", "term": "funasr", "text_tts": "funasr 的版本更新要小心。", "text_label": "funasr的版本更新要小心"}
+{"id": "tech-0209", "term": "funasr", "text_tts": "funasr 的日志里有每步的耗时。", "text_label": "funasr的日志里有每步的耗时"}
+{"id": "tech-0210", "term": "funasr", "text_tts": "funasr 支持 b f 十六混合精度。", "text_label": "funasr支持bf十六混合精度"}
+{"id": "tech-0211", "term": "funasr", "text_tts": "funasr 的 w a r m u p 要按步数算。", "text_label": "funasr的warmup要按步数算"}
+{"id": "tech-0212", "term": "funasr", "text_tts": "funasr 的数据集类选错会报 key 错误。", "text_label": "funasr的数据集类选错会报key错误"}
+{"id": "tech-0213", "term": "funasr", "text_tts": "funasr 的 token 化要提前做。", "text_label": "funasr的token化要提前做"}
+{"id": "tech-0214", "term": "funasr", "text_tts": "funasr 的推理和训练是两套接口。", "text_label": "funasr的推理和训练是两套接口"}
+{"id": "tech-0215", "term": "funasr", "text_tts": "funasr 的模型加载会找缓存。", "text_label": "funasr的模型加载会找缓存"}
+{"id": "tech-0216", "term": "funasr", "text_tts": "funasr 的默认设备是 c p u。", "text_label": "funasr的默认设备是cpu"}
+{"id": "tech-0217", "term": "funasr", "text_tts": "funasr 的配置文件会被覆盖。", "text_label": "funasr的配置文件会被覆盖"}
+{"id": "tech-0218", "term": "funasr", "text_tts": "funasr 的训练要设 rank 和 world size。", "text_label": "funasr的训练要设rank和worldsize"}
+{"id": "tech-0219", "term": "funasr", "text_tts": "funasr 的分布式启动在 windows 上会挂。", "text_label": "funasr的分布式启动在windows上会挂"}
+{"id": "tech-0220", "term": "funasr", "text_tts": "funasr 的样本过滤会丢掉长音频。", "text_label": "funasr的样本过滤会丢掉长音频"}
+{"id": "tech-0221", "term": "funasr", "text_tts": "funasr 的 batch 按 token 数算。", "text_label": "funasr的batch按token数算"}
+{"id": "tech-0222", "term": "funasr", "text_tts": "funasr 的 scheduler 有 warmup。", "text_label": "funasr的scheduler有warmup"}
+{"id": "tech-0223", "term": "funasr", "text_tts": "funasr 的模型可以导出成 onnx。", "text_label": "funasr的模型可以导出成onnx"}
+{"id": "tech-0224", "term": "funasr", "text_tts": "funasr 的徽标是阿里的。", "text_label": "funasr的徽标是阿里的"}
+{"id": "tech-0225", "term": "funasr", "text_tts": "funasr 的识别结果带标点吗？", "text_label": "funasr的识别结果带标点吗"}
+{"id": "tech-0226", "term": "funasr", "text_tts": "funasr 的版本是四点二九。", "text_label": "funasr的版本是四点二九"}
+{"id": "tech-0227", "term": "funasr", "text_tts": "funasr 的模型下载走魔搭。", "text_label": "funasr的模型下载走魔搭"}
+{"id": "tech-0228", "term": "funasr", "text_tts": "funasr 的训练要设输出目录。", "text_label": "funasr的训练要设输出目录"}
+{"id": "tech-0229", "term": "funasr", "text_tts": "funasr 的 checkpoint 按 loss 排序。", "text_label": "funasr的checkpoint按loss排序"}
+{"id": "tech-0230", "term": "funasr", "text_tts": "funasr 的保留策略要改。", "text_label": "funasr的保留策略要改"}
+{"id": "tech-0231", "term": "funasr", "text_tts": "funasr 的验证间隔按步数。", "text_label": "funasr的验证间隔按步数"}
+{"id": "tech-0232", "term": "funasr", "text_tts": "funasr 的训练脚本在 bin 目录。", "text_label": "funasr的训练脚本在bin目录"}
+{"id": "tech-0233", "term": "funasr", "text_tts": "funasr 的依赖会和别的包冲突。", "text_label": "funasr的依赖会和别的包冲突"}
+{"id": "tech-0234", "term": "funasr", "text_tts": "funasr 的模型支持中英混说。", "text_label": "funasr的模型支持中英混说"}
+{"id": "tech-0235", "term": "funasr", "text_tts": "funasr 的微调教程在示例里。", "text_label": "funasr的微调教程在示例里"}
+{"id": "tech-0236", "term": "funasr", "text_tts": "funasr 的日志格式不好解析。", "text_label": "funasr的日志格式不好解析"}
+{"id": "tech-0237", "term": "funasr", "text_tts": "funasr 的模型可以直接用。", "text_label": "funasr的模型可以直接用"}
+{"id": "tech-0238", "term": "funasr", "text_tts": "funasr 的版本要和模型对上。", "text_label": "funasr的版本要和模型对上"}
+{"id": "tech-0239", "term": "funasr", "text_tts": "funasr 的训练要固定随机种子。", "text_label": "funasr的训练要固定随机种子"}
+{"id": "tech-0240", "term": "onnx", "text_tts": "把模型导出成 onnx 以后体积小一半。", "text_label": "把模型导出成onnx以后体积小一半"}
+{"id": "tech-0241", "term": "onnx", "text_tts": "onnx 模型可以在 cpu 上推理。", "text_label": "onnx模型可以在cpu上推理"}
+{"id": "tech-0242", "term": "onnx", "text_tts": "onnx 的输入名字要和推理框架对齐。", "text_label": "onnx的输入名字要和推理框架对齐"}
+{"id": "tech-0243", "term": "onnx", "text_tts": "这个 onnx 模型有一千兆。", "text_label": "这个onnx模型有一千兆"}
+{"id": "tech-0244", "term": "onnx", "text_tts": "onnx 导出的退出码是一，但其实成功了。", "text_label": "onnx导出的退出码是一但其实成功了"}
+{"id": "tech-0245", "term": "onnx", "text_tts": "onnx 的文件要先量化成 int8。", "text_label": "onnx的文件要先量化成int8"}
+{"id": "tech-0246", "term": "onnx", "text_tts": "onnx 和 pytorch 的结果会有细微差别。", "text_label": "onnx和pytorch的结果会有细微差别"}
+{"id": "tech-0247", "term": "onnx", "text_tts": "我用 onnx 在显卡上跑过一版。", "text_label": "我用onnx在显卡上跑过一版"}
+{"id": "tech-0248", "term": "onnx", "text_tts": "onnx 的显卡版本需要额外装依赖。", "text_label": "onnx的显卡版本需要额外装依赖"}
+{"id": "tech-0249", "term": "onnx", "text_tts": "onnx 导出前要改配置文件里的路径。", "text_label": "onnx导出前要改配置文件里的路径"}
+{"id": "tech-0250", "term": "onnx", "text_tts": "onnx 模型的元数据要带上语言标签。", "text_label": "onnx模型的元数据要带上语言标签"}
+{"id": "tech-0251", "term": "onnx", "text_tts": "onnx 转换脚本会去掉多余输出。", "text_label": "onnx转换脚本会去掉多余输出"}
+{"id": "tech-0252", "term": "onnx", "text_tts": "onnx 模型加载要几秒钟。", "text_label": "onnx模型加载要几秒钟"}
+{"id": "tech-0253", "term": "onnx", "text_tts": "onnx 和 sherpa-onnx 是两个东西。", "text_label": "onnx和sherpa-onnx是两个东西"}
+{"id": "tech-0254", "term": "onnx", "text_tts": "onnx 模型太大，手机上放不下。", "text_label": "onnx模型太大手机上放不下"}
+{"id": "tech-0255", "term": "onnx", "text_tts": "onnx 的量化可以减小体积。", "text_label": "onnx的量化可以减小体积"}
+{"id": "tech-0256", "term": "onnx", "text_tts": "onnx 模型跑出来的结果和训练时不一致。", "text_label": "onnx模型跑出来的结果和训练时不一致"}
+{"id": "tech-0257", "term": "onnx", "text_tts": "onnx 的文件命名要规范。", "text_label": "onnx的文件命名要规范"}
+{"id": "tech-0258", "term": "onnx", "text_tts": "这个 onnx 模型是用微调后的权重导出的。", "text_label": "这个onnx模型是用微调后的权重导出的"}
+{"id": "tech-0259", "term": "onnx", "text_tts": "onnx 的推理速度比 pytorch 快。", "text_label": "onnx的推理速度比pytorch快"}
+{"id": "tech-0260", "term": "onnx", "text_tts": "onnx 模型需要配一个 tokens 文件。", "text_label": "onnx模型需要配一个tokens文件"}
+{"id": "tech-0261", "term": "onnx", "text_tts": "onnx 的导出会包含多余的输出。", "text_label": "onnx的导出会包含多余的输出"}
+{"id": "tech-0262", "term": "onnx", "text_tts": "onnx 的检查工具会报形状不匹配。", "text_label": "onnx的检查工具会报形状不匹配"}
+{"id": "tech-0263", "term": "onnx", "text_tts": "onnx 模型的输入名可以改。", "text_label": "onnx模型的输入名可以改"}
+{"id": "tech-0264", "term": "onnx", "text_tts": "onnx 的动态轴要设对。", "text_label": "onnx的动态轴要设对"}
+{"id": "tech-0265", "term": "onnx", "text_tts": "onnx 量化要用校准数据。", "text_label": "onnx量化要用校准数据"}
+{"id": "tech-0266", "term": "onnx", "text_tts": "onnx 的量化脚本会警告预处理。", "text_label": "onnx的量化脚本会警告预处理"}
+{"id": "tech-0267", "term": "onnx", "text_tts": "onnx 模型在 cpu 上延迟稳定。", "text_label": "onnx模型在cpu上延迟稳定"}
+{"id": "tech-0268", "term": "onnx", "text_tts": "onnx 的显卡推理要装 cuda 版。", "text_label": "onnx的显卡推理要装cuda版"}
+{"id": "tech-0269", "term": "onnx", "text_tts": "onnx 模型的体积和层数有关。", "text_label": "onnx模型的体积和层数有关"}
+{"id": "tech-0270", "term": "onnx", "text_tts": "onnx 的 metadata 里有语言标记。", "text_label": "onnx的metadata里有语言标记"}
+{"id": "tech-0271", "term": "onnx", "text_tts": "onnx 的模型可以直接给 sherpa 用吗？", "text_label": "onnx的模型可以直接给sherpa用吗"}
+{"id": "tech-0272", "term": "onnx", "text_tts": "onnx 的转换要在 fp32 阶段做。", "text_label": "onnx的转换要在fp32阶段做"}
+{"id": "tech-0273", "term": "onnx", "text_tts": "onnx 模型跑出来的字数是关键验收指标。", "text_label": "onnx模型跑出来的字数是关键验收指标"}
+{"id": "tech-0274", "term": "onnx", "text_tts": "onnx 的文件要从训练目录拷出来。", "text_label": "onnx的文件要从训练目录拷出来"}
+{"id": "tech-0275", "term": "onnx", "text_tts": "onnx 的导出脚本要指定输出目录。", "text_label": "onnx的导出脚本要指定输出目录"}
+{"id": "tech-0276", "term": "onnx", "text_tts": "onnx 模型可能带外部数据文件。", "text_label": "onnx模型可能带外部数据文件"}
+{"id": "tech-0277", "term": "onnx", "text_tts": "onnx 的图要先检查再量化。", "text_label": "onnx的图要先检查再量化"}
+{"id": "tech-0278", "term": "onnx", "text_tts": "onnx 的模型版本要记录下来。", "text_label": "onnx的模型版本要记录下来"}
+{"id": "tech-0279", "term": "onnx", "text_tts": "onnx 的推理结果和 pytorch 有细微差异。", "text_label": "onnx的推理结果和pytorch有细微差异"}
+{"id": "tech-0280", "term": "onnx", "text_tts": "onnx 的量化误差要评估。", "text_label": "onnx的量化误差要评估"}
+{"id": "tech-0281", "term": "onnx", "text_tts": "onnx 模型适合边缘设备部署。", "text_label": "onnx模型适合边缘设备部署"}
+{"id": "tech-0282", "term": "onnx", "text_tts": "onnx 的节点名要和框架对齐。", "text_label": "onnx的节点名要和框架对齐"}
+{"id": "tech-0283", "term": "onnx", "text_tts": "onnx 的导出失败要看退出码。", "text_label": "onnx的导出失败要看退出码"}
+{"id": "tech-0284", "term": "onnx", "text_tts": "onnx 的模型文件有九百多兆。", "text_label": "onnx的模型文件有九百多兆"}
+{"id": "tech-0285", "term": "onnx", "text_tts": "onnx 的 int8 版本只有两百多兆。", "text_label": "onnx的int8版本只有两百多兆"}
+{"id": "tech-0286", "term": "onnx", "text_tts": "onnx 的转换脚本我改过好几次。", "text_label": "onnx的转换脚本我改过好几次"}
+{"id": "tech-0287", "term": "onnx", "text_tts": "onnx 模型的准确率会掉一点点。", "text_label": "onnx模型的准确率会掉一点点"}
+{"id": "tech-0288", "term": "onnx", "text_tts": "onnx 的推理要关掉 itn。", "text_label": "onnx的推理要关掉itn"}
+{"id": "tech-0289", "term": "onnx", "text_tts": "onnx 的模型要固定一个版本。", "text_label": "onnx的模型要固定一个版本"}
+{"id": "tech-0290", "term": "onnx", "text_tts": "onnx 的导出要用训练时的配置。", "text_label": "onnx的导出要用训练时的配置"}
+{"id": "tech-0291", "term": "onnx", "text_tts": "onnx 的模型不能直接用原始权重。", "text_label": "onnx的模型不能直接用原始权重"}
+{"id": "tech-0292", "term": "onnx", "text_tts": "onnx 的量化器在 windows 上能跑。", "text_label": "onnx的量化器在windows上能跑"}
+{"id": "tech-0293", "term": "onnx", "text_tts": "onnx 的输入是十六 k 采样。", "text_label": "onnx的输入是十六k采样"}
+{"id": "tech-0294", "term": "onnx", "text_tts": "onnx 的模型支持批量推理吗？", "text_label": "onnx的模型支持批量推理吗"}
+{"id": "tech-0295", "term": "onnx", "text_tts": "onnx 的推理框架有好几个。", "text_label": "onnx的推理框架有好几个"}
+{"id": "tech-0296", "term": "onnx", "text_tts": "onnx 的模型要测加载时间。", "text_label": "onnx的模型要测加载时间"}
+{"id": "tech-0297", "term": "onnx", "text_tts": "onnx 的导出完要检查文件大小。", "text_label": "onnx的导出完要检查文件大小"}
+{"id": "tech-0298", "term": "onnx", "text_tts": "onnx 的模型是部署的关键产物。", "text_label": "onnx的模型是部署的关键产物"}
+{"id": "tech-0299", "term": "int8", "text_tts": "量化成 int8 以后速度提升明显。", "text_label": "量化成int8以后速度提升明显"}
+{"id": "tech-0300", "term": "int8", "text_tts": "int8 模型在 cpu 上跑得很稳。", "text_label": "int8模型在cpu上跑得很稳"}
+{"id": "tech-0301", "term": "int8", "text_tts": "int8 的精度损失大不大？", "text_label": "int8的精度损失大不大"}
+{"id": "tech-0302", "term": "int8", "text_tts": "我用 int8 模型跑全量评测。", "text_label": "我用int8模型跑全量评测"}
+{"id": "tech-0303", "term": "int8", "text_tts": "int8 和 float32 的结果不能直接比。", "text_label": "int8和float32的结果不能直接比"}
+{"id": "tech-0304", "term": "int8", "text_tts": "int8 模型只有两百多兆。", "text_label": "int8模型只有两百多兆"}
+{"id": "tech-0305", "term": "int8", "text_tts": "把 int8 模型放到线上插件里。", "text_label": "把int8模型放到线上插件里"}
+{"id": "tech-0306", "term": "int8", "text_tts": "int8 量化要去掉多余的输出。", "text_label": "int8量化要去掉多余的输出"}
+{"id": "tech-0307", "term": "int8", "text_tts": "int8 模型加载快，占用内存少。", "text_label": "int8模型加载快占用内存少"}
+{"id": "tech-0308", "term": "int8", "text_tts": "这次 int8 全量跑了三十分钟。", "text_label": "这次int8全量跑了三十分钟"}
+{"id": "tech-0309", "term": "int8", "text_tts": "int8 模型的输出要跟 fp32 对齐检查。", "text_label": "int8模型的输出要跟fp32对齐检查"}
+{"id": "tech-0310", "term": "int8", "text_tts": "int8 量化以后准确率掉零点二。", "text_label": "int8量化以后准确率掉零点二"}
+{"id": "tech-0311", "term": "int8", "text_tts": "int8 适合部署，不适合训练。", "text_label": "int8适合部署不适合训练"}
+{"id": "tech-0312", "term": "int8", "text_tts": "我把 int8 模型和 fp32 都测了一遍。", "text_label": "我把int8模型和fp32都测了一遍"}
+{"id": "tech-0313", "term": "int8", "text_tts": "int8 模型的体积小很多。", "text_label": "int8模型的体积小很多"}
+{"id": "tech-0314", "term": "int8", "text_tts": "用 int8 跑评测要开多线程。", "text_label": "用int8跑评测要开多线程"}
+{"id": "tech-0315", "term": "int8", "text_tts": "int8 模型的错误率和基线差不多。", "text_label": "int8模型的错误率和基线差不多"}
+{"id": "tech-0316", "term": "int8", "text_tts": "int8 量化需要一次校准数据。", "text_label": "int8量化需要一次校准数据"}
+{"id": "tech-0317", "term": "int8", "text_tts": "int8 模型在手机上也能跑。", "text_label": "int8模型在手机上也能跑"}
+{"id": "tech-0318", "term": "int8", "text_tts": "int8 这个方案线上已经在用了。", "text_label": "int8这个方案线上已经在用了"}
+{"id": "tech-0319", "term": "int8", "text_tts": "int8 的模型只有原来四分之一大。", "text_label": "int8的模型只有原来四分之一大"}
+{"id": "tech-0320", "term": "int8", "text_tts": "int8 量化会把权重压成八位。", "text_label": "int8量化会把权重压成八位"}
+{"id": "tech-0321", "term": "int8", "text_tts": "int8 在 cpu 上能跑到实时。", "text_label": "int8在cpu上能跑到实时"}
+{"id": "tech-0322", "term": "int8", "text_tts": "int8 模型加载只要两秒。", "text_label": "int8模型加载只要两秒"}
+{"id": "tech-0323", "term": "int8", "text_tts": "int8 的精度损失可以接受。", "text_label": "int8的精度损失可以接受"}
+{"id": "tech-0324", "term": "int8", "text_tts": "int8 模型在低端设备上也能跑。", "text_label": "int8模型在低端设备上也能跑"}
+{"id": "tech-0325", "term": "int8", "text_tts": "int8 和 fp16 哪个更快？", "text_label": "int8和fp16哪个更快"}
+{"id": "tech-0326", "term": "int8", "text_tts": "int8 量化以后要重新评测。", "text_label": "int8量化以后要重新评测"}
+{"id": "tech-0327", "term": "int8", "text_tts": "int8 模型的显存占用只有几百兆。", "text_label": "int8模型的显存占用只有几百兆"}
+{"id": "tech-0328", "term": "int8", "text_tts": "int8 的量化是一次性操作。", "text_label": "int8的量化是一次性操作"}
+{"id": "tech-0329", "term": "int8", "text_tts": "int8 模型适合放进手机应用。", "text_label": "int8模型适合放进手机应用"}
+{"id": "tech-0330", "term": "int8", "text_tts": "int8 的评测口径要固定。", "text_label": "int8的评测口径要固定"}
+{"id": "tech-0331", "term": "int8", "text_tts": "int8 和 fp32 的差距不到零点三个点。", "text_label": "int8和fp32的差距不到零点三个点"}
+{"id": "tech-0332", "term": "int8", "text_tts": "int8 模型要配固定版本运行时。", "text_label": "int8模型要配固定版本运行时"}
+{"id": "tech-0333", "term": "int8", "text_tts": "int8 的量化和训练无关。", "text_label": "int8的量化和训练无关"}
+{"id": "tech-0334", "term": "int8", "text_tts": "int8 模型跑出来的字数是验收关键。", "text_label": "int8模型跑出来的字数是验收关键"}
+{"id": "tech-0335", "term": "int8", "text_tts": "int8 的量化器有几种实现。", "text_label": "int8的量化器有几种实现"}
+{"id": "tech-0336", "term": "int8", "text_tts": "int8 模型在插件里已经用了很久。", "text_label": "int8模型在插件里已经用了很久"}
+{"id": "tech-0337", "term": "int8", "text_tts": "int8 的模型文件要带词表。", "text_label": "int8的模型文件要带词表"}
+{"id": "tech-0338", "term": "int8", "text_tts": "int8 推理时线程数可以调大。", "text_label": "int8推理时线程数可以调大"}
+{"id": "tech-0339", "term": "int8", "text_tts": "int8 模型在多核上更稳。", "text_label": "int8模型在多核上更稳"}
+{"id": "tech-0340", "term": "int8", "text_tts": "int8 的量化会带来一点延迟吗？", "text_label": "int8的量化会带来一点延迟吗"}
+{"id": "tech-0341", "term": "int8", "text_tts": "int8 模型的部署最省事。", "text_label": "int8模型的部署最省事"}
+{"id": "tech-0342", "term": "int8", "text_tts": "int8 的精度和速度要折中。", "text_label": "int8的精度和速度要折中"}
+{"id": "tech-0343", "term": "int8", "text_tts": "int8 模型可以直接对比基线。", "text_label": "int8模型可以直接对比基线"}
+{"id": "tech-0344", "term": "int8", "text_tts": "int8 的量化脚本在工具目录。", "text_label": "int8的量化脚本在工具目录"}
+{"id": "tech-0345", "term": "int8", "text_tts": "int8 模型的文件名要统一。", "text_label": "int8模型的文件名要统一"}
+{"id": "tech-0346", "term": "int8", "text_tts": "int8 的模型跑全量要多久？", "text_label": "int8的模型跑全量要多久"}
+{"id": "tech-0347", "term": "int8", "text_tts": "int8 的版本要写进交接单。", "text_label": "int8的版本要写进交接单"}
+{"id": "tech-0348", "term": "int8", "text_tts": "int8 模型是最接近线上的口径。", "text_label": "int8模型是最接近线上的口径"}
+{"id": "tech-0349", "term": "int8", "text_tts": "int8 的量化只在部署前做一次。", "text_label": "int8的量化只在部署前做一次"}
+{"id": "tech-0350", "term": "int8", "text_tts": "int8 模型不需要显卡。", "text_label": "int8模型不需要显卡"}
+{"id": "tech-0351", "term": "int8", "text_tts": "int8 的识别结果和 fp32 一致。", "text_label": "int8的识别结果和fp32一致"}
+{"id": "tech-0352", "term": "int8", "text_tts": "int8 模型的配置在命令行传。", "text_label": "int8模型的配置在命令行传"}
+{"id": "tech-0353", "term": "int8", "text_tts": "int8 的评测要关掉 itn。", "text_label": "int8的评测要关掉itn"}
+{"id": "tech-0354", "term": "int8", "text_tts": "int8 的模型有问题要回滚。", "text_label": "int8的模型有问题要回滚"}
+{"id": "tech-0355", "term": "int8", "text_tts": "int8 的量化误差集中在英文词。", "text_label": "int8的量化误差集中在英文词"}
+{"id": "tech-0356", "term": "int8", "text_tts": "int8 模型在笔记本上也能跑。", "text_label": "int8模型在笔记本上也能跑"}
+{"id": "tech-0357", "term": "int8", "text_tts": "int8 的开销主要在解码。", "text_label": "int8的开销主要在解码"}
+{"id": "tech-0358", "term": "paraformer", "text_tts": "paraformer 是非自回归的语音模型。", "text_label": "paraformer是非自回归的语音模型"}
+{"id": "tech-0359", "term": "paraformer", "text_tts": "paraformer 的速度比 sensevoice 快。", "text_label": "paraformer的速度比sensevoice快"}
+{"id": "tech-0360", "term": "paraformer", "text_tts": "paraformer 对长音频处理更稳。", "text_label": "paraformer对长音频处理更稳"}
+{"id": "tech-0361", "term": "paraformer", "text_tts": "我用 paraformer 对比过准确率。", "text_label": "我用paraformer对比过准确率"}
+{"id": "tech-0362", "term": "paraformer", "text_tts": "paraformer 的显存占用低一些。", "text_label": "paraformer的显存占用低一些"}
+{"id": "tech-0363", "term": "paraformer", "text_tts": "paraformer 和 sensevoice 互有胜负。", "text_label": "paraformer和sensevoice互有胜负"}
+{"id": "tech-0364", "term": "paraformer", "text_tts": "paraformer 支持热词吗？", "text_label": "paraformer支持热词吗"}
+{"id": "tech-0365", "term": "paraformer", "text_tts": "paraformer 的上下文版本效果更好。", "text_label": "paraformer的上下文版本效果更好"}
+{"id": "tech-0366", "term": "paraformer", "text_tts": "这次没用 paraformer，用的是 sensevoice。", "text_label": "这次没用paraformer用的是sensevoice"}
+{"id": "tech-0367", "term": "paraformer", "text_tts": "paraformer 的输出没有标点。", "text_label": "paraformer的输出没有标点"}
+{"id": "tech-0368", "term": "paraformer", "text_tts": "paraformer 的模型体积不大。", "text_label": "paraformer的模型体积不大"}
+{"id": "tech-0369", "term": "paraformer", "text_tts": "paraformer 适合实时转写。", "text_label": "paraformer适合实时转写"}
+{"id": "tech-0370", "term": "paraformer", "text_tts": "paraformer 在方言上的表现一般。", "text_label": "paraformer在方言上的表现一般"}
+{"id": "tech-0371", "term": "paraformer", "text_tts": "paraformer 的推理延迟很低。", "text_label": "paraformer的推理延迟很低"}
+{"id": "tech-0372", "term": "paraformer", "text_tts": "paraformer 需要单独准备词表。", "text_label": "paraformer需要单独准备词表"}
+{"id": "tech-0373", "term": "paraformer", "text_tts": "paraformer 的准确率略低于 sensevoice。", "text_label": "paraformer的准确率略低于sensevoice"}
+{"id": "tech-0374", "term": "paraformer", "text_tts": "我把 paraformer 也拉进来对比了。", "text_label": "我把paraformer也拉进来对比了"}
+{"id": "tech-0375", "term": "paraformer", "text_tts": "paraformer 的训练脚本不一样。", "text_label": "paraformer的训练脚本不一样"}
+{"id": "tech-0376", "term": "paraformer", "text_tts": "paraformer 和 funasr 是一套的。", "text_label": "paraformer和funasr是一套的"}
+{"id": "tech-0377", "term": "paraformer", "text_tts": "paraformer 在噪声环境里更稳。", "text_label": "paraformer在噪声环境里更稳"}
+{"id": "tech-0378", "term": "paraformer", "text_tts": "paraformer 的模型比 sensevoice 小。", "text_label": "paraformer的模型比sensevoice小"}
+{"id": "tech-0379", "term": "paraformer", "text_tts": "paraformer 支持热词和上下文。", "text_label": "paraformer支持热词和上下文"}
+{"id": "tech-0380", "term": "paraformer", "text_tts": "paraformer 的实时版延迟很低。", "text_label": "paraformer的实时版延迟很低"}
+{"id": "tech-0381", "term": "paraformer", "text_tts": "paraformer 对英文的支持一般。", "text_label": "paraformer对英文的支持一般"}
+{"id": "tech-0382", "term": "paraformer", "text_tts": "paraformer 在长句上更稳。", "text_label": "paraformer在长句上更稳"}
+{"id": "tech-0383", "term": "paraformer", "text_tts": "paraformer 的模型结构是并行解码。", "text_label": "paraformer的模型结构是并行解码"}
+{"id": "tech-0384", "term": "paraformer", "text_tts": "paraformer 的推理速度很快。", "text_label": "paraformer的推理速度很快"}
+{"id": "tech-0385", "term": "paraformer", "text_tts": "paraformer 的字错率略高一点。", "text_label": "paraformer的字错率略高一点"}
+{"id": "tech-0386", "term": "paraformer", "text_tts": "paraformer 适合做实时字幕。", "text_label": "paraformer适合做实时字幕"}
+{"id": "tech-0387", "term": "paraformer", "text_tts": "paraformer 的版本有好几个。", "text_label": "paraformer的版本有好几个"}
+{"id": "tech-0388", "term": "paraformer", "text_tts": "paraformer 的热词要单独配。", "text_label": "paraformer的热词要单独配"}
+{"id": "tech-0389", "term": "paraformer", "text_tts": "paraformer 的模型不需要语言标签。", "text_label": "paraformer的模型不需要语言标签"}
+{"id": "tech-0390", "term": "paraformer", "text_tts": "paraformer 在中英混说上表现一般。", "text_label": "paraformer在中英混说上表现一般"}
+{"id": "tech-0391", "term": "paraformer", "text_tts": "paraformer 的离线版更准。", "text_label": "paraformer的离线版更准"}
+{"id": "tech-0392", "term": "paraformer", "text_tts": "paraformer 的显存占用小。", "text_label": "paraformer的显存占用小"}
+{"id": "tech-0393", "term": "paraformer", "text_tts": "paraformer 的模型能导出 onnx 吗？", "text_label": "paraformer的模型能导出onnx吗"}
+{"id": "tech-0394", "term": "paraformer", "text_tts": "paraformer 和 funasr 一起用。", "text_label": "paraformer和funasr一起用"}
+{"id": "tech-0395", "term": "paraformer", "text_tts": "paraformer 的 token 是拼音吗？", "text_label": "paraformer的token是拼音吗"}
+{"id": "tech-0396", "term": "paraformer", "text_tts": "paraformer 的模型训练数据不一样。", "text_label": "paraformer的模型训练数据不一样"}
+{"id": "tech-0397", "term": "paraformer", "text_tts": "paraformer 的识别结果没有标点。", "text_label": "paraformer的识别结果没有标点"}
+{"id": "tech-0398", "term": "paraformer", "text_tts": "paraformer 的准确率和场景有关。", "text_label": "paraformer的准确率和场景有关"}
+{"id": "tech-0399", "term": "paraformer", "text_tts": "paraformer 的流式版本更受欢迎。", "text_label": "paraformer的流式版本更受欢迎"}
+{"id": "tech-0400", "term": "paraformer", "text_tts": "paraformer 的模型体积小一半。", "text_label": "paraformer的模型体积小一半"}
+{"id": "tech-0401", "term": "paraformer", "text_tts": "paraformer 的部署成本低。", "text_label": "paraformer的部署成本低"}
+{"id": "tech-0402", "term": "paraformer", "text_tts": "paraformer 的评测结果我存着。", "text_label": "paraformer的评测结果我存着"}
+{"id": "tech-0403", "term": "paraformer", "text_tts": "paraformer 的速度优势在长音频。", "text_label": "paraformer的速度优势在长音频"}
+{"id": "tech-0404", "term": "paraformer", "text_tts": "paraformer 的错误集中在数字。", "text_label": "paraformer的错误集中在数字"}
+{"id": "tech-0405", "term": "paraformer", "text_tts": "paraformer 的热词功能很好用。", "text_label": "paraformer的热词功能很好用"}
+{"id": "tech-0406", "term": "paraformer", "text_tts": "paraformer 的模型更新比较慢。", "text_label": "paraformer的模型更新比较慢"}
+{"id": "tech-0407", "term": "paraformer", "text_tts": "paraformer 的输入要做归一化。", "text_label": "paraformer的输入要做归一化"}
+{"id": "tech-0408", "term": "paraformer", "text_tts": "paraformer 的批处理更简单。", "text_label": "paraformer的批处理更简单"}
+{"id": "tech-0409", "term": "paraformer", "text_tts": "paraformer 的输出是逐字的。", "text_label": "paraformer的输出是逐字的"}
+{"id": "tech-0410", "term": "paraformer", "text_tts": "paraformer 适合嵌入式设备。", "text_label": "paraformer适合嵌入式设备"}
+{"id": "tech-0411", "term": "paraformer", "text_tts": "paraformer 的训练成本比 sensevoice 低。", "text_label": "paraformer的训练成本比sensevoice低"}
+{"id": "tech-0412", "term": "paraformer", "text_tts": "paraformer 在方言上会掉点。", "text_label": "paraformer在方言上会掉点"}
+{"id": "tech-0413", "term": "paraformer", "text_tts": "paraformer 的模型可以直接对比。", "text_label": "paraformer的模型可以直接对比"}
+{"id": "tech-0414", "term": "paraformer", "text_tts": "paraformer 的延迟对实时场景很关键。", "text_label": "paraformer的延迟对实时场景很关键"}
+{"id": "tech-0415", "term": "paraformer", "text_tts": "paraformer 的版本要钉死。", "text_label": "paraformer的版本要钉死"}
+{"id": "tech-0416", "term": "paraformer", "text_tts": "paraformer 的模型有中文专用版。", "text_label": "paraformer的模型有中文专用版"}
+{"id": "tech-0417", "term": "cuda", "text_tts": "cuda 驱动装好以后才能用显卡。", "text_label": "cuda驱动装好以后才能用显卡"}
+{"id": "tech-0418", "term": "cuda", "text_tts": "这版 pytorch 对应的 cuda 版本是十二点六。", "text_label": "这版pytorch对应的cuda版本是十二点六"}
+{"id": "tech-0419", "term": "cuda", "text_tts": "cuda 显存不够会报非法内存访问。", "text_label": "cuda显存不够会报非法内存访问"}
+{"id": "tech-0420", "term": "cuda", "text_tts": "训练时要看 cuda 的显存占用。", "text_label": "训练时要看cuda的显存占用"}
+{"id": "tech-0421", "term": "cuda", "text_tts": "cuda 版本和驱动不匹配会报错。", "text_label": "cuda版本和驱动不匹配会报错"}
+{"id": "tech-0422", "term": "cuda", "text_tts": "两个进程同时跑会把 cuda 显存顶满。", "text_label": "两个进程同时跑会把cuda显存顶满"}
+{"id": "tech-0423", "term": "cuda", "text_tts": "cuda 出错的时候进程退出码还是零。", "text_label": "cuda出错的时候进程退出码还是零"}
+{"id": "tech-0424", "term": "cuda", "text_tts": "用 cuda 跑训练比 cpu 快很多。", "text_label": "用cuda跑训练比cpu快很多"}
+{"id": "tech-0425", "term": "cuda", "text_tts": "cuda 的内存碎片会导致换页。", "text_label": "cuda的内存碎片会导致换页"}
+{"id": "tech-0426", "term": "cuda", "text_tts": "显卡上的 cuda 利用率应该跑到七八成。", "text_label": "显卡上的cuda利用率应该跑到七八成"}
+{"id": "tech-0427", "term": "cuda", "text_tts": "cuda 环境要单独建虚拟环境。", "text_label": "cuda环境要单独建虚拟环境"}
+{"id": "tech-0428", "term": "cuda", "text_tts": "这个错误是 cuda 内存不足引起的。", "text_label": "这个错误是cuda内存不足引起的"}
+{"id": "tech-0429", "term": "cuda", "text_tts": "cuda 版本升级以后要重装 pytorch。", "text_label": "cuda版本升级以后要重装pytorch"}
+{"id": "tech-0430", "term": "cuda", "text_tts": "训练日志里会打印 cuda 设备号。", "text_label": "训练日志里会打印cuda设备号"}
+{"id": "tech-0431", "term": "cuda", "text_tts": "cuda 支持混合精度训练。", "text_label": "cuda支持混合精度训练"}
+{"id": "tech-0432", "term": "cuda", "text_tts": "我把 cuda 可见设备设成零号卡。", "text_label": "我把cuda可见设备设成零号卡"}
+{"id": "tech-0433", "term": "cuda", "text_tts": "cuda 跑满的时候桌面会黑一下。", "text_label": "cuda跑满的时候桌面会黑一下"}
+{"id": "tech-0434", "term": "cuda", "text_tts": "cuda 的显存峰值要记录下来。", "text_label": "cuda的显存峰值要记录下来"}
+{"id": "tech-0435", "term": "cuda", "text_tts": "这张卡的 cuda 核心数是多少？", "text_label": "这张卡的cuda核心数是多少"}
+{"id": "tech-0436", "term": "cuda", "text_tts": "cuda 环境坏了只能重装。", "text_label": "cuda环境坏了只能重装"}
+{"id": "tech-0437", "term": "cuda", "text_tts": "cuda 的版本要跟 pytorch 匹配。", "text_label": "cuda的版本要跟pytorch匹配"}
+{"id": "tech-0438", "term": "cuda", "text_tts": "cuda 显存不足时训练会直接崩。", "text_label": "cuda显存不足时训练会直接崩"}
+{"id": "tech-0439", "term": "cuda", "text_tts": "cuda 的内核在 windows 上更挑驱动。", "text_label": "cuda的内核在windows上更挑驱动"}
+{"id": "tech-0440", "term": "cuda", "text_tts": "cuda 出错以后进程会静默退出。", "text_label": "cuda出错以后进程会静默退出"}
+{"id": "tech-0441", "term": "cuda", "text_tts": "cuda 的显存占用要看峰值。", "text_label": "cuda的显存占用要看峰值"}
+{"id": "tech-0442", "term": "cuda", "text_tts": "cuda 的利用率低说明数据加载慢。", "text_label": "cuda的利用率低说明数据加载慢"}
+{"id": "tech-0443", "term": "cuda", "text_tts": "cuda 的多进程会抢显存。", "text_label": "cuda的多进程会抢显存"}
+{"id": "tech-0444", "term": "cuda", "text_tts": "cuda 的训练要固定设备号。", "text_label": "cuda的训练要固定设备号"}
+{"id": "tech-0445", "term": "cuda", "text_tts": "cuda 的混合精度能省显存。", "text_label": "cuda的混合精度能省显存"}
+{"id": "tech-0446", "term": "cuda", "text_tts": "cuda 的显存碎片会越来越严重。", "text_label": "cuda的显存碎片会越来越严重"}
+{"id": "tech-0447", "term": "cuda", "text_tts": "cuda 跑满时桌面会卡一下。", "text_label": "cuda跑满时桌面会卡一下"}
+{"id": "tech-0448", "term": "cuda", "text_tts": "cuda 的温度要盯着看。", "text_label": "cuda的温度要盯着看"}
+{"id": "tech-0449", "term": "cuda", "text_tts": "cuda 的驱动版本不要随便升。", "text_label": "cuda的驱动版本不要随便升"}
+{"id": "tech-0450", "term": "cuda", "text_tts": "cuda 环境坏了要重装 torch。", "text_label": "cuda环境坏了要重装torch"}
+{"id": "tech-0451", "term": "cuda", "text_tts": "cuda 的错误日志在训练日志里。", "text_label": "cuda的错误日志在训练日志里"}
+{"id": "tech-0452", "term": "cuda", "text_tts": "cuda 的并行训练要设主端口。", "text_label": "cuda的并行训练要设主端口"}
+{"id": "tech-0453", "term": "cuda", "text_tts": "cuda 的显存不够可以减 batch。", "text_label": "cuda的显存不够可以减batch"}
+{"id": "tech-0454", "term": "cuda", "text_tts": "cuda 在训练时要看实时占用。", "text_label": "cuda在训练时要看实时占用"}
+{"id": "tech-0455", "term": "cuda", "text_tts": "cuda 的显卡型号要记录下来。", "text_label": "cuda的显卡型号要记录下来"}
+{"id": "tech-0456", "term": "cuda", "text_tts": "cuda 的显存预算要做计划。", "text_label": "cuda的显存预算要做计划"}
+{"id": "tech-0457", "term": "cuda", "text_tts": "cuda 的设备号和可见列表要对上。", "text_label": "cuda的设备号和可见列表要对上"}
+{"id": "tech-0458", "term": "cuda", "text_tts": "cuda 报非法内存访问要先降批。", "text_label": "cuda报非法内存访问要先降批"}
+{"id": "tech-0459", "term": "cuda", "text_tts": "cuda 的利用率到七成算正常。", "text_label": "cuda的利用率到七成算正常"}
+{"id": "tech-0460", "term": "cuda", "text_tts": "cuda 的显存超过九成会换页。", "text_label": "cuda的显存超过九成会换页"}
+{"id": "tech-0461", "term": "cuda", "text_tts": "cuda 的两个进程会把卡顶死。", "text_label": "cuda的两个进程会把卡顶死"}
+{"id": "tech-0462", "term": "cuda", "text_tts": "cuda 的训练和推理不能同时跑。", "text_label": "cuda的训练和推理不能同时跑"}
+{"id": "tech-0463", "term": "cuda", "text_tts": "cuda 的显存泄漏要查代码。", "text_label": "cuda的显存泄漏要查代码"}
+{"id": "tech-0464", "term": "cuda", "text_tts": "cuda 在虚拟环境里可能会找不到。", "text_label": "cuda在虚拟环境里可能会找不到"}
+{"id": "tech-0465", "term": "cuda", "text_tts": "cuda 的版本要写进计划文档。", "text_label": "cuda的版本要写进计划文档"}
+{"id": "tech-0466", "term": "cuda", "text_tts": "cuda 的显卡驱动要更新到最新。", "text_label": "cuda的显卡驱动要更新到最新"}
+{"id": "tech-0467", "term": "cuda", "text_tts": "cuda 的显存占用要按进程看。", "text_label": "cuda的显存占用要按进程看"}
+{"id": "tech-0468", "term": "cuda", "text_tts": "cuda 的性能波动和温度有关。", "text_label": "cuda的性能波动和温度有关"}
+{"id": "tech-0469", "term": "cuda", "text_tts": "cuda 的模型越小越省显存。", "text_label": "cuda的模型越小越省显存"}
+{"id": "tech-0470", "term": "cuda", "text_tts": "cuda 的推理比训练占得少。", "text_label": "cuda的推理比训练占得少"}
+{"id": "tech-0471", "term": "cuda", "text_tts": "cuda 的批大小影响显存。", "text_label": "cuda的批大小影响显存"}
+{"id": "tech-0472", "term": "cuda", "text_tts": "cuda 在多卡上要设环境变量。", "text_label": "cuda在多卡上要设环境变量"}
+{"id": "tech-0473", "term": "cuda", "text_tts": "cuda 的错误率不受影响。", "text_label": "cuda的错误率不受影响"}
+{"id": "tech-0474", "term": "cuda", "text_tts": "cuda 的环境要备份一份。", "text_label": "cuda的环境要备份一份"}
+{"id": "tech-0475", "term": "cuda", "text_tts": "cuda 的装法和 linux 不一样。", "text_label": "cuda的装法和linux不一样"}

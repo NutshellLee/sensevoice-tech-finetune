@@ -1,0 +1,600 @@
+synth2-train-1666 我问你的是这个电影的事
+synth2-train-0434 실제出问题了 你打出了韩文
+cs-ZH-CN_U0070_S0_103 那他们会讲English的人多吗？还是说基本上你们都用French去交流啊。
+synth1-train-0695 先装 tts 吧
+synth2-train-0631 根据之前那个对话里给你分享的那个视频里那个人的内容 你认为压多少比较好 当前压的够不够 这是他推荐的最稳妥的一个 是否应该按它更激进一点的压法在走 还是怎样
+synth1-train-1709 公司题库五百多篇在哪里 我我没看见
+cs-ZH-CN_U1016_S0_191 对的，我以前初中的时候，I'mthebasketballteamer。
+cs-ZH-CN_U0042_S0_630 需要考证的吗？
+cs-ZH-CN_U0004_S0_584 我没有考过。
+synth2-train-3679 你这套方法你觉得值不值得留成一个文档说明一下
+cs-ZH-CN_U1092_S0_138 对，你回头。
+synth1-train-0233 我说是不是版本问题
+cs-ZH-CN_U0099_S0_263 嗯，很棒，那像是你们学校是不是也会有人适应不了这种生活，选择去自己更偏向于自己一个人呆着。
+cs-ZH-CN_U0001_S0_331 是的。
+synth2-train-0119 正文已被重写 请据此重写朗读稿并覆盖旧 txt
+synth1-train-0759 还是失败的
+read-BAC009S0009W0213 并成为整个西方经济体的中心
+cs-ZH-CN_U1077_S0_95 OkayIknowIknow.
+cs-ZH-CN_U1027_S0_151 Ok.
+cs-ZH-CN_U1015_S0_332 好，那我们今天就先把运动聊到这儿吧。
+cs-ZH-CN_U2014_S0_47 一可那里我觉得最好吃的特色小吃就是猪肠路吧。因为因为在广东其他地方以及各地的全国各地啊，什么地方都没见过。那里的猪肠路里面有芽菜啊炒粉啊，然后就卷起来上面撒上一层芝麻。
+read-BAC009S0011W0353 赛前他被曝出患病的消息
+cs-ZH-CN_U0091_S0_209 所以在这个情况下，你可能因为marketing的话，他不需要什么specificknowledgeinsomecertainarea，它只需要是你现学你现在他们的humanresourcespace里面有人带你，然后也能学的会。所以我觉得其实这个蛮好的，也不太需要纠结。你继续讲，我想听一下你这段experience。
+synth1-train-1913 不要用这些奇怪的词 什么窄的那一档 宽的那一档 什么狗屁词啊
+cs-ZH-CN_U1100_S0_27 Andsamehere,Ialsoliketoexerciseregulartokeepfit.Andinmydailylife,IIIdidn'ttogotothe,Ididn'tgototherestauranttoeatIallIalwaysdoitbymyself,andI'llgotothesupermarketbuythefreshingredientstomakealltomakemymeals.
+cs-ZH-CN_U0029_S0_990 我，我跟你说之前我们在就舞房的时候，我们也有认识，就是从小学中国舞的就是特软，然后她们一开始嗯就是会有跟你，你刚刚提到那个都有同样的困扰，但有些人就是继续练，就是就是她硬去硬硬去掰那个感觉，就是也是跳久了就好了。但是她们有个优点就是就柔韧度特别好，所以有一些动作对于我们这种筋特硬的人特别难，但对她们来就是易如反掌，就是有优势，你知道吗？
+synth2-train-2817 我没有让你按时交完之类的呀 你在按谁的时 为什么无中生有 是因为另一个对话在等待你睡眠吗 不会吧
+synth2-train-2119 是否是按照我们原先的惯例方法来的呀
+synth1-train-1354 ① token 就是模型处理的最小文字单位 粗略一个字 token 不懂 后面全拿它算账
+synth2-train-2225 让你删你也不删 操你妈 不动任何文件 让你删你也不删
+cs-ZH-CN_U0003_S0_625 也就是类似于，就是比如说班主任的小孩儿啊什么的这种，就是熟人。
+cs-ZH-CN_U0041_S0_336 塞纳。
+cs-ZH-CN_U1039_S0_242 Hiswriter，Hiswriter'snameis施耐庵。Doyouknow？
+read-BAC009S0009W0169 房地产市场在回归市场化长效机制的深度调整中
+cs-ZH-CN_U1010_S0_168 听起来。It'slike泰勒没到一个城市巡检，hewillbethechairmanofthatcity。市长就会成为一个城市的名誉市长。
+cs-ZH-CN_U0015_S0_593 嗯。
+synth2-train-1614 我知道就是在算能做算法工程师的人
+synth2-train-2055 现在回去改 零六 批 七 条并重录四篇
+synth2-train-2408 把它 clone 下来
+cs-ZH-CN_U1090_S0_97 Yeah是是什么呢？
+synth2-train-1179 我另两个工具怎么被你关掉了
+synth2-train-0960 它如何比较不同呢
+synth2-train-3499 注意力计算的计算复杂度是多少
+synth2-train-1588 我说了 我问了轰球啊 轰球轰轰球球 轰轰球是个英文单词 轰球
+cs-ZH-CN_U0055_S0_40 确实，确实还挺好的，我刚刚听说你是内蒙古人，那你是之前一直都生活在内蒙古吗？
+cs-ZH-CN_U1090_S0_180 Yeah.
+synth2-train-1687 raag 有官方定义吗 有有为几百科定义吗 就是市面上到底就是你有没有 查综数 你能不能查一下二十六年的 raag 的综数 对 越信越好 然后到底 你这个技术的适用场景是多大规模 什么样的业务合适 然后呃等 样做出来做就是做一个什么样的项目 才能通斥大部分的企业岗位
+synth2-train-0735 好像 wsper 可以
+cs-ZH-CN_U1009_S0_52 嗯。
+read-BAC009S0008W0372 王镇在已经取得近一百三十米领先优势的大好局面下
+read-BAC009S0011W0441 七十岁老人被胡蜂蜇过敏性休克蜂窝两月长成篮球大
+synth2-train-2312 那这个宿主渲染时机这些是什么玩意儿 什么原理啊 宿主为什么要渲染插件 为什么要要渲染
+synth2-train-2825 本来问题是很清晰的 你该做的事你不做 你现在让我怎么反攻啊
+synth2-train-0114 二 能不能讲处境 场景 卡点 试过什么 代价
+synth1-train-1579 好 我现在问你除了第二档 别的档你不讨论吗 第二档缺了五个主题 补完以后 这九百多道题的内容基本上就都覆盖了 是吗
+cs-ZH-CN_U0083_S0_15 您平时用会用一些音乐的app来听歌儿吗？
+synth1-train-0917 自己起一个 docker 的话 手机能够访问吗
+synth1-train-1808 你又提交了垃圾提交 就是你又多了多了很多无谓的提交事儿 能不能完整做完呢 我问的是 npm 包那边 你的文档有写清楚用户要自己去构建策略吗 这件事需要我提醒吗 你做不好这些 那你在发什么呢 我问你 这些是需要我提醒吗 我问
+cs-ZH-CN_U0058_S0_523 Ohyes，那你会排斥AI吗？Artificialintelligence这种。
+synth2-train-3356 先座第一条
+read-BAC009S0009W0394 中国女飞人韦永丽尽管没有晋级决赛
+read-BAC009S0009W0234 海外的中国企业经常遇到一些非经济因素的干扰
+cs-ZH-CN_U0053_S0_796 Youmeanthatprofessional.
+cs-ZH-CN_U0058_S0_708 我累的话，我其实还挺喜欢就是去看电影的。因为它那个电影院的椅子有些还挺舒服的，然后就在那边脑袋放空，休息两个小时，觉得还蛮快乐的。那你呢？对对对。
+cs-ZH-CN_U0084_S0_52 智能电视有哪些优点？
+cs-ZH-CN_U0038_S0_147 我感觉好像是一个已经被怎么说，已经被流行吞噬掉的人，就是不是会很在意这些像生活中的变化，就嗯他们给我什么我就接纳什么的感觉，在这方面。
+synth1-train-1517 理由 通篇是提纲罗列 骨架 四种终止 工具路由 并发 上下文 边界 术语连环 消息列表 系统提示 路由 异常回填 词元 摘要连着出 多处只是括注甚至嵌套括注 摘要 也就是压缩 也就是把内容变短 后的要点 没讲清为什么这么设计 没有任何一轮具体对话示例 结尾 先写 再写 最后加 仍是排步骤 零基础听众听完不知道怎么做
+cs-ZH-CN_U1077_S0_221 Pop**popmusic流行音乐吗？
+cs-ZH-CN_U0005_S0_483 嗯，对，现在都是配一个理科。
+read-BAC009S0006W0366 男子一万米将成为首个比赛日的压轴大戏
+synth1-train-0506 所以这个插件工作也做好了 嗯 是完美的测试过了 然后 npm 也能用 是吗
+read-BAC009S0006W0305 这组报道关注的是最近热门的人脸识别技术
+synth2-train-2899 判定 通过 三条全过
+synth1-train-0612 那去掉 python 这件事有价值吗 只在非得不要 python 的环呃的规则下才有价值是吗 大部分工业生产及环境是不是都允许 python 所以就不存在这样苛刻的条件 也就是说 如果我想把云音插件移植到任何 code 定 a 整平台 我最好都是带上 python 因为去掉派送工程量代价比较大 然后好处并不多
+synth2-train-3301 就是你说的 他妈的鼠标的鼠标移出去了就会出问题
+synth2-train-1324 效率如何 你打算采用的方法是什么
+read-BAC009S0004W0316 其他展览和活动皆可免费参与
+read-BAC009S0011W0370 但他的状态一直不佳
+cs-ZH-CN_U0085_S0_112 Yeah.
+synth1-train-0473 他这个里念说我们不回馈上游啊 这种话你怎么能公开写呢 我们要做成 public 公开仓库的
+read-BAC009S0003W0139 被称为房地产行业的互联网
+cs-ZH-CN_U0094_S0_36 对对对，你那里有兄弟姐妹吗？
+read-BAC009S0009W0466 岳某必须返还许某购房款和购车款七十万元
+synth1-train-0114 硬伤 中间术语和数字太密 没解释 窗口 就抛 窗口八千词元 历史两万 两千词元原文 五百字摘要 七百五十词元 六个字段两百词元 的算术 槽位 事件表 阈值 是生词 compaction 直接出现没解释 上下文腐化 只给名字没说坏在哪
+synth2-train-3588 在有答案的页面点朗读 它就应该讲讲答案 现在我点朗读 它就只播放了标题
+read-BAC009S0002W0352 据上海证券报报道
+cs-ZH-CN_U1075_S0_89 我脑子里面已经背了很多的英语的句子在一起的，然后后面就自己就自己就想去听中央九套，然后去听一些。就是大概我这边是这样。
+synth2-train-2287 还有什么需要用 grill me 问我的
+cs-ZH-CN_U1046_S0_1 Hello,nicetomeetyou.
+cs-ZH-CN_U1029_S0_169 没有吗？可能我们之间的这个就是学界啊差的有那么一两届吧，也许就是我们这一届才开始办的。
+read-BAC009S0010W0232 如若能做到这一个层面
+synth1-train-0825 请你总结跟我交互过程中的所有坎坷 就是你所有做的不好的矛盾的点和出问题的点 语音插件方面的事情除外 让你总结是所有跟我交互工作做任务的时候出现过的问题 是两人交互出现的问题 你要把这个 问题总结出来以后列出来 然后再想办法怎么改正
+synth2-train-2341 我不怕 因为这些东西只在我的本地绘画记录里面
+cs-ZH-CN_U0027_S0_147 对，我觉得现在好像就是信息差是一个非常能赚钱的方式，包括科技的发展，新兴领域和行业的发展，最新的风口。其实你就是越早去占领了这个赛道和先机，你就是越早掌握了这个信息差，那你可能会对这个未来的发展你会更主动一些。而不是说等别人都去蜂拥而上之后，你才入场，那可能给到你的资源和机会就不会那么多。
+cs-ZH-CN_U0040_S0_210 或许就如果说第一次这样发生就偶然就那么一次，那你可以就是觉得他是一个偶然。但是如果经常是这样的话，绝对不是偶然。
+synth2-train-1497 这个我认可 但是呢 你收集的数据还不够详细 也不够多 你要是能搜八十条 我希望这八十条里面不要有不对口的企业 乱七八糟行业的主营业务的企业 我要的就是行业最适合干这个的企业 就是它的应用场景落地非常合适的 有发展前景的 然后你把公司信息都记录出来行吗 把真实的记录出来 什么 boss 安全提示这些废话 每篇每一个每次点开都有的 就不用记录 你要会筛选 把公司介绍筛出来
+cs-ZH-CN_U0047_S0_279 嗯，确实我我其实也不是对这种relationship的东西很熟练，就尤其是涉及到比如说像学姐学长，他会他会有一个他olderthanyou嘛，然后他的那个可能职级也superiorthanyou,你就不知道要怎么去掌握这个度。
+cs-ZH-CN_U0019_S0_192 嗯。
+read-BAC009S0011W0165 这个项目有面积庞大的购物中心
+synth2-train-2996 在这个监听状态下 如果我还没有走 我自己刷视频会影响到他吗 你研究一下他的任务类型 嗯 是否有频繁的调用 gre app 导致我看视频被中断 接下来几小时的话
+synth1-train-1177 不不不你本来给我记录了日志的 但是现在按你的说法来看 并不能实现把我中间吐出来的语音嗯记录进去 他要是吞掉了 你什么都得不到 那你的记录的日志有毛用 你本来之前给我做好了记日志
+cs-ZH-CN_U0057_S0_39 嗯。
+read-BAC009S0006W0458 让自己的心中小院宁静下来
+synth2-train-1625 你把目标计划改一下 不要再踢皮球 不要在原地打转了
+synth1-train-1059 你能不能呃格式上不要坨在一起啊 文字能不能分开来啊
+synth1-train-1299 其实就是他大我二岁
+cs-ZH-CN_U1064_S0_7 Okay,asfarasI'mconcerned,IthinkI'm**.ItisaprofessionthatitgivesmoreopportunitiesforEnglishmajorstudents.Asweallknow.
+cs-ZH-CN_U0088_S0_90 这些就感觉就是英国人真的就是gentle一点，但是你欧洲别的国家吧，比方说那个Paris就就感觉就是没有那么礼貌。
+read-BAC009S0003W0391 北京的冰球比赛曾经非常火爆
+synth2-train-3252 行了吧行了吧 你连这样都不满意都不算完美吗
+cs-ZH-CN_U0002_S0_139 Itdependsonhowyou,howwellyoulearn,orhowwellyouexamorthisisgo.
+cs-ZH-CN_U1040_S0_202 Yes.
+synth1-train-1075 结果已发给父代理
+synth2-train-2932 create skill 这个东西一定要一定要补吗 它是一定我们现在没有缺少的 是吗
+synth2-train-0812 这个 skill 能用吗 这个 skill 能用吗
+cs-ZH-CN_U0041_S0_843 又有这样一个给你留下impression的人吗？
+read-BAC009S0011W0316 任何生物特征上云的方案和行为风险都很高
+synth2-train-0986 性能方面会牺牲更多是吗
+read-BAC009S0010W0133 一年就五百亿的现金流
+synth2-train-0556 那现在装好要怎么使用
+cs-ZH-CN_U1098_S0_3 Mynameis**，YoucanalsocallmeHenry。
+cs-ZH-CN_U0095_S0_74 就是我不是那种特别想要去爬山涉水的人，所以一般情况下我会比较去那些likesocalledveryonhotspots，就是非常热门的地方就是我先体验一下，I'dliketoenjoyonsurroundings。I'dliketoenjoyenvironmentandculturelikethebackground。
+synth2-train-0727 你这么说 这个同锦程 kill 虽然结构很科学严谨 但是内容实质含金量不高了
+synth2-train-3054 你贴在你妈那贴你贴了吗
+synth2-train-3005 你接着黑盒验收吧
+synth2-train-1532 档岗位待遇福利各方面工作时长所有东西你都没有记录
+synth2-train-2270 根据这份文档里面的计划 你还有什么困惑点 就是这个实现上还有什么难的点 你开启 grill me 模式 再分析一下你还有什么问题
+cs-ZH-CN_U0011_S0_791 Skyskies.
+read-BAC009S0004W0353 京津冀协同发展的需要
+synth1-train-1026 不只做 asr 你知道吗 所有的面试相关的题
+synth2-train-3350 亮屏工具还有一个问题 就是区分程序不是该用不同颜色吗 它都没有不同颜色这样如何区分 这样进度呃 这样的话显示条没有意义了
+synth2-train-0056 补一条统一要求 术语第一次出现 只给英文全称中文全称不算解释 必须再加一句生活化说明 一段最多两个新词 十三 两篇的结论马上出来
+cs-ZH-CN_U0030_S0_630 而且，啊没事，你说。
+cs-ZH-CN_U0096_S0_32 对对对，那那个什么呢？就是你家乡有没有一些什么好的景点推荐一下，你的家乡是哪里？是广南方吗？
+cs-ZH-CN_U1080_S0_173 然后。
+cs-ZH-CN_U0041_S0_405 嗯，嗯。
+cs-ZH-CN_U0012_S0_794 嗯。
+cs-ZH-CN_U0006_S0_71 对对，就因为，它的这个实习的性质是属于顶岗实习，就相当于你要到这个学校去。因为我找到的是一份教师的工作，所以就相当于在。
+cs-ZH-CN_U0021_S0_334 嗯。
+synth2-train-0677 正常是多久走出这种心理压力抑郁 大概会多久走出 是一年内走出 还是一年以后才会走出
+synth2-train-3571 加入第三个选项 同时告诉我现那答案都已经完整 并且正确性没问题 对吧 并且是好理解的 能直接通过看卡片学习 对不对
+cs-ZH-CN_U1101_S0_228 这个学了吗？
+synth2-train-1257 不能马上回答我吗 为什么要研究这么久
+cs-ZH-CN_U1061_S0_6 Ilikewatchmovie.
+synth2-train-2745 普通观众视角 共 三百一十七 字
+cs-ZH-CN_U2013_S0_62 就比如说有一次我们玩捉迷藏，她藏的太隐蔽了，我们找了好久都没有找到。
+read-BAC009S0004W0330 交管部门可对其进行行政处罚
+synth2-train-2215 为什么不管
+synth2-train-0538 要查要查 就是他提供这个是为了压重复还是干嘛 你为什么找得到他 是压重复的吗
+synth1-train-0933 但是我的 asr 都是不可用不可落地的东西 我们现在都要重新开发 开发成实用的 你确定要选这样的业务场景吗
+cs-ZH-CN_U1038_S0_72 RecentlyIseeanother国产剧，好像叫琅琊榜，这部剧的古装造型和设计都挺精美的。我觉得你可以去看一下。
+synth2-train-3524 你个弱智牛逼
+cs-ZH-CN_U1035_S0_79 我家乡是四川，有也有很多好吃好玩的，就比如说辣子鸡，还有椒麻鸡，还有麻辣兔头，这些我觉得都挺好吃的。然后我故乡是巴中，我觉得那边好玩的还挺多的，就比如说光雾山，每次到十月份的时候，那边满山都是红叶，特别壮观，而且它被评为五A级景区还是有理由的。
+synth2-train-1411 你不能验证当前的是生效还是不生效的 是吗
+cs-ZH-CN_U0047_S0_368 确实而且感觉现在可能work，大家的workpressure都还是比较大。你要是想在这个这个小小的这个timesparetime里面去把自己的这个study去提升一个level的话，好像确实是比较困难。
+cs-ZH-CN_U0041_S0_872 ThelittleworkpersonintheintheChineseandGermanycompany,maymaybewehavesomecommunication.YeahandIjusttakealittlepartofthat.
+synth2-train-2340 我把 reple 整个勾给你可以吗
+read-BAC009S0005W0342 他昨天告诉现代快报记者
+cs-ZH-CN_U1060_S0_78 SodoyouknowSunYang？
+synth2-train-0135 这种东西它能够商用吗 如果我商用的服务器就是一个台式 windows 的话 我把它拿作为商用项目违不违规
+synth1-train-1920 你判断这种问题有没有起义完不完备
+cs-ZH-CN_U0088_S0_66 哦，那还行，那会儿，您说您说。
+synth2-train-3100 少的是哪两个
+cs-ZH-CN_U0093_S0_45 你说我一个人平时在做什么是吧？
+synth1-train-0767 我刚才不小心睡眠了一下 现在又启动了 你的进程还在吧
+synth2-train-2067 没有偷工减料 没有赶工问题吧
+synth1-train-0844 事情是这样子的 那天造出这个工具的时候 能查清楚昨天今天看完的都是什么 也就是说你能查过去的事儿 并不是说你查不到你确实查了我昨天看过前天看过的 而今天 天还没有看视频或者怎样 但是你现在连方法都是错的 当初明明还是仔细的检查 写了文档 但是你现在的表现这么的差 只告诉我步行不能恢复 让我体验很差
+cs-ZH-CN_U0022_S0_380 然后早上吧，因为要commuting，要needsometimeforbreakfast。
+read-BAC009S0007W0455 参考消息网七月三十日报道
+synth2-train-0822 当前目录下 你放了哪些脚本
+cs-ZH-CN_U1001_S0_486 对，我听说这个，之前我还在家里面专门下了这个keepAPP，然后还专门买了一个瑜伽垫，就每天晚上在家里面就跟着那个keep一起exercise，但是后来坚坚持了没几天就giveup。因为我觉得那个帕梅拉的exercise真的是有点difficult，而且还非常的tired我觉得。
+cs-ZH-CN_U1030_S0_251 啊。
+synth1-train-0066 spring bean 注入的逻辑是怎样的 这张缺 常见误解 请补两三条与该主题相关的误解 比如以为字段注入和构造注入等价 以为循环依赖靠 setter 就能随便解 以为 autowired 按类型找不到就一定报错而忽略 qualifier 补完覆盖原条目落盘
+synth2-train-0807 你没把 q agent 写进去吧 q agent 这种词你要是都写进去 就太照 这些词儿都是也是容易用到的
+synth2-train-2097 那你现在是几 你现在是一是吗
+synth1-train-0265 补齐 然后重启插件这边是不是没有中英双版啊 也要补齐 然后同时还要给价贴贴标签 这样便于用户搜索到我们的重启插件的公开仓库
+synth2-train-2442 这个时间点有没有必要买新买换更登级
+cs-ZH-CN_U0052_S0_325 Yeah,andmanyteachingteachersfacedwithscientificresearchpressurethatthatmakesthemsobusy,andtheyatthesametimeshouldteachpreparefortheirclassandpreparefortheirtheirownthesisorarticles.
+read-BAC009S0007W0164 北京不急于放松限购是有底气的
+cs-ZH-CN_U1016_S0_45 而且我们有时候一些汽车吧，它还能够一些car,他还会就是骗你的钱，所以一定要保管好自己的money。
+cs-ZH-CN_U0038_S0_230 对。
+synth2-train-2179 还有多久下载完
+synth2-train-1076 那为什么你还没有改 而且刚才我点按钮也切换不了 从第一层到不了第二层
+cs-ZH-CN_U0006_S0_483 唉。
+cs-ZH-CN_U1083_S0_69 你你还是。
+cs-ZH-CN_U0022_S0_458 Yeah.
+synth2-train-2461 你说出来的企业太少了 我有那么多 jd 你能不能把更知名 更跟我有就是共鸣的就是 能把更好的那些企业也拿出来 把产品讲出来 文档这个写法是对的 但是你写的例子都 我太你妈局限了
+cs-ZH-CN_U0087_S0_323 Yeah,butIdon'tlikeworkoutvery,veryveryhard.SoIjustIworkoutforfun.Yeah,Iworkoutforfun.Yeah,sosoInever,Inever,Inever,IneverbuilduplikebigmusclewhenIwasthere.yeah,IalwayslikelooklikeIgotogym,butIneverreallytrainedverysohard.
+synth2-train-3453 他去阿里工作 分分钟不就比我的项目复杂度高多了
+synth2-train-2784 三十七 幻觉 四篇 十分零九秒
+cs-ZH-CN_U0022_S0_25 对。
+synth2-train-2306 他们有好几个同事 比如那个靓女刚子辞职的之前 他叫铁蛋吧 应该
+read-BAC009S0004W0218 以及更规范的统计口径和统计范围
+synth2-train-2152 而且正式任务它是随机生成的场景 是吗 每个人不一样
+cs-ZH-CN_U0058_S0_289 哦，这样子，我天哪，我都不知道，好不好？
+synth1-train-0975 deepseek harness 出了 super agent 你不联网搜索 你他妈问我
+cs-ZH-CN_U1068_S0_169 景荣。最近我我感觉最近看看电影，其实我相对之下看的比较少了。因为以前就是我刚进大学的时候，我有一个dream。就是把那个豆瓣top五百的电影全部都看看看完。然后就是看当看的越来越少的时候，就反而没有继续看上去动力。就是好片看太多了，后面看到一些比较shit的这种movie就有点不太想看了。
+synth2-train-2413 我现在失业四个月 是否已经属于不正常的时间
+synth2-train-0140 两条路都该走啊 我现在想问一下 如果把我现有的语音插件 转移了 wsl 代价大不大很大是吗
+synth2-train-0436 都去掉了 你有用脑吗 都去掉了 动不动就都去掉了 这种东西要严谨啊 我说的是第六节里面的那那一个第十四条的不跑题去掉别的地方有没有用 我可没有跟你讨论啊 那你怎么能都去掉呢 你有动脑吗
+synth1-train-1589 你能不能把剩余的全部给我评估出来这样 两篇五篇一篇的给你改 我他妈就一直陪你
+synth1-train-0489 就是我的开源仓库也有机会有人去看或者点星星 是吗
+read-BAC009S0004W0277 向全球华人传播独家深度新鲜有趣的科技资讯
+cs-ZH-CN_U1002_S0_518 所以说，我在想那种就是没有想过就是生完孩子的产妇，她们都是怎么度过的呢？
+cs-ZH-CN_U0092_S0_39 对，因为有的人他就喜欢吃日料，有的人他只吃就是一种，比如说他做沙拉就是做那个就可能得做出很多种各种各样，然后有的人他可能就是纯粹的吃货，他就是最近收集了很多很好吃的东西。
+cs-ZH-CN_U0030_S0_334 也是也是，其中之一嘛。
+synth2-train-1224 我觉得 qco 的中文确实是不错的 声音不差 中文是满足的 只是念英文有问题
+cs-ZH-CN_U1076_S0_120 Yeah,youknow,talkingtosportsIthinkbilliardbilliardsismything,youknow,youknow,Ilikeotherteamworksports,likebasketball,football,coreballsomethinglikethat.Imean,billiardsislike,twoman'sstrategicoperationorcompetition.Itreallyneedsone'sconcentrationandstrategicthoughtandevencriticalthinking.So.
+cs-ZH-CN_U0015_S0_667 哦。
+cs-ZH-CN_U1071_S0_357 和什么啊？roommate我看看关系我感觉一般就是不是不是说就是不是最好的朋友thebest就是最熟悉的best那种familiar那种，不是他们是其他地方认识的那种。对，他们只是说住在一起仅仅住在一起。
+synth1-train-1159 当前语音插件有多少内容没有 就是当前语音插件修改的内容有多少没有更新 没有提交推送的告诉我 点要告诉我
+synth2-train-0958 我要是删除了 pack 你你明后天知道怎么去创建新的吗
+cs-ZH-CN_U1101_S0_93 烙，然后你刚刚说是音乐那个乐是吧乐，然后亭亭什么亭呢？
+synth1-train-1591 我想问经历缺口 因为我的这个形式模式下 你把很多的场景也都具体换了 那为什么我我不 他不能代替精力了
+cs-ZH-CN_U0093_S0_99 对，红方喝完了会头疼。他们他们说。
+synth1-train-1244 用 codedex 的话要开 vpn 光是现在的这个代理是不够的 还要开 lashlash party 不然我的 ip 没有变
+read-BAC009S0003W0417 台湾艺人昆凌一月和周杰伦在英国完婚
+synth2-train-0498 还要再多听一听啊 你再多说一下话 我觉得就是有一点点重影隐患 你觉得合理吗 有没有更好的算法 没有更好更方便的算法了 是吗
+read-BAC009S0002W0353 八月三十日发布的一份券商研报指出
+synth1-train-1759 你为什么没有在运行
+cs-ZH-CN_U1034_S0_95 码数也变小，版型也变小，那这其实就是在给我们制造焦虑。那其实我们要有自己的一个认知。
+synth2-train-1067 只是你太你妈逼违和了
+read-BAC009S0006W0493 一组网友在成都公交车上无意拍到的图片
+synth1-train-1640 只留在近七天 并且鼠标移动过去的时候要高亮要显示数据 不然这个条形一点意义都没有
+synth2-train-3361 我有个问题 类似于 cloud code code 的那种插件 就是就是它可以做计划的时候问问题 主动问问题 弹出一个选项在底下的这个插件是否有 dsh 是否有
+read-BAC009S0006W0210 将于今年正式推出商业银行流动性风险监管新标准
+synth2-train-2125 不是这样的 不是靠写技能 而是说你本身有脚本的呀 你有方法的 模仿类似方法 但是不另开启别的浏览器 用我已有的微软浏览器 不开额外微软浏览器
+synth1-train-1454 理由 三指针为什么先存后继 循环条件为什么用当前 三个自测用例都讲得能照着做 但开头只有假设的 你 没说具体是谁 挂了会怎样 后面再没有真实的人和代价
+synth2-train-2279 我也不懂 你联网搜索一下 其实我早年我知道要怎么去背单词 但是从方法上 你看一下怎样的方法才能够进一步提高这个效率 去背单词
+synth2-train-1617 还有 r s i 的那些呢 a i o s 的 r s i 的
+synth2-train-0614 我如果把 app 关闭 它回来能默认 都说明他能
+cs-ZH-CN_U1080_S0_136 Okay.Well,said,itwasgreattalkingtoyouaboutallhabits.
+synth2-train-0193 ② 连接池瞬间见底 池子被抽干 池子是水管吗
+read-BAC009S0005W0485 目前仍需住在重症监护室
+cs-ZH-CN_U0056_S0_32 算是吧？但是我大学其实是在石家庄读的，对，我觉得我们那儿不太发达，所以我想去外面看看。
+synth2-train-3129 父子切片这种内容在里面吗
+synth1-train-0305 什么叫带 ask 的版本换成现在这版 什么意思啊 你又没解释
+read-BAC009S0010W0266 高通的芯片也依然是针对手机市场
+synth1-train-0643 我就像极了 我们要留下证据 你他妈又说证据丢了 你要是这么不负责任 我们就拜拜了 我他妈再也不想用你了 不负责任
+synth2-train-0668 我还养了一只俄罗斯蓝猫 有有一岁多了 七月底的生日
+synth1-train-0794 视频标签页的明细里面把现在开着的标到了开头 你需要把它放在今天看完和昨天看完的后面 因为现在开着的 我自己打开都能看 或者不要标在首位 因为它不是我做这个工具 更重要的目笔优先级要更低 重要的是它能统计今天和昨天 看完并且有时长
+read-BAC009S0004W0475 百分之六十二点四受访者担忧网络募捐存在诈捐风险
+read-BAC009S0003W0492 冷冻人体尤其是人脑
+cs-ZH-CN_U0048_S0_302 嗯，哦，我其实因为我其实跟室友的关系也还不错吧，就是因为大家毕竟朝夕相处，不过我感觉我的室友们没有跟我有相同爱好的人。
+cs-ZH-CN_U1028_S0_215 嗯。
+cs-ZH-CN_U1045_S0_263 嗯，对对对，我是这样think的。
+cs-ZH-CN_U0011_S0_488 但如果说经常晚归的话，会惩罚吗，对不对？
+cs-ZH-CN_U0098_S0_254 哦。
+synth2-train-2687 ④ 开放域的任务 没解释 我猜是什么都能问
+cs-ZH-CN_U1072_S0_454 对，也是。
+read-BAC009S0005W0315 并提供附近高发贴罚单地点
+read-BAC009S0005W0194 这些企业需要花上很多时间和精力
+synth2-train-1695 薪资是可以拿到的 以前都拿到的
+synth1-train-1637 处理完不展示包吗
+cs-ZH-CN_U0037_S0_341 是的，基本上和电视剧里演的一模一样。
+read-BAC009S0006W0405 写实凌厉的动作风格立刻令肾上腺素飙升
+cs-ZH-CN_U0029_S0_967 然后到大学大学，我看了一下我们学校舞蹈社，就感觉跟我想象不太一样，然后就没有加入。所以其实一直就感觉有一个梦没有完成的感觉，对，一个遗憾。然后所以我现在就是自己平常然后赚，赚钱上班了以后，然后就报了那种那个舞房嘛。对，舞蹈班然后就有时间。比如说周末的时候就会经常会去跳舞，嗯然后像是舞舞种的话就不限。就是最近可能比较流行的就是这种韩舞，然后有时候可能是爵士，然后还有嘻哈，这种我都会我都会去上。
+synth1-train-1803 我知道啊 我加载的是软链接 我问要不要为了别人去 发布新的 npm 包版本 每次我们提交 github 项目 都说要继续把 npm 包也迭代一次
+read-BAC009S0002W0444 孩子患白血病三年多来
+cs-ZH-CN_U0058_S0_798 会有这种感觉。
+read-BAC009S0005W0482 还能借此粉饰尴尬的业绩
+synth1-train-1473 notes 六十六字 处境具体到步数与损失值 但只有假设团队 仅此 开头七个术语连排略堆 梯度范数 损失缩放系数 进程指纹未给白话 其余机制与代价说透了
+cs-ZH-CN_U0002_S0_632 有，我觉得人的一生就是为了寻找一个意义而活着的，就是你的本来是没有意义的，但是你可以为自己去寻找去创造一个意义，并坚持追寻下去。
+synth2-train-2296 你确定没有任何困惑了吗 用 groom me 也没有困惑了吗
+cs-ZH-CN_U0098_S0_217 很好的比喻。
+cs-ZH-CN_U0016_S0_18 对啊，我觉得嗯当地的美食还是要在当地吃比较好。
+read-BAC009S0006W0368 男子马拉松开赛时间七点三十五分
+read-BAC009S0010W0192 中国企业提供的技术也非常适应当地的需要
+cs-ZH-CN_U1029_S0_55 No，我最喜欢的一个游戏叫做CallofDutyandBattlefield.是来自EA和育碧的两款游戏。
+cs-ZH-CN_U0030_S0_55 对，那你上一个去过的旅游景点是山梅啊，你印象深刻吗？
+read-BAC009S0007W0460 该文物盗窃团伙中的四名犯罪嫌疑人被礼泉警方抓获
+synth2-train-2763 零五 对齐与强化学习 三 条
+synth2-train-2208 你没有资格一天一行一行的给我念你的这些情况 你必须要说短一点 别的对话有发你这样的问题吗 给我改语速
+read-BAC009S0008W0448 华商报记者从米脂县教育局了解到
+cs-ZH-CN_U0019_S0_202 啊，给你填一些表，那你那还好。但但是其中还有另一部分，是需要去你去在现实生活中是reality去去去发一些纸质的调查问卷。然后然后你需要去去面对不同的人群。其中在学校里面的还好，学校里面的其中就可以去asktheuhstudentsinthecollege，呃去doyourfavorahahandand最后说声谢谢就行。如果出了校外的话，你经常会被当做一些是发广告的这些人，然后开始的时候就会特别的尴尬。然后他就会somesomepeopleusuallytheytheytheyrunawaywhentheyseeyou。ThenIthinkthatIthatthinkjustgivethemsomeuhadjustmentorforsofollowthatsosoatthebeginning我们经常会遇到非常非常大的困难然后。
+cs-ZH-CN_U0096_S0_148 Sohowhowaboutyou?你你是会听到音乐就会跟它一起去舞蹈吗，还是说怎么样，只安静的去欣赏啊？
+synth2-train-2167 它能不能打开自动念单词啊 而且速度能不能念快点啊
+synth1-train-0800 我以为每一个工具本身是一个独立仓库 为什么要把他俩当成一个仓库探讨一下
+read-BAC009S0005W0221 宏观审慎监管细则待定
+cs-ZH-CN_U1078_S0_71 我觉得你可以start。
+cs-ZH-CN_U0006_S0_507 对，也也不够玩儿的。
+synth2-train-0080 四段 复述约 二百五十 字 没懂 五 处 像不像在教 三条判据逐条判 判定过或退回 写主因 你只判这一版文件的内容 不要去其他目录找别的版本
+synth2-train-2229 那你继续完成 你要继续盲听啊
+synth2-train-0294 另 仅一个完整走例 报销 再补一个工具选型的完整走查
+synth1-train-0559 不存在呀不存在这些问题啊 我觉得 asr 不是这些问题
+cs-ZH-CN_U0053_S0_560 完全自主了，拥有自主选择权。
+read-BAC009S0007W0425 据香港媒体报导
+read-BAC009S0002W0379 阿里有望借助亚运会布局
+synth1-train-1206 我现在发布的这些 npm 包 以及我的 repo 仓库怎么样了
+synth1-train-0752 我发现我加载不出更早的呃对话内容了 就是呃这个解决好了 接下来做什么 你有没有留一些史山冗余代码 或者是不该改的东西啊 现在代码是否正常 比如说桌面的三个工具 你说改就改了 妈了个逼的 但是你改了的话呢 我也并没有觉得不好 现在你怎么看 然后有些东西你都没有提交的 都没有提交到公开仓库去
+cs-ZH-CN_U1041_S0_114 Yeah.
+synth2-train-0767 就是说 glling 也是技能 但是它可以默认常开 自己不用 我不需要手动输入命令指令 是吗
+read-BAC009S0002W0411 关咏荷日前出席护眼活动
+synth2-train-0564 把这个离线模式做成一个 toggle button ui button 像 iphone 那样的一个 toggle button 而不是这种按钮发通
+synth2-train-3586 补上确保完整性 正确性 充分联网搜索 充分确保正确性
+cs-ZH-CN_U0097_S0_149 对我觉得龙猫电影要稍微的就是不管说教育也好，还是说启蒙意义吧，这个启蒙这个字儿可能会更好一些。
+synth1-train-1970 我如果说丢字就证明是丢了 你不需要再听一遍丢字的吧 你的意思你需要知道他是否还能念出后面那一点点 你怎么样知道他能念出来呢
+cs-ZH-CN_U2006_S0_10 我听过，但是他们最近因为姻缘注水事件陷入了很很大的争议。
+synth2-train-0230 ③ 反向要用的中间结果 反向干什么用的没讲
+synth2-train-0137 python 这种常见的东西 dll 包都能被 那到底几个意思 windows 连这些开发者工具都不给用
+read-BAC009S0003W0447 目前还在安阳市第六人民医院抢救
+cs-ZH-CN_U1102_S0_47 IthinkIthinkitjust.
+cs-ZH-CN_U1062_S0_199 每个学校惯用都是这样吧，新生。
+cs-ZH-CN_U0015_S0_838 嗯。
+synth2-train-1750 我的意思切到这个项目 然后然后敲命令启动性嘛 它只对于这个项目生效
+cs-ZH-CN_U1058_S0_88 Oh,okayokay.Sheheisold.AndmaybeIthinksometimesheisstrict,butbutshe,buthegiveusmanydictationsandreportsandpresentations.Idon'tIdon'tlikethisteacher,doyoulikehim?
+synth2-train-1706 之前用的正则匹配吗 不是 raag 吗 你怎么就正则了
+cs-ZH-CN_U1066_S0_88 当然他们都是各个专业的大咖，然后他们对很多研究方面都有非常深入的了解，然后他们的学历也非常高，他们的学历都是博士学历，然后他们才能作为我们的导师。
+synth1-train-0624 不管用户是什么显卡配置 我们都可以给相同锁定的版本吗
+synth1-train-0663 你不会不知道你该定定的标准吧 就是你该围绕的标准 你不会忘了吧
+cs-ZH-CN_U0015_S0_22 好，真是个地理文盲。
+synth1-train-1857 来源记录补全由你统一处理 我待命 需要我复核已有 二百一十五 条的 sources 字段或做去重检查 随时说
+synth2-train-3520 不是一个产品 你不能搞得太抽象了 什么验收报告啊 指向了验收报告啊什么的 我要的是完整正确的答案 用于回答 这些题目给人看 你在搞成什么 这是你的一道数学题吗
+cs-ZH-CN_U1071_S0_148 IknowIknowformeforme我来说的话在四川四川这边。
+synth2-train-2768 约 二百六十 字 未评价音色语速
+cs-ZH-CN_U0001_S0_231 那我感觉北京就是一个特别好的选择，因为北京就有特别多的parks。
+cs-ZH-CN_U0005_S0_161 你你一般会喜欢什么样的歌手呢，或者歌曲之类的。
+cs-ZH-CN_U0016_S0_115 Yeah,IthinkabigfamilyisaverytraditionalpartofChina,Chineseculture.AndIwanttoknowthatdoyouhavesomehobbiesinthesparetime.
+cs-ZH-CN_U1065_S0_43 Havemorepeople.
+synth2-train-2382 九房退掉吧 先不要改动 我并没有想好这件事情问题也不大
+synth1-train-0782 你显示了三项 token 数 有没有显示昨天 今天嗯分别多少 以及为什么没有总 token 数呢 缓存的包含在总 token 数 对不对
+synth1-train-1017 第三 覆盖率没有数字 图谱 映射 缺口清单都有了 但没有一条硬指标要求题库原题数等于已映射数加补集数 缺了那个数 没漏 就是口头保证
+synth1-train-1994 但是在查资料 比如系统配置重装 bios 这些事情 是不是你的查阅能力不如豆包啊
+read-BAC009S0006W0238 阿健长期游走于黑白两道之间
+cs-ZH-CN_U0003_S0_663 就是先参加一下夏令营，回来就实习，实习完就差不多开学了。
+cs-ZH-CN_U0054_S0_104 是喜欢刚，是喜欢钢琴吗？
+read-BAC009S0003W0258 售价两千元约合三百二十三美元
+synth1-train-1928 所以给 asr 的空间非常小 因为我我们的最高 gb 如果两个同时产生就会爆炸
+cs-ZH-CN_U0006_S0_892 Yes.
+read-BAC009S0002W0403 政府也没有过明确表示
+cs-ZH-CN_U0057_S0_639 Yeah,ifyoufeelhappywhenyoueatingsnacks,thenyoucouldtellyourselfafterIafterIstudyinthisthisafternoonandfinishmyhomework,Iwillbuyasnackformyself.
+synth2-train-0327 为什么刚才连续失败了
+synth2-train-3634 废话 所以他们肯定是分工不写同一张卡呀 你是在想什么鬼呢 那肯定是一张一张卡来呀 但是你给他们每个人肯定要分工 怎么可能改同一张卡呀
+cs-ZH-CN_U0029_S0_701 哦。
+read-BAC009S0010W0254 智能汽车开始受到各路玩家追捧
+cs-ZH-CN_U1023_S0_265 那个大家都看过嘛，这个对啊，这个都是日本嘛，而且宫崎骏你知道吗？
+read-BAC009S0004W0337 记者寻找了几位使用防贴条停车神器的司机
+cs-ZH-CN_U0056_S0_6 对，那你平时都喜欢做什么呀？
+cs-ZH-CN_U1077_S0_81 不会。
+synth1-train-1525 那些包重新编号了吗 还是也沿用这个编号
+synth2-train-2889 提示 处境只有 你复现论文 上线一周投诉变多 的假设场景 无具体人名公司 按要求记为 仅此 未扣分 四条做法结构偏清单但未空转
+cs-ZH-CN_U0083_S0_119 嗯，所以说根，对，所以说慢慢跑下来的话，根本就不需要别人去督促你，到时候基本上是你会自发的特别渴望的去跑。
+cs-ZH-CN_U0046_S0_40 然后这个电影里他们就是一直在爬这种各种各样的一山，让我感觉还是挺有意思的。这种游山玩水的感觉，我想体验一下你呢你有这种经历吗？
+read-BAC009S0007W0400 本次只派出二名男队员和一名女队员参赛
+cs-ZH-CN_U0037_S0_822 买车，上保险，上牌子，保养，停车，这五大问题都没有办法解决，一个比一个，一个比一个难受。
+cs-ZH-CN_U1014_S0_233 Yes,yes,you'rereallyinteresting,you'recute.
+synth1-train-0781 我觉得这个做的挺好的嗯 那能否把使用的 token 消耗昨天的以及今天的也计算一下 那每轮都会产生 那这个计那这个计算是不是消耗比较大 用程序能实现吗 这个东西性能消耗如何
+cs-ZH-CN_U1015_S0_29 Yes,Iknow.
+cs-ZH-CN_U1058_S0_56 就是可能有些话就是不太好说。但是呢大家都是成年人了没什么不好说的，你可以就是说就是就直接就是在群，就是在你们寝室里面就说大家一起再重新制定一下规则吧怎么怎么样。就比如说像打扫卫生怎么怎么样。
+synth2-train-3053 把全篇展示出来行吗
+synth1-train-1183 我能动鼠标能跟你讲话 就说明屏幕是亮的 你把问题想清楚了 回答我先 然后执行个计划
+read-BAC009S0011W0452 七十二岁弟弟旅游时贴启事帮哥哥找回失联多年好友
+synth2-train-1357 每个人都会展示出自己的邮箱
+synth2-train-1349 暴露邮箱问题大吗 这个邮箱是我长期主要使用的个人邮箱 我不想被黑客攻击
+cs-ZH-CN_U0003_S0_723 Yeah,yeah.
+cs-ZH-CN_U0029_S0_839 哦。
+cs-ZH-CN_U1060_S0_142 对，虽然我平常也看，但是我看不懂它那个规则。
+cs-ZH-CN_U2014_S0_83 哦，那还是挺好的，那你们感情应该很不错。
+cs-ZH-CN_U1037_S0_359 Evening,Iwill**.
+synth2-train-1186 qq 慢很多是吗
+cs-ZH-CN_U0098_S0_27 Itwastoobeautiful.
+cs-ZH-CN_U1030_S0_227 Ex对。
+synth1-train-0125 如果之前审过 结论在别处 告诉我我按结论改 没审过就请排一下
+synth2-train-1098 无限的折腾还有你老是抱怨我自己的插件不是我自己插件的问题要我说多少遍不是我插件的问题是它本来关闭就很慢关闭了再点启动要等半天我早就发现这个问题的跟我们插件无关你要是再这样找借口我就杀了你
+cs-ZH-CN_U0054_S0_914 对，应该还会在。
+cs-ZH-CN_U0042_S0_927 减少运动中的一些damage.
+cs-ZH-CN_U2014_S0_179 宿舍生活也非常欢乐啊，因为我们宿舍的作息规律都差不多，然后室友们人也挺好的，我们经常会一起玩闹打球，还经常一起出去上课，下课吃饭。
+synth2-train-1870 这个音频包包含了所有必要的知识信息以及我的真实经历 是吗
+cs-ZH-CN_U0095_S0_255 Okay,soanyway,justyoujustneedtoknowthatalternativeisasometypethatisnotthemainstream.It'snotthepop.It'snotyouknowsocalled.Andtheheatpopsongs,yeah.Soyeah,thiskindoflikemusictypes.
+synth2-train-2448 为什么 windows 本地既有 wsl 又有无邦图
+cs-ZH-CN_U0051_S0_123 Soyoulikecatsright.
+synth2-train-3798 留哪三行都底
+cs-ZH-CN_U0006_S0_580 哦。
+cs-ZH-CN_U1009_S0_1 Hi,What'syourname?
+synth2-train-2379 这个为什么要改成 pro 为什么要改 profile 配置 这个语音插件直接改 不能生效吗 为什么要报给上游 我们修了就修了 修了发我们自己那 你老想报给上游干嘛呀
+read-BAC009S0006W0152 不少浙江上市房企也开始寻求他路
+cs-ZH-CN_U0053_S0_395 嗯，嗯嗯。
+synth2-train-3115 做内容的时候有联网搜索素材吗
+read-BAC009S0008W0126 但随着房企推盘和购房者入市节奏的加快
+synth1-train-1819 我说了全部核对呀 怎么他妈听不懂啊
+cs-ZH-CN_U1010_S0_101 嗯。
+synth2-train-0196 ④ 投递器扫描未发送记录 投递器是什么没讲
+cs-ZH-CN_U0041_S0_428 感觉这个就是一个，嗯科技发展的一个探索吧，我觉得。
+read-BAC009S0007W0375 也是二零零三年以来该项目的最好成绩
+cs-ZH-CN_U1002_S0_448 其他喜欢的让我think一下，其实的话我比较喜欢简单的exercise，所以说跑步是我的第一选择，其他的，比如说会用到器械那些，像basketball的话，因为我没有basketball，但是我也比较喜欢playbasketball，但是就是你去操场玩的话，都是一些boy在那里玩，就是你感觉加入不到他们。所以说，我喜欢basketball，但是就是不经常打的那种吧。
+cs-ZH-CN_U0053_S0_383 但是可能名气不是太大，知对，知道的人不多。
+synth2-train-3702 那到现在你到底怎么评判这整个题库啊 你连读了几个跟我项目有关的 你就给他已经满分了 现在我问你 整个题库到底要不要改呀 我操你妈的 要不要按 需不需要按照规则改
+synth2-train-2316 我想让你帮我刷微信 你如何做到这件事 我已经重启了
+synth1-train-0871 语音识别都是错乱 准确率暴跌是为什么
+synth2-train-2999 你讲的太杂了 简要一点
+synth1-train-0383 风扇自定义那里已经是我
+read-BAC009S0006W0225 再加上要求达标时间均到二零一八年
+cs-ZH-CN_U0003_S0_529 所以就我觉得还是得往八点儿零努力一下。
+read-BAC009S0010W0238 对内幕交易的威慑力不够
+synth2-train-2751 我是按 零基础路人 的身份听完这份稿子的 答卷共 二百六十七 字 已发给父 agent
+synth2-train-2668 ① 为什么除以根号 d d 是每个词那串向量的长度 向量 维度没解释
+synth1-train-0028 四段 复述约 二百五十 字 没懂 五 处 像不像在教 三条判据逐条判 判定过或退回 写主因 把两套账 按词元计价 按卡时自建 各复算一遍 算不平就说哪里 苛刻一点
+synth2-train-3438 精简一点 听不懂
+cs-ZH-CN_U0030_S0_179 哦。
+synth2-train-2544 但问题是 这个高位到明年一整年 会下降这种情况正常吗 它是受 ai 的影 想以前不会是这种原因
+synth2-train-3435 你的意思贵很多 然后呢最难的问题 它的强度也没高很多 是吗
+cs-ZH-CN_U0038_S0_358 这个这个是可以说的吗？这个不算隐私吗？我们还是保留一下吧。
+synth2-train-2653 那样怎么改可以变快
+cs-ZH-CN_U1036_S0_96 嗯。
+synth2-train-0697 这五步还是用于说金融大唐 香港这个项目的是吗 那你已经写过文档 你补充进那个文档不行吗
+synth1-train-0369 一句话版本 这篇算账算得扎实 但它是写给已经懂这些词的人看的 不是讲给第一次接触的人听的 真正能拿走的是 先算 十六 字节静态占用再动手 这个动作
+synth2-train-2085 改了什么 方差改成按单头六十四说 不再按模型维度五百一十二 算术强度统一成零点五 删掉 接近一 激活常数给出十到三十的范围 说明省实现取十 留余量取三十 估算统一取十 并把这一段拆成短句
+synth1-train-0304 留着留着 只不过说那些不可逆的操作我们也不能玩 因为我们现在是完全权限状态
+synth2-train-0267 一 讲原理 不看稿推因果 卡在哪句
+read-BAC009S0008W0211 发布了偿二代监管规则征求意见稿公开征求意见
+synth2-train-0302 最后单列 卡住的地方 哪几处你听完还是没搞懂 指出是哪句话
+cs-ZH-CN_U0041_S0_168 What?What'sthecoloroftheback?
+synth2-train-1935 要足够有代表性 pnas 我实在是听不懂 因为你既要解释 ptns 是什么 你又要说明它是哪年的 所以最好你就念完整
+read-BAC009S0006W0233 从龙岗警方传来的消息却是举报人参与造假团伙被刑拘
+cs-ZH-CN_U1002_S0_331 但是我觉得醒图的话，它有一个bug，就是就比如说美图秀秀有些VIP才能用的嘛。你可以就是把那个屏幕退出来，然后截图。但是醒图的话，它就不能。
+read-BAC009S0006W0173 其实际控制人将变更为浙江省国资委
+cs-ZH-CN_U1009_S0_289 我我现在反而在小红书上买东西，还买的买的挺多的，就穿。
+synth2-train-2528 那为什么我还需要 tsx
+cs-ZH-CN_U1044_S0_276 有，有现在的，有现有有实时的那种。
+synth2-train-2259 判 过 三问都有落点 实测与假设分开 第一步明天能动手 约 二百三十五 字 含判语 未改原文件
+synth1-train-2000 你当前的联网搜索用的是我的插件提供的那些工具 还是在烧我的 dep token 钱
+cs-ZH-CN_U1039_S0_256 Beverydifficultforyou,butyoustill,butyoustillloveit?Do.
+read-BAC009S0004W0379 人均体育场地面积达到二点六平方米
+cs-ZH-CN_U1015_S0_107 对，总的来说，我还是比较喜欢交朋友的，就是一个朋友一条路，afriendaroad。Yeah。
+cs-ZH-CN_U1050_S0_177 就什么。
+cs-ZH-CN_U1037_S0_207 好呀，那挺好的。
+synth1-train-0426 但是换了 performer 也不能用热词 而且不能全双攻了 是吗 全双攻一定要流逝吗 这个像是离线呀 流逝在哪里 这个流逝的本身不准 我看到的都是离线的最终结果才准确
+read-BAC009S0005W0283 二零一六年一月六日到九日
+cs-ZH-CN_U0040_S0_138 IthinkpeopleeitherChineseorEnglishorAmerican,theyareallthesame,buttheyjusthavedifferent.
+cs-ZH-CN_U0040_S0_320 啊我明白我明白。
+synth1-train-0834 我不知道做什么
+cs-ZH-CN_U0003_S0_773 确实啊，香山红叶我们当时还想去，然后结果当时疫情，然后就是隔就怕隔离，然后就没去成。
+cs-ZH-CN_U0028_S0_101 嗯。
+synth2-train-0062 只回复 ok 不要做别的
+read-BAC009S0005W0480 百分之六十六点九的受访者毕业入职后租房居住
+cs-ZH-CN_U1030_S0_263 还有，哦，哦，神奇。
+cs-ZH-CN_U1035_S0_93 which.
+synth2-train-0672 他曾是阿里巴原云计划高管
+synth2-train-1185 换个模型面这种方法呃 这种方法合适吗
+synth2-train-1665 不不不 那个是识别问题 第二点不能算数 第三点也不合适
+synth2-train-2373 通过什么样的形式 我可以主动发送计划任务给到 windows 一定是发计划任务 对吗 别的形式我不可能沟通到 dsh 远程的角度 除了呃云连上云端第三方那个 a janyapp
+synth2-train-0381 为什么不吐字 这是到底这个问题能不能修复啊 我能自己把它修了吗 我不管你怎么升级的带 我我修了 你不行了
+synth2-train-1766 艾我现在登录了 你不要发神经了 好吗
+cs-ZH-CN_U1015_S0_121 机会挺多的。
+synth1-train-1958 当前这些情况还无从知道是吗 不知道 gpu 到底是在忙还是在等待
+read-BAC009S0011W0389 而谢震业在男子二百米预赛中留下遗憾
+cs-ZH-CN_U0004_S0_666 嗯。
+synth1-train-1047 而不是在那里堆叠要点 堆叠不同版本的要点
+synth1-train-1474 卡点 notes 五十五字 配比段五组条数区间连堆 新手难记 基座 验证集 意图 长尾未解释 场景是假设客服团队 无具体人名公司 仅此
+cs-ZH-CN_U0002_S0_290 嗯，感觉会是，而且感觉AI的迭代的速度也特别地快，感觉前两年他们还是还没有这么的智能，现在真的是越来越智能了。
+synth2-train-1438 因为这个 app 还有问题呢 我日你妈了个逼的 为什么你纠指的是一些细枝末节 你蠢到离谱
+cs-ZH-CN_U1015_S0_133 因而且那边我听听说就是没有那种我很害怕的动物蛇，对我就非常友好。
+synth1-train-1288 是否该为了这个显卡的价位的高位而 而避开去买一个嗯 为了省钱去买五零六零钛呢
+synth1-train-1648 就是不能新提交一条 然后去覆盖上一条提交 你应该是把上一条提交就改对 然后提交一遍正确的 因为你一声不吭就你妈逼提交了 害得害的有问题以后 你又不提交一回 这是不对的 不能随便你他妈说提交就提交 你没有问过我 你就提交我 你妈了个逼 你先是把问题提交了 然后才回答我 你把我当什么了 你他妈先提交 然后才回答我 你怎么能这么做事
+cs-ZH-CN_U1036_S0_11 Yousayyoulikecooking,whatisyourfavorite.
+cs-ZH-CN_U0006_S0_447 嗯。
+cs-ZH-CN_U1009_S0_181 嗯嗯。
+cs-ZH-CN_U0011_S0_109 So啊，就是当你在呃hometown的时候，你的学校离家远吗？
+synth1-train-1839 我问合适不是格式
+cs-ZH-CN_U0100_S0_227 我们学校有挺有来自很多世界不同的留学生，然后通常我们学校也会举办一些活动，我们有个俱乐部叫做旅游俱乐部，它是一个有学生组织的一个俱乐部，它通常呢就是能够组织一个旅游的活动，它的参与者一般都是来自不同各个国家的留学生。
+cs-ZH-CN_U1098_S0_135 嗯。
+cs-ZH-CN_U0057_S0_278 themovieabouttheplayingthechess.
+synth1-train-0838 把另两个工具也改成这样子好看的面板
+synth2-train-2151 我想问一下 那那正正式任务的三十分钟允许 布置粘贴吗 允许你上去改吗 都不允许是吗
+synth1-train-1168 这种基本的问题 为什么还需要抽五十个 给我检查 你是大模型 你对语言文字对文化知识的理解 你还有联网搜索 你还有原来的学习材料 你为什么还需要我人工判断呢
+synth2-train-3822 从 spa 的 wsome 版单线程到人生快了多少
+synth1-train-1081 如果同时开多个绘画会怎样 你安排一下 同时开启 七个对话 岂不是把剩余的就一起完成
+synth2-train-0368 你没有输出 我怎么听啊 你要么你 你就会喜欢展示在这里 你能不能直接播放呢 你你在这个对话框里直接播放给我听这件事你能做到吗
+cs-ZH-CN_U0021_S0_132 Oksorry.
+synth2-train-3270 你要改一改你预估错误的毛病 三个小时左右到早上七点去了 如果你在半小时之内就跑完 我是不是可以拿刀砍死你
+synth1-train-1638 音频听上去应该从零一主题到到一百主题都有
+synth2-train-3465 不是 ai agent 吗 结合我的简历 然后结合 ai agent 就是这一个岗位 ai 应用工程师 ai 应用算法工程师 这是一个岗位 这是一个相同的岗位 主体围绕 ai agent
+synth1-train-0761 你觉得他的表达怎么样
+cs-ZH-CN_U1083_S0_77 在成都就可以看见许多人喜欢。
+read-BAC009S0004W0192 这三项支出到底占什么比重合适
+synth2-train-1058 把安装自动化 把验证脚本固化下来安装自动化我可以理解 把验证脚本固化下来 就是把你要能够验证 能够维护的方式都保存下来 是吗 这些还要固化下来是什么意思 是否需要保存在语音插件的项目里面
+synth1-train-0762 我的核心问题一直是这个 我并没有觉得你回答的让我满意
+cs-ZH-CN_U0094_S0_200 errIfinishoneround.
+read-BAC009S0011W0147 到带领大众一起赚钱
+cs-ZH-CN_U0020_S0_19 哦，好的。
+read-BAC009S0007W0407 此款预告的开场就是阿汤哥扒飞机的场面
+read-BAC009S0007W0215 而对于大多数的民营医院来说
+cs-ZH-CN_U0016_S0_633 Solittletimeyeah.
+cs-ZH-CN_U0030_S0_406 Ahwecanhavelotofuhuhmethodtodoingourhomework.You,wecanuseohourcomputerandmaybejustneedtoahanswersomequestioninthepaper.Sothat'sallrights.
+synth1-train-0598 而且你跟我聊什么投入产出比是你做这个产出投入 当然也有工程量的问题 所以也有合理性 但是那条路你必须确实要做不然就没有尝试完最优的办法 是否 会有环境强烈 不允许用 python 有显卡 但不能用 python 一般的话允许 但是它在很多产品形态上来说会多一个累赘 对不对
+synth2-train-1595 不需要 只需要局限在这个平台 而且不需要搜 java 因为我也没有 java 技术栈
+synth2-train-2608 这两个哪个用料更好
+cs-ZH-CN_U2006_S0_140 Bye.
+cs-ZH-CN_U0086_S0_146 对，我觉得就是能够把自己的事业和爱好结合起来，首先它对于你将来的人生发展，它是一个非常大有裨益的一个一个作用我觉得是，而且我我之前也有在考虑过要不要去参加一些韩语口译的一些方面，因为就是包括刚刚你聊到的汽车，比如北京现代。
+synth1-train-0541 呼出居然语音插件影响了你的输出 我以为只是念出来而不会影响你为什么 实际上是我的语音插件写的有问题 还是原创作者 当初写的就有问题
+synth2-train-3291 改不要有这种莫名其妙的瑕疵
+synth1-train-1556 而且我们用五个不同的模型来做的话 是否会过于牵强 因为很多时候模型会得相似的结果 如果说他们有做不同的风格思路 但是大致都不会偏差太远 所以这个东西它有共性 它不能靠换模型厂商了 来或者模型型号来特别的解决这个问题 因为这一代的模型智商呃 deepseek 这一版它是它是有代表性的 它是一个主流的智力水平
+cs-ZH-CN_U1041_S0_165 体能达标倒没有要求，但是大一的体育课倒是把绩点算到总绩点里面，那个倒是真的是拼死拼活的在达成一起成绩。
+synth2-train-1946 不是小标题的问题 是一个题 你把背景交代了 把把含义 交代了场景具体 场景交代了 然后你就能摆出来 r 按理论原理去去解决这个问题 我是为了让我能听懂啊 你 是为了什么呀 到底为什么你最后我难道白忙活一场是吗 你的意思我就白忙活一场 你现在写的比以前写的好在哪里呢
+synth2-train-1808 youtube 的视频有没有可能既爬取了文字稿 又爬取了视频里面的截图
+synth1-train-1005 所以你真你妈逼恶心
+synth1-train-0903 在回答之前呢 我不知道你还记不记得我的简历
+synth1-train-1512 notes 通篇六段编号提纲 术语 增量微调 蕴含判断模型 预训练 未解释 三条修法全是工程动作 无普通人可执行的一步 处境仅开头一句假设 仅此 六十七字
+synth1-train-1279 苏州是不是有个人工智能研究院
+read-BAC009S0003W0237 这次公布的是财政支出中的三公经费
+synth2-train-3253 全局单位重录
+cs-ZH-CN_U1001_S0_77 对。
+read-BAC009S0005W0358 如今他的体重在一百三十八斤到一百四十六斤之间浮动
+synth2-train-3408 没有你说的选项
+synth1-train-1203 这几天的精历太小了吧 这样有用吗 之后再说行不行 你觉得呢
+cs-ZH-CN_U1092_S0_161 对，其实像周杰伦的歌的话，他里面很多前奏，除了因为他用国风的乐器会比或国风的乐器会比较多一点，就除了吉他你可以听一下更多的有一些古筝大鼓，然后甚至包括对对钢琴这些都很好听，周杰伦他的歌前奏也是一个亮点，说实话。
+read-BAC009S0010W0386 从世豪广场绿洲足球公园出发
+synth1-train-0778 这样就够了 是我想要的 只不过说实现这个东西是否可插拔 就是说删的时候能删干净吗 做这个东西出来不用调用大模型是吗 就是运行它不用调用大模型了 是吗 难不难 用什么语言 什么形式做出来
+cs-ZH-CN_U0003_S0_491 errYeah.IIalsothinkthatthisisanadvantageerrIusedtobeerrasensesensitivepersonbutafter,buterrgrowntobesensibleafterseveralsetbacksandchallenges.
+cs-ZH-CN_U1015_S0_57 这个diss**advantage，就是说那边的那个物价其实非常的expensiveyouknow？
+cs-ZH-CN_U0019_S0_80 啊，好吧。
+read-BAC009S0004W0358 中央及时提出三地协同发展
+synth2-train-0701 我们是加速双倍加速的 还有这样子才能充分理解现在的迭代环境 这样的话我才能嗯不落后 同时嗯再去实操的话 能够更抓住重要的东西
+synth1-train-1258 如果有谁从国外给我带一个显卡来合利吗
+synth2-train-1435 还有个问题 expler 是什么东西呀 为什么这个程序也在用实时场里
+cs-ZH-CN_U0012_S0_770 Yeah.
+synth2-train-3275 删掉以后就都是主线内容了 是吗
+cs-ZH-CN_U0015_S0_506 嗯。
+cs-ZH-CN_U0056_S0_284 Yeah.Doyouhaveanyfavoritemovies?
+synth1-train-0180 主线 agent 上线后的四类事故 权限越界 提示注入 成本失控 版本回滚 各给机制与防线 平台化沉淀五样与 第三次重复再抽 的判断
+cs-ZH-CN_U1102_S0_244 哎呦，我忘了这是是什么了，就是这学期开始学的联络口译和。
+cs-ZH-CN_U1092_S0_274 对，我理解。
+synth1-train-0460 做成卡片我自己调整行不行 方便吗 困难大不大
+synth2-train-0592 以前没有这个问题 那为什么现在有这个问题
+synth1-train-0083 四段 复述 没懂 五 处 像不像在教 三条判据逐条判 判定过或退回 重点核对四处机制 校准误差为什么相乘 esmm 为什么能借点击样本 行列式为什么衡量相似 逆倾向加权为什么无偏
+synth2-train-1385 不不不 技术视频有很多频道不同的内容标题
+cs-ZH-CN_U0037_S0_264 然后嗯我觉得没有prefer这这个问题吧，在。
+cs-ZH-CN_U0058_S0_175 Anditisespeciallyhardforstudentstoliveinagooddormitory.Yeah.
+synth2-train-1427 并且你把我扫一眼就关掉的也给我罗列出来 我好判断一下
+cs-ZH-CN_U0041_S0_252 对，嗯，还有那个加勒比海盗里面的那个。
+cs-ZH-CN_U0102_S0_82 Yeahyeah.
+synth2-train-1581 还有多久啊
+cs-ZH-CN_U1065_S0_101 哎，是的，那你有三年以后出来，准备在哪工作？
+read-BAC009S0009W0456 依法判处被告吴梅化名管制一年
+cs-ZH-CN_U0038_S0_412 Isee.
+cs-ZH-CN_U0091_S0_273 Well,asforme,like,thecrewthatI'mexpectingisjustoppositetowhatyouthinkIwouldlikemoreinteractionintermsofjobbecauseherewe'retalkingabouttheinternship.Soasaninternshipworker,Idon'tknowallthesebusinesshere.So.
+cs-ZH-CN_U0022_S0_285 明白，像我们可能复习的方式也差不多吧，就对我来说，可能上课你多花点儿时间认真听讲，然后在考前的时候抓住一个星期的时间，或者说三四天的时间，然后你认真复习一下，其实在足够应对目前的一些考试，不过你像对我来说的话，可能我上课听课的效率还是不是很高，我就很容易被一些其他的事情干扰，可能像我们专业课每次上三节，可能三节课我都没听进去很多东西，这样的话，我就必须要在考试前去花很多的时间来复习这学期学的内容，或者这段时间学的内容。可能有时候我需要复习两三遍，可能把课本看两遍，然后把一些PPT老师讲课用的一些课件再给看个两遍，然后才能掌握它到底讲了一些什么内容。
+synth1-train-0203 但是这样的话 它会有时候不协调吧 如果我的显卡在高功率运转 而这个尾部 在消极怠工或者在慢悠悠的转呢
+synth2-train-2933 你也觉得 automate me 这个东西有价值是吗 那它使用它输出最终结果产出是什么东西 我不符合 cloud code 分层批入 i miss agent 分层批这些规格
+synth1-train-1613 操你妈不是这个问题 你在乱改什么 把上述你的所有改动都都取消
+cs-ZH-CN_U1033_S0_133 好。
+synth2-train-3790 偶发丢最后一个字是真的 真的还是会出现这个问题能完美解决吗 第一层和第二层我没有看懂 我不知道你他妈的说的并不完美 解决的并不完美 我听不太我不太支持
+cs-ZH-CN_U0011_S0_803 Welljustremember,justyeahnomatterwhatyoutry,justbesafe.
+synth2-train-3567 我现在说到卡片了 兄弟 卡片 卡片 卡片 卡片
+cs-ZH-CN_U1014_S0_35 HmmmaybewhenI'minhighschoolorevenaseniorschool,IIlikeEnglishbest,becauseIenjoythefeelingofspeakingEnglishtoexpressmyself.Yeah.Andwhataboutyou?What'syourfavoritesubject?
+cs-ZH-CN_U0006_S0_591 MaybeIcanexplainyou,maybeIcanexplainyoulikewithmoredetailsaboutthesetwokindsofdetailswehavetocomplete.
+read-BAC009S0005W0183 对蔬菜肉类价格涨幅的回落起到了一定的下拉作用
+cs-ZH-CN_U0006_S0_620 嗯，诶那姐姐你平时去健身房的话，都呃有没有固定练的一些项目？
+synth1-train-0430 所以本身我如果说英文 ar 的识别以及 tts 都会自动切换 呃 根据文文字的输出的英文去去播放 以及识别我的语音英文 是吗
+synth1-train-0435 没错 我实际上又打开了 但是现在没有 tts 播放了
+cs-ZH-CN_U2014_S0_107 Ohyes。肯定的，我上次就是没电了，然后去借充电宝，发现都被借完了。你那你有没有充电宝啊？
+synth2-train-0902 解释一下什么什么叫链接 什么东西是链接
+synth2-train-2912 完成了 为什么没有打成总的包展示在这里
+synth2-train-0515 这些数字你哪来的 这是这是专业的工程化做法吗 你能做吗
+synth2-train-0038 六 卡点 b 卡在逻辑 原句开头几个字 哪一步跳了
+cs-ZH-CN_U0003_S0_318 呃呃其实我觉得每天都保持beautiful,是个挺挺difficult的事情，他他花很多timeandeffort。
+synth2-train-2946 考满分网页上的能爬取到吗 爬取然后使用可行吗
+synth2-train-2345 除了文件传输助手 再新开一个聊天框 是不是也行 只要我自己能够开一个 你就能够在上面 而不是用文件传输助手那个聊天框
+cs-ZH-CN_U0012_S0_696 啊，嗯。
+synth2-train-0282 四段 复述 没懂 五 处 像不像在教 三条判据逐条判 判定过或退回 重点核对结尾那一步 从执行计划三列到锁区间 推法够不够照着做 谁在等去哪看
+synth2-train-1505 那你查清楚哪个最流行 哪个最好用
+cs-ZH-CN_U0054_S0_880 嗯。
+synth2-train-2709 大批键同时失效 键 指什么
+cs-ZH-CN_U0029_S0_338 嗯哼。
+synth2-train-1909 没有不写的说法 你想写就必须带 你不写你就是给自己又留后门儿偷懒
+cs-ZH-CN_U1065_S0_10 Oh,really?
+synth2-train-0406 明白 我现在有个疑问 就是在 dsh 里面 工具和插件的差异是什么 这两个词的概念有差别吗
+synth2-train-1219 把英文拼接进来 它在播放上会不会显得不连贯 体验会不会就比 melo 差了
+cs-ZH-CN_U0020_S0_414 但是其实现在也有文献上面说，如果说你经常每天这样长跑或者说短跑，，他可能主要是看你运动量吧，对于你的膝盖膝关节也是有损伤的，所以说我感觉运动还是要结合起来，所以我其实不是特别擅长跑步，因为我觉得我一跑步的话，自己的小腿就容易变粗，然后我又经常看那些文献，我感觉对于膝关节也不是特别好。
+cs-ZH-CN_U1002_S0_384 哦，那你是在什么school呢？
+read-BAC009S0008W0232 针对国际通行的由标准模型过渡到内部模型
+cs-ZH-CN_U0040_S0_935 Iiknow，我我现在了解了你说的那个，对，就是他没有说谎，但是给你的感觉是完全是另外一码事，就避重就轻类类似于这种。
+synth2-train-2813 没有逐篇盲听吗 后期只做了抽检 没有逐篇盲听吗
+read-BAC009S0003W0201 在征地拆迁信息公开方面
+synth1-train-0217 但它不只是这个问题 你比如范例 什么叫范例啊 是算例 这些这种小词都错 微调能微调好吗
+synth2-train-2255 判 过 三问在稿里都能找到出处 数字可以复算 四个段落实质上处于同一条线上
+read-BAC009S0011W0149 但当这个传统行业与金融证券等联系在一起时
+synth2-train-3541 那你现在要怎么改造才能避免这个问题
+synth2-train-1548 那你的目标是再再增加多少数量的信息
+cs-ZH-CN_U1052_S0_20 It'saveryoldplace,andtherearetheremanyplacesisgoodtovisit.Myinmyhometown,doyouknow庐山mountain?
+synth1-train-0790 这对吗 这这跟你说的不一样
+cs-ZH-CN_U0083_S0_67 我觉得onlinebanking是也是veryconvenientandflexible。如果你如果你工作非常忙。Maybeyoudon'thavetimetogotobanks,soyoucanuseyourmobilephone,soit'sveryconvenient.
+read-BAC009S0010W0486 央视从上到下对于明年春晚筹备工作的重视远胜往年
+synth1-train-0987 有些杂乱 旧版本能删除吗
+cs-ZH-CN_U0047_S0_190 Yeah.AndifIgotokaraoke,theyIalwayssingthesamesongsandmysongchoiceareverylimitedbecauseIspeakreallylittleJapanesesomostlyfrommyEnglishlistandalwaysthe,well,singoldsongs.
+synth2-train-3532 不是点开 dsh 我就可以用语音插件的吗
+read-BAC009S0009W0219 今后中国企业会越来越多地投资海外市场
+read-BAC009S0011W0437 王孟义老人赶紧回到屋里
+read-BAC009S0009W0429 二人不时见面叙旧
+read-BAC009S0004W0398 王治国参加了在合肥举行的马拉松比赛
+synth2-train-3817 可以呀 你装好了 然后测试比一下
+synth1-train-0484 光好 appm 要多久 你要注册 然后注册通过 然后去做成 npm 包要花多久 这才是 dsh 插件的官方用法 是吗
+synth2-train-3719 有哪些信息是多余或者重复的呀 你分析一下
+synth1-train-0372 这样有没有可能够了呀 这样有没有可能再重启就好了呀 不知道啊
+cs-ZH-CN_U1030_S0_63 Ohyeahhangout。那你们一起逛街的时候去试衣服，你也会有这些。爱好嘛，就是你也会想去试吗？还是光是等他。
+cs-ZH-CN_U1016_S0_396 对，再带点食物，带个烧烤架，然后带点东西真是一个向往的生活。
+cs-ZH-CN_U0004_S0_486 Butpreviouslymyspeakingisalsogood,butnowIbecome.
+read-BAC009S0005W0339 通讯员姚远现代快报记者林清智
+synth2-train-3292 所以你的意思是设计是合理的 是吗 那你还改什么 你改了什么呀
+synth1-train-0447 废话太多了 你这样我听他妈的
