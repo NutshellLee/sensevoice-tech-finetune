@@ -28,9 +28,10 @@
 
 无。
 
-## 6. 后台任务账本
+## 6. 后台任务账本与版本库
 
-D:\Study\asr-finetune\tmp\jobs-ledger.jsonl；当前训练日志见第 1 节。
+- 账本：D:\Study\asr-finetune\tmp\jobs-ledger.jsonl；当前训练日志见第 1 节。
+- 版本库：D:\Study 已 git init，首次提交 12675e7（166 个文件、7.5MB）。只跟踪计划/方案/交接/术语/评测文档、INDEX、asr-finetune 下 tools、01-sentences、03-cs-dialogue、03-aishell-read、04-train-data、05-test 的清单；06-runs、02-tts、tmp、asr-test 语料不跟踪（体积太大）。改脚本或数据装配前后各提交一次，可 git diff / git revert 回滚。
 
 ## 7. 目标
 
