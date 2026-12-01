@@ -1,28 +1,30 @@
 # ASR 微调项目交接单
 
-最近更新：2026-12-01 23:45。用途：换新对话时读这一份就能接上。
+最近更新：2026-12-02 03:56。用途：换新对话时读这一份就能接上。
 规则只写在计划文档 `D:\Study\ASR微调数据集计划.md`（第 12 节定文档职责），本文件只记进度、产物、证据、下一步、阻塞、后台任务账本指针。
 决策一律以计划文档为准，本文件不列决策；接续会话时先读本文件，再读计划文档。
 
 ## 1. 当前工作单元
 
-第 2 档训练已完成：06-runs\sensevoice-9，job pwsh-238，2026-12-02 00:01 开跑、03:13 结束（退出码 0），15 epoch × 1175 步，产出 model.pt.ep1 至 ep15 共 15 个检查点。现在按计划 7.2 用固定混合子集（AISHELL 500 / CS 250 / 场景 250）给 15 个 epoch 打分，job pwsh-266，输出 tmp\scan-sv9-mixed.json。注意 FunASR 发现输出目录有 model.pt 会自动续训，重开前必须先删 06-runs\sensevoice-9\model.pt*。
+第 2 档 4 个候选权重正在跑三套全量评测：job pwsh-275（脚本 tools\run-candidates.ps1 串行跑 single4、avg3、avg5、avg10）。每个候选依次导出 ONNX、转 sherpa int8、跑 AISHELL 7176 条（4 进程）、CS 500 条（3 进程）、场景 1482 条（4 进程），结果写 tmp\sherpa-aishell-<tag>.json、tmp\sherpa-cs-<tag>.json、tmp\sherpa-scene-<tag>.json。
 
 ## 2. 已完成
 
-1. 第 2 档数据装配完成：04-train-data\train2.jsonl 11400 条 + val2.jsonl 600 条；池子 12000 = 合成 4200 / CS-Dialogue 3600 / AISHELL 朗读 4200，验证集三类各 200。技术词 8 个核心词在训练集中不同句子数：sensevoice 65、aishell 57、sherpa-onnx 60、funasr 54、onnx 115、int8 65、paraformer 58、cuda 57，均不低于 40；tech-bank 475 条全部进集（train 452 + val 23）。合成子集含英文单词占比 34.8%，CS 子集 46.7%。技术词句标签已按计划 3.4 去掉句子标点、保留专有名词拼写（sherpa-onnx 连字符保留），违规数只剩 67 条含数字的 int8 句，属 3.4 第 4 条例外。
-2. 训练格式已转换：04-train-data\train_sv6.jsonl 11400 行 / val_sv6.jsonl 600 行；source_len 按秒乘 100 计算，加载端按 fs=16000 重采样（02-tts 下 TTS wav 实为 48kHz）。
-3. 第 1 档结论：06-runs\sensevoice-6 全量 AISHELL 7176 条 sherpa int8 CER 2.88%、CS 500 条 9.94%、场景集 1482 条 8.98%（tmp\sherpa-aishell-ft6.json 等）。sensevoice-7 第 5 轮全量 2.87%（tmp\sherpa-aishell-ep5-par.json），第 11 轮 3.03%。前三平均模型全量 AISHELL 2.85%、CS 8.57%、场景集 9.44%（tmp\sherpa-aishell-avg3.json 等）。
+1. 第 2 档数据装配完成：04-train-data\train2.jsonl 11400 条 + val2.jsonl 600 条；池子 12000 = 合成 4200 / CS-Dialogue 3600 / AISHELL 朗读 4200，验证集三类各 200。技术词 8 个核心词在训练集中不同句子数：sensevoice 65、aishell 57、sherpa-onnx 60、funasr 54、onnx 115、int8 65、paraformer 58、cuda 57，均不低于 40；tech-bank 475 条全部进集（train 452 + val 23）。技术词句标签已按计划 3.4 去掉句子标点、保留专有名词拼写；违规数只剩 67 条含数字的 int8 句（3.4 第 4 条例外）。
+2. 训练格式：04-train-data\train_sv6.jsonl 11400 行 / val_sv6.jsonl 600 行；source_len 按秒乘 100 计算，加载端按 fs=16000 重采样（02-tts 下 TTS wav 实为 48kHz）。
+3. 第 2 档训练完成：06-runs\sensevoice-9，job pwsh-238，2026-12-02 00:01 开跑、03:13 结束（退出码 0），15 epoch × 1175 步，产出 model.pt.ep1 至 ep15。注意 FunASR 发现输出目录有 model.pt 会自动续训，重开前必须先删 06-runs\sensevoice-9\model.pt*。
+4. 计划 7.1.5 的 100 条 AISHELL 同集检查已过：ep5 2.44%、ep10 2.37%、ep15 2.37%（基线 2.95%，无退化）。
+5. 计划 7.2.2 混合子集打分完成（tmp\scan-sv9-mixed.json，AISHELL 500 / CS 250 / 场景 250），按 score 排序前 10：ep4 0.0246（2.43/9.02/10.20）、ep3 0.0104、ep2 0.0084、ep6 0.0084、ep9 -0.0038、ep5 -0.0049、ep7 -0.0051、ep10 -0.0088、ep11 -0.0111、ep1 -0.0221。最优单轮 ep4；候选为 single4、avg3（ep4,3,2）、avg5（ep4,3,2,6,9）、avg10（ep4,3,2,6,9,5,7,10,11,1）。
+6. 第 1 档对照：sensevoice-6 全量 AISHELL 2.88%、CS 9.94%、场景 8.98%；前三平均 2.85%、8.57%、9.44%。
 
 ## 3. 未完成
 
-1. 第 2 档 100 条 AISHELL 同集检查已过：ep5 2.44%、ep10 2.37%、ep15 2.37%（基线 2.95%，无退化）。
-2. 训练后按计划 7.2 选权重：每 epoch 在固定混合子集（AISHELL 500、CS 250、场景 250）打分，取最优单轮，再做前 3、前 5、前 10 权重平均。
-3. 候选转 sherpa int8 跑三套全量，按计划 8.1 判。
+1. 4 个候选的三套全量 CER 未出（job pwsh-275 正在跑）。
+2. 按计划 8.1 判定第 2 档是否过；过了即采用，没过且属覆盖不足则进第 3 档。
 
 ## 4. 下一步
 
-等 job pwsh-210 训练结束，按计划 7.2 用固定混合子集给 15 个 epoch checkpoint 打分。
+等 pwsh-275 跑完，读 tmp\sherpa-aishell-*.json、sherpa-cs-*.json、sherpa-scene-*.json，对照 8.1 三条线（3.25% / 8.5% / 7.36%）判。
 
 ## 5. 阻塞
 
@@ -30,8 +32,8 @@
 
 ## 6. 后台任务账本与版本库
 
-- 账本：D:\Study\asr-finetune\tmp\jobs-ledger.jsonl；当前训练日志见第 1 节。
-- 版本库：D:\Study 已 git init，首次提交 12675e7（166 个文件、7.5MB）。只跟踪计划/方案/交接/术语/评测文档、INDEX、asr-finetune 下 tools、01-sentences、03-cs-dialogue、03-aishell-read、04-train-data、05-test 的清单；06-runs、02-tts、tmp、asr-test 语料不跟踪（体积太大）。改脚本或数据装配前后各提交一次，可 git diff / git revert 回滚。
+- 账本：D:\Study\asr-finetune\tmp\jobs-ledger.jsonl。
+- 版本库：D:\Study 已 git init，首次提交 12675e7（166 个文件、7.5MB）。只跟踪计划/方案/交接/术语/评测文档、INDEX、asr-finetune 下 tools、01-sentences、03-cs-dialogue、03-aishell-read、04-train-data、05-test 的清单；06-runs、02-tts、tmp、asr-test 语料不跟踪。改脚本或数据装配前后各提交一次，可 git diff / git revert 回滚。
 
 ## 7. 目标
 
