@@ -6,7 +6,7 @@
 
 ## 1. 当前工作单元
 
-第 2 档训练进行中：06-runs\sensevoice-9，job pwsh-238（00:01 从零开跑，前三次 pwsh-199/210/229 均作废），15 epoch、每 epoch 1175 步，日志 D:\Study\asr-finetune\tmp\logs\train-sensevoice-9.log。注意 FunASR 发现输出目录有 model.pt 会自动续训，重开前必须先删 06-runs\sensevoice-9\model.pt*。
+第 2 档训练已完成：06-runs\sensevoice-9，job pwsh-238，2026-12-02 00:01 开跑、03:13 结束（退出码 0），15 epoch × 1175 步，产出 model.pt.ep1 至 ep15 共 15 个检查点。现在按计划 7.2 用固定混合子集（AISHELL 500 / CS 250 / 场景 250）给 15 个 epoch 打分，job pwsh-266，输出 tmp\scan-sv9-mixed.json。注意 FunASR 发现输出目录有 model.pt 会自动续训，重开前必须先删 06-runs\sensevoice-9\model.pt*。
 
 ## 2. 已完成
 
@@ -16,7 +16,7 @@
 
 ## 3. 未完成
 
-1. 第 2 档训练未结束，checkpoint 未出。
+1. 第 2 档 100 条 AISHELL 同集检查已过：ep5 2.44%、ep10 2.37%、ep15 2.37%（基线 2.95%，无退化）。
 2. 训练后按计划 7.2 选权重：每 epoch 在固定混合子集（AISHELL 500、CS 250、场景 250）打分，取最优单轮，再做前 3、前 5、前 10 权重平均。
 3. 候选转 sherpa int8 跑三套全量，按计划 8.1 判。
 
