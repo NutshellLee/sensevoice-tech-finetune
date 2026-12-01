@@ -6,7 +6,7 @@
 
 ## 1. 当前工作单元
 
-第 2 档训练进行中：06-runs\sensevoice-9，job pwsh-229（23:58 重启，之前的 pwsh-210 因标签修掉句号而作废），15 epoch、每 epoch 1176 步，日志 D:\Study\asr-finetune\tmp\logs\train-sensevoice-9.log。
+第 2 档训练进行中：06-runs\sensevoice-9，job pwsh-238（00:01 从零开跑，前三次 pwsh-199/210/229 均作废），15 epoch、每 epoch 1175 步，日志 D:\Study\asr-finetune\tmp\logs\train-sensevoice-9.log。注意 FunASR 发现输出目录有 model.pt 会自动续训，重开前必须先删 06-runs\sensevoice-9\model.pt*。
 
 ## 2. 已完成
 
