@@ -6,7 +6,8 @@
 
 ## 1. 当前工作单元
 
-第 2 档 4 个候选权重正在跑三套全量评测：job pwsh-288（脚本 tools\run-candidates.ps1 串行跑 single4、avg3、avg5、avg10；首轮 pwsh-275 空转已作废）。候选 stage 目录是 06-runs\._avg_<tag>，由 tools\avg-only.py 按 state_dict 平均生成，各 917 个张量。每个候选依次导出 ONNX、转 sherpa int8、跑 AISHELL 7176 条（4 进程）、CS 500 条（3 进程）、场景 1482 条（4 进程），结果写 tmp\sherpa-aishell-<tag>.json、tmp\sherpa-cs-<tag>.json、tmp\sherpa-scene-<tag>.json。
+第 2 档 4 个候选权重正在跑三套全量评测，两条链并行：job pwsh-310 跑 single4 与 avg5，job pwsh-311 跑 avg3 与 avg10，各用 6 个进程（tools\eval-candidate2.ps1 + cer-parallel2.py，线程 1）。候选 stage 目录是 06-runs\._avg_<tag>，由 tools\avg-only.py 按 state_dict 平均生成，各 917 个张量。
+速度基准（2026-12-02 05:00 实测，AISHELL 200 条）：1 进程 197 秒、4 进程 61 秒、12 进程 73 秒；sherpa int8 单条约 1 秒，进程数 6 左右最划算。每个候选依次导出 ONNX、转 sherpa int8、跑 AISHELL 7176 条（4 进程）、CS 500 条（3 进程）、场景 1482 条（4 进程），结果写 tmp\sherpa-aishell-<tag>.json、tmp\sherpa-cs-<tag>.json、tmp\sherpa-scene-<tag>.json。
 
 ## 2. 已完成
 
@@ -19,7 +20,7 @@
 
 ## 3. 未完成
 
-1. 4 个候选的三套全量 CER 未出（job pwsh-288 正在跑）。踩过的坑：avg-ckpt.py 读错了键（权重在 d['state_dict']），平均结果只有 856 字节；候选目录带点前缀 ._avg_；读评测结果只取 cer 字段，别整份打印逐句 JSON。
+1. 4 个候选的三套全量 CER 未出（job pwsh-310 / pwsh-311 正在跑）。结果写 tmp\sherpa-{aishell,cs,scene}-<tag>.json，结构是 {"summary": {cer...}, "rows": [...]}，只读 summary.cer。踩过的坑：avg-ckpt.py 读错了键（权重在 d['state_dict']），平均结果只有 856 字节；候选目录带点前缀 ._avg_；别整份打印逐句 JSON，也别用 12 进程评测。
 2. 按计划 8.1 判定第 2 档是否过；过了即采用，没过且属覆盖不足则进第 3 档。
 
 ## 4. 下一步
