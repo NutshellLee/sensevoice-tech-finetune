@@ -13,7 +13,7 @@ random.seed(20261204)
 synth = []
 tech = [json.loads(l) for l in open(os.path.join(ROOT,'01-sentences','tech-bank.jsonl'), encoding='utf-8') if l.strip()]
 for o in tech:
-    for base, eng in (('wav-tech','index-tts'), ('wav-index-fill','')):
+    for base, eng in (('wav-tech','index-tts'), ('wav-index-fill-trim','')):
         p = os.path.join(ROOT,'02-tts',base,eng,o['id']+'.wav') if eng else os.path.join(ROOT,'02-tts',base,o['id']+'.wav')
         if os.path.exists(p):
             synth.append({'id':'tech-'+o['id'],'wav':p,'text':o['text_label'],'src':'synth'}); break
