@@ -52,7 +52,7 @@ for w in wavs:
     except Exception: continue
     if 2.0 <= info.duration <= 8.0:
         read.append({'id':'read-'+k,'wav':w,'text':trans[k],'src':'read'})
-    if len(read) >= 3000: break
+    if len(read) >= 3450: break
 
 def strip_tags(s):
     out, i = [], 0
@@ -88,15 +88,15 @@ for r in pool: by_bin[binof(latin(r['txt']))].append(r)
 for k in by_bin: random.shuffle(by_bin[k])
 cs = []
 for k in [f'{i/10:.1f}' for i in range(10)]:
-    want = round(4650 * tc.get(k, 0) / len(testp))
+    want = round(4200 * tc.get(k, 0) / len(testp))
     take = by_bin[k][:want]
     if len(take) < want:
         raise SystemExit('bin %s short %d < %d' % (k, len(take), want))
     cs += [{'id': 'cs-' + x['id'], 'wav': x['p'], 'text': x['txt'], 'src': 'cs'} for x in take]
-while len(cs) < 4650:
+while len(cs) < 4200:
     k = '0.9'; extra = by_bin[k][len(cs):]
     cs.append({'id': 'cs-' + extra[0]['id'], 'wav': extra[0]['p'], 'text': extra[0]['txt'], 'src': 'cs'})
-cs = cs[:4650]
+cs = cs[:4200]
 
 rows = synth + read + cs
 random.shuffle(rows)
