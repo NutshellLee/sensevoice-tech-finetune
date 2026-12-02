@@ -1,0 +1,10 @@
+import json, os
+OUT = r'D:/Study/asr-finetune/tmp/tts-param-test'
+meta = json.load(open(os.path.join(OUT, 'meta.json'), encoding='utf-8'))
+rows = []
+for m in meta:
+    rows.append({'id': 'old-' + m['id'], 'wav': m['old_wav'], 'text': m['text']})
+    rows.append({'id': 'ref8s-' + m['id'], 'wav': os.path.join(OUT, 'ref8s', m['id'] + '.wav'), 'text': m['text']})
+with open(os.path.join(OUT, 'pairs-ref8s.jsonl'), 'w', encoding='utf-8') as f:
+    for r in rows: f.write(json.dumps(r, ensure_ascii=False) + '\n')
+print('ok')
