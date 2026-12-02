@@ -6,7 +6,7 @@
 
 ## 1. 当前工作单元
 
-第 2 档按计划 8.3.4 重训中：数据重装为 v4（只改 CS 选句，合成与朗读不动），CS 3600 条按测试集 500 条的拉丁字占比分布分桶抽样，英文浓度对齐测试（训练 99.5% 含英文、拉丁占比 0.721，测试 0.72）。训练跑 06-runs\sensevoice-10，job pwsh-429，2026-12-02 09:52 开跑，每 epoch 1229 步，validate_interval 1176，日志 tmp\logs\train-sensevoice-10.log。旧数据备份 04-train-data\train2-v3.jsonl、val2-v3.jsonl。
+按用户 2026-12-02 决定，第 2 档数据重建：训练用合成音频全部改用 indexTTS，GPT-SoVITS 不再用于训练。后台 job pwsh-473 正在补合成 2102 条（work dir 02-tts\wav-index-fill，输入 02-tts\index-fill-in.jsonl），实测约每分钟 4 条，预计 9 小时左右完成。完成后用 tools\build-tier2-v5.py 重装（合成全部 index 音频 + CS 英文对齐那 3600 条 + AISHELL 朗读 4200），再开训练。v4 数据与已作废的 sensevoice-10 训练保留为证据。
 
 ## 2. 已完成
 
@@ -27,7 +27,7 @@
 
 ## 4. 下一步
 
-等 pwsh-429 训练结束，按计划 7.2 用混合子集给 15 个 checkpoint 打分，选候选转 sherpa int8 跑三套全量，按 8.1 判。
+等 pwsh-473 补合成完成（每天看一眼 wav 数与 meta 行数），跑 build-tier2-v5.py 重装数据与 train_sv6/val_sv6，再写 run-train-tier2d.ps1 开训（sensevoice-11），之后按 7.2 选权重、跑三套全量。
 
 ## 5. 阻塞
 
