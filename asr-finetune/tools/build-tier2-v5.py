@@ -18,14 +18,17 @@ for o in tech:
         if os.path.exists(p):
             synth.append({'id':'tech-'+o['id'],'wav':p,'text':o['text_label'],'src':'synth'}); break
 plain = []
-for man, base in (('train-manifest.jsonl','wav'), ('train2-manifest.jsonl','wav-train2')):
+seen_plain = set()
+for man, base in (('train2-manifest.jsonl','wav-train2'), ('train-manifest.jsonl','wav')):
     p = os.path.join(ROOT,'01-sentences',man)
     for line in open(p, encoding='utf-8'):
         if not line.strip(): continue
         o = json.loads(line)
-        for base2, eng in ((base,'index-tts'), ('wav-index-fill','')):
+        if o['id'] in seen_plain: continue
+        for base2, eng in ((base,'index-tts'), ('wav-index-fill-trim','')):
             w = os.path.join(ROOT,'02-tts',base2,eng,o['id']+'.wav') if eng else os.path.join(ROOT,'02-tts',base2,o['id']+'.wav')
             if os.path.exists(w):
+                seen_plain.add(o['id'])
                 plain.append({'id':'syn-'+o['id'],'wav':w,'text':o['text_label'],'src':'synth'}); break
 random.shuffle(plain)
 need = max(0, 4200 - len(synth))

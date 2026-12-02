@@ -1,11 +1,10 @@
 # -*- coding: utf-8 -*-
 """对补合成的 indexTTS 音频跑计划第 6 节四项质检，输出 tmp/qc-fill.json"""
-import json, os, collections
+import json, os, collections, sys
 import numpy as np, soundfile as sf
 T = 'D:/Study/asr-finetune'
 rows = [json.loads(l) for l in open(os.path.join(T, '02-tts/index-fill-in.jsonl'), encoding='utf-8') if l.strip()]
 dir_ = sys.argv[1] if len(sys.argv) > 1 else os.path.join(T, '02-tts/wav-index-fill')
-import sys
 c = collections.Counter(); n = 0
 for r in rows:
     p = os.path.join(dir_, r['id'] + '.wav')
