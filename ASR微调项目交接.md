@@ -40,6 +40,30 @@
 - 账本：D:\Study\asr-finetune\tmp\jobs-ledger.jsonl。
 - 版本库：D:\Study 已 git init（12675e7 起）。跟踪计划/方案/交接/术语/评测文档、INDEX、asr-finetune 下 tools、01-sentences、03-cs-dialogue、03-aishell-read、04-train-data、05-test 清单；06-runs、02-tts、tmp、asr-test 语料不跟踪。改脚本或装配前后各提交一次。
 
-## 7. 目标
+## 7. 权重保留与清理清单（2026-12-02 记录，尚未执行，删前需用户点头）
+
+### 保留清单
+
+1. sensevoice-11（正在训练）：第 2 档新数据训练，全部 epoch 权重保留到评测和验收记录完。
+2. sensevoice-6 与 sensevoice-6-sherpa（3.5GB + 1.1GB）：第 1 档回退模型，计划 7.2.7 点名保留。
+3. sensevoice-7 的 ep3、ep5、ep6 三个原始权重（各 2.62GB）：第 1 档采用的前三平均由它们生成。
+4. sensevoice-7-avg3-sherpa（1.1GB）：第 1 档采用模型的 sherpa int8。
+5. single4-sherpa、avg3-sherpa、avg5-sherpa、avg10-sherpa（各 1.1GB）：第 2 档四候选的 int8 产物，E8 结果引用它们。
+6. tmp 下全部评测结果 JSON 与日志。
+
+### 清理清单（合计约 278GB）
+
+1. sensevoice-7 除 ep3、ep5、ep6 外的 28 个 model.pt* 文件（model.pt、ep0.200、ep1、ep1.200、ep2、ep2.200、ep4、ep4.200、ep7 到 ep15 及其 .200）约 73.4GB。
+2. sensevoice-7-ep5、sensevoice-7-ep11、sensevoice-7-ep13、sensevoice-7-ep15 四个目录（各 3.5GB）约 14GB。
+3. sensevoice-8 整个目录 41.9GB：最早那版第 2 档训练，数据是 train_sv5，早已停用。
+4. sensevoice-9 整个目录 120.3GB：v3 数据第 2 档训练，四候选结果已写进计划 E8。
+5. sensevoice-10 整个目录 28.8GB：v4 数据训练，未完成即作废。
+6. 中间暂存 ._mixed_stage、._scan_stage、._scan_stage2（共约 7.8GB）：混合子集和扫描用的临时 stage。
+
+### 暂缓项
+
+- ._avg_avg3、._avg_avg5、._avg_avg10、._avg_single4（共约 14GB）暂不删：等第 2 档最终采用哪一版确定后再处理，否则候选平均模型无法复现。
+
+## 8. 目标
 
 持久目标：goal-05e8bfbd-4b39-437f-b166-ed0c311eebef，上限 300 轮。完成只认计划 8.1 三套验收全过。
