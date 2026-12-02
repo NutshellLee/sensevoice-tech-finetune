@@ -47,6 +47,10 @@
 
 等 pwsh-473 补合成完成（每天看一眼 wav 数与 meta 行数），跑 build-tier2-v5.py 重装数据与 train_sv6/val_sv6，再写 run-train-tier2d.ps1 开训（sensevoice-11），之后按 7.2 选权重、跑三套全量。
 
+## 4.1 诊断实验（2026-12-02 17:30 起）
+
+为判断 CS 退化是不是合成数据造成的，跑一版纯真实数据训练：train_sv7.jsonl 7400 条（CS 3400 + 朗读 4000）、val_sv7.jsonl 400 条，参数同第 2 档，输出 06-runs\sensevoice-12（job pwsh-592），validate_interval 800。训练结束后 pwsh-593 自动评 ep5 与 ep15 三套全量，结果打 SV12-EVAL-DONE。这只是诊断，不改变验收标准。
+
 ## 5. 阻塞
 
 等用户决策，不是技术阻塞。
