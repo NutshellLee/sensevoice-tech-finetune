@@ -6,7 +6,7 @@
 
 ## 1. 当前工作单元
 
-按用户 2026-12-02 决定，第 2 档数据重建：训练用合成音频全部改用 indexTTS，GPT-SoVITS 不再用于训练。后台 job pwsh-473 正在补合成 2102 条（work dir 02-tts\wav-index-fill，输入 02-tts\index-fill-in.jsonl），实测约每分钟 4 条，预计 9 小时左右完成。完成后用 tools\build-tier2-v5.py 重装（合成全部 index 音频 + CS 英文对齐那 3600 条 + AISHELL 朗读 4200），再开训练。v4 数据与已作废的 sensevoice-10 训练保留为证据。
+按用户 2026-12-02 决定，第 2 档数据重建：训练用合成音频全部改用 indexTTS，GPT-SoVITS 不再用于训练。补合成 2102 条正在跑，两个 indexTTS 进程并行（job pwsh-473 跑全量清单、pwsh-486 跑隔条清单 index-fill-in2.jsonl），输出 02-tts\wav-index-fill，双进程实测约每分钟 9 到 10 条，2026-12-02 10:50 时进度 117/2102，预计 3.5 小时左右完成；GPU 显存 14.2GB，若显存撑不住就杀 pwsh-486 退回单进程。任务链 pwsh-491 会轮询补合成进度，满 2102 条后自动跑 build-tier2-v5.py、build-sv-jsonl6.py 和 run-train-tier2d.ps1（sensevoice-11）；若进度停滞 20 分钟会打 STALLED 退出，不自动开训。v4 数据与已作废的 sensevoice-10 训练保留为证据。
 
 ## 2. 已完成
 
