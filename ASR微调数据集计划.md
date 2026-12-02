@@ -170,7 +170,7 @@
 
 | 设置 | 输出 |
 |---|---|
-| ITN 关（模型原生） | 我这我这台机器的显卡是四零七零钛 super 十六 g 显存 |
+| ITN 关（模型原生） | 我我这台机器的显卡是四零七零钛 super 十六 g 显存 |
 | ITN 开 | 我这我这台机器的显卡是4070钛super16G显存。 |
 
 所以标签格式定死三条：
@@ -204,7 +204,7 @@ TTS 合成本身不受限制，输入文本可以写 4070 Ti SUPER 让引擎读�
 
 **四、每档训练后必须同时测三套。**
 
-只看场景集会高估，因为训练和测试同源（见 8.4）。三套是 AISHELL 全量、CS-Dialogue 含英文 500 条、场景集 1500 条，任何一套退化都算失败。
+只看场景集会高估，因为场景集和训练集合成句同源语料、同一音色，只是句子按 sourceLine 隔离（见 8.4）。三套是 AISHELL 全量、CS-Dialogue 含英文 500 条、场景集 1500 条，任何一套退化都算失败。
 
 ## 4. 目录结构
 
@@ -261,7 +261,8 @@ tar -xjf all.tar.gz
 - 目录：D:\Study\projects\GPT-SoVITS
 - 脚本：batch_tts.py，读 D:\Study\voice-samples\train-texts.txt，输出到 D:\Study\voice-samples\train
 - 参考音频：D:\Study\voice-samples\ref-clean.wav
-- 提示文本（必须和参考音频实际说的完全一致）：我这台机器的显卡是 4070 Ti SUPER 16G 显存
+- 提示文本（必须和参考音频实际说的完全一致）：我我这台机器的显卡是四零七零钛 super 十六 g 显存
+（2026-12-02 用 SenseVoice ITN 关转写 ref-clean.wav 核对，原文只有这一个版本；此前文档里写的「我这台机器的显卡是 4070 Ti SUPER 16G 显存」与「我这我这台机器…」都与实际音频不符，已作废。）
 依据：同一段 ref-clean.wav，ITN 开时输出「4070 钛 super 16G」，关时输出「四零七零钛 super 十六 g」。
 - 模型：v5turbo，s1v3.ckpt + s2Gv5turbo.pth，device 用 cuda
 - 关键调用：
@@ -271,7 +272,7 @@ tts = TTS(TTS_Config({"custom": {"device": "cuda", "is_half": False, "version": 
 inputs = {"text": text, "text_lang": "zh", "ref_audio_path": REF,
           "prompt_text": PROMPT, "prompt_lang": "zh",
           "top_k": 15, "top_p": 1, "temperature": 1,
-          "text_split_method": "cut0", "batch_size": 1,
+          "text_split_method": "cut5", "batch_size": 1,
           "speed_factor": 1.0, "return_fragment": False, "seed": 42}
 ```
 
@@ -375,6 +376,7 @@ tts.infer(spk_audio_prompt=REF, text=TEXT, output_path=OUT, lang="ZH", verbose=F
 | 长静音 | 段内任意 0.8 秒以上静音算异常 |
 | 空音频 | 时长小于 0.3 秒，或者全零 |
 | 削波 | 采样峰值达到 0.999 的比例超过 0.1% |
+| 识别回检（2026-12-02 加） | 用未微调的 SenseVoice（ITN 关）转写合成音频，与 text_tts 算 CER；单条超过 15% 判不合格，重做。2026-12-02 实测：GPT-SoVITS 提示文本与参考音频不符时，回检 CER 到 19%，前四项质检全过，光靠原四项查不出来 |
 
 合成后先做停顿整理，再做四项质检：首尾静音各留 0.15 秒，段内超过 0.7 秒的静音压到 0.35 秒，只改静音长度，不改语音内容。实测两个引擎原始输出都有 0.8 秒以上的自然停顿，整理后 12 条抽样全部通过四项检查。
 
@@ -414,10 +416,11 @@ python -m torch.distributed.run --nproc_per_node=1 funasr/bin/train_ds.py ++mode
 7. GPU 利用率上不去（10% 到 60% 跳）说明卡在数据加载：`num_workers` 从 2 提到 6；验证次数不许降到每 epoch 一次以下。
 8. 训练集配比与学习率按 `D:\Study\ASR微调方案.md` 第 3.3、4 节：合成不超过一半，朗读类不低于原始数据三分之一，学习率 2e-5 起步、在 1e-5 到 5e-5 间调；第 2 档按第 6 节 4200/3600/4200 执行，每轮记录三类条数与实际学习率。
 
-9. 训练默认开 bf16 混合精度（训练参数 `++train_conf.use_bf16=true`）。开完首轮盯 loss：出现 NaN 或 loss 异常就退回 fp32，并记录退回原因。提速后必须用同一套 sherpa 评测对比结果，不许只提速不验证。
-10. 每 epoch 步数在 400 到 500 之间时，`validate_interval` 设 400，仍然保证每 epoch 至少验一次；`dataset_conf.num_workers` 从 6 提到 8，改完记录 GPU 利用率和每 epoch 耗时。
-11. 第 2、3 档参数沿用第 1 档最终版：batch 6000、workers 6、max_source_length 3000、15 epoch、lr 2e-5、warmup 400、validate 200、fp32；一次只动一个变量，先跑基准再单独试 bf16。
+9. fp32 是基准配置，第 2、3 档按第 7.1.11 条跑 fp32。bf16（`++train_conf.use_bf16=true`）只作为单独实验：在 fp32 基准结果已记录的前提下，单独开 bf16 跑一版，首轮盯 loss，出现 NaN 或异常立即退回；bf16 版本必须用同一套 sherpa 评测对比后才允许采用，不许只提速不验证。硬件把 bf16 当默认时，训练参数里也要显式写死 use_bf16，不留隐式默认。
+10. 验证间隔按每 epoch 实测步数定，目标是每 epoch 验 1 到 2 次：`validate_interval` 取每 epoch 步数（验 1 次）；每 epoch 步数少于 400 时取 200（验 2 次）。不再写死 400 或 200。每 epoch 步数从训练日志实测，不按计划数估。`dataset_conf.num_workers` 保持 6，GPU 利用率长期低于 70% 再提到 8，改完记录 GPU 利用率和每 epoch 耗时。
+11. 第 2、3 档参数沿用第 1 档最终版：batch 6000、workers 6、max_source_length 3000、15 epoch、lr 2e-5、warmup 400、fp32；`validate_interval` 按第 7.1.10 条取每 epoch 步数（第 2 档实测 1176，即每轮验 1 次）。一次只动一个变量，先跑基准再单独试 bf16。
 12. 训练必须保存每个 epoch 的 checkpoint，不能只按混合验证 loss 留 5 个；`keep_nbest_models` 至少设成 epoch 数，等 7.2 的 CER 评测和最终验收都记录完，才允许清理中间权重。混合验证 loss 只用于监控和早停，不能单独决定选哪轮。
+13. 重跑训练前必须清空输出目录里的 `model.pt*`：FunASR 发现输出目录有 model.pt 会自动续训，2026-12-02 踩过一次（用带句号标签的旧权重续训到第 2 轮才发现）。清空前先确认三个目录不是要保留的候选。
 
 ### 7.2 权重选择与保留（2026-12-01 定）
 
@@ -426,7 +429,7 @@ python -m torch.distributed.run --nproc_per_node=1 funasr/bin/train_ds.py ++mode
 1. 训练结束先保留全部 epoch 的 `model.pt`，不急着转 ONNX 或 sherpa。
 2. 每个 checkpoint 用 PyTorch 加载，在固定混合子集（AISHELL 500、CS 250、场景 250）上评三套 CER，按基线换算相对改善后等权排序；FP32，只用于筛候选。
 3. 取 CER 最低的单个权重，再按前 3、前 5、前 10 做权重平均，最多 4 个候选；平均必须在导出前做，且只平均 checkpoint 里的 state_dict（附录 E4）。
-4. 只把这几个候选转 sherpa int8，跑三套全量；门槛 AISHELL 3.25、CS 8.5、场景不高于 7.36；三套全过才合格，全过取综合最高，无人全过取最差项离门槛最近。
+4. 只把这几个候选转 sherpa int8，跑三套全量；门槛 AISHELL 3.25、CS 8.5、场景不高于 7.36；三套全过才合格，全过取综合最高，无人全过取最差项离门槛最近。评测结果文件按运行目录名加前缀命名（如 sv9-single4.json），不许用 sherpa-cs-avg3.json 这类固定名，2026-12-02 已因此覆盖过第 1 档的评测证据。
 5. 最终保留采用权重 + 1 个回退候选，其余 checkpoint 和中间 ONNX 在验收结果写进交接单后删除；保留清单和删除数量写进交接单，避免再次堆到 80 多 GB。
 6. 如果框架只能按 loss 留权重，就先把 `keep_nbest_models` 设成 epoch 数，训练后按上面流程重选；不能直接拿 loss 前 5 当最终候选。
 7. 每档训练结束后 24 小时内完成筛选并清理：采用的方案需要哪些原始权重，就全部保留哪些——若采用前 3 平均就留这 3 个 epoch，采用前 10 平均就留这 10 个，一个都不能提前删；再留 1 个回退候选和对应的 sherpa int8 目录。其余中间权重、失败版本目录和暂存目录立即删除，不许叠着堆。删除前三套全量结果必须已写进交接单。第 1 档按此规则：采用前三平均，保留 ep3、ep5、ep6 三个原始权重、前三平均模型、这两个的 sherpa int8，外加 sensevoice-6 及其 int8 作回退；其余全部删除。
@@ -744,4 +747,5 @@ python pipeline.py --resume           # 从上次失败的阶段继续
 - E5 并行评测：同一千条单进程 270 秒、四进程 171 秒，两边 CER 均 3.25%、错字均 480；全量 7176 条四进程 14.7 分钟、单进程约 30 分钟。
 - E6 批量：batch 12000 不补 epoch，AISHELL 从 2.88% 退化到 3.03%。
 - E7 TTS 并发：两引擎同时跑 15.6GB 触发 CUDA illegal memory access；同引擎两个进程 11.9GB 顶黑桌面。
+- E8 第 2 档验收（2026-12-02）：sensevoice-9 训练 15 轮，四个候选（ep4 单轮、前三/前五/前十平均）转 sherpa int8 跑全量。AISHELL 2.75% 到 2.76%（门槛 3.25 过）；CS 500 条 9.54% 到 9.85%（门槛 8.5 未过）；场景 1482 条 9.24% 到 9.38%（门槛 7.36 未过）。分引擎看场景集：indexTTS 半集 3.73%（基线 4.64%），GPT-SoVITS 半集 14.89%（基线 16.52%）。归因：① GPT-SoVITS 提示文本与参考音频不符（见第 5 节修正），基线和微调模型在这半集上都差；② CS 纯英文句退化，基线 8.62%、本档 11.05%，中英混合句反而是 6.70% 降到 5.78%。基线复现：CS 7.98%、场景 10.51%，与 8.1 表一致。
 
