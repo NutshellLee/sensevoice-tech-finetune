@@ -6,7 +6,7 @@
 
 ## 1. 当前工作单元
 
-按用户 2026-12-02 决定，第 2 档数据重建：训练用合成音频全部改用 indexTTS，GPT-SoVITS 不再用于训练。补合成 2102 条正在跑，两个 indexTTS 进程并行（job pwsh-473 跑全量清单、pwsh-486 跑隔条清单 index-fill-in2.jsonl），输出 02-tts\wav-index-fill，双进程实测约每分钟 9 到 10 条，2026-12-02 10:50 时进度 117/2102，预计 3.5 小时左右完成；GPU 显存 14.2GB，若显存撑不住就杀 pwsh-486 退回单进程。任务链 pwsh-491 会轮询补合成进度，满 2102 条后自动跑 build-tier2-v5.py、build-sv-jsonl6.py 和 run-train-tier2d.ps1（sensevoice-11）；若进度停滞 20 分钟会打 STALLED 退出，不自动开训。v4 数据与已作废的 sensevoice-10 训练保留为证据。
+按用户 2026-12-02 决定，第 2 档数据重建：训练用合成音频全部改用 indexTTS，GPT-SoVITS 不再用于训练。补合成 2102 条正在跑，两个 indexTTS 进程并行（job pwsh-473 跑全量清单、pwsh-486 跑隔条清单 index-fill-in2.jsonl），输出 02-tts\wav-index-fill，双进程实测约每分钟 9 到 10 条，2026-12-02 10:50 时进度 117/2102，预计 3.5 小时左右完成；GPU 显存 14.2GB，若显存撑不住就杀 pwsh-486 退回单进程。任务链 pwsh-498 会轮询补合成进度，满 2102 条后先跑五项质检（四项：时长/静音/空音频/削波，超标即 QC-FAIL；识别回检 100 条，CER 超 15% 即 CER-FAIL，均不开训），过了才跑 build-tier2-v5.py、build-sv-jsonl6.py 和 run-train-tier2d.ps1（sensevoice-11）；进度停滞 20 分钟打 STALLED 退出。质检脚本 tools\qc-indexfill.py、tools\make-fill-sample.py。v4 数据与已作废的 sensevoice-10 训练保留为证据。
 
 ## 2. 已完成
 
