@@ -8,7 +8,7 @@
 
 按用户 2026-12-02 决定，第 2 档数据重建：训练用合成音频全部改用 indexTTS，GPT-SoVITS 不再用于训练。补合成 2102 条正在跑，两个 indexTTS 进程并行（job pwsh-473 跑全量清单、pwsh-486 跑隔条清单 index-fill-in2.jsonl），输出 02-tts\wav-index-fill，双进程实测约每分钟 9 到 10 条，2026-12-02 10:50 时进度 117/2102，预计 3.5 小时左右完成；GPU 显存 14.2GB，若显存撑不住就杀 pwsh-486 退回单进程。任务链 pwsh-502 轮询补合成进度，满 2102 条后先做停顿整理（tools\pause-trim.py，首尾留 0.15 秒、段内超 0.7 秒压到 0.35 秒，输出 02-tts\wav-index-fill-trim），再跑五项质检（四项超标即 QC-FAIL；识别回检 100 条 CER 超 15% 即 CER-FAIL，均不开训），过了才跑 build-tier2-v5.py、build-sv-jsonl6.py 和 run-train-tier2d.ps1（sensevoice-11）；进度停滞 20 分钟打 STALLED 退出。教训：质检必须在停顿整理之后跑，未整理的 index 音频长静音不合格率 19.7%，整理后才是计划口径。v4 数据与已作废的 sensevoice-10 训练保留为证据。
 
-补合成于 2026-12-02 13:54 完成（2102 条，两个进程合计约 3 小时）。停顿整理后质检：n=2102，时长不合格 1.62%、长静音 0.1%、空音频 0、削波 0；识别回检 100 条 CER 6.95%，全过。重装时发现合成句清单有重复：train-manifest.jsonl（2000 条）的 id 与 train2-manifest.jsonl（3877 条）完全重叠，导致同一句子两套 index 音频、531 个重复 id、总行数少 53 条。已在 build-tier2-v5.py 里按 id 去重（优先 wav-train2 那批），重装后 12000 条、train 11400（synth 4000 / read 4000 / cs 3400）、val 600、无重复、无交集。训练 sensevoice-11 开跑。
+补合成于 2026-12-02 13:54 完成（2102 条，两个进程合计约 3 小时）。停顿整理后质检：n=2102，时长不合格 1.62%、长静音 0.1%、空音频 0、削波 0；识别回检 100 条 CER 6.95%，全过。重装时发现合成句清单有重复：train-manifest.jsonl（2000 条）的 id 与 train2-manifest.jsonl（3877 条）完全重叠，导致同一句子两套 index 音频、531 个重复 id、总行数少 53 条。已在 build-tier2-v5.py 里按 id 去重（优先 wav-train2 那批），重装后 12000 条、train 11400（synth 4000 / read 4000 / cs 3400）、val 600、无重复、无交集。训练 sensevoice-11 开跑（job pwsh-530），后台链 pwsh-541 会等训练结束（train_ds 进程退出且 sensevoice-11 有 15 个 model.pt.ep*）后自动跑 run-sv11.ps1（混合子集打分、选候选、生成平均）+ 四个候选的 eval-candidate2 三套全量，最后打 SV11-EVAL-DONE。
 
 ## 2. 已完成
 
