@@ -1,0 +1,6 @@
+# 复制为 configs/paths.yaml 后按本机改
+data_root: ./data            # train.jsonl / val.jsonl / pairs
+tts_engine: index-tts        # 合成用
+model_dir: ./models          # SenseVoiceSmall 原始权重
+runs_dir: ./runs
+sherpa_dir: ./runs/sherpa    # 导出的 int8 目录

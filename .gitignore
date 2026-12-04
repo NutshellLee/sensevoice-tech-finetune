@@ -1,0 +1,11 @@
+data/
+models/
+runs/
+tmp/
+*.wav
+*.onnx
+*.pt
+*.ckpt
+configs/paths.yaml
+.venv/
+__pycache__/
