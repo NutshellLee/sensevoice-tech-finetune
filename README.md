@@ -39,6 +39,13 @@ Fine-tune SenseVoiceSmall on 20k synthetic + real utterances to improve Chinese 
 5. epoch 扫描、权重平均、导出 sherpa int8（[docs/05-select.md](docs/05-select.md)）
 6. 踩过的坑与已知限制（[docs/06-lessons.md](docs/06-lessons.md)）
 
+## 脚本
+
+- `scripts/normalize_label.py` 标签归一化
+- `scripts/build_jsonl.py` 文本清单 + wav 目录 → FunASR 训练/验证 jsonl
+- `scripts/tts_synthesize.py` IndexTTS2 批量合成（需另装 index-tts 与参考音）
+- `scripts/eval_cer.py` sherpa-onnx 并行 CER
+
 ## 快速开始
 
 ```bash
