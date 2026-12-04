@@ -1,5 +1,7 @@
 # 合成与质检
 
+IndexTTS2 的安装、模型下载和参考音要求见 [07-indextts.md](07-indextts.md)。
+
 ## 合成
 
 - 引擎：indexTTS2（GPU），输入 `{id, text_tts}`，输出 16k 单声道 wav。
