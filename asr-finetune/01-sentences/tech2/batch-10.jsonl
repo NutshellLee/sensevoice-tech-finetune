@@ -1,0 +1,90 @@
+{"id":"tech2-mlu-01","term":"mlu","read_mode":"letters","text_tts":"mlu 是寒武纪加速卡的简称。","text_label":"mlu是寒武纪加速卡的简称"}
+{"id":"tech2-mlu-02","term":"mlu","read_mode":"letters","text_tts":"这台服务器插了四张 mlu。","text_label":"这台服务器插了四张mlu"}
+{"id":"tech2-mlu-03","term":"mlu","read_mode":"letters","text_tts":"mlu 的驱动要和框架版本匹配。","text_label":"mlu的驱动要和框架版本匹配"}
+{"id":"tech2-mlu-04","term":"mlu","read_mode":"letters","text_tts":"推理要在 mlu 上跑一次验收。","text_label":"推理要在mlu上跑一次验收"}
+{"id":"tech2-mlu-05","term":"mlu","read_mode":"letters","text_tts":"mlu 的显存比 gpu 小。","text_label":"mlu的显存比gpu小"}
+{"id":"tech2-mlu-06","term":"mlu","read_mode":"letters","text_tts":"你把 mlu 的型号记一下。","text_label":"你把mlu的型号记一下"}
+{"id":"tech2-mlu-07","term":"mlu","read_mode":"letters","text_tts":"mlu 支持 fp16 吗。","text_label":"mlu支持fp一六吗"}
+{"id":"tech2-mlu-08","term":"mlu","read_mode":"letters","text_tts":"我在 mlu 上跑过识别服务。","text_label":"我在mlu上跑过识别服务"}
+{"id":"tech2-mlu-09","term":"mlu","read_mode":"letters","text_tts":"mlu 的算子不全，要改代码。","text_label":"mlu的算子不全要改代码"}
+{"id":"tech2-mlu-10","term":"mlu","read_mode":"letters","text_tts":"客户指定用 mlu 部署。","text_label":"客户指定用mlu部署"}
+{"id":"tech2-mlu-11","term":"mlu","read_mode":"letters","text_tts":"mlu 的功耗比 gpu 低。","text_label":"mlu的功耗比gpu低"}
+{"id":"tech2-mlu-12","term":"mlu","read_mode":"letters","text_tts":"这版镜像适配了 mlu。","text_label":"这版镜像适配了mlu"}
+{"id":"tech2-mlu-13","term":"mlu","read_mode":"letters","text_tts":"mlu 的卡要用 cnmon 看状态。","text_label":"mlu的卡要用cnmon看状态"}
+{"id":"tech2-mlu-14","term":"mlu","read_mode":"letters","text_tts":"你先确认 mlu 的驱动装好没。","text_label":"你先确认mlu的驱动装好没"}
+{"id":"tech2-mlu-15","term":"mlu","read_mode":"letters","text_tts":"mlu 的计算精度要看对齐结果。","text_label":"mlu的计算精度要看对齐结果"}
+{"id":"tech2-mlu-16","term":"mlu","read_mode":"letters","text_tts":"我把 mlu 的性能数据写进报告。","text_label":"我把mlu的性能数据写进报告"}
+{"id":"tech2-mlu-17","term":"mlu","read_mode":"letters","text_tts":"mlu 和 gpu 的结果要对比。","text_label":"mlu和gpu的结果要对比"}
+{"id":"tech2-mlu-18","term":"mlu","read_mode":"letters","text_tts":"mlu 的部署文档在厂商那边。","text_label":"mlu的部署文档在厂商那边"}
+{"id":"tech2-mlu-19","term":"mlu","read_mode":"letters","text_tts":"mlu 上跑模型要设置环境变量。","text_label":"mlu上跑模型要设置环境变量"}
+{"id":"tech2-mlu-20","term":"mlu","read_mode":"letters","text_tts":"mlu 的多卡通信要配。","text_label":"mlu的多卡通信要配"}
+{"id":"tech2-mlu-21","term":"mlu","read_mode":"letters","text_tts":"这条延迟是在 mlu 上测的。","text_label":"这条延迟是在mlu上测的"}
+{"id":"tech2-mlu-22","term":"mlu","read_mode":"letters","text_tts":"mlu 的卡温度高会降频。","text_label":"mlu的卡温度高会降频"}
+{"id":"tech2-mlu-23","term":"mlu","read_mode":"letters","text_tts":"我用 mlu 做过压力测试。","text_label":"我用mlu做过压力测试"}
+{"id":"tech2-mlu-24","term":"mlu","read_mode":"letters","text_tts":"mlu 的推理框架版本要固定。","text_label":"mlu的推理框架版本要固定"}
+{"id":"tech2-mlu-25","term":"mlu","read_mode":"letters","text_tts":"客户那边只有 mlu 服务器。","text_label":"客户那边只有mlu服务器"}
+{"id":"tech2-mlu-26","term":"mlu","read_mode":"letters","text_tts":"mlu 的算力够跑实时识别。","text_label":"mlu的算力够跑实时识别"}
+{"id":"tech2-mlu-27","term":"mlu","read_mode":"letters","text_tts":"你先在 mlu 上跑个 demo。","text_label":"你先在mlu上跑个demo"}
+{"id":"tech2-mlu-28","term":"mlu","read_mode":"letters","text_tts":"mlu 的选型结论已经归档。","text_label":"mlu的选型结论已经归档"}
+{"id":"tech2-mlu-29","term":"mlu","read_mode":"letters","text_tts":"mlu 的适配工作量比想象大。","text_label":"mlu的适配工作量比想象大"}
+{"id":"tech2-mlu-30","term":"mlu","read_mode":"letters","text_tts":"mlu 的报错要找厂商支持。","text_label":"mlu的报错要找厂商支持"}
+{"id":"tech2-2pass-01","term":"2pass","read_mode":"special","text_tts":"2pass 是流式加离线的两遍识别。","text_label":"二pass是流式加离线的两遍识别"}
+{"id":"tech2-2pass-02","term":"2pass","read_mode":"special","text_tts":"我们的服务支持 2pass 模式。","text_label":"我们的服务支持二pass模式"}
+{"id":"tech2-2pass-03","term":"2pass","read_mode":"special","text_tts":"2pass 的第一遍出中间结果。","text_label":"二pass的第一遍出中间结果"}
+{"id":"tech2-2pass-04","term":"2pass","read_mode":"special","text_tts":"2pass 的第二遍会用整段音频。","text_label":"二pass的第二遍会用整段音频"}
+{"id":"tech2-2pass-05","term":"2pass","read_mode":"special","text_tts":"2pass 的延迟比纯流式高。","text_label":"二pass的延迟比纯流式高"}
+{"id":"tech2-2pass-06","term":"2pass","read_mode":"special","text_tts":"2pass 的准确率比流式好。","text_label":"二pass的准确率比流式好"}
+{"id":"tech2-2pass-07","term":"2pass","read_mode":"special","text_tts":"你把 2pass 的开关加到接口里。","text_label":"你把二pass的开关加到接口里"}
+{"id":"tech2-2pass-08","term":"2pass","read_mode":"special","text_tts":"2pass 要维护两个模型实例。","text_label":"二pass要维护两个模型实例"}
+{"id":"tech2-2pass-09","term":"2pass","read_mode":"special","text_tts":"并发四路时 2pass 单请求要三十六秒。","text_label":"并发四路时二pass单请求要三十六秒"}
+{"id":"tech2-2pass-10","term":"2pass","read_mode":"special","text_tts":"2pass 的实现要缓存音频。","text_label":"二pass的实现要缓存音频"}
+{"id":"tech2-2pass-11","term":"2pass","read_mode":"special","text_tts":"2pass 的第一遍和第二遍结果要合并。","text_label":"二pass的第一遍和第二遍结果要合并"}
+{"id":"tech2-2pass-12","term":"2pass","read_mode":"special","text_tts":"客户场景适合用 2pass。","text_label":"客户场景适合用二pass"}
+{"id":"tech2-2pass-13","term":"2pass","read_mode":"special","text_tts":"2pass 的显存占用是单遍的两倍。","text_label":"二pass的显存占用是单遍的两倍"}
+{"id":"tech2-2pass-14","term":"2pass","read_mode":"special","text_tts":"你测过 2pass 的 rtf 吗。","text_label":"你测过二pass的rtf吗"}
+{"id":"tech2-2pass-15","term":"2pass","read_mode":"special","text_tts":"2pass 在长句上优势明显。","text_label":"二pass在长句上优势明显"}
+{"id":"tech2-2pass-16","term":"2pass","read_mode":"special","text_tts":"2pass 的中间结果要标出来。","text_label":"二pass的中间结果要标出来"}
+{"id":"tech2-2pass-17","term":"2pass","read_mode":"special","text_tts":"我把 2pass 的接口文档补上了。","text_label":"我把二pass的接口文档补上了"}
+{"id":"tech2-2pass-18","term":"2pass","read_mode":"special","text_tts":"2pass 的流式部分要低延迟。","text_label":"二pass的流式部分要低延迟"}
+{"id":"tech2-2pass-19","term":"2pass","read_mode":"special","text_tts":"2pass 的第二遍可以异步跑。","text_label":"二pass的第二遍可以异步跑"}
+{"id":"tech2-2pass-20","term":"2pass","read_mode":"special","text_tts":"这个版本 2pass 还没调通。","text_label":"这个版本二pass还没调通"}
+{"id":"tech2-2pass-21","term":"2pass","read_mode":"special","text_tts":"2pass 的两种模式要分别评测。","text_label":"二pass的两种模式要分别评测"}
+{"id":"tech2-2pass-22","term":"2pass","read_mode":"special","text_tts":"你用 2pass 跑一段会议录音。","text_label":"你用二pass跑一段会议录音"}
+{"id":"tech2-2pass-23","term":"2pass","read_mode":"special","text_tts":"2pass 的切换要按场景配置。","text_label":"二pass的切换要按场景配置"}
+{"id":"tech2-2pass-24","term":"2pass","read_mode":"special","text_tts":"2pass 的音频缓存会吃内存。","text_label":"二pass的音频缓存会吃内存"}
+{"id":"tech2-2pass-25","term":"2pass","read_mode":"special","text_tts":"2pass 的中间结果抖动要处理。","text_label":"二pass的中间结果抖动要处理"}
+{"id":"tech2-2pass-26","term":"2pass","read_mode":"special","text_tts":"我们的默认模式是 2pass。","text_label":"我们的默认模式是二pass"}
+{"id":"tech2-2pass-27","term":"2pass","read_mode":"special","text_tts":"2pass 的延迟指标要单独统计。","text_label":"二pass的延迟指标要单独统计"}
+{"id":"tech2-2pass-28","term":"2pass","read_mode":"special","text_tts":"你先跑通 2pass 再优化。","text_label":"你先跑通二pass再优化"}
+{"id":"tech2-2pass-29","term":"2pass","read_mode":"special","text_tts":"2pass 的结论写进服务文档了。","text_label":"二pass的结论写进服务文档了"}
+{"id":"tech2-2pass-30","term":"2pass","read_mode":"special","text_tts":"2pass 和双通道不是一回事。","text_label":"二pass和双通道不是一回事"}
+{"id":"tech2-edge-tts-01","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 是微软的在线合成。","text_label":"edge-tts是微软的在线合成"}
+{"id":"tech2-edge-tts-02","term":"edge-tts","read_mode":"special","text_tts":"我用 edge-tts 做过 demo。","text_label":"我用edge-tts做过demo"}
+{"id":"tech2-edge-tts-03","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 不用显卡，联网就行。","text_label":"edge-tts不用显卡联网就行"}
+{"id":"tech2-edge-tts-04","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的音色挺自然。","text_label":"edge-tts的音色挺自然"}
+{"id":"tech2-edge-tts-05","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的延迟受网络影响。","text_label":"edge-tts的延迟受网络影响"}
+{"id":"tech2-edge-tts-06","term":"edge-tts","read_mode":"special","text_tts":"这个机器人用的是 edge-tts。","text_label":"这个机器人用的是edge-tts"}
+{"id":"tech2-edge-tts-07","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 支持中文和英文。","text_label":"edge-tts支持中文和英文"}
+{"id":"tech2-edge-tts-08","term":"edge-tts","read_mode":"special","text_tts":"你把 edge-tts 的接口封装一下。","text_label":"你把edge-tts的接口封装一下"}
+{"id":"tech2-edge-tts-09","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的免费额度够测试。","text_label":"edge-tts的免费额度够测试"}
+{"id":"tech2-edge-tts-10","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 在离线场景不能用。","text_label":"edge-tts在离线场景不能用"}
+{"id":"tech2-edge-tts-11","term":"edge-tts","read_mode":"special","text_tts":"我对比过 edge-tts 和 index-tts。","text_label":"我对比过edge-tts和index-tts"}
+{"id":"tech2-edge-tts-12","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的输出是 mp3。","text_label":"edge-tts的输出是mp三"}
+{"id":"tech2-edge-tts-13","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的语速参数要调。","text_label":"edge-tts的语速参数要调"}
+{"id":"tech2-edge-tts-14","term":"edge-tts","read_mode":"special","text_tts":"客户内网用不了 edge-tts。","text_label":"客户内网用不了edge-tts"}
+{"id":"tech2-edge-tts-15","term":"edge-tts","read_mode":"special","text_tts":"我先用 edge-tts 顶着做原型。","text_label":"我先用edge-tts顶着做原型"}
+{"id":"tech2-edge-tts-16","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的声音比 piper 自然。","text_label":"edge-tts的声音比piper自然"}
+{"id":"tech2-edge-tts-17","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的调用要加超时。","text_label":"edge-tts的调用要加超时"}
+{"id":"tech2-edge-tts-18","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的音频要转成 wav。","text_label":"edge-tts的音频要转成wav"}
+{"id":"tech2-edge-tts-19","term":"edge-tts","read_mode":"special","text_tts":"这条语音是 edge-tts 合成的。","text_label":"这条语音是edge-tts合成的"}
+{"id":"tech2-edge-tts-20","term":"edge-tts","read_mode":"special","text_tts":"你把 edge-tts 的音色列表拉出来。","text_label":"你把edge-tts的音色列表拉出来"}
+{"id":"tech2-edge-tts-21","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 在多语言上很方便。","text_label":"edge-tts在多语言上很方便"}
+{"id":"tech2-edge-tts-22","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的稳定性一般。","text_label":"edge-tts的稳定性一般"}
+{"id":"tech2-edge-tts-23","term":"edge-tts","read_mode":"special","text_tts":"我用 edge-tts 做过播报。","text_label":"我用edge-tts做过播报"}
+{"id":"tech2-edge-tts-24","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的合成速度很快。","text_label":"edge-tts的合成速度很快"}
+{"id":"tech2-edge-tts-25","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 需要联网鉴权。","text_label":"edge-tts需要联网鉴权"}
+{"id":"tech2-edge-tts-26","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 不适合生产环境。","text_label":"edge-tts不适合生产环境"}
+{"id":"tech2-edge-tts-27","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的结论是只做原型。","text_label":"edge-tts的结论是只做原型"}
+{"id":"tech2-edge-tts-28","term":"edge-tts","read_mode":"special","text_tts":"你先用 edge-tts 出一版听听。","text_label":"你先用edge-tts出一版听听"}
+{"id":"tech2-edge-tts-29","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的配置写进脚本了。","text_label":"edge-tts的配置写进脚本了"}
+{"id":"tech2-edge-tts-30","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 和 piper 各有取舍。","text_label":"edge-tts和piper各有取舍"}

@@ -1,0 +1,120 @@
+{"id":"tech2-rerank-01","term":"rerank","read_mode":"word","text_tts":"rerank 是对检索结果重排序。","text_label":"rerank是对检索结果重排序"}
+{"id":"tech2-rerank-02","term":"rerank","read_mode":"word","text_tts":"加了 rerank 之后准确率涨了。","text_label":"加了rerank之后准确率涨了"}
+{"id":"tech2-rerank-03","term":"rerank","read_mode":"word","text_tts":"rerank 的延迟比检索高。","text_label":"rerank的延迟比检索高"}
+{"id":"tech2-rerank-04","term":"rerank","read_mode":"word","text_tts":"这个 rerank 模型是开源的。","text_label":"这个rerank模型是开源的"}
+{"id":"tech2-rerank-05","term":"rerank","read_mode":"word","text_tts":"你把 rerank 的分数阈值调一下。","text_label":"你把rerank的分数阈值调一下"}
+{"id":"tech2-rerank-06","term":"rerank","read_mode":"word","text_tts":"rerank 要拿 top20 再排。","text_label":"rerank要拿top二零再排"}
+{"id":"tech2-rerank-07","term":"rerank","read_mode":"word","text_tts":"rerank 和 embedding 是两阶段。","text_label":"rerank和embedding是两阶段"}
+{"id":"tech2-rerank-08","term":"rerank","read_mode":"word","text_tts":"我用 rerank 优化过客服。","text_label":"我用rerank优化过客服"}
+{"id":"tech2-rerank-09","term":"rerank","read_mode":"word","text_tts":"rerank 的输入是问题和文档。","text_label":"rerank的输入是问题和文档"}
+{"id":"tech2-rerank-10","term":"rerank","read_mode":"word","text_tts":"rerank 的显存占用不大。","text_label":"rerank的显存占用不大"}
+{"id":"tech2-rerank-11","term":"rerank","read_mode":"word","text_tts":"客户要求上 rerank。","text_label":"客户要求上rerank"}
+{"id":"tech2-rerank-12","term":"rerank","read_mode":"word","text_tts":"rerank 的模型要按领域选。","text_label":"rerank的模型要按领域选"}
+{"id":"tech2-rerank-13","term":"rerank","read_mode":"word","text_tts":"这条排序是 rerank 给的。","text_label":"这条排序是rerank给的"}
+{"id":"tech2-rerank-14","term":"rerank","read_mode":"word","text_tts":"rerank 的效果在长文档上更明显。","text_label":"rerank的效果在长文档上更明显"}
+{"id":"tech2-rerank-15","term":"rerank","read_mode":"word","text_tts":"我先不加 rerank 看基线。","text_label":"我先不加rerank看基线"}
+{"id":"tech2-rerank-16","term":"rerank","read_mode":"word","text_tts":"rerank 的接口要批量调用。","text_label":"rerank的接口要批量调用"}
+{"id":"tech2-rerank-17","term":"rerank","read_mode":"word","text_tts":"rerank 的分数不可跨查询比。","text_label":"rerank的分数不可跨查询比"}
+{"id":"tech2-rerank-18","term":"rerank","read_mode":"word","text_tts":"你确认 rerank 的模型加载了吗。","text_label":"你确认rerank的模型加载了吗"}
+{"id":"tech2-rerank-19","term":"rerank","read_mode":"word","text_tts":"rerank 会增加一次网络往返。","text_label":"rerank会增加一次网络往返"}
+{"id":"tech2-rerank-20","term":"rerank","read_mode":"word","text_tts":"我用 rerank 筛掉不相关文档。","text_label":"我用rerank筛掉不相关文档"}
+{"id":"tech2-rerank-21","term":"rerank","read_mode":"word","text_tts":"rerank 的 topk 要一起调。","text_label":"rerank的topk要一起调"}
+{"id":"tech2-rerank-22","term":"rerank","read_mode":"word","text_tts":"rerank 和 bm25 可以组合。","text_label":"rerank和bm二五可以组合"}
+{"id":"tech2-rerank-23","term":"rerank","read_mode":"word","text_tts":"这版加了 rerank 延迟高了三百毫秒。","text_label":"这版加了rerank延迟高了三百毫秒"}
+{"id":"tech2-rerank-24","term":"rerank","read_mode":"word","text_tts":"rerank 的结论写进检索方案。","text_label":"rerank的结论写进检索方案"}
+{"id":"tech2-rerank-25","term":"rerank","read_mode":"word","text_tts":"rerank 的模型很小但很吃 cpu。","text_label":"rerank的模型很小但很吃cpu"}
+{"id":"tech2-rerank-26","term":"rerank","read_mode":"word","text_tts":"你先跑 rerank 的对比实验。","text_label":"你先跑rerank的对比实验"}
+{"id":"tech2-rerank-27","term":"rerank","read_mode":"word","text_tts":"rerank 在冷启动时很慢。","text_label":"rerank在冷启动时很慢"}
+{"id":"tech2-rerank-28","term":"rerank","read_mode":"word","text_tts":"rerank 的精度要看 ndcg。","text_label":"rerank的精度要看ndcg"}
+{"id":"tech2-rerank-29","term":"rerank","read_mode":"word","text_tts":"我把 rerank 接在向量检索后面。","text_label":"我把rerank接在向量检索后面"}
+{"id":"tech2-rerank-30","term":"rerank","read_mode":"word","text_tts":"rerank 的阈值要按场景调。","text_label":"rerank的阈值要按场景调"}
+{"id":"tech2-gpt-sovits-01","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 是开源的中文语音合成。","text_label":"gpt-sovits是开源的中文语音合成"}
+{"id":"tech2-gpt-sovits-02","term":"gpt-sovits","read_mode":"special","text_tts":"我用 gpt-sovits 做过声音克隆。","text_label":"我用gpt-sovits做过声音克隆"}
+{"id":"tech2-gpt-sovits-03","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 需要参考音频。","text_label":"gpt-sovits需要参考音频"}
+{"id":"tech2-gpt-sovits-04","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的训练要几个小时。","text_label":"gpt-sovits的训练要几个小时"}
+{"id":"tech2-gpt-sovits-05","term":"gpt-sovits","read_mode":"special","text_tts":"这个音色是用 gpt-sovits 训的。","text_label":"这个音色是用gpt-sovits训的"}
+{"id":"tech2-gpt-sovits-06","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的长音频容易崩。","text_label":"gpt-sovits的长音频容易崩"}
+{"id":"tech2-gpt-sovits-07","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的提示文本要和参考音频对上。","text_label":"gpt-sovits的提示文本要和参考音频对上"}
+{"id":"tech2-gpt-sovits-08","term":"gpt-sovits","read_mode":"special","text_tts":"你把 gpt-sovits 的推理脚本改一下。","text_label":"你把gpt-sovits的推理脚本改一下"}
+{"id":"tech2-gpt-sovits-09","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的采样率是四四一零零。","text_label":"gpt-sovits的采样率是四四一零零"}
+{"id":"tech2-gpt-sovits-10","term":"gpt-sovits","read_mode":"special","text_tts":"我对比过 gpt-sovits 和 index-tts。","text_label":"我对比过gpt-sovits和index-tts"}
+{"id":"tech2-gpt-sovits-11","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的显存占用不高。","text_label":"gpt-sovits的显存占用不高"}
+{"id":"tech2-gpt-sovits-12","term":"gpt-sovits","read_mode":"special","text_tts":"这版合成用的是 gpt-sovits。","text_label":"这版合成用的是gpt-sovits"}
+{"id":"tech2-gpt-sovits-13","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的语速控制一般。","text_label":"gpt-sovits的语速控制一般"}
+{"id":"tech2-gpt-sovits-14","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的中英混合有点怪。","text_label":"gpt-sovits的中英混合有点怪"}
+{"id":"tech2-gpt-sovits-15","term":"gpt-sovits","read_mode":"special","text_tts":"客户要的就是 gpt-sovits 那个音色。","text_label":"客户要的就是gpt-sovits那个音色"}
+{"id":"tech2-gpt-sovits-16","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的模型文件很大。","text_label":"gpt-sovits的模型文件很大"}
+{"id":"tech2-gpt-sovits-17","term":"gpt-sovits","read_mode":"special","text_tts":"我用 gpt-sovits 合成了训练数据。","text_label":"我用gpt-sovits合成了训练数据"}
+{"id":"tech2-gpt-sovits-18","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的并发会崩。","text_label":"gpt-sovits的并发会崩"}
+{"id":"tech2-gpt-sovits-19","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的音质比 piper 好。","text_label":"gpt-sovits的音质比piper好"}
+{"id":"tech2-gpt-sovits-20","term":"gpt-sovits","read_mode":"special","text_tts":"你把 gpt-sovits 的参考音频换一下。","text_label":"你把gpt-sovits的参考音频换一下"}
+{"id":"tech2-gpt-sovits-21","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的推理速度不快。","text_label":"gpt-sovits的推理速度不快"}
+{"id":"tech2-gpt-sovits-22","term":"gpt-sovits","read_mode":"special","text_tts":"这条语音是 gpt-sovits 出的。","text_label":"这条语音是gpt-sovits出的"}
+{"id":"tech2-gpt-sovits-23","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的版本更新要跟。","text_label":"gpt-sovits的版本更新要跟"}
+{"id":"tech2-gpt-sovits-24","term":"gpt-sovits","read_mode":"special","text_tts":"我先用 gpt-sovits 合成一批。","text_label":"我先用gpt-sovits合成一批"}
+{"id":"tech2-gpt-sovits-25","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的静音问题要处理。","text_label":"gpt-sovits的静音问题要处理"}
+{"id":"tech2-gpt-sovits-26","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的发音错误要手动改文本。","text_label":"gpt-sovits的发音错误要手动改文本"}
+{"id":"tech2-gpt-sovits-27","term":"gpt-sovits","read_mode":"special","text_tts":"我把 gpt-sovits 的部署文档写了。","text_label":"我把gpt-sovits的部署文档写了"}
+{"id":"tech2-gpt-sovits-28","term":"gpt-sovits","read_mode":"special","text_tts":"你先确认 gpt-sovits 的模型路径。","text_label":"你先确认gpt-sovits的模型路径"}
+{"id":"tech2-gpt-sovits-29","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 的结论是质检不过关。","text_label":"gpt-sovits的结论是质检不过关"}
+{"id":"tech2-gpt-sovits-30","term":"gpt-sovits","read_mode":"special","text_tts":"gpt-sovits 适合做小批量定制。","text_label":"gpt-sovits适合做小批量定制"}
+{"id":"tech2-index-tts-01","term":"index-tts","read_mode":"special","text_tts":"index-tts 是我们这轮用的合成引擎。","text_label":"index-tts是我们这轮用的合成引擎"}
+{"id":"tech2-index-tts-02","term":"index-tts","read_mode":"special","text_tts":"index-tts 的音质比 gpt-sovits 稳。","text_label":"index-tts的音质比gpt-sovits稳"}
+{"id":"tech2-index-tts-03","term":"index-tts","read_mode":"special","text_tts":"index-tts 的推理每条约八秒。","text_label":"index-tts的推理每条约八秒"}
+{"id":"tech2-index-tts-04","term":"index-tts","read_mode":"special","text_tts":"index-tts 需要参考音频。","text_label":"index-tts需要参考音频"}
+{"id":"tech2-index-tts-05","term":"index-tts","read_mode":"special","text_tts":"这个音色是 index-tts 的默认音色。","text_label":"这个音色是index-tts的默认音色"}
+{"id":"tech2-index-tts-06","term":"index-tts","read_mode":"special","text_tts":"index-tts 的并发会崩 cuda。","text_label":"index-tts的并发会崩cuda"}
+{"id":"tech2-index-tts-07","term":"index-tts","read_mode":"special","text_tts":"你把 index-tts 的合成脚本跑一下。","text_label":"你把index-tts的合成脚本跑一下"}
+{"id":"tech2-index-tts-08","term":"index-tts","read_mode":"special","text_tts":"index-tts 的采样率要统一。","text_label":"index-tts的采样率要统一"}
+{"id":"tech2-index-tts-09","term":"index-tts","read_mode":"special","text_tts":"我用 index-tts 合成了四千多条。","text_label":"我用index-tts合成了四千多条"}
+{"id":"tech2-index-tts-10","term":"index-tts","read_mode":"special","text_tts":"index-tts 的中英混合支持还行。","text_label":"index-tts的中英混合支持还行"}
+{"id":"tech2-index-tts-11","term":"index-tts","read_mode":"special","text_tts":"index-tts 的显存占用是十 g 左右。","text_label":"index-tts的显存占用是十g左右"}
+{"id":"tech2-index-tts-12","term":"index-tts","read_mode":"special","text_tts":"这轮合成全用 index-tts。","text_label":"这轮合成全用index-tts"}
+{"id":"tech2-index-tts-13","term":"index-tts","read_mode":"special","text_tts":"index-tts 的长句会截断。","text_label":"index-tts的长句会截断"}
+{"id":"tech2-index-tts-14","term":"index-tts","read_mode":"special","text_tts":"index-tts 的语速参数要调。","text_label":"index-tts的语速参数要调"}
+{"id":"tech2-index-tts-15","term":"index-tts","read_mode":"special","text_tts":"客户听不出 index-tts 和真人的差别。","text_label":"客户听不出index-tts和真人的差别"}
+{"id":"tech2-index-tts-16","term":"index-tts","read_mode":"special","text_tts":"index-tts 的模型加载要一分钟。","text_label":"index-tts的模型加载要一分钟"}
+{"id":"tech2-index-tts-17","term":"index-tts","read_mode":"special","text_tts":"我把 index-tts 的输出做了停顿整理。","text_label":"我把index-tts的输出做了停顿整理"}
+{"id":"tech2-index-tts-18","term":"index-tts","read_mode":"special","text_tts":"index-tts 的推理要在 gpu 上跑。","text_label":"index-tts的推理要在gpu上跑"}
+{"id":"tech2-index-tts-19","term":"index-tts","read_mode":"special","text_tts":"index-tts 的参考音频要干净。","text_label":"index-tts的参考音频要干净"}
+{"id":"tech2-index-tts-20","term":"index-tts","read_mode":"special","text_tts":"你先用 index-tts 合成十条试试。","text_label":"你先用index-tts合成十条试试"}
+{"id":"tech2-index-tts-21","term":"index-tts","read_mode":"special","text_tts":"index-tts 的版本要固定。","text_label":"index-tts的版本要固定"}
+{"id":"tech2-index-tts-22","term":"index-tts","read_mode":"special","text_tts":"这条语音是 index-tts 出的。","text_label":"这条语音是index-tts出的"}
+{"id":"tech2-index-tts-23","term":"index-tts","read_mode":"special","text_tts":"index-tts 的发音错误主要集中在英文。","text_label":"index-tts的发音错误主要集中在英文"}
+{"id":"tech2-index-tts-24","term":"index-tts","read_mode":"special","text_tts":"index-tts 的批量合成要写脚本。","text_label":"index-tts的批量合成要写脚本"}
+{"id":"tech2-index-tts-25","term":"index-tts","read_mode":"special","text_tts":"我把 index-tts 的日志存下来了。","text_label":"我把index-tts的日志存下来了"}
+{"id":"tech2-index-tts-26","term":"index-tts","read_mode":"special","text_tts":"index-tts 的单进程才稳定。","text_label":"index-tts的单进程才稳定"}
+{"id":"tech2-index-tts-27","term":"index-tts","read_mode":"special","text_tts":"客户要求用 index-tts 的音色。","text_label":"客户要求用index-tts的音色"}
+{"id":"tech2-index-tts-28","term":"index-tts","read_mode":"special","text_tts":"你先确认 index-tts 的模型目录。","text_label":"你先确认index-tts的模型目录"}
+{"id":"tech2-index-tts-29","term":"index-tts","read_mode":"special","text_tts":"index-tts 的结论写进合成方案。","text_label":"index-tts的结论写进合成方案"}
+{"id":"tech2-index-tts-30","term":"index-tts","read_mode":"special","text_tts":"index-tts 和 gpt-sovits 各有毛病。","text_label":"index-tts和gpt-sovits各有毛病"}
+{"id":"tech2-fastapi-01","term":"fastapi","read_mode":"word","text_tts":"fastapi 是我们服务的 web 框架。","text_label":"fastapi是我们服务的web框架"}
+{"id":"tech2-fastapi-02","term":"fastapi","read_mode":"word","text_tts":"fastapi 的异步性能不错。","text_label":"fastapi的异步性能不错"}
+{"id":"tech2-fastapi-03","term":"fastapi","read_mode":"word","text_tts":"你把 fastapi 的接口文档打开。","text_label":"你把fastapi的接口文档打开"}
+{"id":"tech2-fastapi-04","term":"fastapi","read_mode":"word","text_tts":"fastapi 的路由要分组。","text_label":"fastapi的路由要分组"}
+{"id":"tech2-fastapi-05","term":"fastapi","read_mode":"word","text_tts":"fastapi 的依赖注入很方便。","text_label":"fastapi的依赖注入很方便"}
+{"id":"tech2-fastapi-06","term":"fastapi","read_mode":"word","text_tts":"这个服务用 fastapi 写的。","text_label":"这个服务用fastapi写的"}
+{"id":"tech2-fastapi-07","term":"fastapi","read_mode":"word","text_tts":"fastapi 的启动命令要写进脚本。","text_label":"fastapi的启动命令要写进脚本"}
+{"id":"tech2-fastapi-08","term":"fastapi","read_mode":"word","text_tts":"fastapi 的请求体要校验。","text_label":"fastapi的请求体要校验"}
+{"id":"tech2-fastapi-09","term":"fastapi","read_mode":"word","text_tts":"我用 fastapi 做过语音服务。","text_label":"我用fastapi做过语音服务"}
+{"id":"tech2-fastapi-10","term":"fastapi","read_mode":"word","text_tts":"fastapi 的 websocket 支持一般。","text_label":"fastapi的websocket支持一般"}
+{"id":"tech2-fastapi-11","term":"fastapi","read_mode":"word","text_tts":"fastapi 的部署要用 gunicorn。","text_label":"fastapi的部署要用gunicorn"}
+{"id":"tech2-fastapi-12","term":"fastapi","read_mode":"word","text_tts":"这条报错是 fastapi 的版本问题。","text_label":"这条报错是fastapi的版本问题"}
+{"id":"tech2-fastapi-13","term":"fastapi","read_mode":"word","text_tts":"fastapi 的文档自动生成省事。","text_label":"fastapi的文档自动生成省事"}
+{"id":"tech2-fastapi-14","term":"fastapi","read_mode":"word","text_tts":"你把 fastapi 的超时配置改一下。","text_label":"你把fastapi的超时配置改一下"}
+{"id":"tech2-fastapi-15","term":"fastapi","read_mode":"word","text_tts":"fastapi 的中间件要加日志。","text_label":"fastapi的中间件要加日志"}
+{"id":"tech2-fastapi-16","term":"fastapi","read_mode":"word","text_tts":"客户要求接口兼容 fastapi 的格式。","text_label":"客户要求接口兼容fastapi的格式"}
+{"id":"tech2-fastapi-17","term":"fastapi","read_mode":"word","text_tts":"我用 fastapi 包了一层推理。","text_label":"我用fastapi包了一层推理"}
+{"id":"tech2-fastapi-18","term":"fastapi","read_mode":"word","text_tts":"fastapi 的并发要压测。","text_label":"fastapi的并发要压测"}
+{"id":"tech2-fastapi-19","term":"fastapi","read_mode":"word","text_tts":"这版服务从 flask 换成了 fastapi。","text_label":"这版服务从flask换成了fastapi"}
+{"id":"tech2-fastapi-20","term":"fastapi","read_mode":"word","text_tts":"fastapi 的静态文件要挂载。","text_label":"fastapi的静态文件要挂载"}
+{"id":"tech2-fastapi-21","term":"fastapi","read_mode":"word","text_tts":"你先用 fastapi 跑个 demo。","text_label":"你先用fastapi跑个demo"}
+{"id":"tech2-fastapi-22","term":"fastapi","read_mode":"word","text_tts":"fastapi 的响应模型要定义。","text_label":"fastapi的响应模型要定义"}
+{"id":"tech2-fastapi-23","term":"fastapi","read_mode":"word","text_tts":"我把 fastapi 的接口文档导出了。","text_label":"我把fastapi的接口文档导出了"}
+{"id":"tech2-fastapi-24","term":"fastapi","read_mode":"word","text_tts":"fastapi 的跨域要配置。","text_label":"fastapi的跨域要配置"}
+{"id":"tech2-fastapi-25","term":"fastapi","read_mode":"word","text_tts":"这条延迟是 fastapi 层的。","text_label":"这条延迟是fastapi层的"}
+{"id":"tech2-fastapi-26","term":"fastapi","read_mode":"word","text_tts":"fastapi 的版本升级要小心。","text_label":"fastapi的版本升级要小心"}
+{"id":"tech2-fastapi-27","term":"fastapi","read_mode":"word","text_tts":"客户现场部署的是 fastapi 服务。","text_label":"客户现场部署的是fastapi服务"}
+{"id":"tech2-fastapi-28","term":"fastapi","read_mode":"word","text_tts":"你先确认 fastapi 的端口。","text_label":"你先确认fastapi的端口"}
+{"id":"tech2-fastapi-29","term":"fastapi","read_mode":"word","text_tts":"fastapi 的结论写进部署文档。","text_label":"fastapi的结论写进部署文档"}
+{"id":"tech2-fastapi-30","term":"fastapi","read_mode":"word","text_tts":"fastapi 和 websocket 要配合。","text_label":"fastapi和websocket要配合"}

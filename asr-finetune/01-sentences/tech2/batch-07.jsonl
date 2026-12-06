@@ -1,0 +1,90 @@
+{"id":"tech2-vad-01","term":"vad","read_mode":"letters","text_tts":"vad 是语音端点检测。","text_label":"vad是语音端点检测"}
+{"id":"tech2-vad-02","term":"vad","read_mode":"letters","text_tts":"vad 不准会把字切掉。","text_label":"vad不准会把字切掉"}
+{"id":"tech2-vad-03","term":"vad","read_mode":"letters","text_tts":"流式识别前面要挂 vad。","text_label":"流式识别前面要挂vad"}
+{"id":"tech2-vad-04","term":"vad","read_mode":"letters","text_tts":"这个 vad 的阈值太敏感。","text_label":"这个vad的阈值太敏感"}
+{"id":"tech2-vad-05","term":"vad","read_mode":"letters","text_tts":"vad 在两秒静音后断开。","text_label":"vad在两秒静音后断开"}
+{"id":"tech2-vad-06","term":"vad","read_mode":"letters","text_tts":"用 vad 切分长音频再送识别。","text_label":"用vad切分长音频再送识别"}
+{"id":"tech2-vad-07","term":"vad","read_mode":"letters","text_tts":"vad 的延迟影响打断体验。","text_label":"vad的延迟影响打断体验"}
+{"id":"tech2-vad-08","term":"vad","read_mode":"letters","text_tts":"我把 vad 和 asr 串成一条链路。","text_label":"我把vad和asr串成一条链路"}
+{"id":"tech2-vad-09","term":"vad","read_mode":"letters","text_tts":"vad 对空调噪声容易误触发。","text_label":"vad对空调噪声容易误触发"}
+{"id":"tech2-vad-10","term":"vad","read_mode":"letters","text_tts":"这个 vad 模型是轻量的。","text_label":"这个vad模型是轻量的"}
+{"id":"tech2-vad-11","term":"vad","read_mode":"letters","text_tts":"vad 的尾点静音时长要调。","text_label":"vad的尾点静音时长要调"}
+{"id":"tech2-vad-12","term":"vad","read_mode":"letters","text_tts":"你先看 vad 的输出时间戳。","text_label":"你先看vad的输出时间戳"}
+{"id":"tech2-vad-13","term":"vad","read_mode":"letters","text_tts":"vad 在电话录音上表现一般。","text_label":"vad在电话录音上表现一般"}
+{"id":"tech2-vad-14","term":"vad","read_mode":"letters","text_tts":"我们换成能量加 vad 的组合。","text_label":"我们换成能量加vad的组合"}
+{"id":"tech2-vad-15","term":"vad","read_mode":"letters","text_tts":"vad 的误切会导致漏字。","text_label":"vad的误切会导致漏字"}
+{"id":"tech2-vad-16","term":"vad","read_mode":"letters","text_tts":"训练 vad 需要标注好的片段。","text_label":"训练vad需要标注好的片段"}
+{"id":"tech2-vad-17","term":"vad","read_mode":"letters","text_tts":"vad 的开源实现挺多。","text_label":"vad的开源实现挺多"}
+{"id":"tech2-vad-18","term":"vad","read_mode":"letters","text_tts":"我把 vad 的静音上限设成八百毫秒。","text_label":"我把vad的静音上限设成八百毫秒"}
+{"id":"tech2-vad-19","term":"vad","read_mode":"letters","text_tts":"vad 和 kws 的触发顺序要想清楚。","text_label":"vad和kws的触发顺序要想清楚"}
+{"id":"tech2-vad-20","term":"vad","read_mode":"letters","text_tts":"这版 vad 的召回比上版好。","text_label":"这版vad的召回比上版好"}
+{"id":"tech2-vad-21","term":"vad","read_mode":"letters","text_tts":"vad 在远场拾音下不稳定。","text_label":"vad在远场拾音下不稳定"}
+{"id":"tech2-vad-22","term":"vad","read_mode":"letters","text_tts":"你帮我把 vad 的参数调一下。","text_label":"你帮我把vad的参数调一下"}
+{"id":"tech2-vad-23","term":"vad","read_mode":"letters","text_tts":"vad 的精度直接影响 cer。","text_label":"vad的精度直接影响cer"}
+{"id":"tech2-vad-24","term":"vad","read_mode":"letters","text_tts":"我先关掉 vad 测一下原始识别率。","text_label":"我先关掉vad测一下原始识别率"}
+{"id":"tech2-vad-25","term":"vad","read_mode":"letters","text_tts":"vad 的模型要转 onnx 上端侧。","text_label":"vad的模型要转onnx上端侧"}
+{"id":"tech2-vad-26","term":"vad","read_mode":"letters","text_tts":"这条音频 vad 只切出一半。","text_label":"这条音频vad只切出一半"}
+{"id":"tech2-vad-27","term":"vad","read_mode":"letters","text_tts":"vad 对呼吸声太敏感。","text_label":"vad对呼吸声太敏感"}
+{"id":"tech2-vad-28","term":"vad","read_mode":"letters","text_tts":"用 vad 做停顿整理很省事。","text_label":"用vad做停顿整理很省事"}
+{"id":"tech2-vad-29","term":"vad","read_mode":"letters","text_tts":"vad 的结论要和真人对齐。","text_label":"vad的结论要和真人对齐"}
+{"id":"tech2-vad-30","term":"vad","read_mode":"letters","text_tts":"vad 的实现我复用了 sherpa 的。","text_label":"vad的实现我复用了sherpa的"}
+{"id":"tech2-itn-01","term":"itn","read_mode":"letters","text_tts":"itn 是逆文本归一化。","text_label":"itn是逆文本归一化"}
+{"id":"tech2-itn-02","term":"itn","read_mode":"letters","text_tts":"开 itn 和关 itn 结果差很多。","text_label":"开itn和关itn结果差很多"}
+{"id":"tech2-itn-03","term":"itn","read_mode":"letters","text_tts":"训练标签要按关 itn 的形态写。","text_label":"训练标签要按关itn的形态写"}
+{"id":"tech2-itn-04","term":"itn","read_mode":"letters","text_tts":"itn 会把中文数字转成阿拉伯数字。","text_label":"itn会把中文数字转成阿拉伯数字"}
+{"id":"tech2-itn-05","term":"itn","read_mode":"letters","text_tts":"这个 itn 规则没覆盖到百分号。","text_label":"这个itn规则没覆盖到百分号"}
+{"id":"tech2-itn-06","term":"itn","read_mode":"letters","text_tts":"你把 itn 的开关加到配置里。","text_label":"你把itn的开关加到配置里"}
+{"id":"tech2-itn-07","term":"itn","read_mode":"letters","text_tts":"itn 处理不好日期格式。","text_label":"itn处理不好日期格式"}
+{"id":"tech2-itn-08","term":"itn","read_mode":"letters","text_tts":"我们的模型默认关 itn。","text_label":"我们的模型默认关itn"}
+{"id":"tech2-itn-09","term":"itn","read_mode":"letters","text_tts":"itn 以后标点也变了。","text_label":"itn以后标点也变了"}
+{"id":"tech2-itn-10","term":"itn","read_mode":"letters","text_tts":"你对比一下开 itn 的 cer。","text_label":"你对比一下开itn的cer"}
+{"id":"tech2-itn-11","term":"itn","read_mode":"letters","text_tts":"itn 的规则库要持续补。","text_label":"itn的规则库要持续补"}
+{"id":"tech2-itn-12","term":"itn","read_mode":"letters","text_tts":"关 itn 的输出更接近模型原生。","text_label":"关itn的输出更接近模型原生"}
+{"id":"tech2-itn-13","term":"itn","read_mode":"letters","text_tts":"itn 对单位换算容易出错。","text_label":"itn对单位换算容易出错"}
+{"id":"tech2-itn-14","term":"itn","read_mode":"letters","text_tts":"这条结果是 itn 开着的。","text_label":"这条结果是itn开着的"}
+{"id":"tech2-itn-15","term":"itn","read_mode":"letters","text_tts":"itn 要和前端约定好格式。","text_label":"itn要和前端约定好格式"}
+{"id":"tech2-itn-16","term":"itn","read_mode":"letters","text_tts":"我把 itn 做成后处理模块。","text_label":"我把itn做成后处理模块"}
+{"id":"tech2-itn-17","term":"itn","read_mode":"letters","text_tts":"itn 的规则和标签规则是两件事。","text_label":"itn的规则和标签规则是两件事"}
+{"id":"tech2-itn-18","term":"itn","read_mode":"letters","text_tts":"你先跑一版不带 itn 的。","text_label":"你先跑一版不带itn的"}
+{"id":"tech2-itn-19","term":"itn","read_mode":"letters","text_tts":"itn 会把电话号码拆错。","text_label":"itn会把电话号码拆错"}
+{"id":"tech2-itn-20","term":"itn","read_mode":"letters","text_tts":"这个场景必须开 itn。","text_label":"这个场景必须开itn"}
+{"id":"tech2-itn-21","term":"itn","read_mode":"letters","text_tts":"itn 的实现用的是 wetext。","text_label":"itn的实现用的是wetext"}
+{"id":"tech2-itn-22","term":"itn","read_mode":"letters","text_tts":"开 itn 之后数字识别率看着更高。","text_label":"开itn之后数字识别率看着更高"}
+{"id":"tech2-itn-23","term":"itn","read_mode":"letters","text_tts":"itn 的版本更新会影响结果。","text_label":"itn的版本更新会影响结果"}
+{"id":"tech2-itn-24","term":"itn","read_mode":"letters","text_tts":"你确认 itn 是在模型里还是外面。","text_label":"你确认itn是在模型里还是外面"}
+{"id":"tech2-itn-25","term":"itn","read_mode":"letters","text_tts":"itn 的规则要按客户要求改。","text_label":"itn的规则要按客户要求改"}
+{"id":"tech2-itn-26","term":"itn","read_mode":"letters","text_tts":"关 itn 时英文缩写保持原样。","text_label":"关itn时英文缩写保持原样"}
+{"id":"tech2-itn-27","term":"itn","read_mode":"letters","text_tts":"itn 和标点模型是两套东西。","text_label":"itn和标点模型是两套东西"}
+{"id":"tech2-itn-28","term":"itn","read_mode":"letters","text_tts":"我把 itn 的配置写进部署脚本。","text_label":"我把itn的配置写进部署脚本"}
+{"id":"tech2-itn-29","term":"itn","read_mode":"letters","text_tts":"itn 的评测要单独记一份。","text_label":"itn的评测要单独记一份"}
+{"id":"tech2-itn-30","term":"itn","read_mode":"letters","text_tts":"itn 的结论已经写进文档。","text_label":"itn的结论已经写进文档"}
+{"id":"tech2-cer-01","term":"cer","read_mode":"letters","text_tts":"cer 是字错误率。","text_label":"cer是字错误率"}
+{"id":"tech2-cer-02","term":"cer","read_mode":"letters","text_tts":"我们的 cer 目标是百分之三以下。","text_label":"我们的cer目标是百分之三以下"}
+{"id":"tech2-cer-03","term":"cer","read_mode":"letters","text_tts":"cer 要把标点去掉再算。","text_label":"cer要把标点去掉再算"}
+{"id":"tech2-cer-04","term":"cer","read_mode":"letters","text_tts":"这个模型的 cer 是零点零九九。","text_label":"这个模型的cer是零点零九九"}
+{"id":"tech2-cer-05","term":"cer","read_mode":"letters","text_tts":"你算一下两边的 cer 对比。","text_label":"你算一下两边的cer对比"}
+{"id":"tech2-cer-06","term":"cer","read_mode":"letters","text_tts":"cer 高不代表体验差。","text_label":"cer高不代表体验差"}
+{"id":"tech2-cer-07","term":"cer","read_mode":"letters","text_tts":"我用 cer 做模型选型的指标。","text_label":"我用cer做模型选型的指标"}
+{"id":"tech2-cer-08","term":"cer","read_mode":"letters","text_tts":"cer 的分母是总字数。","text_label":"cer的分母是总字数"}
+{"id":"tech2-cer-09","term":"cer","read_mode":"letters","text_tts":"场景集的 cer 十点五一。","text_label":"场景集的cer十点五一"}
+{"id":"tech2-cer-10","term":"cer","read_mode":"letters","text_tts":"微调之后 cer 降了一个点。","text_label":"微调之后cer降了一个点"}
+{"id":"tech2-cer-11","term":"cer","read_mode":"letters","text_tts":"cer 和 wer 要一起看。","text_label":"cer和wer要一起看"}
+{"id":"tech2-cer-12","term":"cer","read_mode":"letters","text_tts":"这个脚本能批量算 cer。","text_label":"这个脚本能批量算cer"}
+{"id":"tech2-cer-13","term":"cer","read_mode":"letters","text_tts":"cer 的统计要按说话人对齐。","text_label":"cer的统计要按说话人对齐"}
+{"id":"tech2-cer-14","term":"cer","read_mode":"letters","text_tts":"你把 cer 的明细导出来。","text_label":"你把cer的明细导出来"}
+{"id":"tech2-cer-15","term":"cer","read_mode":"letters","text_tts":"低信噪比下 cer 会明显上升。","text_label":"低信噪比下cer会明显上升"}
+{"id":"tech2-cer-16","term":"cer","read_mode":"letters","text_tts":"cer 的计算要对齐文本。","text_label":"cer的计算要对齐文本"}
+{"id":"tech2-cer-17","term":"cer","read_mode":"letters","text_tts":"我比较了三个候选的 cer。","text_label":"我比较了三个候选的cer"}
+{"id":"tech2-cer-18","term":"cer","read_mode":"letters","text_tts":"cer 掉了零点二，但延迟涨了。","text_label":"cer掉了零点二但延迟涨了"}
+{"id":"tech2-cer-19","term":"cer","read_mode":"letters","text_tts":"英文部分的 cer 单独统计。","text_label":"英文部分的cer单独统计"}
+{"id":"tech2-cer-20","term":"cer","read_mode":"letters","text_tts":"cer 的评估集要固定不变。","text_label":"cer的评估集要固定不变"}
+{"id":"tech2-cer-21","term":"cer","read_mode":"letters","text_tts":"这轮 cer 没有达到门槛。","text_label":"这轮cer没有达到门槛"}
+{"id":"tech2-cer-22","term":"cer","read_mode":"letters","text_tts":"cer 低也可能是过拟合。","text_label":"cer低也可能是过拟合"}
+{"id":"tech2-cer-23","term":"cer","read_mode":"letters","text_tts":"你先跑基线，再谈 cer。","text_label":"你先跑基线再谈cer"}
+{"id":"tech2-cer-24","term":"cer","read_mode":"letters","text_tts":"cer 的差异要看出现在哪类词。","text_label":"cer的差异要看出现在哪类词"}
+{"id":"tech2-cer-25","term":"cer","read_mode":"letters","text_tts":"我用 cer 筛掉了一批差模型。","text_label":"我用cer筛掉了一批差模型"}
+{"id":"tech2-cer-26","term":"cer","read_mode":"letters","text_tts":"cer 和 rtf 是两个维度。","text_label":"cer和rtf是两个维度"}
+{"id":"tech2-cer-27","term":"cer","read_mode":"letters","text_tts":"场景集的 cer 要按引擎拆开看。","text_label":"场景集的cer要按引擎拆开看"}
+{"id":"tech2-cer-28","term":"cer","read_mode":"letters","text_tts":"你把 cer 的公式贴一下。","text_label":"你把cer的公式贴一下"}
+{"id":"tech2-cer-29","term":"cer","read_mode":"letters","text_tts":"cer 的统计口径要写清楚。","text_label":"cer的统计口径要写清楚"}
+{"id":"tech2-cer-30","term":"cer","read_mode":"letters","text_tts":"cer 的结论已经发给客户了。","text_label":"cer的结论已经发给客户了"}

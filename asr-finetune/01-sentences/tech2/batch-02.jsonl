@@ -1,0 +1,120 @@
+{"id":"tech2-dpo-01","term":"dpo","read_mode":"letters","text_tts":"dpo 不用单独训奖励模型。","text_label":"dpo不用单独训奖励模型"}
+{"id":"tech2-dpo-02","term":"dpo","read_mode":"letters","text_tts":"我们直接用 dpo 做偏好对齐。","text_label":"我们直接用dpo做偏好对齐"}
+{"id":"tech2-dpo-03","term":"dpo","read_mode":"letters","text_tts":"dpo 的 beta 设成零点一试试。","text_label":"dpo的beta设成零点一试试"}
+{"id":"tech2-dpo-04","term":"dpo","read_mode":"letters","text_tts":"这版 dpo 的数据是成对的。","text_label":"这版dpo的数据是成对的"}
+{"id":"tech2-dpo-05","term":"dpo","read_mode":"letters","text_tts":"对比下来 dpo 比 rlhf 稳。","text_label":"对比下来dpo比rlhf稳"}
+{"id":"tech2-dpo-06","term":"dpo","read_mode":"letters","text_tts":"你把 dpo 的损失曲线发我看。","text_label":"你把dpo的损失曲线发我看"}
+{"id":"tech2-dpo-07","term":"dpo","read_mode":"letters","text_tts":"dpo 的数据要一好一坏配对。","text_label":"dpo的数据要一好一坏配对"}
+{"id":"tech2-dpo-08","term":"dpo","read_mode":"letters","text_tts":"我上周跑了一轮 dpo。","text_label":"我上周跑了一轮dpo"}
+{"id":"tech2-dpo-09","term":"dpo","read_mode":"letters","text_tts":"dpo 训完以后废话少了很多。","text_label":"dpo训完以后废话少了很多"}
+{"id":"tech2-dpo-10","term":"dpo","read_mode":"letters","text_tts":"这个 dpo 实验用了四千对数据。","text_label":"这个dpo实验用了四千对数据"}
+{"id":"tech2-dpo-11","term":"dpo","read_mode":"letters","text_tts":"为什么 dpo 的效果忽好忽坏。","text_label":"为什么dpo的效果忽好忽坏"}
+{"id":"tech2-dpo-12","term":"dpo","read_mode":"letters","text_tts":"dpo 不需要采样，直接算。","text_label":"dpo不需要采样直接算"}
+{"id":"tech2-dpo-13","term":"dpo","read_mode":"letters","text_tts":"我先拿 dpo 试水再上 ppo。","text_label":"我先拿dpo试水再上ppo"}
+{"id":"tech2-dpo-14","term":"dpo","read_mode":"letters","text_tts":"dpo 的参考模型要冻住。","text_label":"dpo的参考模型要冻住"}
+{"id":"tech2-dpo-15","term":"dpo","read_mode":"letters","text_tts":"这条 dpo 样本两边差不多，废掉。","text_label":"这条dpo样本两边差不多废掉"}
+{"id":"tech2-dpo-16","term":"dpo","read_mode":"letters","text_tts":"用 dpo 对齐省了标注成本。","text_label":"用dpo对齐省了标注成本"}
+{"id":"tech2-dpo-17","term":"dpo","read_mode":"letters","text_tts":"dpo 的显存比 ppo 省一半。","text_label":"dpo的显存比ppo省一半"}
+{"id":"tech2-dpo-18","term":"dpo","read_mode":"letters","text_tts":"他问我 dpo 和 sft 能不能一起做。","text_label":"他问我dpo和sft能不能一起做"}
+{"id":"tech2-dpo-19","term":"dpo","read_mode":"letters","text_tts":"dpo 的结果跟预期反着来。","text_label":"dpo的结果跟预期反着来"}
+{"id":"tech2-dpo-20","term":"dpo","read_mode":"letters","text_tts":"我把 dpo 的 beta 调到零点五。","text_label":"我把dpo的beta调到零点五"}
+{"id":"tech2-dpo-21","term":"dpo","read_mode":"letters","text_tts":"dpo 对数据质量特别敏感。","text_label":"dpo对数据质量特别敏感"}
+{"id":"tech2-dpo-22","term":"dpo","read_mode":"letters","text_tts":"这轮 dpo 只训了一个 epoch。","text_label":"这轮dpo只训了一个epoch"}
+{"id":"tech2-dpo-23","term":"dpo","read_mode":"letters","text_tts":"dpo 的论文里公式挺简洁。","text_label":"dpo的论文里公式挺简洁"}
+{"id":"tech2-dpo-24","term":"dpo","read_mode":"letters","text_tts":"你们的 dpo 数据是自己标的吗。","text_label":"你们的dpo数据是自己标的吗"}
+{"id":"tech2-dpo-25","term":"dpo","read_mode":"letters","text_tts":"dpo 完模型的语气变冷淡了。","text_label":"dpo完模型的语气变冷淡了"}
+{"id":"tech2-dpo-26","term":"dpo","read_mode":"letters","text_tts":"先解释 dpo 的推导再聊实现。","text_label":"先解释dpo的推导再聊实现"}
+{"id":"tech2-dpo-27","term":"dpo","read_mode":"letters","text_tts":"dpo 的偏好对要随机打乱。","text_label":"dpo的偏好对要随机打乱"}
+{"id":"tech2-dpo-28","term":"dpo","read_mode":"letters","text_tts":"我准备用 dpo 做第二轮对齐。","text_label":"我准备用dpo做第二轮对齐"}
+{"id":"tech2-dpo-29","term":"dpo","read_mode":"letters","text_tts":"dpo 训到后面 loss 不降了。","text_label":"dpo训到后面loss不降了"}
+{"id":"tech2-dpo-30","term":"dpo","read_mode":"letters","text_tts":"这个小模型做 dpo 没意义。","text_label":"这个小模型做dpo没意义"}
+{"id":"tech2-dpo-31","term":"dpo","read_mode":"letters","text_tts":"dpo 的推理开销跟 sft 一样。","text_label":"dpo的推理开销跟sft一样"}
+{"id":"tech2-dpo-32","term":"dpo","read_mode":"letters","text_tts":"你把 dpo 的配置和脚本对一下。","text_label":"你把dpo的配置和脚本对一下"}
+{"id":"tech2-dpo-33","term":"dpo","read_mode":"letters","text_tts":"dpo 的结果比 rlhf 差一点，但便宜。","text_label":"dpo的结果比rlhf差一点但便宜"}
+{"id":"tech2-dpo-34","term":"dpo","read_mode":"letters","text_tts":"我用 dpo 改过一版客服话术。","text_label":"我用dpo改过一版客服话术"}
+{"id":"tech2-dpo-35","term":"dpo","read_mode":"letters","text_tts":"dpo 的样本长度差异太大会不稳。","text_label":"dpo的样本长度差异太大会不稳"}
+{"id":"tech2-dpo-36","term":"dpo","read_mode":"letters","text_tts":"这版 dpo 的评测还没跑。","text_label":"这版dpo的评测还没跑"}
+{"id":"tech2-dpo-37","term":"dpo","read_mode":"letters","text_tts":"dpo 需要正负样本来自同一问题。","text_label":"dpo需要正负样本来自同一问题"}
+{"id":"tech2-dpo-38","term":"dpo","read_mode":"letters","text_tts":"听说 dpo 在代码任务上一般。","text_label":"听说dpo在代码任务上一般"}
+{"id":"tech2-dpo-39","term":"dpo","read_mode":"letters","text_tts":"dpo 的 checkpoint 存了三个。","text_label":"dpo的checkpoint存了三个"}
+{"id":"tech2-dpo-40","term":"dpo","read_mode":"letters","text_tts":"你确认一下 dpo 用的是哪个 beta。","text_label":"你确认一下dpo用的是哪个beta"}
+{"id":"tech2-ppo-01","term":"ppo","read_mode":"letters","text_tts":"ppo 要四个模型一起跑，很吃显存。","text_label":"ppo要四个模型一起跑很吃显存"}
+{"id":"tech2-ppo-02","term":"ppo","read_mode":"letters","text_tts":"这个 ppo 的 clip 系数设成零点二。","text_label":"这个ppo的clip系数设成零点二"}
+{"id":"tech2-ppo-03","term":"ppo","read_mode":"letters","text_tts":"我们组的 ppo 一直不稳。","text_label":"我们组的ppo一直不稳"}
+{"id":"tech2-ppo-04","term":"ppo","read_mode":"letters","text_tts":"ppo 的 rollout 要采很多条。","text_label":"ppo的rollout要采很多条"}
+{"id":"tech2-ppo-05","term":"ppo","read_mode":"letters","text_tts":"你先把 ppo 的环境搭起来。","text_label":"你先把ppo的环境搭起来"}
+{"id":"tech2-ppo-06","term":"ppo","read_mode":"letters","text_tts":"ppo 训到一半奖励突然掉了。","text_label":"ppo训到一半奖励突然掉了"}
+{"id":"tech2-ppo-07","term":"ppo","read_mode":"letters","text_tts":"现在都用 grpo 替 ppo 了。","text_label":"现在都用grpo替ppo了"}
+{"id":"tech2-ppo-08","term":"ppo","read_mode":"letters","text_tts":"ppo 的优势估计要算清楚。","text_label":"ppo的优势估计要算清楚"}
+{"id":"tech2-ppo-09","term":"ppo","read_mode":"letters","text_tts":"这轮 ppo 用了八张卡。","text_label":"这轮ppo用了八张卡"}
+{"id":"tech2-ppo-10","term":"ppo","read_mode":"letters","text_tts":"ppo 的 kl 惩罚要给够。","text_label":"ppo的kl惩罚要给够"}
+{"id":"tech2-ppo-11","term":"ppo","read_mode":"letters","text_tts":"我看了 ppo 的原始论文。","text_label":"我看了ppo的原始论文"}
+{"id":"tech2-ppo-12","term":"ppo","read_mode":"letters","text_tts":"ppo 的采样温度不能太低。","text_label":"ppo的采样温度不能太低"}
+{"id":"tech2-ppo-13","term":"ppo","read_mode":"letters","text_tts":"为什么 ppo 老是训崩。","text_label":"为什么ppo老是训崩"}
+{"id":"tech2-ppo-14","term":"ppo","read_mode":"letters","text_tts":"ppo 的 critic 模型很难训。","text_label":"ppo的critic模型很难训"}
+{"id":"tech2-ppo-15","term":"ppo","read_mode":"letters","text_tts":"用 ppo 做语音识别不合适。","text_label":"用ppo做语音识别不合适"}
+{"id":"tech2-ppo-16","term":"ppo","read_mode":"letters","text_tts":"ppo 的 batch 要开大一点。","text_label":"ppo的batch要开大一点"}
+{"id":"tech2-ppo-17","term":"ppo","read_mode":"letters","text_tts":"这个 ppo 实验花了两天。","text_label":"这个ppo实验花了两天"}
+{"id":"tech2-ppo-18","term":"ppo","read_mode":"letters","text_tts":"ppo 的奖励模型要单独训。","text_label":"ppo的奖励模型要单独训"}
+{"id":"tech2-ppo-19","term":"ppo","read_mode":"letters","text_tts":"你先跟我说说 ppo 的流程。","text_label":"你先跟我说说ppo的流程"}
+{"id":"tech2-ppo-20","term":"ppo","read_mode":"letters","text_tts":"ppo 的更新步数不能太多。","text_label":"ppo的更新步数不能太多"}
+{"id":"tech2-ppo-21","term":"ppo","read_mode":"letters","text_tts":"小团队玩不起 ppo。","text_label":"小团队玩不起ppo"}
+{"id":"tech2-ppo-22","term":"ppo","read_mode":"letters","text_tts":"ppo 的损失有三项要平衡。","text_label":"ppo的损失有三项要平衡"}
+{"id":"tech2-ppo-23","term":"ppo","read_mode":"letters","text_tts":"我把 ppo 的日志翻了一遍。","text_label":"我把ppo的日志翻了一遍"}
+{"id":"tech2-ppo-24","term":"ppo","read_mode":"letters","text_tts":"ppo 在对话任务上效果不错。","text_label":"ppo在对话任务上效果不错"}
+{"id":"tech2-ppo-25","term":"ppo","read_mode":"letters","text_tts":"这个 ppo 版本的代码有坑。","text_label":"这个ppo版本的代码有坑"}
+{"id":"tech2-ppo-26","term":"ppo","read_mode":"letters","text_tts":"ppo 的 rollout 长度影响很大。","text_label":"ppo的rollout长度影响很大"}
+{"id":"tech2-ppo-27","term":"ppo","read_mode":"letters","text_tts":"你比较过 ppo 和 dpo 的差距吗。","text_label":"你比较过ppo和dpo的差距吗"}
+{"id":"tech2-ppo-28","term":"ppo","read_mode":"letters","text_tts":"ppo 训完模型会变得啰嗦。","text_label":"ppo训完模型会变得啰嗦"}
+{"id":"tech2-ppo-29","term":"ppo","read_mode":"letters","text_tts":"ppo 的显存占用是 sft 的四倍。","text_label":"ppo的显存占用是sft的四倍"}
+{"id":"tech2-ppo-30","term":"ppo","read_mode":"letters","text_tts":"这条 ppo 的奖励曲线不对劲。","text_label":"这条ppo的奖励曲线不对劲"}
+{"id":"tech2-ppo-31","term":"ppo","read_mode":"letters","text_tts":"ppo 需要稳定的分布式环境。","text_label":"ppo需要稳定的分布式环境"}
+{"id":"tech2-ppo-32","term":"ppo","read_mode":"letters","text_tts":"我准备用 ppo 再跑一版。","text_label":"我准备用ppo再跑一版"}
+{"id":"tech2-ppo-33","term":"ppo","read_mode":"letters","text_tts":"ppo 的 critic 输出是标量。","text_label":"ppo的critic输出是标量"}
+{"id":"tech2-ppo-34","term":"ppo","read_mode":"letters","text_tts":"你先别急着上 ppo。","text_label":"你先别急着上ppo"}
+{"id":"tech2-ppo-35","term":"ppo","read_mode":"letters","text_tts":"ppo 的 kl 散度要实时监控。","text_label":"ppo的kl散度要实时监控"}
+{"id":"tech2-ppo-36","term":"ppo","read_mode":"letters","text_tts":"这版 ppo 比上一版稳多了。","text_label":"这版ppo比上一版稳多了"}
+{"id":"tech2-ppo-37","term":"ppo","read_mode":"letters","text_tts":"ppo 的样本要按长度分桶。","text_label":"ppo的样本要按长度分桶"}
+{"id":"tech2-ppo-38","term":"ppo","read_mode":"letters","text_tts":"我们的 ppo 只跑了小规模。","text_label":"我们的ppo只跑了小规模"}
+{"id":"tech2-ppo-39","term":"ppo","read_mode":"letters","text_tts":"ppo 的理论比实现简单。","text_label":"ppo的理论比实现简单"}
+{"id":"tech2-ppo-40","term":"ppo","read_mode":"letters","text_tts":"你解释一下 ppo 里的 clip 是干什么的。","text_label":"你解释一下ppo里的clip是干什么的"}
+{"id":"tech2-grpo-01","term":"grpo","read_mode":"letters","text_tts":"grpo 是 deepseek 提出来的。","text_label":"grpo是deepseek提出来的"}
+{"id":"tech2-grpo-02","term":"grpo","read_mode":"letters","text_tts":"这版 grpo 省掉了 critic 模型。","text_label":"这版grpo省掉了critic模型"}
+{"id":"tech2-grpo-03","term":"grpo","read_mode":"letters","text_tts":"grpo 用一组采样算相对优势。","text_label":"grpo用一组采样算相对优势"}
+{"id":"tech2-grpo-04","term":"grpo","read_mode":"letters","text_tts":"我们打算在数学题上试 grpo。","text_label":"我们打算在数学题上试grpo"}
+{"id":"tech2-grpo-05","term":"grpo","read_mode":"letters","text_tts":"grpo 的组大小设成八。","text_label":"grpo的组大小设成八"}
+{"id":"tech2-grpo-06","term":"grpo","read_mode":"letters","text_tts":"这个 grpo 实现比 ppo 简单。","text_label":"这个grpo实现比ppo简单"}
+{"id":"tech2-grpo-07","term":"grpo","read_mode":"letters","text_tts":"grpo 对采样数量要求高。","text_label":"grpo对采样数量要求高"}
+{"id":"tech2-grpo-08","term":"grpo","read_mode":"letters","text_tts":"你讲讲 grpo 和 ppo 的区别。","text_label":"你讲讲grpo和ppo的区别"}
+{"id":"tech2-grpo-09","term":"grpo","read_mode":"letters","text_tts":"grpo 的奖励是规则算的。","text_label":"grpo的奖励是规则算的"}
+{"id":"tech2-grpo-10","term":"grpo","read_mode":"letters","text_tts":"我在小模型上跑过 grpo。","text_label":"我在小模型上跑过grpo"}
+{"id":"tech2-grpo-11","term":"grpo","read_mode":"letters","text_tts":"grpo 训数学题效果很明显。","text_label":"grpo训数学题效果很明显"}
+{"id":"tech2-grpo-12","term":"grpo","read_mode":"letters","text_tts":"这轮 grpo 的奖励一直在涨。","text_label":"这轮grpo的奖励一直在涨"}
+{"id":"tech2-grpo-13","term":"grpo","read_mode":"letters","text_tts":"grpo 不需要价值网络。","text_label":"grpo不需要价值网络"}
+{"id":"tech2-grpo-14","term":"grpo","read_mode":"letters","text_tts":"grpo 的组内归一化很关键。","text_label":"grpo的组内归一化很关键"}
+{"id":"tech2-grpo-15","term":"grpo","read_mode":"letters","text_tts":"为什么 grpo 在长回答上不稳。","text_label":"为什么grpo在长回答上不稳"}
+{"id":"tech2-grpo-16","term":"grpo","read_mode":"letters","text_tts":"grpo 的采样要开温度。","text_label":"grpo的采样要开温度"}
+{"id":"tech2-grpo-17","term":"grpo","read_mode":"letters","text_tts":"我们组的 grpo 跑在八卡上。","text_label":"我们组的grpo跑在八卡上"}
+{"id":"tech2-grpo-18","term":"grpo","read_mode":"letters","text_tts":"grpo 的论文里消融做得很细。","text_label":"grpo的论文里消融做得很细"}
+{"id":"tech2-grpo-19","term":"grpo","read_mode":"letters","text_tts":"这个 grpo 版本的代码不好读。","text_label":"这个grpo版本的代码不好读"}
+{"id":"tech2-grpo-20","term":"grpo","read_mode":"letters","text_tts":"你先看 grpo 的公式推导。","text_label":"你先看grpo的公式推导"}
+{"id":"tech2-grpo-21","term":"grpo","read_mode":"letters","text_tts":"grpo 的奖励设计比算法重要。","text_label":"grpo的奖励设计比算法重要"}
+{"id":"tech2-grpo-22","term":"grpo","read_mode":"letters","text_tts":"我把 grpo 的日志对比了一遍。","text_label":"我把grpo的日志对比了一遍"}
+{"id":"tech2-grpo-23","term":"grpo","read_mode":"letters","text_tts":"grpo 训完模型会变着法子解题。","text_label":"grpo训完模型会变着法子解题"}
+{"id":"tech2-grpo-24","term":"grpo","read_mode":"letters","text_tts":"这条 grpo 样本奖励全是零。","text_label":"这条grpo样本奖励全是零"}
+{"id":"tech2-grpo-25","term":"grpo","read_mode":"letters","text_tts":"grpo 的组大小影响方差。","text_label":"grpo的组大小影响方差"}
+{"id":"tech2-grpo-26","term":"grpo","read_mode":"letters","text_tts":"听说 grpo 在代码任务上也能用。","text_label":"听说grpo在代码任务上也能用"}
+{"id":"tech2-grpo-27","term":"grpo","read_mode":"letters","text_tts":"grpo 只适合有标准答案的任务。","text_label":"grpo只适合有标准答案的任务"}
+{"id":"tech2-grpo-28","term":"grpo","read_mode":"letters","text_tts":"这版 grpo 的训练时间缩短了。","text_label":"这版grpo的训练时间缩短了"}
+{"id":"tech2-grpo-29","term":"grpo","read_mode":"letters","text_tts":"你在 grpo 里加过长度惩罚吗。","text_label":"你在grpo里加过长度惩罚吗"}
+{"id":"tech2-grpo-30","term":"grpo","read_mode":"letters","text_tts":"grpo 的优势估计是组内减均值。","text_label":"grpo的优势估计是组内减均值"}
+{"id":"tech2-grpo-31","term":"grpo","read_mode":"letters","text_tts":"我们暂时不上 grpo。","text_label":"我们暂时不上grpo"}
+{"id":"tech2-grpo-32","term":"grpo","read_mode":"letters","text_tts":"grpo 的采样成本比 ppo 低。","text_label":"grpo的采样成本比ppo低"}
+{"id":"tech2-grpo-33","term":"grpo","read_mode":"letters","text_tts":"这个 grpo 的基线没对齐。","text_label":"这个grpo的基线没对齐"}
+{"id":"tech2-grpo-34","term":"grpo","read_mode":"letters","text_tts":"grpo 训出来的模型爱凑字数。","text_label":"grpo训出来的模型爱凑字数"}
+{"id":"tech2-grpo-35","term":"grpo","read_mode":"letters","text_tts":"你确认 grpo 的奖励函数没写错。","text_label":"你确认grpo的奖励函数没写错"}
+{"id":"tech2-grpo-36","term":"grpo","read_mode":"letters","text_tts":"grpo 在开放任务上没有优势。","text_label":"grpo在开放任务上没有优势"}
+{"id":"tech2-grpo-37","term":"grpo","read_mode":"letters","text_tts":"这轮 grpo 只训了三百步。","text_label":"这轮grpo只训了三百步"}
+{"id":"tech2-grpo-38","term":"grpo","read_mode":"letters","text_tts":"grpo 的实现依赖采样框架。","text_label":"grpo的实现依赖采样框架"}
+{"id":"tech2-grpo-39","term":"grpo","read_mode":"letters","text_tts":"我觉得 grpo 更适合推理模型。","text_label":"我觉得grpo更适合推理模型"}
+{"id":"tech2-grpo-40","term":"grpo","read_mode":"letters","text_tts":"你先跑通 grpo 的最小例子。","text_label":"你先跑通grpo的最小例子"}

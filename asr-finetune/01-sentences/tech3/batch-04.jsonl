@@ -1,0 +1,210 @@
+{"id": "tech3-kubernetes-01", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 是容器编排的事实标准。", "text_label": "kubernetes 是容器编排的事实标准"}
+{"id": "tech3-kubernetes-02", "term": "kubernetes", "read_mode": "word", "text_tts": "我们线上跑在 kubernetes 上。", "text_label": "我们线上跑在 kubernetes 上"}
+{"id": "tech3-kubernetes-03", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的配置很复杂。", "text_label": "kubernetes 的配置很复杂"}
+{"id": "tech3-kubernetes-04", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的调度要配标签。", "text_label": "kubernetes 的调度要配标签"}
+{"id": "tech3-kubernetes-05", "term": "kubernetes", "read_mode": "word", "text_tts": "这条报错是 kubernetes 的探针失败。", "text_label": "这条报错是 kubernetes 的探针失败"}
+{"id": "tech3-kubernetes-06", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的资源限制要设。", "text_label": "kubernetes 的资源限制要设"}
+{"id": "tech3-kubernetes-07", "term": "kubernetes", "read_mode": "word", "text_tts": "你把 kubernetes 的配置文件发我。", "text_label": "你把 kubernetes 的配置文件发我"}
+{"id": "tech3-kubernetes-08", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的版本要固定。", "text_label": "kubernetes 的版本要固定"}
+{"id": "tech3-kubernetes-09", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的网络插件要选。", "text_label": "kubernetes 的网络插件要选"}
+{"id": "tech3-kubernetes-10", "term": "kubernetes", "read_mode": "word", "text_tts": "我们用 kubernetes 做过灰度。", "text_label": "我们用 kubernetes 做过灰度"}
+{"id": "tech3-kubernetes-11", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的证书要定期换。", "text_label": "kubernetes 的证书要定期换"}
+{"id": "tech3-kubernetes-12", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的日志要集中收。", "text_label": "kubernetes 的日志要集中收"}
+{"id": "tech3-kubernetes-13", "term": "kubernetes", "read_mode": "word", "text_tts": "这条任务是 kubernetes 调度的。", "text_label": "这条任务是 kubernetes 调度的"}
+{"id": "tech3-kubernetes-14", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的扩容要配策略。", "text_label": "kubernetes 的扩容要配策略"}
+{"id": "tech3-kubernetes-15", "term": "kubernetes", "read_mode": "word", "text_tts": "你先在 kubernetes 上跑通。", "text_label": "你先在 kubernetes 上跑通"}
+{"id": "tech3-kubernetes-16", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的存储要规划。", "text_label": "kubernetes 的存储要规划"}
+{"id": "tech3-kubernetes-17", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的镜像要私有仓库。", "text_label": "kubernetes 的镜像要私有仓库"}
+{"id": "tech3-kubernetes-18", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的权限要按角色分。", "text_label": "kubernetes 的权限要按角色分"}
+{"id": "tech3-kubernetes-19", "term": "kubernetes", "read_mode": "word", "text_tts": "我把 kubernetes 的部署写进文档。", "text_label": "我把 kubernetes 的部署写进文档"}
+{"id": "tech3-kubernetes-20", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的学习曲线陡。", "text_label": "kubernetes 的学习曲线陡"}
+{"id": "tech3-kubernetes-21", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的监控要接。", "text_label": "kubernetes 的监控要接"}
+{"id": "tech3-kubernetes-22", "term": "kubernetes", "read_mode": "word", "text_tts": "客户现场用 kubernetes。", "text_label": "客户现场用 kubernetes"}
+{"id": "tech3-kubernetes-23", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的容错要设计。", "text_label": "kubernetes 的容错要设计"}
+{"id": "tech3-kubernetes-24", "term": "kubernetes", "read_mode": "word", "text_tts": "这条延迟和 kubernetes 无关。", "text_label": "这条延迟和 kubernetes 无关"}
+{"id": "tech3-kubernetes-25", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 适合多服务。", "text_label": "kubernetes 适合多服务"}
+{"id": "tech3-kubernetes-26", "term": "kubernetes", "read_mode": "word", "text_tts": "你先确认 kubernetes 的版本。", "text_label": "你先确认 kubernetes 的版本"}
+{"id": "tech3-kubernetes-27", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的结论写进方案。", "text_label": "kubernetes 的结论写进方案"}
+{"id": "tech3-kubernetes-28", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 和 docker 要分清。", "text_label": "kubernetes 和 docker 要分清"}
+{"id": "tech3-kubernetes-29", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的坑在存储。", "text_label": "kubernetes 的坑在存储"}
+{"id": "tech3-kubernetes-30", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的文档很全。", "text_label": "kubernetes 的文档很全"}
+{"id": "tech3-helm-01", "term": "helm", "read_mode": "word", "text_tts": "helm 是 kubernetes 的包管理。", "text_label": "helm 是 kubernetes 的包管理"}
+{"id": "tech3-helm-02", "term": "helm", "read_mode": "word", "text_tts": "我们用 helm 管发布。", "text_label": "我们用 helm 管发布"}
+{"id": "tech3-helm-03", "term": "helm", "read_mode": "word", "text_tts": "helm 的 chart 要版本化。", "text_label": "helm 的 chart 要版本化"}
+{"id": "tech3-helm-04", "term": "helm", "read_mode": "word", "text_tts": "helm 的模板很灵活。", "text_label": "helm 的模板很灵活"}
+{"id": "tech3-helm-05", "term": "helm", "read_mode": "word", "text_tts": "这条报错是 helm 的 values 没对。", "text_label": "这条报错是 helm 的 values 没对"}
+{"id": "tech3-helm-06", "term": "helm", "read_mode": "word", "text_tts": "helm 的回滚很方便。", "text_label": "helm 的回滚很方便"}
+{"id": "tech3-helm-07", "term": "helm", "read_mode": "word", "text_tts": "你把 helm 的 chart 发我。", "text_label": "你把 helm 的 chart 发我"}
+{"id": "tech3-helm-08", "term": "helm", "read_mode": "word", "text_tts": "helm 的仓库要私有化。", "text_label": "helm 的仓库要私有化"}
+{"id": "tech3-helm-09", "term": "helm", "read_mode": "word", "text_tts": "helm 的依赖要锁。", "text_label": "helm 的依赖要锁"}
+{"id": "tech3-helm-10", "term": "helm", "read_mode": "word", "text_tts": "我用 helm 部署过服务。", "text_label": "我用 helm 部署过服务"}
+{"id": "tech3-helm-11", "term": "helm", "read_mode": "word", "text_tts": "helm 的渲染要先检查。", "text_label": "helm 的渲染要先检查"}
+{"id": "tech3-helm-12", "term": "helm", "read_mode": "word", "text_tts": "helm 的 secret 要单独管。", "text_label": "helm 的 secret 要单独管"}
+{"id": "tech3-helm-13", "term": "helm", "read_mode": "word", "text_tts": "这条结果是 helm 部署的。", "text_label": "这条结果是 helm 部署的"}
+{"id": "tech3-helm-14", "term": "helm", "read_mode": "word", "text_tts": "helm 的升级要演练。", "text_label": "helm 的升级要演练"}
+{"id": "tech3-helm-15", "term": "helm", "read_mode": "word", "text_tts": "你先用 helm 装一遍。", "text_label": "你先用 helm 装一遍"}
+{"id": "tech3-helm-16", "term": "helm", "read_mode": "word", "text_tts": "helm 的 hook 要小心用。", "text_label": "helm 的 hook 要小心用"}
+{"id": "tech3-helm-17", "term": "helm", "read_mode": "word", "text_tts": "helm 的命名空间要隔离。", "text_label": "helm 的命名空间要隔离"}
+{"id": "tech3-helm-18", "term": "helm", "read_mode": "word", "text_tts": "helm 的日志要看渲染结果。", "text_label": "helm 的日志要看渲染结果"}
+{"id": "tech3-helm-19", "term": "helm", "read_mode": "word", "text_tts": "我把 helm 的流程写进文档。", "text_label": "我把 helm 的流程写进文档"}
+{"id": "tech3-helm-20", "term": "helm", "read_mode": "word", "text_tts": "helm 的版本要和集群对齐。", "text_label": "helm 的版本要和集群对齐"}
+{"id": "tech3-helm-21", "term": "helm", "read_mode": "word", "text_tts": "helm 的 chart 要写测试。", "text_label": "helm 的 chart 要写测试"}
+{"id": "tech3-helm-22", "term": "helm", "read_mode": "word", "text_tts": "客户现场用 helm 发布。", "text_label": "客户现场用 helm 发布"}
+{"id": "tech3-helm-23", "term": "helm", "read_mode": "word", "text_tts": "helm 的结论写进运维手册。", "text_label": "helm 的结论写进运维手册"}
+{"id": "tech3-helm-24", "term": "helm", "read_mode": "word", "text_tts": "helm 的权限要控。", "text_label": "helm 的权限要控"}
+{"id": "tech3-helm-25", "term": "helm", "read_mode": "word", "text_tts": "你先确认 helm 的版本。", "text_label": "你先确认 helm 的版本"}
+{"id": "tech3-helm-26", "term": "helm", "read_mode": "word", "text_tts": "helm 的坑在模板。", "text_label": "helm 的坑在模板"}
+{"id": "tech3-helm-27", "term": "helm", "read_mode": "word", "text_tts": "helm 的文档有示例。", "text_label": "helm 的文档有示例"}
+{"id": "tech3-helm-28", "term": "helm", "read_mode": "word", "text_tts": "helm 适合多环境。", "text_label": "helm 适合多环境"}
+{"id": "tech3-helm-29", "term": "helm", "read_mode": "word", "text_tts": "helm 的复用性一般。", "text_label": "helm 的复用性一般"}
+{"id": "tech3-helm-30", "term": "helm", "read_mode": "word", "text_tts": "helm 的成本很低。", "text_label": "helm 的成本很低"}
+{"id": "tech3-kafka-01", "term": "kafka", "read_mode": "word", "text_tts": "kafka 是高吞吐的消息队列。", "text_label": "kafka 是高吞吐的消息队列"}
+{"id": "tech3-kafka-02", "term": "kafka", "read_mode": "word", "text_tts": "我们用 kafka 做日志管道。", "text_label": "我们用 kafka 做日志管道"}
+{"id": "tech3-kafka-03", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的分区数要规划。", "text_label": "kafka 的分区数要规划"}
+{"id": "tech3-kafka-04", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的消费组要配。", "text_label": "kafka 的消费组要配"}
+{"id": "tech3-kafka-05", "term": "kafka", "read_mode": "word", "text_tts": "这条报错是 kafka 的位点丢了。", "text_label": "这条报错是 kafka 的位点丢了"}
+{"id": "tech3-kafka-06", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的积压要监控。", "text_label": "kafka 的积压要监控"}
+{"id": "tech3-kafka-07", "term": "kafka", "read_mode": "word", "text_tts": "你把 kafka 的配置发我。", "text_label": "你把 kafka 的配置发我"}
+{"id": "tech3-kafka-08", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的副本数要调。", "text_label": "kafka 的副本数要调"}
+{"id": "tech3-kafka-09", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的延迟很低。", "text_label": "kafka 的延迟很低"}
+{"id": "tech3-kafka-10", "term": "kafka", "read_mode": "word", "text_tts": "我用 kafka 做过数据同步。", "text_label": "我用 kafka 做过数据同步"}
+{"id": "tech3-kafka-11", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的版本升级要小心。", "text_label": "kafka 的版本升级要小心"}
+{"id": "tech3-kafka-12", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的消息要加 schema。", "text_label": "kafka 的消息要加 schema"}
+{"id": "tech3-kafka-13", "term": "kafka", "read_mode": "word", "text_tts": "这条数据从 kafka 来的。", "text_label": "这条数据从 kafka 来的"}
+{"id": "tech3-kafka-14", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的消费要幂等。", "text_label": "kafka 的消费要幂等"}
+{"id": "tech3-kafka-15", "term": "kafka", "read_mode": "word", "text_tts": "你先用 kafka 跑通。", "text_label": "你先用 kafka 跑通"}
+{"id": "tech3-kafka-16", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的 topic 要规范命名。", "text_label": "kafka 的 topic 要规范命名"}
+{"id": "tech3-kafka-17", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的权限要配。", "text_label": "kafka 的权限要配"}
+{"id": "tech3-kafka-18", "term": "kafka", "read_mode": "word", "text_tts": "kafka 对顺序有保证。", "text_label": "kafka 对顺序有保证"}
+{"id": "tech3-kafka-19", "term": "kafka", "read_mode": "word", "text_tts": "我把 kafka 的接入写进文档。", "text_label": "我把 kafka 的接入写进文档"}
+{"id": "tech3-kafka-20", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的运维成本不低。", "text_label": "kafka 的运维成本不低"}
+{"id": "tech3-kafka-21", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的吞吐看磁盘。", "text_label": "kafka 的吞吐看磁盘"}
+{"id": "tech3-kafka-22", "term": "kafka", "read_mode": "word", "text_tts": "客户现场用 kafka。", "text_label": "客户现场用 kafka"}
+{"id": "tech3-kafka-23", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的结论写进方案。", "text_label": "kafka 的结论写进方案"}
+{"id": "tech3-kafka-24", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的容错要设计。", "text_label": "kafka 的容错要设计"}
+{"id": "tech3-kafka-25", "term": "kafka", "read_mode": "word", "text_tts": "你先确认 kafka 的版本。", "text_label": "你先确认 kafka 的版本"}
+{"id": "tech3-kafka-26", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的坑在分区。", "text_label": "kafka 的坑在分区"}
+{"id": "tech3-kafka-27", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的文档很细。", "text_label": "kafka 的文档很细"}
+{"id": "tech3-kafka-28", "term": "kafka", "read_mode": "word", "text_tts": "kafka 适合流式处理。", "text_label": "kafka 适合流式处理"}
+{"id": "tech3-kafka-29", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的扩展性好。", "text_label": "kafka 的扩展性好"}
+{"id": "tech3-kafka-30", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的成本看规模。", "text_label": "kafka 的成本看规模"}
+{"id": "tech3-rabbitmq-01", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 是常用的消息队列。", "text_label": "rabbitmq 是常用的消息队列"}
+{"id": "tech3-rabbitmq-02", "term": "rabbitmq", "read_mode": "word", "text_tts": "我们用 rabbitmq 做任务分发。", "text_label": "我们用 rabbitmq 做任务分发"}
+{"id": "tech3-rabbitmq-03", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的交换机类型要选。", "text_label": "rabbitmq 的交换机类型要选"}
+{"id": "tech3-rabbitmq-04", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的队列会堆积。", "text_label": "rabbitmq 的队列会堆积"}
+{"id": "tech3-rabbitmq-05", "term": "rabbitmq", "read_mode": "word", "text_tts": "这条报错是 rabbitmq 连不上。", "text_label": "这条报错是 rabbitmq 连不上"}
+{"id": "tech3-rabbitmq-06", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的确认机制要开。", "text_label": "rabbitmq 的确认机制要开"}
+{"id": "tech3-rabbitmq-07", "term": "rabbitmq", "read_mode": "word", "text_tts": "你把 rabbitmq 的配置发我。", "text_label": "你把 rabbitmq 的配置发我"}
+{"id": "tech3-rabbitmq-08", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的镜像队列要配。", "text_label": "rabbitmq 的镜像队列要配"}
+{"id": "tech3-rabbitmq-09", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的延迟比 kafka 高。", "text_label": "rabbitmq 的延迟比 kafka 高"}
+{"id": "tech3-rabbitmq-10", "term": "rabbitmq", "read_mode": "word", "text_tts": "我用 rabbitmq 做过异步任务。", "text_label": "我用 rabbitmq 做过异步任务"}
+{"id": "tech3-rabbitmq-11", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的版本升级要停服。", "text_label": "rabbitmq 的版本升级要停服"}
+{"id": "tech3-rabbitmq-12", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的消息要持久化。", "text_label": "rabbitmq 的消息要持久化"}
+{"id": "tech3-rabbitmq-13", "term": "rabbitmq", "read_mode": "word", "text_tts": "这条数据从 rabbitmq 来的。", "text_label": "这条数据从 rabbitmq 来的"}
+{"id": "tech3-rabbitmq-14", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的消费要限流。", "text_label": "rabbitmq 的消费要限流"}
+{"id": "tech3-rabbitmq-15", "term": "rabbitmq", "read_mode": "word", "text_tts": "你先用 rabbitmq 跑通。", "text_label": "你先用 rabbitmq 跑通"}
+{"id": "tech3-rabbitmq-16", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的队列要设上限。", "text_label": "rabbitmq 的队列要设上限"}
+{"id": "tech3-rabbitmq-17", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的权限要分。", "text_label": "rabbitmq 的权限要分"}
+{"id": "tech3-rabbitmq-18", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 支持多种协议。", "text_label": "rabbitmq 支持多种协议"}
+{"id": "tech3-rabbitmq-19", "term": "rabbitmq", "read_mode": "word", "text_tts": "我把 rabbitmq 写进架构。", "text_label": "我把 rabbitmq 写进架构"}
+{"id": "tech3-rabbitmq-20", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的运维不算重。", "text_label": "rabbitmq 的运维不算重"}
+{"id": "tech3-rabbitmq-21", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的吞吐看配置。", "text_label": "rabbitmq 的吞吐看配置"}
+{"id": "tech3-rabbitmq-22", "term": "rabbitmq", "read_mode": "word", "text_tts": "客户现场用 rabbitmq。", "text_label": "客户现场用 rabbitmq"}
+{"id": "tech3-rabbitmq-23", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的结论写进方案。", "text_label": "rabbitmq 的结论写进方案"}
+{"id": "tech3-rabbitmq-24", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的容错要配。", "text_label": "rabbitmq 的容错要配"}
+{"id": "tech3-rabbitmq-25", "term": "rabbitmq", "read_mode": "word", "text_tts": "你先确认 rabbitmq 的版本。", "text_label": "你先确认 rabbitmq 的版本"}
+{"id": "tech3-rabbitmq-26", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的坑在确认模式。", "text_label": "rabbitmq 的坑在确认模式"}
+{"id": "tech3-rabbitmq-27", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的文档很全。", "text_label": "rabbitmq 的文档很全"}
+{"id": "tech3-rabbitmq-28", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 适合业务消息。", "text_label": "rabbitmq 适合业务消息"}
+{"id": "tech3-rabbitmq-29", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的扩展性一般。", "text_label": "rabbitmq 的扩展性一般"}
+{"id": "tech3-rabbitmq-30", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的成本不高。", "text_label": "rabbitmq 的成本不高"}
+{"id": "tech3-zookeeper-01", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 常用来做分布式协调。", "text_label": "zookeeper 常用来做分布式协调"}
+{"id": "tech3-zookeeper-02", "term": "zookeeper", "read_mode": "word", "text_tts": "kafka 早期依赖 zookeeper。", "text_label": "kafka 早期依赖 zookeeper"}
+{"id": "tech3-zookeeper-03", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的集群要奇数节点。", "text_label": "zookeeper 的集群要奇数节点"}
+{"id": "tech3-zookeeper-04", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的会话超时要调。", "text_label": "zookeeper 的会话超时要调"}
+{"id": "tech3-zookeeper-05", "term": "zookeeper", "read_mode": "word", "text_tts": "这条报错是 zookeeper 连不上。", "text_label": "这条报错是 zookeeper 连不上"}
+{"id": "tech3-zookeeper-06", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的选举很快。", "text_label": "zookeeper 的选举很快"}
+{"id": "tech3-zookeeper-07", "term": "zookeeper", "read_mode": "word", "text_tts": "你把 zookeeper 的配置发我。", "text_label": "你把 zookeeper 的配置发我"}
+{"id": "tech3-zookeeper-08", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的 znodes 要规划。", "text_label": "zookeeper 的 znodes 要规划"}
+{"id": "tech3-zookeeper-09", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的延迟不高。", "text_label": "zookeeper 的延迟不高"}
+{"id": "tech3-zookeeper-10", "term": "zookeeper", "read_mode": "word", "text_tts": "我用 zookeeper 做过配置中心。", "text_label": "我用 zookeeper 做过配置中心"}
+{"id": "tech3-zookeeper-11", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的版本要对齐。", "text_label": "zookeeper 的版本要对齐"}
+{"id": "tech3-zookeeper-12", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的权限要配。", "text_label": "zookeeper 的权限要配"}
+{"id": "tech3-zookeeper-13", "term": "zookeeper", "read_mode": "word", "text_tts": "这条数据存在 zookeeper 里。", "text_label": "这条数据存在 zookeeper 里"}
+{"id": "tech3-zookeeper-14", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的监控要接。", "text_label": "zookeeper 的监控要接"}
+{"id": "tech3-zookeeper-15", "term": "zookeeper", "read_mode": "word", "text_tts": "你先确认 zookeeper 的状态。", "text_label": "你先确认 zookeeper 的状态"}
+{"id": "tech3-zookeeper-16", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的日志要留。", "text_label": "zookeeper 的日志要留"}
+{"id": "tech3-zookeeper-17", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的故障影响面大。", "text_label": "zookeeper 的故障影响面大"}
+{"id": "tech3-zookeeper-18", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 适合元数据。", "text_label": "zookeeper 适合元数据"}
+{"id": "tech3-zookeeper-19", "term": "zookeeper", "read_mode": "word", "text_tts": "我把 zookeeper 写进部署图。", "text_label": "我把 zookeeper 写进部署图"}
+{"id": "tech3-zookeeper-20", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的运维要经验。", "text_label": "zookeeper 的运维要经验"}
+{"id": "tech3-zookeeper-21", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的吞吐一般。", "text_label": "zookeeper 的吞吐一般"}
+{"id": "tech3-zookeeper-22", "term": "zookeeper", "read_mode": "word", "text_tts": "新版本 kafka 不再需要 zookeeper。", "text_label": "新版本 kafka 不再需要 zookeeper"}
+{"id": "tech3-zookeeper-23", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的结论写进方案。", "text_label": "zookeeper 的结论写进方案"}
+{"id": "tech3-zookeeper-24", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的容错要测。", "text_label": "zookeeper 的容错要测"}
+{"id": "tech3-zookeeper-25", "term": "zookeeper", "read_mode": "word", "text_tts": "部署前把 zookeeper 的端口规划好。", "text_label": "部署前把 zookeeper 的端口规划好"}
+{"id": "tech3-zookeeper-26", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的坑在会话。", "text_label": "zookeeper 的坑在会话"}
+{"id": "tech3-zookeeper-27", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的文档偏老。", "text_label": "zookeeper 的文档偏老"}
+{"id": "tech3-zookeeper-28", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 适合小数据量。", "text_label": "zookeeper 适合小数据量"}
+{"id": "tech3-zookeeper-29", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的扩展性一般。", "text_label": "zookeeper 的扩展性一般"}
+{"id": "tech3-zookeeper-30", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的成本不高。", "text_label": "zookeeper 的成本不高"}
+{"id": "tech3-mysql-01", "term": "mysql", "read_mode": "word", "text_tts": "mysql 是最常见的关系库。", "text_label": "mysql 是最常见的关系库"}
+{"id": "tech3-mysql-02", "term": "mysql", "read_mode": "word", "text_tts": "我们的业务库是 mysql。", "text_label": "我们的业务库是 mysql"}
+{"id": "tech3-mysql-03", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的索引要优化。", "text_label": "mysql 的索引要优化"}
+{"id": "tech3-mysql-04", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的连接数要控。", "text_label": "mysql 的连接数要控"}
+{"id": "tech3-mysql-05", "term": "mysql", "read_mode": "word", "text_tts": "这条慢查询在 mysql 上跑了十秒。", "text_label": "这条慢查询在 mysql 上跑了十秒"}
+{"id": "tech3-mysql-06", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的事务要短。", "text_label": "mysql 的事务要短"}
+{"id": "tech3-mysql-07", "term": "mysql", "read_mode": "word", "text_tts": "你把 mysql 的配置发我。", "text_label": "你把 mysql 的配置发我"}
+{"id": "tech3-mysql-08", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的备份要定期做。", "text_label": "mysql 的备份要定期做"}
+{"id": "tech3-mysql-09", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的主从要配。", "text_label": "mysql 的主从要配"}
+{"id": "tech3-mysql-10", "term": "mysql", "read_mode": "word", "text_tts": "我用 mysql 存过业务数据。", "text_label": "我用 mysql 存过业务数据"}
+{"id": "tech3-mysql-11", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的版本要固定。", "text_label": "mysql 的版本要固定"}
+{"id": "tech3-mysql-12", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的字符集要统一。", "text_label": "mysql 的字符集要统一"}
+{"id": "tech3-mysql-13", "term": "mysql", "read_mode": "word", "text_tts": "这条数据在 mysql 里。", "text_label": "这条数据在 mysql 里"}
+{"id": "tech3-mysql-14", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的锁等待要监控。", "text_label": "mysql 的锁等待要监控"}
+{"id": "tech3-mysql-15", "term": "mysql", "read_mode": "word", "text_tts": "你先查一下 mysql 的慢日志。", "text_label": "你先查一下 mysql 的慢日志"}
+{"id": "tech3-mysql-16", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的分页大偏移很慢。", "text_label": "mysql 的分页大偏移很慢"}
+{"id": "tech3-mysql-17", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的权限要按库分。", "text_label": "mysql 的权限要按库分"}
+{"id": "tech3-mysql-18", "term": "mysql", "read_mode": "word", "text_tts": "mysql 支持 json 字段。", "text_label": "mysql 支持 json 字段"}
+{"id": "tech3-mysql-19", "term": "mysql", "read_mode": "word", "text_tts": "我把 mysql 写进架构文档。", "text_label": "我把 mysql 写进架构文档"}
+{"id": "tech3-mysql-20", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的扩容要停机。", "text_label": "mysql 的扩容要停机"}
+{"id": "tech3-mysql-21", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的吞吐看磁盘。", "text_label": "mysql 的吞吐看磁盘"}
+{"id": "tech3-mysql-22", "term": "mysql", "read_mode": "word", "text_tts": "客户现场用 mysql。", "text_label": "客户现场用 mysql"}
+{"id": "tech3-mysql-23", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的结论写进方案。", "text_label": "mysql 的结论写进方案"}
+{"id": "tech3-mysql-24", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的容错要配。", "text_label": "mysql 的容错要配"}
+{"id": "tech3-mysql-25", "term": "mysql", "read_mode": "word", "text_tts": "你先确认 mysql 的版本。", "text_label": "你先确认 mysql 的版本"}
+{"id": "tech3-mysql-26", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的坑在字符集。", "text_label": "mysql 的坑在字符集"}
+{"id": "tech3-mysql-27", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的文档齐全。", "text_label": "mysql 的文档齐全"}
+{"id": "tech3-mysql-28", "term": "mysql", "read_mode": "word", "text_tts": "mysql 适合事务场景。", "text_label": "mysql 适合事务场景"}
+{"id": "tech3-mysql-29", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的扩展性一般。", "text_label": "mysql 的扩展性一般"}
+{"id": "tech3-mysql-30", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的成本低。", "text_label": "mysql 的成本低"}
+{"id": "tech3-mongodb-01", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 是文档型数据库。", "text_label": "mongodb 是文档型数据库"}
+{"id": "tech3-mongodb-02", "term": "mongodb", "read_mode": "word", "text_tts": "我们用 mongodb 存日志。", "text_label": "我们用 mongodb 存日志"}
+{"id": "tech3-mongodb-03", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的集合设计要规划。", "text_label": "mongodb 的集合设计要规划"}
+{"id": "tech3-mongodb-04", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的索引要建。", "text_label": "mongodb 的索引要建"}
+{"id": "tech3-mongodb-05", "term": "mongodb", "read_mode": "word", "text_tts": "这条查询在 mongodb 上很慢。", "text_label": "这条查询在 mongodb 上很慢"}
+{"id": "tech3-mongodb-06", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的写入很快。", "text_label": "mongodb 的写入很快"}
+{"id": "tech3-mongodb-07", "term": "mongodb", "read_mode": "word", "text_tts": "你把 mongodb 的连接串发我。", "text_label": "你把 mongodb 的连接串发我"}
+{"id": "tech3-mongodb-08", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的副本集要配。", "text_label": "mongodb 的副本集要配"}
+{"id": "tech3-mongodb-09", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的分片要谨慎。", "text_label": "mongodb 的分片要谨慎"}
+{"id": "tech3-mongodb-10", "term": "mongodb", "read_mode": "word", "text_tts": "我用 mongodb 做过内容库。", "text_label": "我用 mongodb 做过内容库"}
+{"id": "tech3-mongodb-11", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的版本要固定。", "text_label": "mongodb 的版本要固定"}
+{"id": "tech3-mongodb-12", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的字段可以嵌套。", "text_label": "mongodb 的字段可以嵌套"}
+{"id": "tech3-mongodb-13", "term": "mongodb", "read_mode": "word", "text_tts": "这条数据在 mongodb 里。", "text_label": "这条数据在 mongodb 里"}
+{"id": "tech3-mongodb-14", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的监控要接。", "text_label": "mongodb 的监控要接"}
+{"id": "tech3-mongodb-15", "term": "mongodb", "read_mode": "word", "text_tts": "你先用 mongodb 跑通。", "text_label": "你先用 mongodb 跑通"}
+{"id": "tech3-mongodb-16", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的事务支持有限。", "text_label": "mongodb 的事务支持有限"}
+{"id": "tech3-mongodb-17", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的权限要配。", "text_label": "mongodb 的权限要配"}
+{"id": "tech3-mongodb-18", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的备份要停写。", "text_label": "mongodb 的备份要停写"}
+{"id": "tech3-mongodb-19", "term": "mongodb", "read_mode": "word", "text_tts": "我把 mongodb 写进选型。", "text_label": "我把 mongodb 写进选型"}
+{"id": "tech3-mongodb-20", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的内存占用高。", "text_label": "mongodb 的内存占用高"}
+{"id": "tech3-mongodb-21", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的查询要建对索引。", "text_label": "mongodb 的查询要建对索引"}
+{"id": "tech3-mongodb-22", "term": "mongodb", "read_mode": "word", "text_tts": "客户现场用 mongodb。", "text_label": "客户现场用 mongodb"}
+{"id": "tech3-mongodb-23", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的结论写进方案。", "text_label": "mongodb 的结论写进方案"}
+{"id": "tech3-mongodb-24", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的容错要测。", "text_label": "mongodb 的容错要测"}
+{"id": "tech3-mongodb-25", "term": "mongodb", "read_mode": "word", "text_tts": "你先确认 mongodb 的版本。", "text_label": "你先确认 mongodb 的版本"}
+{"id": "tech3-mongodb-26", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的坑在分片。", "text_label": "mongodb 的坑在分片"}
+{"id": "tech3-mongodb-27", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的文档很全。", "text_label": "mongodb 的文档很全"}
+{"id": "tech3-mongodb-28", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 适合灵活结构。", "text_label": "mongodb 适合灵活结构"}
+{"id": "tech3-mongodb-29", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的扩展性好。", "text_label": "mongodb 的扩展性好"}
+{"id": "tech3-mongodb-30", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的成本看内存。", "text_label": "mongodb 的成本看内存"}

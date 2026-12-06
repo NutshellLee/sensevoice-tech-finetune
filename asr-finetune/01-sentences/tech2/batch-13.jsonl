@@ -1,0 +1,120 @@
+{"id":"tech2-openai-01","term":"openai","read_mode":"word","text_tts":"openai 的接口是行业标准。","text_label":"openai的接口是行业标准"}
+{"id":"tech2-openai-02","term":"openai","read_mode":"word","text_tts":"我们的服务兼容 openai 格式。","text_label":"我们的服务兼容openai格式"}
+{"id":"tech2-openai-03","term":"openai","read_mode":"word","text_tts":"openai 的模型价格涨了。","text_label":"openai的模型价格涨了"}
+{"id":"tech2-openai-04","term":"openai","read_mode":"word","text_tts":"客户要求走 openai 兼容接口。","text_label":"客户要求走openai兼容接口"}
+{"id":"tech2-openai-05","term":"openai","read_mode":"word","text_tts":"openai 的 key 要放在环境变量里。","text_label":"openai的key要放在环境变量里"}
+{"id":"tech2-openai-06","term":"openai","read_mode":"word","text_tts":"你把 openai 的调用包一下。","text_label":"你把openai的调用包一下"}
+{"id":"tech2-openai-07","term":"openai","read_mode":"word","text_tts":"openai 的流式输出要处理。","text_label":"openai的流式输出要处理"}
+{"id":"tech2-openai-08","term":"openai","read_mode":"word","text_tts":"openai 的 rate limit 要重试。","text_label":"openai的ratelimit要重试"}
+{"id":"tech2-openai-09","term":"openai","read_mode":"word","text_tts":"我对比过 openai 和国内模型。","text_label":"我对比过openai和国内模型"}
+{"id":"tech2-openai-10","term":"openai","read_mode":"word","text_tts":"openai 的接口文档很清楚。","text_label":"openai的接口文档很清楚"}
+{"id":"tech2-openai-11","term":"openai","read_mode":"word","text_tts":"这条是 openai 生成的。","text_label":"这条是openai生成的"}
+{"id":"tech2-openai-12","term":"openai","read_mode":"word","text_tts":"openai 的模型有上下文限制。","text_label":"openai的模型有上下文限制"}
+{"id":"tech2-openai-13","term":"openai","read_mode":"word","text_tts":"我们用 openai 做基线对比。","text_label":"我们用openai做基线对比"}
+{"id":"tech2-openai-14","term":"openai","read_mode":"word","text_tts":"openai 的响应延迟受网络影响。","text_label":"openai的响应延迟受网络影响"}
+{"id":"tech2-openai-15","term":"openai","read_mode":"word","text_tts":"openai 的音频接口也能用。","text_label":"openai的音频接口也能用"}
+{"id":"tech2-openai-16","term":"openai","read_mode":"word","text_tts":"客户内网连不上 openai。","text_label":"客户内网连不上openai"}
+{"id":"tech2-openai-17","term":"openai","read_mode":"word","text_tts":"openai 的 key 有额度限制。","text_label":"openai的key有额度限制"}
+{"id":"tech2-openai-18","term":"openai","read_mode":"word","text_tts":"我把 openai 的配置抽成参数。","text_label":"我把openai的配置抽成参数"}
+{"id":"tech2-openai-19","term":"openai","read_mode":"word","text_tts":"openai 的返回格式要解析。","text_label":"openai的返回格式要解析"}
+{"id":"tech2-openai-20","term":"openai","read_mode":"word","text_tts":"你先用 openai 跑个例子。","text_label":"你先用openai跑个例子"}
+{"id":"tech2-openai-21","term":"openai","read_mode":"word","text_tts":"openai 的 embedding 接口很常用。","text_label":"openai的embedding接口很常用"}
+{"id":"tech2-openai-22","term":"openai","read_mode":"word","text_tts":"openai 的并发要控制。","text_label":"openai的并发要控制"}
+{"id":"tech2-openai-23","term":"openai","read_mode":"word","text_tts":"这版代码只支持 openai 协议。","text_label":"这版代码只支持openai协议"}
+{"id":"tech2-openai-24","term":"openai","read_mode":"word","text_tts":"openai 的模型更新要跟踪。","text_label":"openai的模型更新要跟踪"}
+{"id":"tech2-openai-25","term":"openai","read_mode":"word","text_tts":"我用 openai 做过评测。","text_label":"我用openai做过评测"}
+{"id":"tech2-openai-26","term":"openai","read_mode":"word","text_tts":"openai 的计费按 token 算。","text_label":"openai的计费按token算"}
+{"id":"tech2-openai-27","term":"openai","read_mode":"word","text_tts":"openai 的接口要加超时。","text_label":"openai的接口要加超时"}
+{"id":"tech2-openai-28","term":"openai","read_mode":"word","text_tts":"你先确认 openai 的 base url。","text_label":"你先确认openai的baseurl"}
+{"id":"tech2-openai-29","term":"openai","read_mode":"word","text_tts":"openai 的结论写进对接文档。","text_label":"openai的结论写进对接文档"}
+{"id":"tech2-openai-30","term":"openai","read_mode":"word","text_tts":"openai 兼容层要自己实现。","text_label":"openai兼容层要自己实现"}
+{"id":"tech2-hugging-face-01","term":"hugging face","read_mode":"word","text_tts":"hugging face 是模型托管平台。","text_label":"huggingface是模型托管平台"}
+{"id":"tech2-hugging-face-02","term":"hugging face","read_mode":"word","text_tts":"模型从 hugging face 下载。","text_label":"模型从huggingface下载"}
+{"id":"tech2-hugging-face-03","term":"hugging face","read_mode":"word","text_tts":"国内访问 hugging face 很慢。","text_label":"国内访问huggingface很慢"}
+{"id":"tech2-hugging-face-04","term":"hugging face","read_mode":"word","text_tts":"你把 hugging face 的镜像配一下。","text_label":"你把huggingface的镜像配一下"}
+{"id":"tech2-hugging-face-05","term":"hugging face","read_mode":"word","text_tts":"hugging face 上的模型要看清 license。","text_label":"huggingface上的模型要看清license"}
+{"id":"tech2-hugging-face-06","term":"hugging face","read_mode":"word","text_tts":"我用 hugging face 的 transformers 跑模型。","text_label":"我用huggingface的transformers跑模型"}
+{"id":"tech2-hugging-face-07","term":"hugging face","read_mode":"word","text_tts":"hugging face 的缓存目录要改。","text_label":"huggingface的缓存目录要改"}
+{"id":"tech2-hugging-face-08","term":"hugging face","read_mode":"word","text_tts":"hugging face 的下载要断点续传。","text_label":"huggingface的下载要断点续传"}
+{"id":"tech2-hugging-face-09","term":"hugging face","read_mode":"word","text_tts":"这个模型在 hugging face 上有官方版。","text_label":"这个模型在huggingface上有官方版"}
+{"id":"tech2-hugging-face-10","term":"hugging face","read_mode":"word","text_tts":"hugging face 的 token 要配置。","text_label":"huggingface的token要配置"}
+{"id":"tech2-hugging-face-11","term":"hugging face","read_mode":"word","text_tts":"我对比过 hugging face 上的几个版本。","text_label":"我对比过huggingface上的几个版本"}
+{"id":"tech2-hugging-face-12","term":"hugging face","read_mode":"word","text_tts":"hugging face 的数据集也很多。","text_label":"huggingface的数据集也很多"}
+{"id":"tech2-hugging-face-13","term":"hugging face","read_mode":"word","text_tts":"你把 hugging face 的模型卡看一下。","text_label":"你把huggingface的模型卡看一下"}
+{"id":"tech2-hugging-face-14","term":"hugging face","read_mode":"word","text_tts":"hugging face 的推理端点要付费。","text_label":"huggingface的推理端点要付费"}
+{"id":"tech2-hugging-face-15","term":"hugging face","read_mode":"word","text_tts":"我在 hugging face 上找过权重。","text_label":"我在huggingface上找过权重"}
+{"id":"tech2-hugging-face-16","term":"hugging face","read_mode":"word","text_tts":"hugging face 的搜索不太准。","text_label":"huggingface的搜索不太准"}
+{"id":"tech2-hugging-face-17","term":"hugging face","read_mode":"word","text_tts":"hugging face 的模型版本要固定。","text_label":"huggingface的模型版本要固定"}
+{"id":"tech2-hugging-face-18","term":"hugging face","read_mode":"word","text_tts":"客户环境不能直连 hugging face。","text_label":"客户环境不能直连huggingface"}
+{"id":"tech2-hugging-face-19","term":"hugging face","read_mode":"word","text_tts":"这条模型是 hugging face 上的。","text_label":"这条模型是huggingface上的"}
+{"id":"tech2-hugging-face-20","term":"hugging face","read_mode":"word","text_tts":"hugging face 的社区很活跃。","text_label":"huggingface的社区很活跃"}
+{"id":"tech2-hugging-face-21","term":"hugging face","read_mode":"word","text_tts":"hugging face 的模型转 gguf 要工具。","text_label":"huggingface的模型转gguf要工具"}
+{"id":"tech2-hugging-face-22","term":"hugging face","read_mode":"word","text_tts":"我按 hugging face 的文档部署。","text_label":"我按huggingface的文档部署"}
+{"id":"tech2-hugging-face-23","term":"hugging face","read_mode":"word","text_tts":"hugging face 的 cli 很好用。","text_label":"huggingface的cli很好用"}
+{"id":"tech2-hugging-face-24","term":"hugging face","read_mode":"word","text_tts":"hugging face 的模型太大下载不了。","text_label":"huggingface的模型太大下载不了"}
+{"id":"tech2-hugging-face-25","term":"hugging face","read_mode":"word","text_tts":"你先看看 hugging face 的示例。","text_label":"你先看看huggingface的示例"}
+{"id":"tech2-hugging-face-26","term":"hugging face","read_mode":"word","text_tts":"在 hugging face 上找权重，版本锁死，别随手升级。","text_label":"在huggingface上找权重版本锁死别随手升级"}
+{"id":"tech2-hugging-face-27","term":"hugging face","read_mode":"word","text_tts":"我把 hugging face 的镜像地址记下来。","text_label":"我把huggingface的镜像地址记下来"}
+{"id":"tech2-hugging-face-28","term":"hugging face","read_mode":"word","text_tts":"hugging face 的报错一般是网络。","text_label":"huggingface的报错一般是网络"}
+{"id":"tech2-hugging-face-29","term":"hugging face","read_mode":"word","text_tts":"hugging face 的结论写进部署说明。","text_label":"huggingface的结论写进部署说明"}
+{"id":"tech2-hugging-face-30","term":"hugging face","read_mode":"word","text_tts":"hugging face 上有很多中文模型。","text_label":"huggingface上有很多中文模型"}
+{"id":"tech2-agent-01","term":"agent","read_mode":"word","text_tts":"agent 是能自己调工具的模型。","text_label":"agent是能自己调工具的模型"}
+{"id":"tech2-agent-02","term":"agent","read_mode":"word","text_tts":"这个项目做了个客服 agent。","text_label":"这个项目做了个客服agent"}
+{"id":"tech2-agent-03","term":"agent","read_mode":"word","text_tts":"agent 的规划能力很关键。","text_label":"agent的规划能力很关键"}
+{"id":"tech2-agent-04","term":"agent","read_mode":"word","text_tts":"agent 容易陷入死循环。","text_label":"agent容易陷入死循环"}
+{"id":"tech2-agent-05","term":"agent","read_mode":"word","text_tts":"你把 agent 的工具描述写清楚。","text_label":"你把agent的工具描述写清楚"}
+{"id":"tech2-agent-06","term":"agent","read_mode":"word","text_tts":"agent 的记忆要单独设计。","text_label":"agent的记忆要单独设计"}
+{"id":"tech2-agent-07","term":"agent","read_mode":"word","text_tts":"这个 agent 只会调一个工具。","text_label":"这个agent只会调一个工具"}
+{"id":"tech2-agent-08","term":"agent","read_mode":"word","text_tts":"agent 的评测比模型难。","text_label":"agent的评测比模型难"}
+{"id":"tech2-agent-09","term":"agent","read_mode":"word","text_tts":"我用 agent 做过数据采集。","text_label":"我用agent做过数据采集"}
+{"id":"tech2-agent-10","term":"agent","read_mode":"word","text_tts":"agent 的延迟比单轮问答高。","text_label":"agent的延迟比单轮问答高"}
+{"id":"tech2-agent-11","term":"agent","read_mode":"word","text_tts":"agent 的权限要收紧。","text_label":"agent的权限要收紧"}
+{"id":"tech2-agent-12","term":"agent","read_mode":"word","text_tts":"客户问 agent 能不能替代人工。","text_label":"客户问agent能不能替代人工"}
+{"id":"tech2-agent-13","term":"agent","read_mode":"word","text_tts":"agent 的执行要加超时。","text_label":"agent的执行要加超时"}
+{"id":"tech2-agent-14","term":"agent","read_mode":"word","text_tts":"这个 agent 用的是 langgraph。","text_label":"这个agent用的是langgraph"}
+{"id":"tech2-agent-15","term":"agent","read_mode":"word","text_tts":"agent 的工具调用要有日志。","text_label":"agent的工具调用要有日志"}
+{"id":"tech2-agent-16","term":"agent","read_mode":"word","text_tts":"agent 的多步任务容易跑偏。","text_label":"agent的多步任务容易跑偏"}
+{"id":"tech2-agent-17","term":"agent","read_mode":"word","text_tts":"你给 agent 加个兜底回复。","text_label":"你给agent加个兜底回复"}
+{"id":"tech2-agent-18","term":"agent","read_mode":"word","text_tts":"agent 的成本比想象高。","text_label":"agent的成本比想象高"}
+{"id":"tech2-agent-19","term":"agent","read_mode":"word","text_tts":"我把 agent 的流程画出来了。","text_label":"我把agent的流程画出来了"}
+{"id":"tech2-agent-20","term":"agent","read_mode":"word","text_tts":"agent 的失败率要统计。","text_label":"agent的失败率要统计"}
+{"id":"tech2-agent-21","term":"agent","read_mode":"word","text_tts":"这个场景用 agent 有点重。","text_label":"这个场景用agent有点重"}
+{"id":"tech2-agent-22","term":"agent","read_mode":"word","text_tts":"agent 的提示词要分角色写。","text_label":"agent的提示词要分角色写"}
+{"id":"tech2-agent-23","term":"agent","read_mode":"word","text_tts":"我先用 agent 跑通再说。","text_label":"我先用agent跑通再说"}
+{"id":"tech2-agent-24","term":"agent","read_mode":"word","text_tts":"agent 的输出要加校验。","text_label":"agent的输出要加校验"}
+{"id":"tech2-agent-25","term":"agent","read_mode":"word","text_tts":"这条是 agent 自动执行的。","text_label":"这条是agent自动执行的"}
+{"id":"tech2-agent-26","term":"agent","read_mode":"word","text_tts":"agent 的并发要限流。","text_label":"agent的并发要限流"}
+{"id":"tech2-agent-27","term":"agent","read_mode":"word","text_tts":"客户现场部署了三个 agent。","text_label":"客户现场部署了三个agent"}
+{"id":"tech2-agent-28","term":"agent","read_mode":"word","text_tts":"你先评估一下要不要上 agent。","text_label":"你先评估一下要不要上agent"}
+{"id":"tech2-agent-29","term":"agent","read_mode":"word","text_tts":"agent 的结论写进方案评审。","text_label":"agent的结论写进方案评审"}
+{"id":"tech2-agent-30","term":"agent","read_mode":"word","text_tts":"agent 和 workflow 要分清。","text_label":"agent和workflow要分清"}
+{"id":"tech2-embedding-01","term":"embedding","read_mode":"word","text_tts":"embedding 是把文本变成向量。","text_label":"embedding是把文本变成向量"}
+{"id":"tech2-embedding-02","term":"embedding","read_mode":"word","text_tts":"这个项目的 embedding 用的是 bge。","text_label":"这个项目的embedding用的是bge"}
+{"id":"tech2-embedding-03","term":"embedding","read_mode":"word","text_tts":"embedding 模型要按语言选。","text_label":"embedding模型要按语言选"}
+{"id":"tech2-embedding-04","term":"embedding","read_mode":"word","text_tts":"你把 embedding 的维度记一下。","text_label":"你把embedding的维度记一下"}
+{"id":"tech2-embedding-05","term":"embedding","read_mode":"word","text_tts":"embedding 的质量决定检索效果。","text_label":"embedding的质量决定检索效果"}
+{"id":"tech2-embedding-06","term":"embedding","read_mode":"word","text_tts":"我们换过两版 embedding。","text_label":"我们换过两版embedding"}
+{"id":"tech2-embedding-07","term":"embedding","read_mode":"word","text_tts":"embedding 的计算要批量做。","text_label":"embedding的计算要批量做"}
+{"id":"tech2-embedding-08","term":"embedding","read_mode":"word","text_tts":"这个 embedding 模型很小。","text_label":"这个embedding模型很小"}
+{"id":"tech2-embedding-09","term":"embedding","read_mode":"word","text_tts":"我对比过几个 embedding 模型。","text_label":"我对比过几个embedding模型"}
+{"id":"tech2-embedding-10","term":"embedding","read_mode":"word","text_tts":"embedding 的相似度用余弦算。","text_label":"embedding的相似度用余弦算"}
+{"id":"tech2-embedding-11","term":"embedding","read_mode":"word","text_tts":"你的 embedding 缓存了吗。","text_label":"你的embedding缓存了吗"}
+{"id":"tech2-embedding-12","term":"embedding","read_mode":"word","text_tts":"embedding 的输入长度有限制。","text_label":"embedding的输入长度有限制"}
+{"id":"tech2-embedding-13","term":"embedding","read_mode":"word","text_tts":"我用 embedding 做过聚类。","text_label":"我用embedding做过聚类"}
+{"id":"tech2-embedding-14","term":"embedding","read_mode":"word","text_tts":"embedding 的更新要重建索引。","text_label":"embedding的更新要重建索引"}
+{"id":"tech2-embedding-15","term":"embedding","read_mode":"word","text_tts":"这条召回错了是 embedding 的问题。","text_label":"这条召回错了是embedding的问题"}
+{"id":"tech2-embedding-16","term":"embedding","read_mode":"word","text_tts":"embedding 服务要单独部署。","text_label":"embedding服务要单独部署"}
+{"id":"tech2-embedding-17","term":"embedding","read_mode":"word","text_tts":"你把 embedding 的接口封装好。","text_label":"你把embedding的接口封装好"}
+{"id":"tech2-embedding-18","term":"embedding","read_mode":"word","text_tts":"embedding 的批量大小影响吞吐。","text_label":"embedding的批量大小影响吞吐"}
+{"id":"tech2-embedding-19","term":"embedding","read_mode":"word","text_tts":"我们用的 embedding 是本地跑的。","text_label":"我们用的embedding是本地跑的"}
+{"id":"tech2-embedding-20","term":"embedding","read_mode":"word","text_tts":"embedding 的维度越高越慢。","text_label":"embedding的维度越高越慢"}
+{"id":"tech2-embedding-21","term":"embedding","read_mode":"word","text_tts":"embedding 对中文成语不敏感。","text_label":"embedding对中文成语不敏感"}
+{"id":"tech2-embedding-22","term":"embedding","read_mode":"word","text_tts":"这个 embedding 模型是开源的。","text_label":"这个embedding模型是开源的"}
+{"id":"tech2-embedding-23","term":"embedding","read_mode":"word","text_tts":"我先跑 embedding 的基线。","text_label":"我先跑embedding的基线"}
+{"id":"tech2-embedding-24","term":"embedding","read_mode":"word","text_tts":"embedding 和 rerank 要一起调。","text_label":"embedding和rerank要一起调"}
+{"id":"tech2-embedding-25","term":"embedding","read_mode":"word","text_tts":"这条向量是 embedding 算的。","text_label":"这条向量是embedding算的"}
+{"id":"tech2-embedding-26","term":"embedding","read_mode":"word","text_tts":"embedding 的显存占用不大。","text_label":"embedding的显存占用不大"}
+{"id":"tech2-embedding-27","term":"embedding","read_mode":"word","text_tts":"客户要求 embedding 私有化。","text_label":"客户要求embedding私有化"}
+{"id":"tech2-embedding-28","term":"embedding","read_mode":"word","text_tts":"你先确认 embedding 的版本。","text_label":"你先确认embedding的版本"}
+{"id":"tech2-embedding-29","term":"embedding","read_mode":"word","text_tts":"embedding 的结论写进检索方案。","text_label":"embedding的结论写进检索方案"}
+{"id":"tech2-embedding-30","term":"embedding","read_mode":"word","text_tts":"embedding 的精度要看召回率。","text_label":"embedding的精度要看召回率"}

@@ -1,0 +1,120 @@
+{"id":"tech2-kl-01","term":"kl","read_mode":"letters","text_tts":"kl 散度别让它涨太快。","text_label":"kl散度别让它涨太快"}
+{"id":"tech2-kl-02","term":"kl","read_mode":"letters","text_tts":"训练时 kl 惩罚系数设零点零一。","text_label":"训练时kl惩罚系数设零点零一"}
+{"id":"tech2-kl-03","term":"kl","read_mode":"letters","text_tts":"这个 kl 的曲线一直往上走。","text_label":"这个kl的曲线一直往上走"}
+{"id":"tech2-kl-04","term":"kl","read_mode":"letters","text_tts":"你先算一下两边的 kl。","text_label":"你先算一下两边的kl"}
+{"id":"tech2-kl-05","term":"kl","read_mode":"letters","text_tts":"kl 是衡量分布差异的指标。","text_label":"kl是衡量分布差异的指标"}
+{"id":"tech2-kl-06","term":"kl","read_mode":"letters","text_tts":"我盯着 kl 的值看了半天。","text_label":"我盯着kl的值看了半天"}
+{"id":"tech2-kl-07","term":"kl","read_mode":"letters","text_tts":"这轮 kl 爆了，得回滚。","text_label":"这轮kl爆了得回滚"}
+{"id":"tech2-kl-08","term":"kl","read_mode":"letters","text_tts":"kl 太大模型就学不动了。","text_label":"kl太大模型就学不动了"}
+{"id":"tech2-kl-09","term":"kl","read_mode":"letters","text_tts":"ppo 里 kl 是加到奖励上的。","text_label":"ppo里kl是加到奖励上的"}
+{"id":"tech2-kl-10","term":"kl","read_mode":"letters","text_tts":"这个 kl 的估计方法有点偏。","text_label":"这个kl的估计方法有点偏"}
+{"id":"tech2-kl-11","term":"kl","read_mode":"letters","text_tts":"为什么 kl 一直震荡。","text_label":"为什么kl一直震荡"}
+{"id":"tech2-kl-12","term":"kl","read_mode":"letters","text_tts":"你把 kl 的监控图画出来。","text_label":"你把kl的监控图画出来"}
+{"id":"tech2-kl-13","term":"kl","read_mode":"letters","text_tts":"kl 约束太紧反而没效果。","text_label":"kl约束太紧反而没效果"}
+{"id":"tech2-kl-14","term":"kl","read_mode":"letters","text_tts":"两个模型的 kl 差了两个数量级。","text_label":"两个模型的kl差了两个数量级"}
+{"id":"tech2-kl-15","term":"kl","read_mode":"letters","text_tts":"我在日志里加了 kl 的记录。","text_label":"我在日志里加了kl的记录"}
+{"id":"tech2-kl-16","term":"kl","read_mode":"letters","text_tts":"kl 的参考模型一定要固定。","text_label":"kl的参考模型一定要固定"}
+{"id":"tech2-kl-17","term":"kl","read_mode":"letters","text_tts":"这条样本的 kl 异常高。","text_label":"这条样本的kl异常高"}
+{"id":"tech2-kl-18","term":"kl","read_mode":"letters","text_tts":"先看 kl 再看 loss。","text_label":"先看kl再看loss"}
+{"id":"tech2-kl-19","term":"kl","read_mode":"letters","text_tts":"kl 的计算量不大。","text_label":"kl的计算量不大"}
+{"id":"tech2-kl-20","term":"kl","read_mode":"letters","text_tts":"之前的 kl 设得太大了。","text_label":"之前的kl设得太大了"}
+{"id":"tech2-kl-21","term":"kl","read_mode":"letters","text_tts":"你把 kl 的公式再写一遍。","text_label":"你把kl的公式再写一遍"}
+{"id":"tech2-kl-22","term":"kl","read_mode":"letters","text_tts":"kl 涨到五的时候我就停了。","text_label":"kl涨到五的时候我就停了"}
+{"id":"tech2-kl-23","term":"kl","read_mode":"letters","text_tts":"这个 kl 惩罚是自适应的。","text_label":"这个kl惩罚是自适应的"}
+{"id":"tech2-kl-24","term":"kl","read_mode":"letters","text_tts":"kl 散度不是对称的。","text_label":"kl散度不是对称的"}
+{"id":"tech2-kl-25","term":"kl","read_mode":"letters","text_tts":"我们组的 kl 阈值定在零点一。","text_label":"我们组的kl阈值定在零点一"}
+{"id":"tech2-kl-26","term":"kl","read_mode":"letters","text_tts":"你确认一下 kl 算得对不对。","text_label":"你确认一下kl算得对不对"}
+{"id":"tech2-kl-27","term":"kl","read_mode":"letters","text_tts":"kl 突然归零，可能是 bug。","text_label":"kl突然归零可能是bug"}
+{"id":"tech2-kl-28","term":"kl","read_mode":"letters","text_tts":"语音模型也看 kl 吗。","text_label":"语音模型也看kl吗"}
+{"id":"tech2-kl-29","term":"kl","read_mode":"letters","text_tts":"kl 太小说明没学到新东西。","text_label":"kl太小说明没学到新东西"}
+{"id":"tech2-kl-30","term":"kl","read_mode":"letters","text_tts":"我把 kl 的系数调小之后稳了。","text_label":"我把kl的系数调小之后稳了"}
+{"id":"tech2-kl-31","term":"kl","read_mode":"letters","text_tts":"这个实验的 kl 一直很低。","text_label":"这个实验的kl一直很低"}
+{"id":"tech2-kl-32","term":"kl","read_mode":"letters","text_tts":"kl 的估计用了近似方法。","text_label":"kl的估计用了近似方法"}
+{"id":"tech2-kl-33","term":"kl","read_mode":"letters","text_tts":"你解释一下 kl 为什么能防跑偏。","text_label":"你解释一下kl为什么能防跑偏"}
+{"id":"tech2-kl-34","term":"kl","read_mode":"letters","text_tts":"kl 超过阈值就自动停训。","text_label":"kl超过阈值就自动停训"}
+{"id":"tech2-kl-35","term":"kl","read_mode":"letters","text_tts":"这版 kl 的曲线很平滑。","text_label":"这版kl的曲线很平滑"}
+{"id":"tech2-kl-36","term":"kl","read_mode":"letters","text_tts":"前一百步 kl 涨得很猛。","text_label":"前一百步kl涨得很猛"}
+{"id":"tech2-kl-37","term":"kl","read_mode":"letters","text_tts":"我把 kl 和奖励画在一张图里。","text_label":"我把kl和奖励画在一张图里"}
+{"id":"tech2-kl-38","term":"kl","read_mode":"letters","text_tts":"小模型上 kl 更难控。","text_label":"小模型上kl更难控"}
+{"id":"tech2-kl-39","term":"kl","read_mode":"letters","text_tts":"kl 的惩罚别加在推理阶段。","text_label":"kl的惩罚别加在推理阶段"}
+{"id":"tech2-kl-40","term":"kl","read_mode":"letters","text_tts":"你对比一下两版的 kl 分布。","text_label":"你对比一下两版的kl分布"}
+{"id":"tech2-sigmoid-01","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 把输出压到零到一之间。","text_label":"sigmoid把输出压到零到一之间"}
+{"id":"tech2-sigmoid-02","term":"sigmoid","read_mode":"word","text_tts":"这个 sigmoid 的导数好算。","text_label":"这个sigmoid的导数好算"}
+{"id":"tech2-sigmoid-03","term":"sigmoid","read_mode":"word","text_tts":"你把 sigmoid 和 softmax 讲清楚。","text_label":"你把sigmoid和softmax讲清楚"}
+{"id":"tech2-sigmoid-04","term":"sigmoid","read_mode":"word","text_tts":"最后那层用的 sigmoid。","text_label":"最后那层用的sigmoid"}
+{"id":"tech2-sigmoid-05","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 在深网络里容易饱和。","text_label":"sigmoid在深网络里容易饱和"}
+{"id":"tech2-sigmoid-06","term":"sigmoid","read_mode":"word","text_tts":"为什么这里不加 sigmoid。","text_label":"为什么这里不加sigmoid"}
+{"id":"tech2-sigmoid-07","term":"sigmoid","read_mode":"word","text_tts":"我记混了 sigmoid 和 relu。","text_label":"我记混了sigmoid和relu"}
+{"id":"tech2-sigmoid-08","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 的梯度消失是老问题。","text_label":"sigmoid的梯度消失是老问题"}
+{"id":"tech2-sigmoid-09","term":"sigmoid","read_mode":"word","text_tts":"这个门控用的是 sigmoid。","text_label":"这个门控用的是sigmoid"}
+{"id":"tech2-sigmoid-10","term":"sigmoid","read_mode":"word","text_tts":"你把 sigmoid 的曲线画出来。","text_label":"你把sigmoid的曲线画出来"}
+{"id":"tech2-sigmoid-11","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 的输出可以当概率用。","text_label":"sigmoid的输出可以当概率用"}
+{"id":"tech2-sigmoid-12","term":"sigmoid","read_mode":"word","text_tts":"我们的二分类头是 sigmoid。","text_label":"我们的二分类头是sigmoid"}
+{"id":"tech2-sigmoid-13","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 换成 tanh 会好一点吗。","text_label":"sigmoid换成tanh会好一点吗"}
+{"id":"tech2-sigmoid-14","term":"sigmoid","read_mode":"word","text_tts":"这层 sigmoid 的参数没更新。","text_label":"这层sigmoid的参数没更新"}
+{"id":"tech2-sigmoid-15","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 的计算比 softmax 便宜。","text_label":"sigmoid的计算比softmax便宜"}
+{"id":"tech2-sigmoid-16","term":"sigmoid","read_mode":"word","text_tts":"你解释一下 sigmoid 为什么在中间。","text_label":"你解释一下sigmoid为什么在中间"}
+{"id":"tech2-sigmoid-17","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 的输入要归一化。","text_label":"sigmoid的输入要归一化"}
+{"id":"tech2-sigmoid-18","term":"sigmoid","read_mode":"word","text_tts":"我在代码里把 sigmoid 写错了。","text_label":"我在代码里把sigmoid写错了"}
+{"id":"tech2-sigmoid-19","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 饱和以后梯度接近零。","text_label":"sigmoid饱和以后梯度接近零"}
+{"id":"tech2-sigmoid-20","term":"sigmoid","read_mode":"word","text_tts":"这个模型用了 sigmoid 门。","text_label":"这个模型用了sigmoid门"}
+{"id":"tech2-sigmoid-21","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 和 softmax 应用场景不同。","text_label":"sigmoid和softmax应用场景不同"}
+{"id":"tech2-sigmoid-22","term":"sigmoid","read_mode":"word","text_tts":"你把 sigmoid 的公式推到纸上。","text_label":"你把sigmoid的公式推到纸上"}
+{"id":"tech2-sigmoid-23","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 的输出不是互斥的。","text_label":"sigmoid的输出不是互斥的"}
+{"id":"tech2-sigmoid-24","term":"sigmoid","read_mode":"word","text_tts":"为什么最后一层不用 sigmoid。","text_label":"为什么最后一层不用sigmoid"}
+{"id":"tech2-sigmoid-25","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 在多标签任务里更合适。","text_label":"sigmoid在多标签任务里更合适"}
+{"id":"tech2-sigmoid-26","term":"sigmoid","read_mode":"word","text_tts":"我画了 sigmoid 和阶跃函数的对比。","text_label":"我画了sigmoid和阶跃函数的对比"}
+{"id":"tech2-sigmoid-27","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 的参数量可以忽略。","text_label":"sigmoid的参数量可以忽略"}
+{"id":"tech2-sigmoid-28","term":"sigmoid","read_mode":"word","text_tts":"这个激活换成 sigmoid 以后变差了。","text_label":"这个激活换成sigmoid以后变差了"}
+{"id":"tech2-sigmoid-29","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 的数值稳定性要注意。","text_label":"sigmoid的数值稳定性要注意"}
+{"id":"tech2-sigmoid-30","term":"sigmoid","read_mode":"word","text_tts":"你先看 sigmoid 的导数形式。","text_label":"你先看sigmoid的导数形式"}
+{"id":"tech2-sigmoid-31","term":"sigmoid","read_mode":"word","text_tts":"我们的召回模型用 sigmoid 输出。","text_label":"我们的召回模型用sigmoid输出"}
+{"id":"tech2-sigmoid-32","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 的名字就是 s 形。","text_label":"sigmoid的名字就是s形"}
+{"id":"tech2-sigmoid-33","term":"sigmoid","read_mode":"word","text_tts":"这个 sigmoid 的偏置初始化有问题。","text_label":"这个sigmoid的偏置初始化有问题"}
+{"id":"tech2-sigmoid-34","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 在小数值区间近似线性。","text_label":"sigmoid在小数值区间近似线性"}
+{"id":"tech2-sigmoid-35","term":"sigmoid","read_mode":"word","text_tts":"你把 sigmoid 换掉再测一遍。","text_label":"你把sigmoid换掉再测一遍"}
+{"id":"tech2-sigmoid-36","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 的输出要校准。","text_label":"sigmoid的输出要校准"}
+{"id":"tech2-sigmoid-37","term":"sigmoid","read_mode":"word","text_tts":"我在论文里见过 sigmoid 的变体。","text_label":"我在论文里见过sigmoid的变体"}
+{"id":"tech2-sigmoid-38","term":"sigmoid","read_mode":"word","text_tts":"sigmoid 在 gpu 上算得很快。","text_label":"sigmoid在gpu上算得很快"}
+{"id":"tech2-sigmoid-39","term":"sigmoid","read_mode":"word","text_tts":"这个 sigmoid 层是冻结的。","text_label":"这个sigmoid层是冻结的"}
+{"id":"tech2-sigmoid-40","term":"sigmoid","read_mode":"word","text_tts":"你确认一下这里到底用没用 sigmoid。","text_label":"你确认一下这里到底用没用sigmoid"}
+{"id":"tech2-layernorm-01","term":"layernorm","read_mode":"word","text_tts":"layernorm 在序列模型里很常见。","text_label":"layernorm在序列模型里很常见"}
+{"id":"tech2-layernorm-02","term":"layernorm","read_mode":"word","text_tts":"这个 layernorm 的参数没同步。","text_label":"这个layernorm的参数没同步"}
+{"id":"tech2-layernorm-03","term":"layernorm","read_mode":"word","text_tts":"你把 layernorm 和 batchnorm 对比一下。","text_label":"你把layernorm和batchnorm对比一下"}
+{"id":"tech2-layernorm-04","term":"layernorm","read_mode":"word","text_tts":"训练不稳可能跟 layernorm 有关。","text_label":"训练不稳可能跟layernorm有关"}
+{"id":"tech2-layernorm-05","term":"layernorm","read_mode":"word","text_tts":"layernorm 不依赖 batch 大小。","text_label":"layernorm不依赖batch大小"}
+{"id":"tech2-layernorm-06","term":"layernorm","read_mode":"word","text_tts":"为什么这里用 layernorm 不用 batchnorm。","text_label":"为什么这里用layernorm不用batchnorm"}
+{"id":"tech2-layernorm-07","term":"layernorm","read_mode":"word","text_tts":"我把 layernorm 的位置往前挪了。","text_label":"我把layernorm的位置往前挪了"}
+{"id":"tech2-layernorm-08","term":"layernorm","read_mode":"word","text_tts":"layernorm 的 eps 设成零点零零一。","text_label":"layernorm的eps设成零点零零一"}
+{"id":"tech2-layernorm-09","term":"layernorm","read_mode":"word","text_tts":"这个 layernorm 的实现是手写的。","text_label":"这个layernorm的实现是手写的"}
+{"id":"tech2-layernorm-10","term":"layernorm","read_mode":"word","text_tts":"layernorm 在变长输入上更稳。","text_label":"layernorm在变长输入上更稳"}
+{"id":"tech2-layernorm-11","term":"layernorm","read_mode":"word","text_tts":"你解释一下 layernorm 的归一化维度。","text_label":"你解释一下layernorm的归一化维度"}
+{"id":"tech2-layernorm-12","term":"layernorm","read_mode":"word","text_tts":"这层 layernorm 后面接了 dropout。","text_label":"这层layernorm后面接了dropout"}
+{"id":"tech2-layernorm-13","term":"layernorm","read_mode":"word","text_tts":"layernorm 的均值方差按最后一维算。","text_label":"layernorm的均值方差按最后一维算"}
+{"id":"tech2-layernorm-14","term":"layernorm","read_mode":"word","text_tts":"模型里的 layernorm 只有两层。","text_label":"模型里的layernorm只有两层"}
+{"id":"tech2-layernorm-15","term":"layernorm","read_mode":"word","text_tts":"你确认 layernorm 是在注意力之后吗。","text_label":"你确认layernorm是在注意力之后吗"}
+{"id":"tech2-layernorm-16","term":"layernorm","read_mode":"word","text_tts":"layernorm 的参数量很小。","text_label":"layernorm的参数量很小"}
+{"id":"tech2-layernorm-17","term":"layernorm","read_mode":"word","text_tts":"我把 layernorm 换成 rmsnorm 试试。","text_label":"我把layernorm换成rmsnorm试试"}
+{"id":"tech2-layernorm-18","term":"layernorm","read_mode":"word","text_tts":"layernorm 对初始化不敏感。","text_label":"layernorm对初始化不敏感"}
+{"id":"tech2-layernorm-19","term":"layernorm","read_mode":"word","text_tts":"为什么 layernorm 能加速收敛。","text_label":"为什么layernorm能加速收敛"}
+{"id":"tech2-layernorm-20","term":"layernorm","read_mode":"word","text_tts":"这个 layernorm 的权重被冻结了。","text_label":"这个layernorm的权重被冻结了"}
+{"id":"tech2-layernorm-21","term":"layernorm","read_mode":"word","text_tts":"layernorm 在推理时要算子。","text_label":"layernorm在推理时要算子"}
+{"id":"tech2-layernorm-22","term":"layernorm","read_mode":"word","text_tts":"我观察到 layernorm 的输出有偏移。","text_label":"我观察到layernorm的输出有偏移"}
+{"id":"tech2-layernorm-23","term":"layernorm","read_mode":"word","text_tts":"你把 layernorm 的公式写出来。","text_label":"你把layernorm的公式写出来"}
+{"id":"tech2-layernorm-24","term":"layernorm","read_mode":"word","text_tts":"换成 layernorm 以后 loss 稳了。","text_label":"换成layernorm以后loss稳了"}
+{"id":"tech2-layernorm-25","term":"layernorm","read_mode":"word","text_tts":"layernorm 和残差连接的顺序有讲究。","text_label":"layernorm和残差连接的顺序有讲究"}
+{"id":"tech2-layernorm-26","term":"layernorm","read_mode":"word","text_tts":"这个版本的 layernorm 有数值问题。","text_label":"这个版本的layernorm有数值问题"}
+{"id":"tech2-layernorm-27","term":"layernorm","read_mode":"word","text_tts":"layernorm 在小 batch 上表现好。","text_label":"layernorm在小batch上表现好"}
+{"id":"tech2-layernorm-28","term":"layernorm","read_mode":"word","text_tts":"你比较一下 pre 和 post 的 layernorm。","text_label":"你比较一下pre和post的layernorm"}
+{"id":"tech2-layernorm-29","term":"layernorm","read_mode":"word","text_tts":"layernorm 的输出分布很接近标准正态。","text_label":"layernorm的输出分布很接近标准正态"}
+{"id":"tech2-layernorm-30","term":"layernorm","read_mode":"word","text_tts":"我把 layernorm 的 gamma 初始化成一。","text_label":"我把layernorm的gamma初始化成一"}
+{"id":"tech2-layernorm-31","term":"layernorm","read_mode":"word","text_tts":"layernorm 的 beta 要不要加。","text_label":"layernorm的beta要不要加"}
+{"id":"tech2-layernorm-32","term":"layernorm","read_mode":"word","text_tts":"为什么这里有两层 layernorm。","text_label":"为什么这里有两层layernorm"}
+{"id":"tech2-layernorm-33","term":"layernorm","read_mode":"word","text_tts":"layernorm 的显存开销不大。","text_label":"layernorm的显存开销不大"}
+{"id":"tech2-layernorm-34","term":"layernorm","read_mode":"word","text_tts":"这个 layernorm 在 cpu 上慢一些。","text_label":"这个layernorm在cpu上慢一些"}
+{"id":"tech2-layernorm-35","term":"layernorm","read_mode":"word","text_tts":"你检查一下 layernorm 的维度对不对。","text_label":"你检查一下layernorm的维度对不对"}
+{"id":"tech2-layernorm-36","term":"layernorm","read_mode":"word","text_tts":"layernorm 是逐样本归一化的。","text_label":"layernorm是逐样本归一化的"}
+{"id":"tech2-layernorm-37","term":"layernorm","read_mode":"word","text_tts":"我用 layernorm 替换了原来的归一化。","text_label":"我用layernorm替换了原来的归一化"}
+{"id":"tech2-layernorm-38","term":"layernorm","read_mode":"word","text_tts":"layernorm 的参数要一起微调。","text_label":"layernorm的参数要一起微调"}
+{"id":"tech2-layernorm-39","term":"layernorm","read_mode":"word","text_tts":"这个模型没有用 layernorm。","text_label":"这个模型没有用layernorm"}
+{"id":"tech2-layernorm-40","term":"layernorm","read_mode":"word","text_tts":"你先跑个带 layernorm 的基线。","text_label":"你先跑个带layernorm的基线"}

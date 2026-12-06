@@ -1,0 +1,210 @@
+{"id": "tech3-terraform-01", "term": "terraform", "read_mode": "word", "text_tts": "terraform 是声明式的资源编排工具。", "text_label": "terraform 是声明式的资源编排工具"}
+{"id": "tech3-terraform-02", "term": "terraform", "read_mode": "word", "text_tts": "我们用 terraform 管云资源。", "text_label": "我们用 terraform 管云资源"}
+{"id": "tech3-terraform-03", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的状态文件要锁。", "text_label": "terraform 的状态文件要锁"}
+{"id": "tech3-terraform-04", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的模块要复用。", "text_label": "terraform 的模块要复用"}
+{"id": "tech3-terraform-05", "term": "terraform", "read_mode": "word", "text_tts": "这条报错是 terraform 的状态不一致。", "text_label": "这条报错是 terraform 的状态不一致"}
+{"id": "tech3-terraform-06", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的计划要先看。", "text_label": "terraform 的计划要先看"}
+{"id": "tech3-terraform-07", "term": "terraform", "read_mode": "word", "text_tts": "你把 terraform 的模块发我。", "text_label": "你把 terraform 的模块发我"}
+{"id": "tech3-terraform-08", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的版本要固定。", "text_label": "terraform 的版本要固定"}
+{"id": "tech3-terraform-09", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的凭据要单独配。", "text_label": "terraform 的凭据要单独配"}
+{"id": "tech3-terraform-10", "term": "terraform", "read_mode": "word", "text_tts": "我用 terraform 建过测试环境。", "text_label": "我用 terraform 建过测试环境"}
+{"id": "tech3-terraform-11", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的销毁要确认。", "text_label": "terraform 的销毁要确认"}
+{"id": "tech3-terraform-12", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的依赖要显式写。", "text_label": "terraform 的依赖要显式写"}
+{"id": "tech3-terraform-13", "term": "terraform", "read_mode": "word", "text_tts": "这条资源是 terraform 建的。", "text_label": "这条资源是 terraform 建的"}
+{"id": "tech3-terraform-14", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的日志要留。", "text_label": "terraform 的日志要留"}
+{"id": "tech3-terraform-15", "term": "terraform", "read_mode": "word", "text_tts": "你先用 terraform 跑一次 plan。", "text_label": "你先用 terraform 跑一次 plan"}
+{"id": "tech3-terraform-16", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的状态要远端存。", "text_label": "terraform 的状态要远端存"}
+{"id": "tech3-terraform-17", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的变量要分环境。", "text_label": "terraform 的变量要分环境"}
+{"id": "tech3-terraform-18", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的权限要最小化。", "text_label": "terraform 的权限要最小化"}
+{"id": "tech3-terraform-19", "term": "terraform", "read_mode": "word", "text_tts": "我把 terraform 写进文档。", "text_label": "我把 terraform 写进文档"}
+{"id": "tech3-terraform-20", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的学习成本不低。", "text_label": "terraform 的学习成本不低"}
+{"id": "tech3-terraform-21", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的规模看资源数。", "text_label": "terraform 的规模看资源数"}
+{"id": "tech3-terraform-22", "term": "terraform", "read_mode": "word", "text_tts": "客户现场用 terraform。", "text_label": "客户现场用 terraform"}
+{"id": "tech3-terraform-23", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的结论写进方案。", "text_label": "terraform 的结论写进方案"}
+{"id": "tech3-terraform-24", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的容错要测。", "text_label": "terraform 的容错要测"}
+{"id": "tech3-terraform-25", "term": "terraform", "read_mode": "word", "text_tts": "你先确认 terraform 的版本。", "text_label": "你先确认 terraform 的版本"}
+{"id": "tech3-terraform-26", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的坑在状态。", "text_label": "terraform 的坑在状态"}
+{"id": "tech3-terraform-27", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的文档很全。", "text_label": "terraform 的文档很全"}
+{"id": "tech3-terraform-28", "term": "terraform", "read_mode": "word", "text_tts": "terraform 适合基础设施。", "text_label": "terraform 适合基础设施"}
+{"id": "tech3-terraform-29", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的扩展性好。", "text_label": "terraform 的扩展性好"}
+{"id": "tech3-terraform-30", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的成本看资源。", "text_label": "terraform 的成本看资源"}
+{"id": "tech3-ssh-01", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 是我们登录服务器的方式。", "text_label": "ssh 是我们登录服务器的方式"}
+{"id": "tech3-ssh-02", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的端口最好改掉。", "text_label": "ssh 的端口最好改掉"}
+{"id": "tech3-ssh-03", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的密钥要配好。", "text_label": "ssh 的密钥要配好"}
+{"id": "tech3-ssh-04", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 免密要写配置文件。", "text_label": "ssh 免密要写配置文件"}
+{"id": "tech3-ssh-05", "term": "ssh", "read_mode": "letters", "text_tts": "这条报错是 ssh 的权限不对。", "text_label": "这条报错是 ssh 的权限不对"}
+{"id": "tech3-ssh-06", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 会断是因为网络。", "text_label": "ssh 会断是因为网络"}
+{"id": "tech3-ssh-07", "term": "ssh", "read_mode": "letters", "text_tts": "你把 ssh 的命令发我。", "text_label": "你把 ssh 的命令发我"}
+{"id": "tech3-ssh-08", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的隧道能做端口转发。", "text_label": "ssh 的隧道能做端口转发"}
+{"id": "tech3-ssh-09", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的版本要更新。", "text_label": "ssh 的版本要更新"}
+{"id": "tech3-ssh-10", "term": "ssh", "read_mode": "letters", "text_tts": "我用 ssh 连过内网机器。", "text_label": "我用 ssh 连过内网机器"}
+{"id": "tech3-ssh-11", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的配置要备份。", "text_label": "ssh 的配置要备份"}
+{"id": "tech3-ssh-12", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的多跳要配跳板。", "text_label": "ssh 的多跳要配跳板"}
+{"id": "tech3-ssh-13", "term": "ssh", "read_mode": "letters", "text_tts": "这条命令用 ssh 跑的。", "text_label": "这条命令用 ssh 跑的"}
+{"id": "tech3-ssh-14", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的日志在系统里。", "text_label": "ssh 的日志在系统里"}
+{"id": "tech3-ssh-15", "term": "ssh", "read_mode": "letters", "text_tts": "你先 ssh 上去看看。", "text_label": "你先 ssh 上去看看"}
+{"id": "tech3-ssh-16", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的密钥要加密码。", "text_label": "ssh 的密钥要加密码"}
+{"id": "tech3-ssh-17", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的权限要收紧。", "text_label": "ssh 的权限要收紧"}
+{"id": "tech3-ssh-18", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 对新机器要换指纹。", "text_label": "ssh 对新机器要换指纹"}
+{"id": "tech3-ssh-19", "term": "ssh", "read_mode": "letters", "text_tts": "我把 ssh 的配置写进文档。", "text_label": "我把 ssh 的配置写进文档"}
+{"id": "tech3-ssh-20", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的安全要重视。", "text_label": "ssh 的安全要重视"}
+{"id": "tech3-ssh-21", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的延迟看网络。", "text_label": "ssh 的延迟看网络"}
+{"id": "tech3-ssh-22", "term": "ssh", "read_mode": "letters", "text_tts": "客户现场用 ssh 运维。", "text_label": "客户现场用 ssh 运维"}
+{"id": "tech3-ssh-23", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的结论写进运维文档。", "text_label": "ssh 的结论写进运维文档"}
+{"id": "tech3-ssh-24", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的容错要配。", "text_label": "ssh 的容错要配"}
+{"id": "tech3-ssh-25", "term": "ssh", "read_mode": "letters", "text_tts": "你先确认 ssh 的端口。", "text_label": "你先确认 ssh 的端口"}
+{"id": "tech3-ssh-26", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的坑在权限。", "text_label": "ssh 的坑在权限"}
+{"id": "tech3-ssh-27", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的文档很全。", "text_label": "ssh 的文档很全"}
+{"id": "tech3-ssh-28", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 适合远程运维。", "text_label": "ssh 适合远程运维"}
+{"id": "tech3-ssh-29", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的扩展性一般。", "text_label": "ssh 的扩展性一般"}
+{"id": "tech3-ssh-30", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的成本低。", "text_label": "ssh 的成本低"}
+{"id": "tech3-wsl-01", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 能在 windows 上跑 linux。", "text_label": "wsl 能在 windows 上跑 linux"}
+{"id": "tech3-wsl-02", "term": "wsl", "read_mode": "letters", "text_tts": "我用 wsl 做开发环境。", "text_label": "我用 wsl 做开发环境"}
+{"id": "tech3-wsl-03", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的发行版要选。", "text_label": "wsl 的发行版要选"}
+{"id": "tech3-wsl-04", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的文件系统跨盘很慢。", "text_label": "wsl 的文件系统跨盘很慢"}
+{"id": "tech3-wsl-05", "term": "wsl", "read_mode": "letters", "text_tts": "这条报错是 wsl 没启动。", "text_label": "这条报错是 wsl 没启动"}
+{"id": "tech3-wsl-06", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的内存要限制。", "text_label": "wsl 的内存要限制"}
+{"id": "tech3-wsl-07", "term": "wsl", "read_mode": "letters", "text_tts": "你把 wsl 的配置发我。", "text_label": "你把 wsl 的配置发我"}
+{"id": "tech3-wsl-08", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的网络和宿主机共享。", "text_label": "wsl 的网络和宿主机共享"}
+{"id": "tech3-wsl-09", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的版本要更新。", "text_label": "wsl 的版本要更新"}
+{"id": "tech3-wsl-10", "term": "wsl", "read_mode": "letters", "text_tts": "我用 wsl 跑过训练脚本。", "text_label": "我用 wsl 跑过训练脚本"}
+{"id": "tech3-wsl-11", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的端口转发要配。", "text_label": "wsl 的端口转发要配"}
+{"id": "tech3-wsl-12", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的磁盘会膨胀。", "text_label": "wsl 的磁盘会膨胀"}
+{"id": "tech3-wsl-13", "term": "wsl", "read_mode": "letters", "text_tts": "这条命令在 wsl 里跑。", "text_label": "这条命令在 wsl 里跑"}
+{"id": "tech3-wsl-14", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的日志要看事件。", "text_label": "wsl 的日志要看事件"}
+{"id": "tech3-wsl-15", "term": "wsl", "read_mode": "letters", "text_tts": "你先在 wsl 里装依赖。", "text_label": "你先在 wsl 里装依赖"}
+{"id": "tech3-wsl-16", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的显卡直通要配。", "text_label": "wsl 的显卡直通要配"}
+{"id": "tech3-wsl-17", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的权限和宿主分开。", "text_label": "wsl 的权限和宿主分开"}
+{"id": "tech3-wsl-18", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 对 usb 设备支持差。", "text_label": "wsl 对 usb 设备支持差"}
+{"id": "tech3-wsl-19", "term": "wsl", "read_mode": "letters", "text_tts": "我把 wsl 写进环境说明。", "text_label": "我把 wsl 写进环境说明"}
+{"id": "tech3-wsl-20", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的重启很快。", "text_label": "wsl 的重启很快"}
+{"id": "tech3-wsl-21", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的兼容性一般。", "text_label": "wsl 的兼容性一般"}
+{"id": "tech3-wsl-22", "term": "wsl", "read_mode": "letters", "text_tts": "客户环境没有 wsl。", "text_label": "客户环境没有 wsl"}
+{"id": "tech3-wsl-23", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的结论写进文档。", "text_label": "wsl 的结论写进文档"}
+{"id": "tech3-wsl-24", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的容错要测。", "text_label": "wsl 的容错要测"}
+{"id": "tech3-wsl-25", "term": "wsl", "read_mode": "letters", "text_tts": "你先确认 wsl 的版本。", "text_label": "你先确认 wsl 的版本"}
+{"id": "tech3-wsl-26", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的坑在路径。", "text_label": "wsl 的坑在路径"}
+{"id": "tech3-wsl-27", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的文档清楚。", "text_label": "wsl 的文档清楚"}
+{"id": "tech3-wsl-28", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 适合本地开发。", "text_label": "wsl 适合本地开发"}
+{"id": "tech3-wsl-29", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的扩展性一般。", "text_label": "wsl 的扩展性一般"}
+{"id": "tech3-wsl-30", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的成本低。", "text_label": "wsl 的成本低"}
+{"id": "tech3-rsync-01", "term": "rsync", "read_mode": "word", "text_tts": "rsync 是用来同步文件的。", "text_label": "rsync 是用来同步文件的"}
+{"id": "tech3-rsync-02", "term": "rsync", "read_mode": "word", "text_tts": "我们用 rsync 做备份。", "text_label": "我们用 rsync 做备份"}
+{"id": "tech3-rsync-03", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的增量很快。", "text_label": "rsync 的增量很快"}
+{"id": "tech3-rsync-04", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的排除规则要写。", "text_label": "rsync 的排除规则要写"}
+{"id": "tech3-rsync-05", "term": "rsync", "read_mode": "word", "text_tts": "这条报错是 rsync 的权限不对。", "text_label": "这条报错是 rsync 的权限不对"}
+{"id": "tech3-rsync-06", "term": "rsync", "read_mode": "word", "text_tts": "rsync 走 ssh 要加参数。", "text_label": "rsync 走 ssh 要加参数"}
+{"id": "tech3-rsync-07", "term": "rsync", "read_mode": "word", "text_tts": "你把 rsync 的命令发我。", "text_label": "你把 rsync 的命令发我"}
+{"id": "tech3-rsync-08", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的删除要小心。", "text_label": "rsync 的删除要小心"}
+{"id": "tech3-rsync-09", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的带宽要限。", "text_label": "rsync 的带宽要限"}
+{"id": "tech3-rsync-10", "term": "rsync", "read_mode": "word", "text_tts": "我用 rsync 同步过数据集。", "text_label": "我用 rsync 同步过数据集"}
+{"id": "tech3-rsync-11", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的版本要固定。", "text_label": "rsync 的版本要固定"}
+{"id": "tech3-rsync-12", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的校验要开。", "text_label": "rsync 的校验要开"}
+{"id": "tech3-rsync-13", "term": "rsync", "read_mode": "word", "text_tts": "这条任务是 rsync 跑的。", "text_label": "这条任务是 rsync 跑的"}
+{"id": "tech3-rsync-14", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的日志要留。", "text_label": "rsync 的日志要留"}
+{"id": "tech3-rsync-15", "term": "rsync", "read_mode": "word", "text_tts": "你先用 rsync 试跑一次。", "text_label": "你先用 rsync 试跑一次"}
+{"id": "tech3-rsync-16", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的路径结尾很关键。", "text_label": "rsync 的路径结尾很关键"}
+{"id": "tech3-rsync-17", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的权限要保留。", "text_label": "rsync 的权限要保留"}
+{"id": "tech3-rsync-18", "term": "rsync", "read_mode": "word", "text_tts": "rsync 对大量小文件一般。", "text_label": "rsync 对大量小文件一般"}
+{"id": "tech3-rsync-19", "term": "rsync", "read_mode": "word", "text_tts": "我把 rsync 写进运维文档。", "text_label": "我把 rsync 写进运维文档"}
+{"id": "tech3-rsync-20", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的断点续传要配。", "text_label": "rsync 的断点续传要配"}
+{"id": "tech3-rsync-21", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的吞吐看网络。", "text_label": "rsync 的吞吐看网络"}
+{"id": "tech3-rsync-22", "term": "rsync", "read_mode": "word", "text_tts": "客户现场用 rsync。", "text_label": "客户现场用 rsync"}
+{"id": "tech3-rsync-23", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的结论写进文档。", "text_label": "rsync 的结论写进文档"}
+{"id": "tech3-rsync-24", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的容错要测。", "text_label": "rsync 的容错要测"}
+{"id": "tech3-rsync-25", "term": "rsync", "read_mode": "word", "text_tts": "你先确认 rsync 的版本。", "text_label": "你先确认 rsync 的版本"}
+{"id": "tech3-rsync-26", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的坑在排除规则。", "text_label": "rsync 的坑在排除规则"}
+{"id": "tech3-rsync-27", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的文档很全。", "text_label": "rsync 的文档很全"}
+{"id": "tech3-rsync-28", "term": "rsync", "read_mode": "word", "text_tts": "rsync 适合镜像同步。", "text_label": "rsync 适合镜像同步"}
+{"id": "tech3-rsync-29", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的扩展性一般。", "text_label": "rsync 的扩展性一般"}
+{"id": "tech3-rsync-30", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的成本低。", "text_label": "rsync 的成本低"}
+{"id": "tech3-cron-01", "term": "cron", "read_mode": "word", "text_tts": "cron 是定时任务的守护进程。", "text_label": "cron 是定时任务的守护进程"}
+{"id": "tech3-cron-02", "term": "cron", "read_mode": "word", "text_tts": "我们用 cron 跑每天的任务。", "text_label": "我们用 cron 跑每天的任务"}
+{"id": "tech3-cron-03", "term": "cron", "read_mode": "word", "text_tts": "cron 的表达式要写对。", "text_label": "cron 的表达式要写对"}
+{"id": "tech3-cron-04", "term": "cron", "read_mode": "word", "text_tts": "cron 的环境变量和登录不同。", "text_label": "cron 的环境变量和登录不同"}
+{"id": "tech3-cron-05", "term": "cron", "read_mode": "word", "text_tts": "这条任务没跑是因为 cron 没配。", "text_label": "这条任务没跑是因为 cron 没配"}
+{"id": "tech3-cron-06", "term": "cron", "read_mode": "word", "text_tts": "cron 的日志要单独重定向。", "text_label": "cron 的日志要单独重定向"}
+{"id": "tech3-cron-07", "term": "cron", "read_mode": "word", "text_tts": "你把 cron 的配置发我。", "text_label": "你把 cron 的配置发我"}
+{"id": "tech3-cron-08", "term": "cron", "read_mode": "word", "text_tts": "cron 的时区要注意。", "text_label": "cron 的时区要注意"}
+{"id": "tech3-cron-09", "term": "cron", "read_mode": "word", "text_tts": "cron 的并发要防重叠。", "text_label": "cron 的并发要防重叠"}
+{"id": "tech3-cron-10", "term": "cron", "read_mode": "word", "text_tts": "我用 cron 跑过数据备份。", "text_label": "我用 cron 跑过数据备份"}
+{"id": "tech3-cron-11", "term": "cron", "read_mode": "word", "text_tts": "cron 的版本不用管。", "text_label": "cron 的版本不用管"}
+{"id": "tech3-cron-12", "term": "cron", "read_mode": "word", "text_tts": "cron 的最小间隔是一分钟。", "text_label": "cron 的最小间隔是一分钟"}
+{"id": "tech3-cron-13", "term": "cron", "read_mode": "word", "text_tts": "这条任务是 cron 触发的。", "text_label": "这条任务是 cron 触发的"}
+{"id": "tech3-cron-14", "term": "cron", "read_mode": "word", "text_tts": "cron 的权限要配。", "text_label": "cron 的权限要配"}
+{"id": "tech3-cron-15", "term": "cron", "read_mode": "word", "text_tts": "你先用 cron 跑一个测试。", "text_label": "你先用 cron 跑一个测试"}
+{"id": "tech3-cron-16", "term": "cron", "read_mode": "word", "text_tts": "cron 的邮件要关掉。", "text_label": "cron 的邮件要关掉"}
+{"id": "tech3-cron-17", "term": "cron", "read_mode": "word", "text_tts": "cron 的命令要用绝对路径。", "text_label": "cron 的命令要用绝对路径"}
+{"id": "tech3-cron-18", "term": "cron", "read_mode": "word", "text_tts": "cron 对秒级任务不支持。", "text_label": "cron 对秒级任务不支持"}
+{"id": "tech3-cron-19", "term": "cron", "read_mode": "word", "text_tts": "我把 cron 写进运维文档。", "text_label": "我把 cron 写进运维文档"}
+{"id": "tech3-cron-20", "term": "cron", "read_mode": "word", "text_tts": "cron 的排错要看系统日志。", "text_label": "cron 的排错要看系统日志"}
+{"id": "tech3-cron-21", "term": "cron", "read_mode": "word", "text_tts": "cron 的负载看任务。", "text_label": "cron 的负载看任务"}
+{"id": "tech3-cron-22", "term": "cron", "read_mode": "word", "text_tts": "客户现场用 cron。", "text_label": "客户现场用 cron"}
+{"id": "tech3-cron-23", "term": "cron", "read_mode": "word", "text_tts": "cron 的结论写进文档。", "text_label": "cron 的结论写进文档"}
+{"id": "tech3-cron-24", "term": "cron", "read_mode": "word", "text_tts": "cron 的容错要配。", "text_label": "cron 的容错要配"}
+{"id": "tech3-cron-25", "term": "cron", "read_mode": "word", "text_tts": "你先确认 cron 的状态。", "text_label": "你先确认 cron 的状态"}
+{"id": "tech3-cron-26", "term": "cron", "read_mode": "word", "text_tts": "cron 的坑在环境。", "text_label": "cron 的坑在环境"}
+{"id": "tech3-cron-27", "term": "cron", "read_mode": "word", "text_tts": "cron 的文档很全。", "text_label": "cron 的文档很全"}
+{"id": "tech3-cron-28", "term": "cron", "read_mode": "word", "text_tts": "cron 适合简单定时。", "text_label": "cron 适合简单定时"}
+{"id": "tech3-cron-29", "term": "cron", "read_mode": "word", "text_tts": "cron 的扩展性一般。", "text_label": "cron 的扩展性一般"}
+{"id": "tech3-cron-30", "term": "cron", "read_mode": "word", "text_tts": "cron 的成本低。", "text_label": "cron 的成本低"}
+{"id": "tech3-tmux-01", "term": "tmux", "read_mode": "word", "text_tts": "tmux 用来保持远程会话。", "text_label": "tmux 用来保持远程会话"}
+{"id": "tech3-tmux-02", "term": "tmux", "read_mode": "word", "text_tts": "我用 tmux 跑长任务。", "text_label": "我用 tmux 跑长任务"}
+{"id": "tech3-tmux-03", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的会话断了任务还在。", "text_label": "tmux 的会话断了任务还在"}
+{"id": "tech3-tmux-04", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的窗口要命名。", "text_label": "tmux 的窗口要命名"}
+{"id": "tech3-tmux-05", "term": "tmux", "read_mode": "word", "text_tts": "这条命令在 tmux 里跑。", "text_label": "这条命令在 tmux 里跑"}
+{"id": "tech3-tmux-06", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的配置要写。", "text_label": "tmux 的配置要写"}
+{"id": "tech3-tmux-07", "term": "tmux", "read_mode": "word", "text_tts": "你把 tmux 的会话名字发我。", "text_label": "你把 tmux 的会话名字发我"}
+{"id": "tech3-tmux-08", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的滚屏要开。", "text_label": "tmux 的滚屏要开"}
+{"id": "tech3-tmux-09", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的复制模式要配。", "text_label": "tmux 的复制模式要配"}
+{"id": "tech3-tmux-10", "term": "tmux", "read_mode": "word", "text_tts": "我用 tmux 管过训练任务。", "text_label": "我用 tmux 管过训练任务"}
+{"id": "tech3-tmux-11", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的版本差异不大。", "text_label": "tmux 的版本差异不大"}
+{"id": "tech3-tmux-12", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的快捷键要记。", "text_label": "tmux 的快捷键要记"}
+{"id": "tech3-tmux-13", "term": "tmux", "read_mode": "word", "text_tts": "这条任务是 tmux 里跑的。", "text_label": "这条任务是 tmux 里跑的"}
+{"id": "tech3-tmux-14", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的日志要重定向。", "text_label": "tmux 的日志要重定向"}
+{"id": "tech3-tmux-15", "term": "tmux", "read_mode": "word", "text_tts": "你先开一个 tmux 会话。", "text_label": "你先开一个 tmux 会话"}
+{"id": "tech3-tmux-16", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的面板要分好。", "text_label": "tmux 的面板要分好"}
+{"id": "tech3-tmux-17", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的会话要定期清。", "text_label": "tmux 的会话要定期清"}
+{"id": "tech3-tmux-18", "term": "tmux", "read_mode": "word", "text_tts": "tmux 对鼠标支持要开。", "text_label": "tmux 对鼠标支持要开"}
+{"id": "tech3-tmux-19", "term": "tmux", "read_mode": "word", "text_tts": "我把 tmux 写进操作手册。", "text_label": "我把 tmux 写进操作手册"}
+{"id": "tech3-tmux-20", "term": "tmux", "read_mode": "word", "text_tts": "tmux 很轻量。", "text_label": "tmux 很轻量"}
+{"id": "tech3-tmux-21", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的稳定性好。", "text_label": "tmux 的稳定性好"}
+{"id": "tech3-tmux-22", "term": "tmux", "read_mode": "word", "text_tts": "客户现场用 tmux。", "text_label": "客户现场用 tmux"}
+{"id": "tech3-tmux-23", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的结论写进文档。", "text_label": "tmux 的结论写进文档"}
+{"id": "tech3-tmux-24", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的容错不错。", "text_label": "tmux 的容错不错"}
+{"id": "tech3-tmux-25", "term": "tmux", "read_mode": "word", "text_tts": "你先确认 tmux 的版本。", "text_label": "你先确认 tmux 的版本"}
+{"id": "tech3-tmux-26", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的坑在快捷键。", "text_label": "tmux 的坑在快捷键"}
+{"id": "tech3-tmux-27", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的文档很全。", "text_label": "tmux 的文档很全"}
+{"id": "tech3-tmux-28", "term": "tmux", "read_mode": "word", "text_tts": "tmux 适合远程开发。", "text_label": "tmux 适合远程开发"}
+{"id": "tech3-tmux-29", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的扩展性一般。", "text_label": "tmux 的扩展性一般"}
+{"id": "tech3-tmux-30", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的成本低。", "text_label": "tmux 的成本低"}
+{"id": "tech3-yaml-01", "term": "yaml", "read_mode": "word", "text_tts": "yaml 是常用的配置文件格式。", "text_label": "yaml 是常用的配置文件格式"}
+{"id": "tech3-yaml-02", "term": "yaml", "read_mode": "word", "text_tts": "我们用 yaml 写部署配置。", "text_label": "我们用 yaml 写部署配置"}
+{"id": "tech3-yaml-03", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的缩进很敏感。", "text_label": "yaml 的缩进很敏感"}
+{"id": "tech3-yaml-04", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的锚点能复用。", "text_label": "yaml 的锚点能复用"}
+{"id": "tech3-yaml-05", "term": "yaml", "read_mode": "word", "text_tts": "这条报错是 yaml 的缩进错了。", "text_label": "这条报错是 yaml 的缩进错了"}
+{"id": "tech3-yaml-06", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的注释要写。", "text_label": "yaml 的注释要写"}
+{"id": "tech3-yaml-07", "term": "yaml", "read_mode": "word", "text_tts": "你把 yaml 的配置发我。", "text_label": "你把 yaml 的配置发我"}
+{"id": "tech3-yaml-08", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的列表和字典要分清。", "text_label": "yaml 的列表和字典要分清"}
+{"id": "tech3-yaml-09", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的版本差异不大。", "text_label": "yaml 的版本差异不大"}
+{"id": "tech3-yaml-10", "term": "yaml", "read_mode": "word", "text_tts": "我用 yaml 写过流水线。", "text_label": "我用 yaml 写过流水线"}
+{"id": "tech3-yaml-11", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的解析器要统一。", "text_label": "yaml 的解析器要统一"}
+{"id": "tech3-yaml-12", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的空值要小心。", "text_label": "yaml 的空值要小心"}
+{"id": "tech3-yaml-13", "term": "yaml", "read_mode": "word", "text_tts": "这条配置是 yaml 格式的。", "text_label": "这条配置是 yaml 格式的"}
+{"id": "tech3-yaml-14", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的校验要加。", "text_label": "yaml 的校验要加"}
+{"id": "tech3-yaml-15", "term": "yaml", "read_mode": "word", "text_tts": "你先看 yaml 的结构。", "text_label": "你先看 yaml 的结构"}
+{"id": "tech3-yaml-16", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的多行字符串要配。", "text_label": "yaml 的多行字符串要配"}
+{"id": "tech3-yaml-17", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的引号要看情况。", "text_label": "yaml 的引号要看情况"}
+{"id": "tech3-yaml-18", "term": "yaml", "read_mode": "word", "text_tts": "yaml 对 tab 不支持。", "text_label": "yaml 对 tab 不支持"}
+{"id": "tech3-yaml-19", "term": "yaml", "read_mode": "word", "text_tts": "我把 yaml 的规范写进文档。", "text_label": "我把 yaml 的规范写进文档"}
+{"id": "tech3-yaml-20", "term": "yaml", "read_mode": "word", "text_tts": "yaml 可读性好。", "text_label": "yaml 可读性好"}
+{"id": "tech3-yaml-21", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的解析慢一点。", "text_label": "yaml 的解析慢一点"}
+{"id": "tech3-yaml-22", "term": "yaml", "read_mode": "word", "text_tts": "客户现场用 yaml 配置。", "text_label": "客户现场用 yaml 配置"}
+{"id": "tech3-yaml-23", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的结论写进文档。", "text_label": "yaml 的结论写进文档"}
+{"id": "tech3-yaml-24", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的容错要测。", "text_label": "yaml 的容错要测"}
+{"id": "tech3-yaml-25", "term": "yaml", "read_mode": "word", "text_tts": "你先确认 yaml 的版本。", "text_label": "你先确认 yaml 的版本"}
+{"id": "tech3-yaml-26", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的坑在缩进。", "text_label": "yaml 的坑在缩进"}
+{"id": "tech3-yaml-27", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的文档清楚。", "text_label": "yaml 的文档清楚"}
+{"id": "tech3-yaml-28", "term": "yaml", "read_mode": "word", "text_tts": "yaml 适合手写配置。", "text_label": "yaml 适合手写配置"}
+{"id": "tech3-yaml-29", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的扩展性一般。", "text_label": "yaml 的扩展性一般"}
+{"id": "tech3-yaml-30", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的成本低。", "text_label": "yaml 的成本低"}

@@ -1,0 +1,120 @@
+{"id":"tech2-docker-01","term":"docker","read_mode":"word","text_tts":"docker 是我们部署的标准方式。","text_label":"docker是我们部署的标准方式"}
+{"id":"tech2-docker-02","term":"docker","read_mode":"word","text_tts":"docker 的镜像要固定版本。","text_label":"docker的镜像要固定版本"}
+{"id":"tech2-docker-03","term":"docker","read_mode":"word","text_tts":"你把 docker 的日志看一下。","text_label":"你把docker的日志看一下"}
+{"id":"tech2-docker-04","term":"docker","read_mode":"word","text_tts":"docker 的容器重启策略要配。","text_label":"docker的容器重启策略要配"}
+{"id":"tech2-docker-05","term":"docker","read_mode":"word","text_tts":"docker 的网络要单独建。","text_label":"docker的网络要单独建"}
+{"id":"tech2-docker-06","term":"docker","read_mode":"word","text_tts":"这个服务用 docker compose 起。","text_label":"这个服务用dockercompose起"}
+{"id":"tech2-docker-07","term":"docker","read_mode":"word","text_tts":"docker 的镜像太大要瘦身。","text_label":"docker的镜像太大要瘦身"}
+{"id":"tech2-docker-08","term":"docker","read_mode":"word","text_tts":"docker 的挂载目录要写清楚。","text_label":"docker的挂载目录要写清楚"}
+{"id":"tech2-docker-09","term":"docker","read_mode":"word","text_tts":"我用 docker 打包过服务。","text_label":"我用docker打包过服务"}
+{"id":"tech2-docker-10","term":"docker","read_mode":"word","text_tts":"docker 的 gpu 支持要装工具包。","text_label":"docker的gpu支持要装工具包"}
+{"id":"tech2-docker-11","term":"docker","read_mode":"word","text_tts":"客户现场只有 docker 环境。","text_label":"客户现场只有docker环境"}
+{"id":"tech2-docker-12","term":"docker","read_mode":"word","text_tts":"docker 的端口映射要检查。","text_label":"docker的端口映射要检查"}
+{"id":"tech2-docker-13","term":"docker","read_mode":"word","text_tts":"这条报错是 docker 的权限问题。","text_label":"这条报错是docker的权限问题"}
+{"id":"tech2-docker-14","term":"docker","read_mode":"word","text_tts":"docker 的构建缓存要清。","text_label":"docker的构建缓存要清"}
+{"id":"tech2-docker-15","term":"docker","read_mode":"word","text_tts":"你先用 docker 跑起来看看。","text_label":"你先用docker跑起来看看"}
+{"id":"tech2-docker-16","term":"docker","read_mode":"word","text_tts":"docker 的资源限制要加。","text_label":"docker的资源限制要加"}
+{"id":"tech2-docker-17","term":"docker","read_mode":"word","text_tts":"我把 docker 的部署脚本整理了。","text_label":"我把docker的部署脚本整理了"}
+{"id":"tech2-docker-18","term":"docker","read_mode":"word","text_tts":"docker 的时区要设置。","text_label":"docker的时区要设置"}
+{"id":"tech2-docker-19","term":"docker","read_mode":"word","text_tts":"客户要求离线 docker 镜像。","text_label":"客户要求离线docker镜像"}
+{"id":"tech2-docker-20","term":"docker","read_mode":"word","text_tts":"docker 的版本兼容要测。","text_label":"docker的版本兼容要测"}
+{"id":"tech2-docker-21","term":"docker","read_mode":"word","text_tts":"我用 docker 做过端侧部署。","text_label":"我用docker做过端侧部署"}
+{"id":"tech2-docker-22","term":"docker","read_mode":"word","text_tts":"docker 的卷备份要定期做。","text_label":"docker的卷备份要定期做"}
+{"id":"tech2-docker-23","term":"docker","read_mode":"word","text_tts":"这条延迟是 docker 层的。","text_label":"这条延迟是docker层的"}
+{"id":"tech2-docker-24","term":"docker","read_mode":"word","text_tts":"docker 的镜像仓库要私有化。","text_label":"docker的镜像仓库要私有化"}
+{"id":"tech2-docker-25","term":"docker","read_mode":"word","text_tts":"你把 docker 的启动命令给我。","text_label":"你把docker的启动命令给我"}
+{"id":"tech2-docker-26","term":"docker","read_mode":"word","text_tts":"docker 的多阶段构建能减体积。","text_label":"docker的多阶段构建能减体积"}
+{"id":"tech2-docker-27","term":"docker","read_mode":"word","text_tts":"docker 的容器要加健康检查。","text_label":"docker的容器要加健康检查"}
+{"id":"tech2-docker-28","term":"docker","read_mode":"word","text_tts":"你先确认 docker 的版本。","text_label":"你先确认docker的版本"}
+{"id":"tech2-docker-29","term":"docker","read_mode":"word","text_tts":"docker 的结论写进部署手册。","text_label":"docker的结论写进部署手册"}
+{"id":"tech2-docker-30","term":"docker","read_mode":"word","text_tts":"docker 和虚拟机不是一回事。","text_label":"docker和虚拟机不是一回事"}
+{"id":"tech2-redis-01","term":"redis","read_mode":"word","text_tts":"redis 是常用的缓存。","text_label":"redis是常用的缓存"}
+{"id":"tech2-redis-02","term":"redis","read_mode":"word","text_tts":"这个服务用 redis 存会话。","text_label":"这个服务用redis存会话"}
+{"id":"tech2-redis-03","term":"redis","read_mode":"word","text_tts":"redis 的过期时间要设。","text_label":"redis的过期时间要设"}
+{"id":"tech2-redis-04","term":"redis","read_mode":"word","text_tts":"redis 的持久化要配。","text_label":"redis的持久化要配"}
+{"id":"tech2-redis-05","term":"redis","read_mode":"word","text_tts":"你把 redis 的连接串发我。","text_label":"你把redis的连接串发我"}
+{"id":"tech2-redis-06","term":"redis","read_mode":"word","text_tts":"redis 的内存要限制。","text_label":"redis的内存要限制"}
+{"id":"tech2-redis-07","term":"redis","read_mode":"word","text_tts":"redis 的并发很高。","text_label":"redis的并发很高"}
+{"id":"tech2-redis-08","term":"redis","read_mode":"word","text_tts":"这条报错是 redis 连接超时。","text_label":"这条报错是redis连接超时"}
+{"id":"tech2-redis-09","term":"redis","read_mode":"word","text_tts":"我用 redis 做过队列。","text_label":"我用redis做过队列"}
+{"id":"tech2-redis-10","term":"redis","read_mode":"word","text_tts":"redis 的集群要单独部署。","text_label":"redis的集群要单独部署"}
+{"id":"tech2-redis-11","term":"redis","read_mode":"word","text_tts":"客户现场没有 redis。","text_label":"客户现场没有redis"}
+{"id":"tech2-redis-12","term":"redis","read_mode":"word","text_tts":"redis 的 key 要设计好。","text_label":"redis的key要设计好"}
+{"id":"tech2-redis-13","term":"redis","read_mode":"word","text_tts":"redis 的慢查询要看日志。","text_label":"redis的慢查询要看日志"}
+{"id":"tech2-redis-14","term":"redis","read_mode":"word","text_tts":"这版服务用 redis 做限流。","text_label":"这版服务用redis做限流"}
+{"id":"tech2-redis-15","term":"redis","read_mode":"word","text_tts":"redis 的版本要固定。","text_label":"redis的版本要固定"}
+{"id":"tech2-redis-16","term":"redis","read_mode":"word","text_tts":"我把 redis 的配置写进脚本。","text_label":"我把redis的配置写进脚本"}
+{"id":"tech2-redis-17","term":"redis","read_mode":"word","text_tts":"redis 的数据丢了要能恢复。","text_label":"redis的数据丢了要能恢复"}
+{"id":"tech2-redis-18","term":"redis","read_mode":"word","text_tts":"redis 的单线程模型要了解。","text_label":"redis的单线程模型要了解"}
+{"id":"tech2-redis-19","term":"redis","read_mode":"word","text_tts":"这条延迟是 redis 的。","text_label":"这条延迟是redis的"}
+{"id":"tech2-redis-20","term":"redis","read_mode":"word","text_tts":"你先确认 redis 的端口。","text_label":"你先确认redis的端口"}
+{"id":"tech2-redis-21","term":"redis","read_mode":"word","text_tts":"redis 的监控要接上。","text_label":"redis的监控要接上"}
+{"id":"tech2-redis-22","term":"redis","read_mode":"word","text_tts":"我用 redis 缓存过向量。","text_label":"我用redis缓存过向量"}
+{"id":"tech2-redis-23","term":"redis","read_mode":"word","text_tts":"redis 的集群模式要测试。","text_label":"redis的集群模式要测试"}
+{"id":"tech2-redis-24","term":"redis","read_mode":"word","text_tts":"客户要求数据不能只放 redis。","text_label":"客户要求数据不能只放redis"}
+{"id":"tech2-redis-25","term":"redis","read_mode":"word","text_tts":"redis 的重启要平滑。","text_label":"redis的重启要平滑"}
+{"id":"tech2-redis-26","term":"redis","read_mode":"word","text_tts":"这条数据在 redis 里没命中。","text_label":"这条数据在redis里没命中"}
+{"id":"tech2-redis-27","term":"redis","read_mode":"word","text_tts":"redis 的结论写进架构文档。","text_label":"redis的结论写进架构文档"}
+{"id":"tech2-redis-28","term":"redis","read_mode":"word","text_tts":"你先跑通 redis 再优化。","text_label":"你先跑通redis再优化"}
+{"id":"tech2-redis-29","term":"redis","read_mode":"word","text_tts":"redis 的持久化影响性能。","text_label":"redis的持久化影响性能"}
+{"id":"tech2-redis-30","term":"redis","read_mode":"word","text_tts":"redis 和 memcached 要分清。","text_label":"redis和memcached要分清"}
+{"id":"tech2-ubuntu-01","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 是我们最常用的系统。","text_label":"ubuntu是我们最常用的系统"}
+{"id":"tech2-ubuntu-02","term":"ubuntu","read_mode":"word","text_tts":"这台机器装的是 ubuntu 二十二。","text_label":"这台机器装的是ubuntu二十二"}
+{"id":"tech2-ubuntu-03","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的源要换成国内镜像。","text_label":"ubuntu的源要换成国内镜像"}
+{"id":"tech2-ubuntu-04","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的驱动要单独装。","text_label":"ubuntu的驱动要单独装"}
+{"id":"tech2-ubuntu-05","term":"ubuntu","read_mode":"word","text_tts":"你把 ubuntu 的版本号记一下。","text_label":"你把ubuntu的版本号记一下"}
+{"id":"tech2-ubuntu-06","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的依赖经常冲突。","text_label":"ubuntu的依赖经常冲突"}
+{"id":"tech2-ubuntu-07","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的防火墙要配。","text_label":"ubuntu的防火墙要配"}
+{"id":"tech2-ubuntu-08","term":"ubuntu","read_mode":"word","text_tts":"我用 ubuntu 部署过服务。","text_label":"我用ubuntu部署过服务"}
+{"id":"tech2-ubuntu-09","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的 systemd 服务要写。","text_label":"ubuntu的systemd服务要写"}
+{"id":"tech2-ubuntu-10","term":"ubuntu","read_mode":"word","text_tts":"客户现场是 ubuntu 二十。","text_label":"客户现场是ubuntu二十"}
+{"id":"tech2-ubuntu-11","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的显卡驱动要锁版本。","text_label":"ubuntu的显卡驱动要锁版本"}
+{"id":"tech2-ubuntu-12","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的 ssh 要改端口。","text_label":"ubuntu的ssh要改端口"}
+{"id":"tech2-ubuntu-13","term":"ubuntu","read_mode":"word","text_tts":"这条报错是 ubuntu 的库缺失。","text_label":"这条报错是ubuntu的库缺失"}
+{"id":"tech2-ubuntu-14","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的时区要设置。","text_label":"ubuntu的时区要设置"}
+{"id":"tech2-ubuntu-15","term":"ubuntu","read_mode":"word","text_tts":"你先在 ubuntu 上跑通。","text_label":"你先在ubuntu上跑通"}
+{"id":"tech2-ubuntu-16","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的磁盘要定期清理。","text_label":"ubuntu的磁盘要定期清理"}
+{"id":"tech2-ubuntu-17","term":"ubuntu","read_mode":"word","text_tts":"我把 ubuntu 的初始化脚本写了。","text_label":"我把ubuntu的初始化脚本写了"}
+{"id":"tech2-ubuntu-18","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的 apt 源要备份。","text_label":"ubuntu的apt源要备份"}
+{"id":"tech2-ubuntu-19","term":"ubuntu","read_mode":"word","text_tts":"客户要求跑在 ubuntu 上。","text_label":"客户要求跑在ubuntu上"}
+{"id":"tech2-ubuntu-20","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的内核版本影响驱动。","text_label":"ubuntu的内核版本影响驱动"}
+{"id":"tech2-ubuntu-21","term":"ubuntu","read_mode":"word","text_tts":"我用 ubuntu 做过编译环境。","text_label":"我用ubuntu做过编译环境"}
+{"id":"tech2-ubuntu-22","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的用户权限要配好。","text_label":"ubuntu的用户权限要配好"}
+{"id":"tech2-ubuntu-23","term":"ubuntu","read_mode":"word","text_tts":"这条延迟是在 ubuntu 上测的。","text_label":"这条延迟是在ubuntu上测的"}
+{"id":"tech2-ubuntu-24","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的容器镜像要精简。","text_label":"ubuntu的容器镜像要精简"}
+{"id":"tech2-ubuntu-25","term":"ubuntu","read_mode":"word","text_tts":"你把 ubuntu 的日志路径发我。","text_label":"你把ubuntu的日志路径发我"}
+{"id":"tech2-ubuntu-26","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的升级要谨慎。","text_label":"ubuntu的升级要谨慎"}
+{"id":"tech2-ubuntu-27","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的结论写进部署说明。","text_label":"ubuntu的结论写进部署说明"}
+{"id":"tech2-ubuntu-28","term":"ubuntu","read_mode":"word","text_tts":"你先确认 ubuntu 的版本。","text_label":"你先确认ubuntu的版本"}
+{"id":"tech2-ubuntu-29","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的桌面版和服务器版不一样。","text_label":"ubuntu的桌面版和服务器版不一样"}
+{"id":"tech2-ubuntu-30","term":"ubuntu","read_mode":"word","text_tts":"ubuntu 的远程桌面要配。","text_label":"ubuntu的远程桌面要配"}
+{"id":"tech2-centos-01","term":"centos","read_mode":"word","text_tts":"centos 是以前常用的服务器系统。","text_label":"centos是以前常用的服务器系统"}
+{"id":"tech2-centos-02","term":"centos","read_mode":"word","text_tts":"centos 七已经停止维护。","text_label":"centos七已经停止维护"}
+{"id":"tech2-centos-03","term":"centos","read_mode":"word","text_tts":"客户现场还在用 centos。","text_label":"客户现场还在用centos"}
+{"id":"tech2-centos-04","term":"centos","read_mode":"word","text_tts":"centos 的源要换。","text_label":"centos的源要换"}
+{"id":"tech2-centos-05","term":"centos","read_mode":"word","text_tts":"你把 centos 的版本确认一下。","text_label":"你把centos的版本确认一下"}
+{"id":"tech2-centos-06","term":"centos","read_mode":"word","text_tts":"centos 的包管理是 yum。","text_label":"centos的包管理是yum"}
+{"id":"tech2-centos-07","term":"centos","read_mode":"word","text_tts":"centos 的防火墙是 firewalld。","text_label":"centos的防火墙是firewalld"}
+{"id":"tech2-centos-08","term":"centos","read_mode":"word","text_tts":"我在 centos 上部署过服务。","text_label":"我在centos上部署过服务"}
+{"id":"tech2-centos-09","term":"centos","read_mode":"word","text_tts":"centos 的 glibc 版本太旧。","text_label":"centos的glibc版本太旧"}
+{"id":"tech2-centos-10","term":"centos","read_mode":"word","text_tts":"客户要求兼容 centos 七。","text_label":"客户要求兼容centos七"}
+{"id":"tech2-centos-11","term":"centos","read_mode":"word","text_tts":"centos 的驱动安装很麻烦。","text_label":"centos的驱动安装很麻烦"}
+{"id":"tech2-centos-12","term":"centos","read_mode":"word","text_tts":"centos 的 systemd 服务和 ubuntu 差不多。","text_label":"centos的systemd服务和ubuntu差不多"}
+{"id":"tech2-centos-13","term":"centos","read_mode":"word","text_tts":"这条报错是 centos 的库缺失。","text_label":"这条报错是centos的库缺失"}
+{"id":"tech2-centos-14","term":"centos","read_mode":"word","text_tts":"centos 的 ssh 配置要改。","text_label":"centos的ssh配置要改"}
+{"id":"tech2-centos-15","term":"centos","read_mode":"word","text_tts":"你先在 centos 上试一下。","text_label":"你先在centos上试一下"}
+{"id":"tech2-centos-16","term":"centos","read_mode":"word","text_tts":"centos 的磁盘挂载要配。","text_label":"centos的磁盘挂载要配"}
+{"id":"tech2-centos-17","term":"centos","read_mode":"word","text_tts":"我把 centos 的部署脚本写了。","text_label":"我把centos的部署脚本写了"}
+{"id":"tech2-centos-18","term":"centos","read_mode":"word","text_tts":"centos 的 yum 源要备份。","text_label":"centos的yum源要备份"}
+{"id":"tech2-centos-19","term":"centos","read_mode":"word","text_tts":"客户那边全是 centos。","text_label":"客户那边全是centos"}
+{"id":"tech2-centos-20","term":"centos","read_mode":"word","text_tts":"centos 的 python 版本太老。","text_label":"centos的python版本太老"}
+{"id":"tech2-centos-21","term":"centos","read_mode":"word","text_tts":"我用 centos 做过离线部署。","text_label":"我用centos做过离线部署"}
+{"id":"tech2-centos-22","term":"centos","read_mode":"word","text_tts":"centos 的用户组要配好。","text_label":"centos的用户组要配好"}
+{"id":"tech2-centos-23","term":"centos","read_mode":"word","text_tts":"这条延迟是在 centos 上测的。","text_label":"这条延迟是在centos上测的"}
+{"id":"tech2-centos-24","term":"centos","read_mode":"word","text_tts":"centos 的容器镜像要自己打。","text_label":"centos的容器镜像要自己打"}
+{"id":"tech2-centos-25","term":"centos","read_mode":"word","text_tts":"你把 centos 的日志发我。","text_label":"你把centos的日志发我"}
+{"id":"tech2-centos-26","term":"centos","read_mode":"word","text_tts":"centos 的升级基本不做了。","text_label":"centos的升级基本不做了"}
+{"id":"tech2-centos-27","term":"centos","read_mode":"word","text_tts":"centos 的结论写进兼容说明。","text_label":"centos的结论写进兼容说明"}
+{"id":"tech2-centos-28","term":"centos","read_mode":"word","text_tts":"你先确认 centos 的版本。","text_label":"你先确认centos的版本"}
+{"id":"tech2-centos-29","term":"centos","read_mode":"word","text_tts":"centos 和 ubuntu 的命令不一样。","text_label":"centos和ubuntu的命令不一样"}
+{"id":"tech2-centos-30","term":"centos","read_mode":"word","text_tts":"centos 的替代方案是 rocky。","text_label":"centos的替代方案是rocky"}

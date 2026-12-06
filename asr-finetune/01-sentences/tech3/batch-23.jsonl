@@ -1,0 +1,210 @@
+{"id": "tech3-powershell-01", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的脚本编码要设 utf 八。", "text_label": "powershell 的脚本编码要设 utf 八"}
+{"id": "tech3-powershell-02", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的管道很好用。", "text_label": "powershell 的管道很好用"}
+{"id": "tech3-powershell-03", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的参数要引号包。", "text_label": "powershell 的参数要引号包"}
+{"id": "tech3-powershell-04", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的版本差异大。", "text_label": "powershell 的版本差异大"}
+{"id": "tech3-powershell-05", "term": "powershell", "read_mode": "word", "text_tts": "这条命令在 powershell 里跑。", "text_label": "这条命令在 powershell 里跑"}
+{"id": "tech3-powershell-06", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的权限要放开。", "text_label": "powershell 的权限要放开"}
+{"id": "tech3-powershell-07", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的日志要重定向。", "text_label": "powershell 的日志要重定向"}
+{"id": "tech3-powershell-08", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的模块要装。", "text_label": "powershell 的模块要装"}
+{"id": "tech3-powershell-09", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的路径分隔符是反斜杠。", "text_label": "powershell 的路径分隔符是反斜杠"}
+{"id": "tech3-powershell-10", "term": "powershell", "read_mode": "word", "text_tts": "powershell 支持跨平台。", "text_label": "powershell 支持跨平台"}
+{"id": "tech3-powershell-11", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的报错信息清楚。", "text_label": "powershell 的报错信息清楚"}
+{"id": "tech3-powershell-12", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的脚本要签名吗。", "text_label": "powershell 的脚本要签名吗"}
+{"id": "tech3-powershell-13", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的变量名不区分大小写。", "text_label": "powershell 的变量名不区分大小写"}
+{"id": "tech3-powershell-14", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的编码问题坑很多。", "text_label": "powershell 的编码问题坑很多"}
+{"id": "tech3-powershell-15", "term": "powershell", "read_mode": "word", "text_tts": "这条结果是 powershell 跑的。", "text_label": "这条结果是 powershell 跑的"}
+{"id": "tech3-powershell-16", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的结论写进脚本。", "text_label": "powershell 的结论写进脚本"}
+{"id": "tech3-powershell-17", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的坑在编码。", "text_label": "powershell 的坑在编码"}
+{"id": "tech3-powershell-18", "term": "powershell", "read_mode": "word", "text_tts": "powershell 适合做运维。", "text_label": "powershell 适合做运维"}
+{"id": "tech3-powershell-19", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的输出要处理。", "text_label": "powershell 的输出要处理"}
+{"id": "tech3-powershell-20", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的文档在官网。", "text_label": "powershell 的文档在官网"}
+{"id": "tech3-markdown-01", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的表格要写对齐。", "text_label": "markdown 的表格要写对齐"}
+{"id": "tech3-markdown-02", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的代码块要标语言。", "text_label": "markdown 的代码块要标语言"}
+{"id": "tech3-markdown-03", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的标题层级别跳。", "text_label": "markdown 的标题层级别跳"}
+{"id": "tech3-markdown-04", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的图片要用相对路径。", "text_label": "markdown 的图片要用相对路径"}
+{"id": "tech3-markdown-05", "term": "markdown", "read_mode": "word", "text_tts": "这份文档是 markdown 写的。", "text_label": "这份文档是 markdown 写的"}
+{"id": "tech3-markdown-06", "term": "markdown", "read_mode": "word", "text_tts": "markdown 渲染器有差异。", "text_label": "markdown 渲染器有差异"}
+{"id": "tech3-markdown-07", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的列表缩进要统一。", "text_label": "markdown 的列表缩进要统一"}
+{"id": "tech3-markdown-08", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的链接要检查。", "text_label": "markdown 的链接要检查"}
+{"id": "tech3-markdown-09", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的数学公式用 latex。", "text_label": "markdown 的数学公式用 latex"}
+{"id": "tech3-markdown-10", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的换行要看渲染器。", "text_label": "markdown 的换行要看渲染器"}
+{"id": "tech3-markdown-11", "term": "markdown", "read_mode": "word", "text_tts": "这条说明在 markdown 里。", "text_label": "这条说明在 markdown 里"}
+{"id": "tech3-markdown-12", "term": "markdown", "read_mode": "word", "text_tts": "markdown 适合写技术文档。", "text_label": "markdown 适合写技术文档"}
+{"id": "tech3-markdown-13", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的版本要固定。", "text_label": "markdown 的版本要固定"}
+{"id": "tech3-markdown-14", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的结论写进文档。", "text_label": "markdown 的结论写进文档"}
+{"id": "tech3-markdown-15", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的坑在换行。", "text_label": "markdown 的坑在换行"}
+{"id": "tech3-markdown-16", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的文档要好维护。", "text_label": "markdown 的文档要好维护"}
+{"id": "tech3-markdown-17", "term": "markdown", "read_mode": "word", "text_tts": "markdown 能转 pdf。", "text_label": "markdown 能转 pdf"}
+{"id": "tech3-markdown-18", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的模板要统一。", "text_label": "markdown 的模板要统一"}
+{"id": "tech3-markdown-19", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的成本低。", "text_label": "markdown 的成本低"}
+{"id": "tech3-markdown-20", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的生态好。", "text_label": "markdown 的生态好"}
+{"id": "tech3-json-01", "term": "json", "read_mode": "word", "text_tts": "json 的字段名要统一。", "text_label": "json 的字段名要统一"}
+{"id": "tech3-json-02", "term": "json", "read_mode": "word", "text_tts": "json 的嵌套别太深。", "text_label": "json 的嵌套别太深"}
+{"id": "tech3-json-03", "term": "json", "read_mode": "word", "text_tts": "json 的解析要容错。", "text_label": "json 的解析要容错"}
+{"id": "tech3-json-04", "term": "json", "read_mode": "word", "text_tts": "json 的数字精度要注意。", "text_label": "json 的数字精度要注意"}
+{"id": "tech3-json-05", "term": "json", "read_mode": "word", "text_tts": "这条返回是 json 格式。", "text_label": "这条返回是 json 格式"}
+{"id": "tech3-json-06", "term": "json", "read_mode": "word", "text_tts": "json 的转义要处理。", "text_label": "json 的转义要处理"}
+{"id": "tech3-json-07", "term": "json", "read_mode": "word", "text_tts": "json 的 schema 要定义。", "text_label": "json 的 schema 要定义"}
+{"id": "tech3-json-08", "term": "json", "read_mode": "word", "text_tts": "json 的日志会很大。", "text_label": "json 的日志会很大"}
+{"id": "tech3-json-09", "term": "json", "read_mode": "word", "text_tts": "json 的序列化要选库。", "text_label": "json 的序列化要选库"}
+{"id": "tech3-json-10", "term": "json", "read_mode": "word", "text_tts": "json 的版本没有。", "text_label": "json 的版本没有"}
+{"id": "tech3-json-11", "term": "json", "read_mode": "word", "text_tts": "这条数据是 json 存的。", "text_label": "这条数据是 json 存的"}
+{"id": "tech3-json-12", "term": "json", "read_mode": "word", "text_tts": "json 的结论写进接口文档。", "text_label": "json 的结论写进接口文档"}
+{"id": "tech3-json-13", "term": "json", "read_mode": "word", "text_tts": "json 的坑在精度。", "text_label": "json 的坑在精度"}
+{"id": "tech3-json-14", "term": "json", "read_mode": "word", "text_tts": "json 适合配置和接口。", "text_label": "json 适合配置和接口"}
+{"id": "tech3-json-15", "term": "json", "read_mode": "word", "text_tts": "json 的解析速度一般。", "text_label": "json 的解析速度一般"}
+{"id": "tech3-json-16", "term": "json", "read_mode": "word", "text_tts": "json 的可读性不错。", "text_label": "json 的可读性不错"}
+{"id": "tech3-json-17", "term": "json", "read_mode": "word", "text_tts": "json 的校验要加。", "text_label": "json 的校验要加"}
+{"id": "tech3-json-18", "term": "json", "read_mode": "word", "text_tts": "json 的字段要兼容旧版。", "text_label": "json 的字段要兼容旧版"}
+{"id": "tech3-json-19", "term": "json", "read_mode": "word", "text_tts": "json 的成本低。", "text_label": "json 的成本低"}
+{"id": "tech3-json-20", "term": "json", "read_mode": "word", "text_tts": "json 的文档清楚。", "text_label": "json 的文档清楚"}
+{"id": "tech3-csv-01", "term": "csv", "read_mode": "letters", "text_tts": "csv 的分隔符要确认。", "text_label": "csv 的分隔符要确认"}
+{"id": "tech3-csv-02", "term": "csv", "read_mode": "letters", "text_tts": "csv 的编码要指定。", "text_label": "csv 的编码要指定"}
+{"id": "tech3-csv-03", "term": "csv", "read_mode": "letters", "text_tts": "csv 的大文件要流式读。", "text_label": "csv 的大文件要流式读"}
+{"id": "tech3-csv-04", "term": "csv", "read_mode": "letters", "text_tts": "csv 的表头要校验。", "text_label": "csv 的表头要校验"}
+{"id": "tech3-csv-05", "term": "csv", "read_mode": "letters", "text_tts": "这条数据导成了 csv。", "text_label": "这条数据导成了 csv"}
+{"id": "tech3-csv-06", "term": "csv", "read_mode": "letters", "text_tts": "csv 的换行符有差异。", "text_label": "csv 的换行符有差异"}
+{"id": "tech3-csv-07", "term": "csv", "read_mode": "letters", "text_tts": "csv 的引号要转义。", "text_label": "csv 的引号要转义"}
+{"id": "tech3-csv-08", "term": "csv", "read_mode": "letters", "text_tts": "csv 的列顺序要固定。", "text_label": "csv 的列顺序要固定"}
+{"id": "tech3-csv-09", "term": "csv", "read_mode": "letters", "text_tts": "csv 的导入要分批。", "text_label": "csv 的导入要分批"}
+{"id": "tech3-csv-10", "term": "csv", "read_mode": "letters", "text_tts": "csv 的字段别带逗号。", "text_label": "csv 的字段别带逗号"}
+{"id": "tech3-csv-11", "term": "csv", "read_mode": "letters", "text_tts": "这条结果是 csv 里的。", "text_label": "这条结果是 csv 里的"}
+{"id": "tech3-csv-12", "term": "csv", "read_mode": "letters", "text_tts": "csv 的结论写进文档。", "text_label": "csv 的结论写进文档"}
+{"id": "tech3-csv-13", "term": "csv", "read_mode": "letters", "text_tts": "csv 的坑在编码。", "text_label": "csv 的坑在编码"}
+{"id": "tech3-csv-14", "term": "csv", "read_mode": "letters", "text_tts": "csv 适合交换数据。", "text_label": "csv 适合交换数据"}
+{"id": "tech3-csv-15", "term": "csv", "read_mode": "letters", "text_tts": "csv 的解析要自己写。", "text_label": "csv 的解析要自己写"}
+{"id": "tech3-csv-16", "term": "csv", "read_mode": "letters", "text_tts": "csv 的体积小。", "text_label": "csv 的体积小"}
+{"id": "tech3-csv-17", "term": "csv", "read_mode": "letters", "text_tts": "csv 的工具很多。", "text_label": "csv 的工具很多"}
+{"id": "tech3-csv-18", "term": "csv", "read_mode": "letters", "text_tts": "csv 的校验要加。", "text_label": "csv 的校验要加"}
+{"id": "tech3-csv-19", "term": "csv", "read_mode": "letters", "text_tts": "csv 的成本低。", "text_label": "csv 的成本低"}
+{"id": "tech3-csv-20", "term": "csv", "read_mode": "letters", "text_tts": "csv 的文档清楚。", "text_label": "csv 的文档清楚"}
+{"id": "tech3-excel-01", "term": "excel", "read_mode": "word", "text_tts": "excel 的表格要合并。", "text_label": "excel 的表格要合并"}
+{"id": "tech3-excel-02", "term": "excel", "read_mode": "word", "text_tts": "excel 的公式要检查。", "text_label": "excel 的公式要检查"}
+{"id": "tech3-excel-03", "term": "excel", "read_mode": "word", "text_tts": "excel 的日期格式要统一。", "text_label": "excel 的日期格式要统一"}
+{"id": "tech3-excel-04", "term": "excel", "read_mode": "word", "text_tts": "excel 的大文件打开慢。", "text_label": "excel 的大文件打开慢"}
+{"id": "tech3-excel-05", "term": "excel", "read_mode": "word", "text_tts": "这份数据在 excel 里。", "text_label": "这份数据在 excel 里"}
+{"id": "tech3-excel-06", "term": "excel", "read_mode": "word", "text_tts": "excel 的宏要慎用。", "text_label": "excel 的宏要慎用"}
+{"id": "tech3-excel-07", "term": "excel", "read_mode": "word", "text_tts": "excel 的权限要控。", "text_label": "excel 的权限要控"}
+{"id": "tech3-excel-08", "term": "excel", "read_mode": "word", "text_tts": "excel 的导入要清洗。", "text_label": "excel 的导入要清洗"}
+{"id": "tech3-excel-09", "term": "excel", "read_mode": "word", "text_tts": "excel 的版本兼容要测。", "text_label": "excel 的版本兼容要测"}
+{"id": "tech3-excel-10", "term": "excel", "read_mode": "word", "text_tts": "excel 的列宽要调。", "text_label": "excel 的列宽要调"}
+{"id": "tech3-excel-11", "term": "excel", "read_mode": "word", "text_tts": "这条统计是 excel 算的。", "text_label": "这条统计是 excel 算的"}
+{"id": "tech3-excel-12", "term": "excel", "read_mode": "word", "text_tts": "excel 的结论写进报表。", "text_label": "excel 的结论写进报表"}
+{"id": "tech3-excel-13", "term": "excel", "read_mode": "word", "text_tts": "excel 的坑在格式。", "text_label": "excel 的坑在格式"}
+{"id": "tech3-excel-14", "term": "excel", "read_mode": "word", "text_tts": "excel 适合做报表。", "text_label": "excel 适合做报表"}
+{"id": "tech3-excel-15", "term": "excel", "read_mode": "word", "text_tts": "excel 的引用要改成绝对引用。", "text_label": "excel 的引用要改成绝对引用"}
+{"id": "tech3-excel-16", "term": "excel", "read_mode": "word", "text_tts": "excel 的数据要备份。", "text_label": "excel 的数据要备份"}
+{"id": "tech3-excel-17", "term": "excel", "read_mode": "word", "text_tts": "excel 的协作容易冲突。", "text_label": "excel 的协作容易冲突"}
+{"id": "tech3-excel-18", "term": "excel", "read_mode": "word", "text_tts": "excel 的文件很大。", "text_label": "excel 的文件很大"}
+{"id": "tech3-excel-19", "term": "excel", "read_mode": "word", "text_tts": "excel 的成本看授权。", "text_label": "excel 的成本看授权"}
+{"id": "tech3-excel-20", "term": "excel", "read_mode": "word", "text_tts": "excel 的文档清楚。", "text_label": "excel 的文档清楚"}
+{"id": "tech3-git-01", "term": "git", "read_mode": "word", "text_tts": "git 的分支要规范。", "text_label": "git 的分支要规范"}
+{"id": "tech3-git-02", "term": "git", "read_mode": "word", "text_tts": "git 的提交信息要写清。", "text_label": "git 的提交信息要写清"}
+{"id": "tech3-git-03", "term": "git", "read_mode": "word", "text_tts": "git 的变基要小心。", "text_label": "git 的变基要小心"}
+{"id": "tech3-git-04", "term": "git", "read_mode": "word", "text_tts": "git 的冲突要手动解。", "text_label": "git 的冲突要手动解"}
+{"id": "tech3-git-05", "term": "git", "read_mode": "word", "text_tts": "这个仓库用 git 管。", "text_label": "这个仓库用 git 管"}
+{"id": "tech3-git-06", "term": "git", "read_mode": "word", "text_tts": "git 的历史要干净。", "text_label": "git 的历史要干净"}
+{"id": "tech3-git-07", "term": "git", "read_mode": "word", "text_tts": "git 的标签要打。", "text_label": "git 的标签要打"}
+{"id": "tech3-git-08", "term": "git", "read_mode": "word", "text_tts": "git 的远端要备份。", "text_label": "git 的远端要备份"}
+{"id": "tech3-git-09", "term": "git", "read_mode": "word", "text_tts": "git 的钩子能校验。", "text_label": "git 的钩子能校验"}
+{"id": "tech3-git-10", "term": "git", "read_mode": "word", "text_tts": "git 的大文件要用 lfs。", "text_label": "git 的大文件要用 lfs"}
+{"id": "tech3-git-11", "term": "git", "read_mode": "word", "text_tts": "这条改动在 git 里。", "text_label": "这条改动在 git 里"}
+{"id": "tech3-git-12", "term": "git", "read_mode": "word", "text_tts": "git 的结论写进流程。", "text_label": "git 的结论写进流程"}
+{"id": "tech3-git-13", "term": "git", "read_mode": "word", "text_tts": "git 的坑在合并。", "text_label": "git 的坑在合并"}
+{"id": "tech3-git-14", "term": "git", "read_mode": "word", "text_tts": "git 适合版本管理。", "text_label": "git 适合版本管理"}
+{"id": "tech3-git-15", "term": "git", "read_mode": "word", "text_tts": "git 的撤销要练。", "text_label": "git 的撤销要练"}
+{"id": "tech3-git-16", "term": "git", "read_mode": "word", "text_tts": "git 的权限要分。", "text_label": "git 的权限要分"}
+{"id": "tech3-git-17", "term": "git", "read_mode": "word", "text_tts": "git 的日志要看清。", "text_label": "git 的日志要看清"}
+{"id": "tech3-git-18", "term": "git", "read_mode": "word", "text_tts": "git 的成本低。", "text_label": "git 的成本低"}
+{"id": "tech3-git-19", "term": "git", "read_mode": "word", "text_tts": "git 的文档很全。", "text_label": "git 的文档很全"}
+{"id": "tech3-git-20", "term": "git", "read_mode": "word", "text_tts": "git 的生态大。", "text_label": "git 的生态大"}
+{"id": "tech3-github-01", "term": "github", "read_mode": "word", "text_tts": "github 的仓库要开源吗。", "text_label": "github 的仓库要开源吗"}
+{"id": "tech3-github-02", "term": "github", "read_mode": "word", "text_tts": "github 的镜像国内访问慢。", "text_label": "github 的镜像国内访问慢"}
+{"id": "tech3-github-03", "term": "github", "read_mode": "word", "text_tts": "github 的 release 要下载。", "text_label": "github 的 release 要下载"}
+{"id": "tech3-github-04", "term": "github", "read_mode": "word", "text_tts": "github 的 issue 能当需求。", "text_label": "github 的 issue 能当需求"}
+{"id": "tech3-github-05", "term": "github", "read_mode": "word", "text_tts": "这个项目在 github 上。", "text_label": "这个项目在 github 上"}
+{"id": "tech3-github-06", "term": "github", "read_mode": "word", "text_tts": "github 的 ci 能跑测试。", "text_label": "github 的 ci 能跑测试"}
+{"id": "tech3-github-07", "term": "github", "read_mode": "word", "text_tts": "github 的权限要配。", "text_label": "github 的权限要配"}
+{"id": "tech3-github-08", "term": "github", "read_mode": "word", "text_tts": "github 的 star 数参考。", "text_label": "github 的 star 数参考"}
+{"id": "tech3-github-09", "term": "github", "read_mode": "word", "text_tts": "github 的版本要固定。", "text_label": "github 的版本要固定"}
+{"id": "tech3-github-10", "term": "github", "read_mode": "word", "text_tts": "github 的文档在 readme。", "text_label": "github 的文档在 readme"}
+{"id": "tech3-github-11", "term": "github", "read_mode": "word", "text_tts": "这条代码来自 github。", "text_label": "这条代码来自 github"}
+{"id": "tech3-github-12", "term": "github", "read_mode": "word", "text_tts": "github 的结论写进报告。", "text_label": "github 的结论写进报告"}
+{"id": "tech3-github-13", "term": "github", "read_mode": "word", "text_tts": "github 的坑在访问。", "text_label": "github 的坑在访问"}
+{"id": "tech3-github-14", "term": "github", "read_mode": "word", "text_tts": "github 适合开源协作。", "text_label": "github 适合开源协作"}
+{"id": "tech3-github-15", "term": "github", "read_mode": "word", "text_tts": "github 的搜索很有用。", "text_label": "github 的搜索很有用"}
+{"id": "tech3-github-16", "term": "github", "read_mode": "word", "text_tts": "github 的 fork 要维护。", "text_label": "github 的 fork 要维护"}
+{"id": "tech3-github-17", "term": "github", "read_mode": "word", "text_tts": "github 的 api 有限流。", "text_label": "github 的 api 有限流"}
+{"id": "tech3-github-18", "term": "github", "read_mode": "word", "text_tts": "github 的成本低。", "text_label": "github 的成本低"}
+{"id": "tech3-github-19", "term": "github", "read_mode": "word", "text_tts": "github 的文档清楚。", "text_label": "github 的文档清楚"}
+{"id": "tech3-github-20", "term": "github", "read_mode": "word", "text_tts": "github 的社区大。", "text_label": "github 的社区大"}
+{"id": "tech3-powershell-21", "term": "powershell", "read_mode": "word", "text_tts": "powershell 要开执行策略。", "text_label": "powershell 要开执行策略"}
+{"id": "tech3-powershell-22", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的输出编码要统一。", "text_label": "powershell 的输出编码要统一"}
+{"id": "tech3-powershell-23", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的脚本要有帮助文档。", "text_label": "powershell 的脚本要有帮助文档"}
+{"id": "tech3-powershell-24", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的错误要捕获。", "text_label": "powershell 的错误要捕获"}
+{"id": "tech3-powershell-25", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的循环要写清。", "text_label": "powershell 的循环要写清"}
+{"id": "tech3-powershell-26", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的路径含空格要引号。", "text_label": "powershell 的路径含空格要引号"}
+{"id": "tech3-powershell-27", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的远程执行要开。", "text_label": "powershell 的远程执行要开"}
+{"id": "tech3-powershell-28", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的模块签名要过。", "text_label": "powershell 的模块签名要过"}
+{"id": "tech3-powershell-29", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的版本要固定。", "text_label": "powershell 的版本要固定"}
+{"id": "tech3-powershell-30", "term": "powershell", "read_mode": "word", "text_tts": "powershell 的测试要用 pester。", "text_label": "powershell 的测试要用 pester"}
+{"id": "tech3-markdown-21", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的引用块要统一。", "text_label": "markdown 的引用块要统一"}
+{"id": "tech3-markdown-22", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的文件要版本化。", "text_label": "markdown 的文件要版本化"}
+{"id": "tech3-markdown-23", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的目录要自动生成。", "text_label": "markdown 的目录要自动生成"}
+{"id": "tech3-markdown-24", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的语法要过检查。", "text_label": "markdown 的语法要过检查"}
+{"id": "tech3-markdown-25", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的图片要压缩。", "text_label": "markdown 的图片要压缩"}
+{"id": "tech3-markdown-26", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的长文档要拆分。", "text_label": "markdown 的长文档要拆分"}
+{"id": "tech3-markdown-27", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的脚注要少用。", "text_label": "markdown 的脚注要少用"}
+{"id": "tech3-markdown-28", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的html混写要小心。", "text_label": "markdown 的 html 混写要小心"}
+{"id": "tech3-markdown-29", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的格式要统一。", "text_label": "markdown 的格式要统一"}
+{"id": "tech3-markdown-30", "term": "markdown", "read_mode": "word", "text_tts": "markdown 的导出要测。", "text_label": "markdown 的导出要测"}
+{"id": "tech3-json-21", "term": "json", "read_mode": "word", "text_tts": "json 的注释不支持。", "text_label": "json 的注释不支持"}
+{"id": "tech3-json-22", "term": "json", "read_mode": "word", "text_tts": "json 的合并要写脚本。", "text_label": "json 的合并要写脚本"}
+{"id": "tech3-json-23", "term": "json", "read_mode": "word", "text_tts": "json 的键顺序不保证。", "text_label": "json 的键顺序不保证"}
+{"id": "tech3-json-24", "term": "json", "read_mode": "word", "text_tts": "json 的空值要区分。", "text_label": "json 的空值要区分"}
+{"id": "tech3-json-25", "term": "json", "read_mode": "word", "text_tts": "json 的数组别嵌套太深。", "text_label": "json 的数组别嵌套太深"}
+{"id": "tech3-json-26", "term": "json", "read_mode": "word", "text_tts": "json 的大文件要流式解析。", "text_label": "json 的大文件要流式解析"}
+{"id": "tech3-json-27", "term": "json", "read_mode": "word", "text_tts": "json 的字段要加版本号。", "text_label": "json 的字段要加版本号"}
+{"id": "tech3-json-28", "term": "json", "read_mode": "word", "text_tts": "json 的默认值要写清。", "text_label": "json 的默认值要写清"}
+{"id": "tech3-json-29", "term": "json", "read_mode": "word", "text_tts": "json 的测试要覆盖异常。", "text_label": "json 的测试要覆盖异常"}
+{"id": "tech3-json-30", "term": "json", "read_mode": "word", "text_tts": "json 的性能要压测。", "text_label": "json 的性能要压测"}
+{"id": "tech3-csv-21", "term": "csv", "read_mode": "word", "text_tts": "csv 的编码要统一。", "text_label": "csv 的编码要统一"}
+{"id": "tech3-csv-22", "term": "csv", "read_mode": "word", "text_tts": "csv 的日期格式要定。", "text_label": "csv 的日期格式要定"}
+{"id": "tech3-csv-23", "term": "csv", "read_mode": "word", "text_tts": "csv 的缺失值要标。", "text_label": "csv 的缺失值要标"}
+{"id": "tech3-csv-24", "term": "csv", "read_mode": "word", "text_tts": "csv 的重复行要去。", "text_label": "csv 的重复行要去"}
+{"id": "tech3-csv-25", "term": "csv", "read_mode": "word", "text_tts": "csv 的文件要分片。", "text_label": "csv 的文件要分片"}
+{"id": "tech3-csv-26", "term": "csv", "read_mode": "word", "text_tts": "csv 的导入要校验。", "text_label": "csv 的导入要校验"}
+{"id": "tech3-csv-27", "term": "csv", "read_mode": "word", "text_tts": "csv 的导出要带表头。", "text_label": "csv 的导出要带表头"}
+{"id": "tech3-csv-28", "term": "csv", "read_mode": "word", "text_tts": "csv 的字段要引号。", "text_label": "csv 的字段要引号"}
+{"id": "tech3-csv-29", "term": "csv", "read_mode": "word", "text_tts": "csv 的测试要造数据。", "text_label": "csv 的测试要造数据"}
+{"id": "tech3-csv-30", "term": "csv", "read_mode": "word", "text_tts": "csv 的性能一般。", "text_label": "csv 的性能一般"}
+{"id": "tech3-excel-21", "term": "excel", "read_mode": "word", "text_tts": "excel 的透视表要会用。", "text_label": "excel 的透视表要会用"}
+{"id": "tech3-excel-22", "term": "excel", "read_mode": "word", "text_tts": "excel 的条件格式要调。", "text_label": "excel 的条件格式要调"}
+{"id": "tech3-excel-23", "term": "excel", "read_mode": "word", "text_tts": "excel 的数据验证要加。", "text_label": "excel 的数据验证要加"}
+{"id": "tech3-excel-24", "term": "excel", "read_mode": "word", "text_tts": "excel 的图表要更新。", "text_label": "excel 的图表要更新"}
+{"id": "tech3-excel-25", "term": "excel", "read_mode": "word", "text_tts": "excel 的打印区域要设。", "text_label": "excel 的打印区域要设"}
+{"id": "tech3-excel-26", "term": "excel", "read_mode": "word", "text_tts": "excel 的保护要开。", "text_label": "excel 的保护要开"}
+{"id": "tech3-excel-27", "term": "excel", "read_mode": "word", "text_tts": "excel 的模板要统一。", "text_label": "excel 的模板要统一"}
+{"id": "tech3-excel-28", "term": "excel", "read_mode": "word", "text_tts": "excel 的版本要统一。", "text_label": "excel 的版本要统一"}
+{"id": "tech3-excel-29", "term": "excel", "read_mode": "word", "text_tts": "excel 的插件要少装。", "text_label": "excel 的插件要少装"}
+{"id": "tech3-excel-30", "term": "excel", "read_mode": "word", "text_tts": "excel 的协作要规范。", "text_label": "excel 的协作要规范"}
+{"id": "tech3-git-21", "term": "git", "read_mode": "word", "text_tts": "git 的 rebase 要谨慎。", "text_label": "git 的 rebase 要谨慎"}
+{"id": "tech3-git-22", "term": "git", "read_mode": "word", "text_tts": "git 的 cherry pick 要记。", "text_label": "git 的 cherry pick 要记"}
+{"id": "tech3-git-23", "term": "git", "read_mode": "word", "text_tts": "git 的 stash 要清。", "text_label": "git 的 stash 要清"}
+{"id": "tech3-git-24", "term": "git", "read_mode": "word", "text_tts": "git 的子模块要小心。", "text_label": "git 的子模块要小心"}
+{"id": "tech3-git-25", "term": "git", "read_mode": "word", "text_tts": "git 的钩子要装。", "text_label": "git 的钩子要装"}
+{"id": "tech3-git-26", "term": "git", "read_mode": "word", "text_tts": "git 的配置要同步。", "text_label": "git 的配置要同步"}
+{"id": "tech3-git-27", "term": "git", "read_mode": "word", "text_tts": "git 的别名能提效。", "text_label": "git 的别名能提效"}
+{"id": "tech3-git-28", "term": "git", "read_mode": "word", "text_tts": "git 的 blame 要看。", "text_label": "git 的 blame 要看"}
+{"id": "tech3-git-29", "term": "git", "read_mode": "word", "text_tts": "git 的 bisect 能定位。", "text_label": "git 的 bisect 能定位"}
+{"id": "tech3-git-30", "term": "git", "read_mode": "word", "text_tts": "git 的 gc 要定期跑。", "text_label": "git 的 gc 要定期跑"}
+{"id": "tech3-github-21", "term": "github", "read_mode": "word", "text_tts": "github 的 action 要写。", "text_label": "github 的 action 要写"}
+{"id": "tech3-github-22", "term": "github", "read_mode": "word", "text_tts": "github 的 secrets 要管。", "text_label": "github 的 secrets 要管"}
+{"id": "tech3-github-23", "term": "github", "read_mode": "word", "text_tts": "github 的 pr 要评审。", "text_label": "github 的 pr 要评审"}
+{"id": "tech3-github-24", "term": "github", "read_mode": "word", "text_tts": "github 的模板要配。", "text_label": "github 的模板要配"}
+{"id": "tech3-github-25", "term": "github", "read_mode": "word", "text_tts": "github 的仓库要私有。", "text_label": "github 的仓库要私有"}
+{"id": "tech3-github-26", "term": "github", "read_mode": "word", "text_tts": "github 的依赖要锁。", "text_label": "github 的依赖要锁"}
+{"id": "tech3-github-27", "term": "github", "read_mode": "word", "text_tts": "github 的扫描要开。", "text_label": "github 的扫描要开"}
+{"id": "tech3-github-28", "term": "github", "read_mode": "word", "text_tts": "github 的备份要留。", "text_label": "github 的备份要留"}
+{"id": "tech3-github-29", "term": "github", "read_mode": "word", "text_tts": "github 的迁移要评估。", "text_label": "github 的迁移要评估"}
+{"id": "tech3-github-30", "term": "github", "read_mode": "word", "text_tts": "github 的文档要同步。", "text_label": "github 的文档要同步"}

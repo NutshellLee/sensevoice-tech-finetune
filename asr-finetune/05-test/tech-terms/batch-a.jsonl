@@ -1,0 +1,99 @@
+{"id":"ttest-001","term":"sensevoice","read_mode":"word","text_tts":"你把 sensevoice 换成小模型再测一遍。","text_label":"你把sensevoice换成小模型再测一遍"}
+{"id":"ttest-002","term":"sensevoice","read_mode":"word","text_tts":"sensevoice 这版对数字的读法变了吗。","text_label":"sensevoice这版对数字的读法变了吗"}
+{"id":"ttest-003","term":"sensevoice","read_mode":"word","text_tts":"客户现场反馈 sensevoice 反应慢。","text_label":"客户现场反馈sensevoice反应慢"}
+{"id":"ttest-004","term":"sensevoice","read_mode":"word","text_tts":"我想用 sensevoice 做基线和微调对比。","text_label":"我想用sensevoice做基线和微调对比"}
+{"id":"ttest-005","term":"sensevoice","read_mode":"word","text_tts":"sensevoice 的输出里标点能关掉吗。","text_label":"sensevoice的输出里标点能关掉吗"}
+{"id":"ttest-006","term":"sensevoice","read_mode":"word","text_tts":"这轮评测先跑 sensevoice int8。","text_label":"这轮评测先跑sensevoiceint8"}
+{"id":"ttest-007","term":"paraformer","read_mode":"word","text_tts":"paraformer 的流式版本和离线差多少。","text_label":"paraformer的流式版本和离线差多少"}
+{"id":"ttest-008","term":"paraformer","read_mode":"word","text_tts":"我们把 paraformer 换成了别的解码器。","text_label":"我们把paraformer换成了别的解码器"}
+{"id":"ttest-009","term":"paraformer","read_mode":"word","text_tts":"paraformer 在方言数据上还得再调。","text_label":"paraformer在方言数据上还得再调"}
+{"id":"ttest-010","term":"paraformer","read_mode":"word","text_tts":"这条是 paraformer 离线模式的结果。","text_label":"这条是paraformer离线模式的结果"}
+{"id":"ttest-011","term":"paraformer","read_mode":"word","text_tts":"paraformer 的热词是怎么加的。","text_label":"paraformer的热词是怎么加的"}
+{"id":"ttest-012","term":"sherpa-onnx","read_mode":"word","text_tts":"sherpa-onnx 的 c++ 接口好接吗。","text_label":"sherpa-onnx的c++接口好接吗"}
+{"id":"ttest-013","term":"sherpa-onnx","read_mode":"word","text_tts":"我用 sherpa-onnx 做了端侧验证。","text_label":"我用sherpa-onnx做了端侧验证"}
+{"id":"ttest-014","term":"sherpa-onnx","read_mode":"word","text_tts":"sherpa-onnx 的模型转换脚本在哪。","text_label":"sherpa-onnx的模型转换脚本在哪"}
+{"id":"ttest-015","term":"sherpa-onnx","read_mode":"word","text_tts":"客户那边要求交付 sherpa-onnx 版本。","text_label":"客户那边要求交付sherpa-onnx版本"}
+{"id":"ttest-016","term":"sherpa-onnx","read_mode":"word","text_tts":"sherpa-onnx 在 arm 上编译要注意什么。","text_label":"sherpa-onnx在arm上编译要注意什么"}
+{"id":"ttest-017","term":"funasr","read_mode":"word","text_tts":"funasr 的版本升级后接口变了吗。","text_label":"funasr的版本升级后接口变了吗"}
+{"id":"ttest-018","term":"funasr","read_mode":"word","text_tts":"我们用 funasr 搭的服务跑了一年。","text_label":"我们用funasr搭的服务跑了一年"}
+{"id":"ttest-019","term":"funasr","read_mode":"word","text_tts":"funasr 的标点模型是单独的吗。","text_label":"funasr的标点模型是单独的吗"}
+{"id":"ttest-020","term":"funasr","read_mode":"word","text_tts":"funasr 支持说话人分离吗。","text_label":"funasr支持说话人分离吗"}
+{"id":"ttest-021","term":"onnx","read_mode":"word","text_tts":"onnx 的模型要在目标机器上重新转吗。","text_label":"onnx的模型要在目标机器上重新转吗"}
+{"id":"ttest-022","term":"onnx","read_mode":"word","text_tts":"这个 onnx 文件的输入名是什么。","text_label":"这个onnx文件的输入名是什么"}
+{"id":"ttest-023","term":"onnx","read_mode":"word","text_tts":"onnx 推理比 pytorch 快多少。","text_label":"onnx推理比pytorch快多少"}
+{"id":"ttest-024","term":"onnx","read_mode":"word","text_tts":"我把 onnx 的图精简了一遍。","text_label":"我把onnx的图精简了一遍"}
+{"id":"ttest-025","term":"int8","read_mode":"word","text_tts":"int8 量化之后精度掉了多少。","text_label":"int8量化之后精度掉了多少"}
+{"id":"ttest-026","term":"int8","read_mode":"word","text_tts":"int8 的模型在旧 cpu 上更稳。","text_label":"int8的模型在旧cpu上更稳"}
+{"id":"ttest-027","term":"int8","read_mode":"word","text_tts":"这版只出了 int8 的权重。","text_label":"这版只出了int8的权重"}
+{"id":"ttest-028","term":"int8","read_mode":"word","text_tts":"int8 和 fp16 在端侧怎么选。","text_label":"int8和fp16在端侧怎么选"}
+{"id":"ttest-029","term":"cuda","read_mode":"word","text_tts":"cuda 版本和驱动对不上。","text_label":"cuda版本和驱动对不上"}
+{"id":"ttest-030","term":"cuda","read_mode":"word","text_tts":"这台机器的 cuda 是十一还是十二。","text_label":"这台机器的cuda是十一还是十二"}
+{"id":"ttest-031","term":"cuda","read_mode":"word","text_tts":"cuda 的显存不够要先清缓存。","text_label":"cuda的显存不够要先清缓存"}
+{"id":"ttest-032","term":"cuda","read_mode":"word","text_tts":"cuda 编译的模型换卡要重编。","text_label":"cuda编译的模型换卡要重编"}
+{"id":"ttest-033","term":"aishell","read_mode":"word","text_tts":"aishell 的测试集我们只用了一次。","text_label":"aishell的测试集我们只用了一次"}
+{"id":"ttest-034","term":"aishell","read_mode":"word","text_tts":"aishell 的中文底噪很小。","text_label":"aishell的中文底噪很小"}
+{"id":"ttest-035","term":"aishell","read_mode":"word","text_tts":"用 aishell 训的模型在电话上不行。","text_label":"用aishell训的模型在电话上不行"}
+{"id":"ttest-036","term":"aishell","read_mode":"word","text_tts":"aishell 划分方法要说清楚。","text_label":"aishell划分方法要说清楚"}
+{"id":"ttest-037","term":"whisper","read_mode":"word","text_tts":"whisper 我们只用来做交叉检查。","text_label":"whisper我们只用来做交叉检查"}
+{"id":"ttest-038","term":"whisper","read_mode":"word","text_tts":"whisper 的中文专有名词经常写错。","text_label":"whisper的中文专有名词经常写错"}
+{"id":"ttest-039","term":"whisper","read_mode":"word","text_tts":"whisper 跑一遍要多久。","text_label":"whisper跑一遍要多久"}
+{"id":"ttest-040","term":"wekws","read_mode":"letters","text_tts":"wekws 的推理代码在哪个目录。","text_label":"wekws的推理代码在哪个目录"}
+{"id":"ttest-041","term":"wekws","read_mode":"letters","text_tts":"wekws 训出来的模型怎么导出。","text_label":"wekws训出来的模型怎么导出"}
+{"id":"ttest-042","term":"wekws","read_mode":"letters","text_tts":"wekws 的阈值在配置文件哪一行。","text_label":"wekws的阈值在配置文件哪一行"}
+{"id":"ttest-043","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的论文你找到了吗。","text_label":"ctc-fsmn的论文你找到了吗"}
+{"id":"ttest-044","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 和 transformer 比差在哪。","text_label":"ctc-fsmn和transformer比差在哪"}
+{"id":"ttest-045","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的输入要不要做归一化。","text_label":"ctc-fsmn的输入要不要做归一化"}
+{"id":"ttest-046","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的镜像有多大。","text_label":"paddlespeech的镜像有多大"}
+{"id":"ttest-047","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 训完的模型能直接用吗。","text_label":"paddlespeech训完的模型能直接用吗"}
+{"id":"ttest-048","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的版本停在几了。","text_label":"paddlespeech的版本停在几了"}
+{"id":"ttest-049","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 在手机上能跑吗。","text_label":"paddleocr在手机上能跑吗"}
+{"id":"ttest-050","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的识别结果要后处理吗。","text_label":"paddleocr的识别结果要后处理吗"}
+{"id":"ttest-051","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的模型能裁剪吗。","text_label":"paddleocr的模型能裁剪吗"}
+{"id":"ttest-052","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 用哪个音色更自然。","text_label":"piper-tts用哪个音色更自然"}
+{"id":"ttest-053","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的 license 能商用吗。","text_label":"piper-tts的license能商用吗"}
+{"id":"ttest-054","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 合成一句要多久。","text_label":"piper-tts合成一句要多久"}
+{"id":"ttest-055","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的划分和测试集有重叠吗。","text_label":"wenetspeech的划分和测试集有重叠吗"}
+{"id":"ttest-056","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的全量有多大。","text_label":"wenetspeech的全量有多大"}
+{"id":"ttest-057","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 里的方言标注可靠吗。","text_label":"wenetspeech里的方言标注可靠吗"}
+{"id":"ttest-058","term":"musan","read_mode":"word","text_tts":"musan 加噪用多少比例合适。","text_label":"musan加噪用多少比例合适"}
+{"id":"ttest-059","term":"musan","read_mode":"word","text_tts":"musan 里的噪声都是什么场景。","text_label":"musan里的噪声都是什么场景"}
+{"id":"ttest-060","term":"musan","read_mode":"word","text_tts":"musan 的采样率要重采样吗。","text_label":"musan的采样率要重采样吗"}
+{"id":"ttest-061","term":"kws","read_mode":"letters","text_tts":"kws 的唤醒词能自己配吗。","text_label":"kws的唤醒词能自己配吗"}
+{"id":"ttest-062","term":"kws","read_mode":"letters","text_tts":"kws 的模型多大。","text_label":"kws的模型多大"}
+{"id":"ttest-063","term":"kws","read_mode":"letters","text_tts":"kws 的误唤醒怎么统计。","text_label":"kws的误唤醒怎么统计"}
+{"id":"ttest-064","term":"vad","read_mode":"letters","text_tts":"vad 的阈值在哪调。","text_label":"vad的阈值在哪调"}
+{"id":"ttest-065","term":"vad","read_mode":"letters","text_tts":"vad 切分出来的片段要合并吗。","text_label":"vad切分出来的片段要合并吗"}
+{"id":"ttest-066","term":"vad","read_mode":"letters","text_tts":"vad 对音乐声会误触发吗。","text_label":"vad对音乐声会误触发吗"}
+{"id":"ttest-067","term":"itn","read_mode":"letters","text_tts":"itn 的规则能自己加吗。","text_label":"itn的规则能自己加吗"}
+{"id":"ttest-068","term":"itn","read_mode":"letters","text_tts":"itn 处理金额会出错吗。","text_label":"itn处理金额会出错吗"}
+{"id":"ttest-069","term":"itn","read_mode":"letters","text_tts":"itn 是模型还是规则。","text_label":"itn是模型还是规则"}
+{"id":"ttest-070","term":"cer","read_mode":"letters","text_tts":"cer 是怎么算出来的。","text_label":"cer是怎么算出来的"}
+{"id":"ttest-071","term":"cer","read_mode":"letters","text_tts":"cer 的分子分母怎么定义。","text_label":"cer的分子分母怎么定义"}
+{"id":"ttest-072","term":"cer","read_mode":"letters","text_tts":"cer 低但体验差是什么原因。","text_label":"cer低但体验差是什么原因"}
+{"id":"ttest-073","term":"wer","read_mode":"letters","text_tts":"wer 在英文场景更常用。","text_label":"wer在英文场景更常用"}
+{"id":"ttest-074","term":"wer","read_mode":"letters","text_tts":"wer 的统计要分词吗。","text_label":"wer的统计要分词吗"}
+{"id":"ttest-075","term":"wer","read_mode":"letters","text_tts":"wer 和 cer 哪个更适合这份报告。","text_label":"wer和cer哪个更适合这份报告"}
+{"id":"ttest-076","term":"rtf","read_mode":"letters","text_tts":"rtf 的测试脚本在哪。","text_label":"rtf的测试脚本在哪"}
+{"id":"ttest-077","term":"rtf","read_mode":"letters","text_tts":"rtf 超过一还能优化吗。","text_label":"rtf超过一还能优化吗"}
+{"id":"ttest-078","term":"rtf","read_mode":"letters","text_tts":"rtf 和并发的关系是什么。","text_label":"rtf和并发的关系是什么"}
+{"id":"ttest-079","term":"jetson","read_mode":"word","text_tts":"jetson 的镜像要定制吗。","text_label":"jetson的镜像要定制吗"}
+{"id":"ttest-080","term":"jetson","read_mode":"word","text_tts":"jetson 上跑 gpu 推理稳不稳。","text_label":"jetson上跑gpu推理稳不稳"}
+{"id":"ttest-081","term":"jetson","read_mode":"word","text_tts":"jetson 的功耗模式怎么切。","text_label":"jetson的功耗模式怎么切"}
+{"id":"ttest-082","term":"jetpack","read_mode":"word","text_tts":"jetpack 的版本写在哪个文件里。","text_label":"jetpack的版本写在哪个文件里"}
+{"id":"ttest-083","term":"jetpack","read_mode":"word","text_tts":"jetpack 重刷会丢数据吗。","text_label":"jetpack重刷会丢数据吗"}
+{"id":"ttest-084","term":"jetpack","read_mode":"word","text_tts":"jetpack 的 cuda 是自带的吗。","text_label":"jetpack的cuda是自带的吗"}
+{"id":"ttest-085","term":"orin","read_mode":"word","text_tts":"orin 的性能和价格怎么权衡。","text_label":"orin的性能和价格怎么权衡"}
+{"id":"ttest-086","term":"orin","read_mode":"word","text_tts":"orin 跑大模型是不是不够。","text_label":"orin跑大模型是不是不够"}
+{"id":"ttest-087","term":"orin","read_mode":"word","text_tts":"orin 的散热要额外加吗。","text_label":"orin的散热要额外加吗"}
+{"id":"ttest-088","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的算子列表在哪看。","text_label":"torch-mlu的算子列表在哪看"}
+{"id":"ttest-089","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 跑通要改多少代码。","text_label":"torch-mlu跑通要改多少代码"}
+{"id":"ttest-090","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 支持分布式吗。","text_label":"torch-mlu支持分布式吗"}
+{"id":"ttest-091","term":"mlu","read_mode":"letters","text_tts":"mlu 的驱动怎么升级。","text_label":"mlu的驱动怎么升级"}
+{"id":"ttest-092","term":"mlu","read_mode":"letters","text_tts":"mlu 的算力和同级 gpu 差多少。","text_label":"mlu的算力和同级gpu差多少"}
+{"id":"ttest-093","term":"mlu","read_mode":"letters","text_tts":"mlu 的显存怎么监控。","text_label":"mlu的显存怎么监控"}
+{"id":"ttest-094","term":"2pass","read_mode":"special","text_tts":"2pass 的延迟主要由哪一段占。","text_label":"2pass的延迟主要由哪一段占"}
+{"id":"ttest-095","term":"2pass","read_mode":"special","text_tts":"2pass 的第二遍能关掉吗。","text_label":"2pass的第二遍能关掉吗"}
+{"id":"ttest-096","term":"2pass","read_mode":"special","text_tts":"2pass 在长音频上效果如何。","text_label":"2pass在长音频上效果如何"}
+{"id":"ttest-097","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 的 key 要申请吗。","text_label":"edge-tts的key要申请吗"}
+{"id":"ttest-098","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 断网了还能用吗。","text_label":"edge-tts断网了还能用吗"}
+{"id":"ttest-099","term":"edge-tts","read_mode":"special","text_tts":"edge-tts 和本地引擎怎么切。","text_label":"edge-tts和本地引擎怎么切"}

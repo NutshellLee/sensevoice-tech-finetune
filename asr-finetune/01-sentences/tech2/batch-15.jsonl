@@ -1,0 +1,120 @@
+{"id":"tech2-websocket-01","term":"websocket","read_mode":"word","text_tts":"websocket 是全双工的长连接。","text_label":"websocket是全双工的长连接"}
+{"id":"tech2-websocket-02","term":"websocket","read_mode":"word","text_tts":"流式识别用的就是 websocket。","text_label":"流式识别用的就是websocket"}
+{"id":"tech2-websocket-03","term":"websocket","read_mode":"word","text_tts":"websocket 的鉴权要放在握手阶段。","text_label":"websocket的鉴权要放在握手阶段"}
+{"id":"tech2-websocket-04","term":"websocket","read_mode":"word","text_tts":"你的 websocket 断了要自动重连。","text_label":"你的websocket断了要自动重连"}
+{"id":"tech2-websocket-05","term":"websocket","read_mode":"word","text_tts":"websocket 的心跳要配。","text_label":"websocket的心跳要配"}
+{"id":"tech2-websocket-06","term":"websocket","read_mode":"word","text_tts":"这个服务同时支持 http 和 websocket。","text_label":"这个服务同时支持http和websocket"}
+{"id":"tech2-websocket-07","term":"websocket","read_mode":"word","text_tts":"websocket 的并发连接数要压测。","text_label":"websocket的并发连接数要压测"}
+{"id":"tech2-websocket-08","term":"websocket","read_mode":"word","text_tts":"websocket 的消息要分帧。","text_label":"websocket的消息要分帧"}
+{"id":"tech2-websocket-09","term":"websocket","read_mode":"word","text_tts":"我用 websocket 推送识别中间结果。","text_label":"我用websocket推送识别中间结果"}
+{"id":"tech2-websocket-10","term":"websocket","read_mode":"word","text_tts":"websocket 的延迟比轮询低。","text_label":"websocket的延迟比轮询低"}
+{"id":"tech2-websocket-11","term":"websocket","read_mode":"word","text_tts":"客户网络对 websocket 有限制。","text_label":"客户网络对websocket有限制"}
+{"id":"tech2-websocket-12","term":"websocket","read_mode":"word","text_tts":"websocket 的服务端要处理粘包。","text_label":"websocket的服务端要处理粘包"}
+{"id":"tech2-websocket-13","term":"websocket","read_mode":"word","text_tts":"你把 websocket 的接口文档补上。","text_label":"你把websocket的接口文档补上"}
+{"id":"tech2-websocket-14","term":"websocket","read_mode":"word","text_tts":"websocket 的连接要加超时。","text_label":"websocket的连接要加超时"}
+{"id":"tech2-websocket-15","term":"websocket","read_mode":"word","text_tts":"这条报错是 websocket 握手失败。","text_label":"这条报错是websocket握手失败"}
+{"id":"tech2-websocket-16","term":"websocket","read_mode":"word","text_tts":"websocket 在 nginx 后面要配置转发。","text_label":"websocket在nginx后面要配置转发"}
+{"id":"tech2-websocket-17","term":"websocket","read_mode":"word","text_tts":"websocket 的关闭码要区分。","text_label":"websocket的关闭码要区分"}
+{"id":"tech2-websocket-18","term":"websocket","read_mode":"word","text_tts":"我先用 websocket 打通链路。","text_label":"我先用websocket打通链路"}
+{"id":"tech2-websocket-19","term":"websocket","read_mode":"word","text_tts":"websocket 的消息顺序要保证。","text_label":"websocket的消息顺序要保证"}
+{"id":"tech2-websocket-20","term":"websocket","read_mode":"word","text_tts":"客户现场部署了 websocket 服务。","text_label":"客户现场部署了websocket服务"}
+{"id":"tech2-websocket-21","term":"websocket","read_mode":"word","text_tts":"websocket 的带宽占用不高。","text_label":"websocket的带宽占用不高"}
+{"id":"tech2-websocket-22","term":"websocket","read_mode":"word","text_tts":"你检查一下 websocket 的连接池。","text_label":"你检查一下websocket的连接池"}
+{"id":"tech2-websocket-23","term":"websocket","read_mode":"word","text_tts":"websocket 的断线重连逻辑要写。","text_label":"websocket的断线重连逻辑要写"}
+{"id":"tech2-websocket-24","term":"websocket","read_mode":"word","text_tts":"我用 websocket 做了实时字幕。","text_label":"我用websocket做了实时字幕"}
+{"id":"tech2-websocket-25","term":"websocket","read_mode":"word","text_tts":"websocket 和 sse 各有取舍。","text_label":"websocket和sse各有取舍"}
+{"id":"tech2-websocket-26","term":"websocket","read_mode":"word","text_tts":"这条延迟是 websocket 层的。","text_label":"这条延迟是websocket层的"}
+{"id":"tech2-websocket-27","term":"websocket","read_mode":"word","text_tts":"你把 websocket 的压测脚本给我。","text_label":"你把websocket的压测脚本给我"}
+{"id":"tech2-websocket-28","term":"websocket","read_mode":"word","text_tts":"websocket 在多节点下要同步。","text_label":"websocket在多节点下要同步"}
+{"id":"tech2-websocket-29","term":"websocket","read_mode":"word","text_tts":"websocket 的结论写进接口文档。","text_label":"websocket的结论写进接口文档"}
+{"id":"tech2-websocket-30","term":"websocket","read_mode":"word","text_tts":"websocket 的测试要覆盖弱网。","text_label":"websocket的测试要覆盖弱网"}
+{"id":"tech2-nginx-01","term":"nginx","read_mode":"word","text_tts":"nginx 是我们的反向代理。","text_label":"nginx是我们的反向代理"}
+{"id":"tech2-nginx-02","term":"nginx","read_mode":"word","text_tts":"nginx 的配置要改转发规则。","text_label":"nginx的配置要改转发规则"}
+{"id":"tech2-nginx-03","term":"nginx","read_mode":"word","text_tts":"你把 nginx 的日志路径发我。","text_label":"你把nginx的日志路径发我"}
+{"id":"tech2-nginx-04","term":"nginx","read_mode":"word","text_tts":"nginx 的静态文件服务很稳。","text_label":"nginx的静态文件服务很稳"}
+{"id":"tech2-nginx-05","term":"nginx","read_mode":"word","text_tts":"nginx 要配置 websocket 升级头。","text_label":"nginx要配置websocket升级头"}
+{"id":"tech2-nginx-06","term":"nginx","read_mode":"word","text_tts":"nginx 的超时要调大。","text_label":"nginx的超时要调大"}
+{"id":"tech2-nginx-07","term":"nginx","read_mode":"word","text_tts":"这个服务前面挂了 nginx。","text_label":"这个服务前面挂了nginx"}
+{"id":"tech2-nginx-08","term":"nginx","read_mode":"word","text_tts":"nginx 的 gzip 要开。","text_label":"nginx的gzip要开"}
+{"id":"tech2-nginx-09","term":"nginx","read_mode":"word","text_tts":"我用 nginx 做过负载均衡。","text_label":"我用nginx做过负载均衡"}
+{"id":"tech2-nginx-10","term":"nginx","read_mode":"word","text_tts":"nginx 的 ssl 证书要更新。","text_label":"nginx的ssl证书要更新"}
+{"id":"tech2-nginx-11","term":"nginx","read_mode":"word","text_tts":"客户要求用 nginx 做网关。","text_label":"客户要求用nginx做网关"}
+{"id":"tech2-nginx-12","term":"nginx","read_mode":"word","text_tts":"nginx 的 upstream 要配健康检查。","text_label":"nginx的upstream要配健康检查"}
+{"id":"tech2-nginx-13","term":"nginx","read_mode":"word","text_tts":"你把 nginx 的配置备份一下。","text_label":"你把nginx的配置备份一下"}
+{"id":"tech2-nginx-14","term":"nginx","read_mode":"word","text_tts":"nginx 的 502 一般是后端挂了。","text_label":"nginx的五零二一般是后端挂了"}
+{"id":"tech2-nginx-15","term":"nginx","read_mode":"word","text_tts":"这条报错是 nginx 的跨域问题。","text_label":"这条报错是nginx的跨域问题"}
+{"id":"tech2-nginx-16","term":"nginx","read_mode":"word","text_tts":"nginx 的进程数要和 cpu 核数对齐。","text_label":"nginx的进程数要和cpu核数对齐"}
+{"id":"tech2-nginx-17","term":"nginx","read_mode":"word","text_tts":"我用 nginx 转发流式接口。","text_label":"我用nginx转发流式接口"}
+{"id":"tech2-nginx-18","term":"nginx","read_mode":"word","text_tts":"nginx 的缓存策略要按路径分。","text_label":"nginx的缓存策略要按路径分"}
+{"id":"tech2-nginx-19","term":"nginx","read_mode":"word","text_tts":"客户现场没有 nginx，直接暴露端口。","text_label":"客户现场没有nginx直接暴露端口"}
+{"id":"tech2-nginx-20","term":"nginx","read_mode":"word","text_tts":"nginx 的版本要固定。","text_label":"nginx的版本要固定"}
+{"id":"tech2-nginx-21","term":"nginx","read_mode":"word","text_tts":"你先确认 nginx 的配置文件位置。","text_label":"你先确认nginx的配置文件位置"}
+{"id":"tech2-nginx-22","term":"nginx","read_mode":"word","text_tts":"nginx 的限流要加上。","text_label":"nginx的限流要加上"}
+{"id":"tech2-nginx-23","term":"nginx","read_mode":"word","text_tts":"我把 nginx 的配置写进部署脚本。","text_label":"我把nginx的配置写进部署脚本"}
+{"id":"tech2-nginx-24","term":"nginx","read_mode":"word","text_tts":"nginx 的日志切割要配。","text_label":"nginx的日志切割要配"}
+{"id":"tech2-nginx-25","term":"nginx","read_mode":"word","text_tts":"nginx 在容器里要挂配置。","text_label":"nginx在容器里要挂配置"}
+{"id":"tech2-nginx-26","term":"nginx","read_mode":"word","text_tts":"这条延迟是 nginx 层的。","text_label":"这条延迟是nginx层的"}
+{"id":"tech2-nginx-27","term":"nginx","read_mode":"word","text_tts":"nginx 的结论写进运维文档。","text_label":"nginx的结论写进运维文档"}
+{"id":"tech2-nginx-28","term":"nginx","read_mode":"word","text_tts":"nginx 和 fastapi 要一起调。","text_label":"nginx和fastapi要一起调"}
+{"id":"tech2-nginx-29","term":"nginx","read_mode":"word","text_tts":"nginx 的重启要平滑。","text_label":"nginx的重启要平滑"}
+{"id":"tech2-nginx-30","term":"nginx","read_mode":"word","text_tts":"nginx 的配置改完要 reload。","text_label":"nginx的配置改完要reload"}
+{"id":"tech2-postgresql-01","term":"postgresql","read_mode":"word","text_tts":"postgresql 是常用的关系型数据库。","text_label":"postgresql是常用的关系型数据库"}
+{"id":"tech2-postgresql-02","term":"postgresql","read_mode":"word","text_tts":"我们的业务数据存在 postgresql。","text_label":"我们的业务数据存在postgresql"}
+{"id":"tech2-postgresql-03","term":"postgresql","read_mode":"word","text_tts":"postgresql 的连接池要配。","text_label":"postgresql的连接池要配"}
+{"id":"tech2-postgresql-04","term":"postgresql","read_mode":"word","text_tts":"你把 postgresql 的备份做一下。","text_label":"你把postgresql的备份做一下"}
+{"id":"tech2-postgresql-05","term":"postgresql","read_mode":"word","text_tts":"postgresql 的索引要优化。","text_label":"postgresql的索引要优化"}
+{"id":"tech2-postgresql-06","term":"postgresql","read_mode":"word","text_tts":"这条查询在 postgresql 上很慢。","text_label":"这条查询在postgresql上很慢"}
+{"id":"tech2-postgresql-07","term":"postgresql","read_mode":"word","text_tts":"postgresql 的事务要控制大小。","text_label":"postgresql的事务要控制大小"}
+{"id":"tech2-postgresql-08","term":"postgresql","read_mode":"word","text_tts":"我用 postgresql 存过标注数据。","text_label":"我用postgresql存过标注数据"}
+{"id":"tech2-postgresql-09","term":"postgresql","read_mode":"word","text_tts":"postgresql 的版本要固定。","text_label":"postgresql的版本要固定"}
+{"id":"tech2-postgresql-10","term":"postgresql","read_mode":"word","text_tts":"客户要求数据放 postgresql。","text_label":"客户要求数据放postgresql"}
+{"id":"tech2-postgresql-11","term":"postgresql","read_mode":"word","text_tts":"postgresql 的慢查询日志要开。","text_label":"postgresql的慢查询日志要开"}
+{"id":"tech2-postgresql-12","term":"postgresql","read_mode":"word","text_tts":"你把 postgresql 的配置发我。","text_label":"你把postgresql的配置发我"}
+{"id":"tech2-postgresql-13","term":"postgresql","read_mode":"word","text_tts":"postgresql 的并发写会锁表。","text_label":"postgresql的并发写会锁表"}
+{"id":"tech2-postgresql-14","term":"postgresql","read_mode":"word","text_tts":"我对比过 postgresql 和 mysql。","text_label":"我对比过postgresql和mysql"}
+{"id":"tech2-postgresql-15","term":"postgresql","read_mode":"word","text_tts":"postgresql 的扩展很好用。","text_label":"postgresql的扩展很好用"}
+{"id":"tech2-postgresql-16","term":"postgresql","read_mode":"word","text_tts":"这条报错是 postgresql 的连接超了。","text_label":"这条报错是postgresql的连接超了"}
+{"id":"tech2-postgresql-17","term":"postgresql","read_mode":"word","text_tts":"postgresql 的数据迁移要停机。","text_label":"postgresql的数据迁移要停机"}
+{"id":"tech2-postgresql-18","term":"postgresql","read_mode":"word","text_tts":"我用 postgresql 做过全文检索。","text_label":"我用postgresql做过全文检索"}
+{"id":"tech2-postgresql-19","term":"postgresql","read_mode":"word","text_tts":"postgresql 的备份要异地一份。","text_label":"postgresql的备份要异地一份"}
+{"id":"tech2-postgresql-20","term":"postgresql","read_mode":"word","text_tts":"客户现场部署了 postgresql。","text_label":"客户现场部署了postgresql"}
+{"id":"tech2-postgresql-21","term":"postgresql","read_mode":"word","text_tts":"postgresql 的内存参数要调。","text_label":"postgresql的内存参数要调"}
+{"id":"tech2-postgresql-22","term":"postgresql","read_mode":"word","text_tts":"你检查一下 postgresql 的磁盘占用。","text_label":"你检查一下postgresql的磁盘占用"}
+{"id":"tech2-postgresql-23","term":"postgresql","read_mode":"word","text_tts":"postgresql 的 json 字段查询很方便。","text_label":"postgresql的json字段查询很方便"}
+{"id":"tech2-postgresql-24","term":"postgresql","read_mode":"word","text_tts":"这版服务从 sqlite 换成了 postgresql。","text_label":"这版服务从sqlite换成了postgresql"}
+{"id":"tech2-postgresql-25","term":"postgresql","read_mode":"word","text_tts":"postgresql 的复制要配置。","text_label":"postgresql的复制要配置"}
+{"id":"tech2-postgresql-26","term":"postgresql","read_mode":"word","text_tts":"这条数据是 postgresql 查出来的。","text_label":"这条数据是postgresql查出来的"}
+{"id":"tech2-postgresql-27","term":"postgresql","read_mode":"word","text_tts":"postgresql 的监控要接上。","text_label":"postgresql的监控要接上"}
+{"id":"tech2-postgresql-28","term":"postgresql","read_mode":"word","text_tts":"你先确认 postgresql 的库名。","text_label":"你先确认postgresql的库名"}
+{"id":"tech2-postgresql-29","term":"postgresql","read_mode":"word","text_tts":"postgresql 的结论写进技术方案。","text_label":"postgresql的结论写进技术方案"}
+{"id":"tech2-postgresql-30","term":"postgresql","read_mode":"word","text_tts":"postgresql 的升级要谨慎。","text_label":"postgresql的升级要谨慎"}
+{"id":"tech2-sqlite-01","term":"sqlite","read_mode":"word","text_tts":"sqlite 是嵌入式的本地数据库。","text_label":"sqlite是嵌入式的本地数据库"}
+{"id":"tech2-sqlite-02","term":"sqlite","read_mode":"word","text_tts":"这个工具的数据存在 sqlite 里。","text_label":"这个工具的数据存在sqlite里"}
+{"id":"tech2-sqlite-03","term":"sqlite","read_mode":"word","text_tts":"sqlite 不需要单独起服务。","text_label":"sqlite不需要单独起服务"}
+{"id":"tech2-sqlite-04","term":"sqlite","read_mode":"word","text_tts":"sqlite 的并发写有限制。","text_label":"sqlite的并发写有限制"}
+{"id":"tech2-sqlite-05","term":"sqlite","read_mode":"word","text_tts":"你把 sqlite 的文件备份一下。","text_label":"你把sqlite的文件备份一下"}
+{"id":"tech2-sqlite-06","term":"sqlite","read_mode":"word","text_tts":"sqlite 的查询速度很快。","text_label":"sqlite的查询速度很快"}
+{"id":"tech2-sqlite-07","term":"sqlite","read_mode":"word","text_tts":"这条报错是 sqlite 的锁冲突。","text_label":"这条报错是sqlite的锁冲突"}
+{"id":"tech2-sqlite-08","term":"sqlite","read_mode":"word","text_tts":"我用 sqlite 存过配置和日志。","text_label":"我用sqlite存过配置和日志"}
+{"id":"tech2-sqlite-09","term":"sqlite","read_mode":"word","text_tts":"sqlite 的版本要考虑兼容。","text_label":"sqlite的版本要考虑兼容"}
+{"id":"tech2-sqlite-10","term":"sqlite","read_mode":"word","text_tts":"客户现场用 sqlite 更省事。","text_label":"客户现场用sqlite更省事"}
+{"id":"tech2-sqlite-11","term":"sqlite","read_mode":"word","text_tts":"sqlite 的表结构要迁移。","text_label":"sqlite的表结构要迁移"}
+{"id":"tech2-sqlite-12","term":"sqlite","read_mode":"word","text_tts":"你把 sqlite 的数据导出来看看。","text_label":"你把sqlite的数据导出来看看"}
+{"id":"tech2-sqlite-13","term":"sqlite","read_mode":"word","text_tts":"sqlite 不适合高并发场景。","text_label":"sqlite不适合高并发场景"}
+{"id":"tech2-sqlite-14","term":"sqlite","read_mode":"word","text_tts":"我对比过 sqlite 和 postgresql。","text_label":"我对比过sqlite和postgresql"}
+{"id":"tech2-sqlite-15","term":"sqlite","read_mode":"word","text_tts":"sqlite 的文件会越来越大。","text_label":"sqlite的文件会越来越大"}
+{"id":"tech2-sqlite-16","term":"sqlite","read_mode":"word","text_tts":"这条数据在 sqlite 里查不到。","text_label":"这条数据在sqlite里查不到"}
+{"id":"tech2-sqlite-17","term":"sqlite","read_mode":"word","text_tts":"sqlite 的事务要显式提交。","text_label":"sqlite的事务要显式提交"}
+{"id":"tech2-sqlite-18","term":"sqlite","read_mode":"word","text_tts":"我用 sqlite 做过离线工具。","text_label":"我用sqlite做过离线工具"}
+{"id":"tech2-sqlite-19","term":"sqlite","read_mode":"word","text_tts":"sqlite 的备份要停写。","text_label":"sqlite的备份要停写"}
+{"id":"tech2-sqlite-20","term":"sqlite","read_mode":"word","text_tts":"客户要求数据落 sqlite。","text_label":"客户要求数据落sqlite"}
+{"id":"tech2-sqlite-21","term":"sqlite","read_mode":"word","text_tts":"sqlite 的索引要建对。","text_label":"sqlite的索引要建对"}
+{"id":"tech2-sqlite-22","term":"sqlite","read_mode":"word","text_tts":"你检查一下 sqlite 的完整性。","text_label":"你检查一下sqlite的完整性"}
+{"id":"tech2-sqlite-23","term":"sqlite","read_mode":"word","text_tts":"sqlite 的跨平台兼容性好。","text_label":"sqlite的跨平台兼容性好"}
+{"id":"tech2-sqlite-24","term":"sqlite","read_mode":"word","text_tts":"这版工具从文件换成了 sqlite。","text_label":"这版工具从文件换成了sqlite"}
+{"id":"tech2-sqlite-25","term":"sqlite","read_mode":"word","text_tts":"sqlite 的写入要批量做。","text_label":"sqlite的写入要批量做"}
+{"id":"tech2-sqlite-26","term":"sqlite","read_mode":"word","text_tts":"这条报错是 sqlite 的版本问题。","text_label":"这条报错是sqlite的版本问题"}
+{"id":"tech2-sqlite-27","term":"sqlite","read_mode":"word","text_tts":"sqlite 的监控很难做。","text_label":"sqlite的监控很难做"}
+{"id":"tech2-sqlite-28","term":"sqlite","read_mode":"word","text_tts":"你先确认 sqlite 的路径。","text_label":"你先确认sqlite的路径"}
+{"id":"tech2-sqlite-29","term":"sqlite","read_mode":"word","text_tts":"sqlite 的结论写进工具说明。","text_label":"sqlite的结论写进工具说明"}
+{"id":"tech2-sqlite-30","term":"sqlite","read_mode":"word","text_tts":"sqlite 的迁移脚本要测试。","text_label":"sqlite的迁移脚本要测试"}

@@ -1,0 +1,210 @@
+{"id": "tech3-spark-01", "term": "spark", "read_mode": "word", "text_tts": "spark 是大数据计算框架。", "text_label": "spark 是大数据计算框架"}
+{"id": "tech3-spark-02", "term": "spark", "read_mode": "word", "text_tts": "我们用 spark 跑批处理。", "text_label": "我们用 spark 跑批处理"}
+{"id": "tech3-spark-03", "term": "spark", "read_mode": "word", "text_tts": "spark 的任务要调内存。", "text_label": "spark 的任务要调内存"}
+{"id": "tech3-spark-04", "term": "spark", "read_mode": "word", "text_tts": "spark 的 shuffle 很吃磁盘。", "text_label": "spark 的 shuffle 很吃磁盘"}
+{"id": "tech3-spark-05", "term": "spark", "read_mode": "word", "text_tts": "这条任务在 spark 上跑了两小时。", "text_label": "这条任务在 spark 上跑了两小时"}
+{"id": "tech3-spark-06", "term": "spark", "read_mode": "word", "text_tts": "spark 的版本要和集群对齐。", "text_label": "spark 的版本要和集群对齐"}
+{"id": "tech3-spark-07", "term": "spark", "read_mode": "word", "text_tts": "你把 spark 的作业配置发我。", "text_label": "你把 spark 的作业配置发我"}
+{"id": "tech3-spark-08", "term": "spark", "read_mode": "word", "text_tts": "spark 的并行度要调。", "text_label": "spark 的并行度要调"}
+{"id": "tech3-spark-09", "term": "spark", "read_mode": "word", "text_tts": "spark 的日志要留。", "text_label": "spark 的日志要留"}
+{"id": "tech3-spark-10", "term": "spark", "read_mode": "word", "text_tts": "我用 spark 做过数据清洗。", "text_label": "我用 spark 做过数据清洗"}
+{"id": "tech3-spark-11", "term": "spark", "read_mode": "word", "text_tts": "spark 的 sql 很好用。", "text_label": "spark 的 sql 很好用"}
+{"id": "tech3-spark-12", "term": "spark", "read_mode": "word", "text_tts": "spark 的 checkpoint 要配。", "text_label": "spark 的 checkpoint 要配"}
+{"id": "tech3-spark-13", "term": "spark", "read_mode": "word", "text_tts": "这条数据从 spark 出的。", "text_label": "这条数据从 spark 出的"}
+{"id": "tech3-spark-14", "term": "spark", "read_mode": "word", "text_tts": "spark 的监控要接。", "text_label": "spark 的监控要接"}
+{"id": "tech3-spark-15", "term": "spark", "read_mode": "word", "text_tts": "你先用 spark 跑一个小任务。", "text_label": "你先用 spark 跑一个小任务"}
+{"id": "tech3-spark-16", "term": "spark", "read_mode": "word", "text_tts": "spark 的分区要设合理。", "text_label": "spark 的分区要设合理"}
+{"id": "tech3-spark-17", "term": "spark", "read_mode": "word", "text_tts": "spark 的序列化要选。", "text_label": "spark 的序列化要选"}
+{"id": "tech3-spark-18", "term": "spark", "read_mode": "word", "text_tts": "spark 对内存要求高。", "text_label": "spark 对内存要求高"}
+{"id": "tech3-spark-19", "term": "spark", "read_mode": "word", "text_tts": "我把 spark 写进方案。", "text_label": "我把 spark 写进方案"}
+{"id": "tech3-spark-20", "term": "spark", "read_mode": "word", "text_tts": "spark 的调优很花时间。", "text_label": "spark 的调优很花时间"}
+{"id": "tech3-spark-21", "term": "spark", "read_mode": "word", "text_tts": "spark 的吞吐看集群。", "text_label": "spark 的吞吐看集群"}
+{"id": "tech3-spark-22", "term": "spark", "read_mode": "word", "text_tts": "客户现场用 spark。", "text_label": "客户现场用 spark"}
+{"id": "tech3-spark-23", "term": "spark", "read_mode": "word", "text_tts": "spark 的结论写进报告。", "text_label": "spark 的结论写进报告"}
+{"id": "tech3-spark-24", "term": "spark", "read_mode": "word", "text_tts": "spark 的容错要测。", "text_label": "spark 的容错要测"}
+{"id": "tech3-spark-25", "term": "spark", "read_mode": "word", "text_tts": "你先确认 spark 的版本。", "text_label": "你先确认 spark 的版本"}
+{"id": "tech3-spark-26", "term": "spark", "read_mode": "word", "text_tts": "spark 的坑在内存。", "text_label": "spark 的坑在内存"}
+{"id": "tech3-spark-27", "term": "spark", "read_mode": "word", "text_tts": "spark 的文档很全。", "text_label": "spark 的文档很全"}
+{"id": "tech3-spark-28", "term": "spark", "read_mode": "word", "text_tts": "spark 适合离线计算。", "text_label": "spark 适合离线计算"}
+{"id": "tech3-spark-29", "term": "spark", "read_mode": "word", "text_tts": "spark 的扩展性好。", "text_label": "spark 的扩展性好"}
+{"id": "tech3-spark-30", "term": "spark", "read_mode": "word", "text_tts": "spark 的成本看集群。", "text_label": "spark 的成本看集群"}
+{"id": "tech3-flink-01", "term": "flink", "read_mode": "word", "text_tts": "flink 是流式计算框架。", "text_label": "flink 是流式计算框架"}
+{"id": "tech3-flink-02", "term": "flink", "read_mode": "word", "text_tts": "我们用 flink 做实时统计。", "text_label": "我们用 flink 做实时统计"}
+{"id": "tech3-flink-03", "term": "flink", "read_mode": "word", "text_tts": "flink 的窗口要设计。", "text_label": "flink 的窗口要设计"}
+{"id": "tech3-flink-04", "term": "flink", "read_mode": "word", "text_tts": "flink 的状态要管。", "text_label": "flink 的状态要管"}
+{"id": "tech3-flink-05", "term": "flink", "read_mode": "word", "text_tts": "这条任务在 flink 上跑。", "text_label": "这条任务在 flink 上跑"}
+{"id": "tech3-flink-06", "term": "flink", "read_mode": "word", "text_tts": "flink 的 checkpoint 要配。", "text_label": "flink 的 checkpoint 要配"}
+{"id": "tech3-flink-07", "term": "flink", "read_mode": "word", "text_tts": "你把 flink 的作业发我。", "text_label": "你把 flink 的作业发我"}
+{"id": "tech3-flink-08", "term": "flink", "read_mode": "word", "text_tts": "flink 的并行度要调。", "text_label": "flink 的并行度要调"}
+{"id": "tech3-flink-09", "term": "flink", "read_mode": "word", "text_tts": "flink 的延迟很低。", "text_label": "flink 的延迟很低"}
+{"id": "tech3-flink-10", "term": "flink", "read_mode": "word", "text_tts": "我用 flink 做过实时管道。", "text_label": "我用 flink 做过实时管道"}
+{"id": "tech3-flink-11", "term": "flink", "read_mode": "word", "text_tts": "flink 的版本要对齐。", "text_label": "flink 的版本要对齐"}
+{"id": "tech3-flink-12", "term": "flink", "read_mode": "word", "text_tts": "flink 的背压要监控。", "text_label": "flink 的背压要监控"}
+{"id": "tech3-flink-13", "term": "flink", "read_mode": "word", "text_tts": "这条数据从 flink 出的。", "text_label": "这条数据从 flink 出的"}
+{"id": "tech3-flink-14", "term": "flink", "read_mode": "word", "text_tts": "flink 的日志要看算子。", "text_label": "flink 的日志要看算子"}
+{"id": "tech3-flink-15", "term": "flink", "read_mode": "word", "text_tts": "你先用 flink 跑通一条流。", "text_label": "你先用 flink 跑通一条流"}
+{"id": "tech3-flink-16", "term": "flink", "read_mode": "word", "text_tts": "flink 的水位线要理解。", "text_label": "flink 的水位线要理解"}
+{"id": "tech3-flink-17", "term": "flink", "read_mode": "word", "text_tts": "flink 的容错靠状态。", "text_label": "flink 的容错靠状态"}
+{"id": "tech3-flink-18", "term": "flink", "read_mode": "word", "text_tts": "flink 对资源要求高。", "text_label": "flink 对资源要求高"}
+{"id": "tech3-flink-19", "term": "flink", "read_mode": "word", "text_tts": "我把 flink 写进架构。", "text_label": "我把 flink 写进架构"}
+{"id": "tech3-flink-20", "term": "flink", "read_mode": "word", "text_tts": "flink 的运维有门槛。", "text_label": "flink 的运维有门槛"}
+{"id": "tech3-flink-21", "term": "flink", "read_mode": "word", "text_tts": "flink 的吞吐看集群。", "text_label": "flink 的吞吐看集群"}
+{"id": "tech3-flink-22", "term": "flink", "read_mode": "word", "text_tts": "客户现场用 flink。", "text_label": "客户现场用 flink"}
+{"id": "tech3-flink-23", "term": "flink", "read_mode": "word", "text_tts": "flink 的结论写进方案。", "text_label": "flink 的结论写进方案"}
+{"id": "tech3-flink-24", "term": "flink", "read_mode": "word", "text_tts": "flink 的容错要测。", "text_label": "flink 的容错要测"}
+{"id": "tech3-flink-25", "term": "flink", "read_mode": "word", "text_tts": "你先确认 flink 的版本。", "text_label": "你先确认 flink 的版本"}
+{"id": "tech3-flink-26", "term": "flink", "read_mode": "word", "text_tts": "flink 的坑在状态。", "text_label": "flink 的坑在状态"}
+{"id": "tech3-flink-27", "term": "flink", "read_mode": "word", "text_tts": "flink 的文档很细。", "text_label": "flink 的文档很细"}
+{"id": "tech3-flink-28", "term": "flink", "read_mode": "word", "text_tts": "flink 适合实时计算。", "text_label": "flink 适合实时计算"}
+{"id": "tech3-flink-29", "term": "flink", "read_mode": "word", "text_tts": "flink 的扩展性好。", "text_label": "flink 的扩展性好"}
+{"id": "tech3-flink-30", "term": "flink", "read_mode": "word", "text_tts": "flink 的成本看集群。", "text_label": "flink 的成本看集群"}
+{"id": "tech3-hive-01", "term": "hive", "read_mode": "word", "text_tts": "hive 是数据仓库的查询层。", "text_label": "hive 是数据仓库的查询层"}
+{"id": "tech3-hive-02", "term": "hive", "read_mode": "word", "text_tts": "我们用 hive 管离线表。", "text_label": "我们用 hive 管离线表"}
+{"id": "tech3-hive-03", "term": "hive", "read_mode": "word", "text_tts": "hive 的分区要设计。", "text_label": "hive 的分区要设计"}
+{"id": "tech3-hive-04", "term": "hive", "read_mode": "word", "text_tts": "hive 的查询会跑很久。", "text_label": "hive 的查询会跑很久"}
+{"id": "tech3-hive-05", "term": "hive", "read_mode": "word", "text_tts": "这条查询在 hive 上很慢。", "text_label": "这条查询在 hive 上很慢"}
+{"id": "tech3-hive-06", "term": "hive", "read_mode": "word", "text_tts": "hive 的元数据要备份。", "text_label": "hive 的元数据要备份"}
+{"id": "tech3-hive-07", "term": "hive", "read_mode": "word", "text_tts": "你把 hive 的表结构发我。", "text_label": "你把 hive 的表结构发我"}
+{"id": "tech3-hive-08", "term": "hive", "read_mode": "word", "text_tts": "hive 的版本要对齐。", "text_label": "hive 的版本要对齐"}
+{"id": "tech3-hive-09", "term": "hive", "read_mode": "word", "text_tts": "hive 的存储格式要选。", "text_label": "hive 的存储格式要选"}
+{"id": "tech3-hive-10", "term": "hive", "read_mode": "word", "text_tts": "我用 hive 做过报表。", "text_label": "我用 hive 做过报表"}
+{"id": "tech3-hive-11", "term": "hive", "read_mode": "word", "text_tts": "hive 的权限要按库分。", "text_label": "hive 的权限要按库分"}
+{"id": "tech3-hive-12", "term": "hive", "read_mode": "word", "text_tts": "hive 的小文件要合并。", "text_label": "hive 的小文件要合并"}
+{"id": "tech3-hive-13", "term": "hive", "read_mode": "word", "text_tts": "这条数据在 hive 里。", "text_label": "这条数据在 hive 里"}
+{"id": "tech3-hive-14", "term": "hive", "read_mode": "word", "text_tts": "hive 的日志要留。", "text_label": "hive 的日志要留"}
+{"id": "tech3-hive-15", "term": "hive", "read_mode": "word", "text_tts": "你先在 hive 里跑一条查询。", "text_label": "你先在 hive 里跑一条查询"}
+{"id": "tech3-hive-16", "term": "hive", "read_mode": "word", "text_tts": "hive 的分桶要用上。", "text_label": "hive 的分桶要用上"}
+{"id": "tech3-hive-17", "term": "hive", "read_mode": "word", "text_tts": "hive 的参数要调。", "text_label": "hive 的参数要调"}
+{"id": "tech3-hive-18", "term": "hive", "read_mode": "word", "text_tts": "hive 对新版本兼容一般。", "text_label": "hive 对新版本兼容一般"}
+{"id": "tech3-hive-19", "term": "hive", "read_mode": "word", "text_tts": "我把 hive 写进方案。", "text_label": "我把 hive 写进方案"}
+{"id": "tech3-hive-20", "term": "hive", "read_mode": "word", "text_tts": "hive 的运维看元数据。", "text_label": "hive 的运维看元数据"}
+{"id": "tech3-hive-21", "term": "hive", "read_mode": "word", "text_tts": "hive 的吞吐看集群。", "text_label": "hive 的吞吐看集群"}
+{"id": "tech3-hive-22", "term": "hive", "read_mode": "word", "text_tts": "客户现场用 hive。", "text_label": "客户现场用 hive"}
+{"id": "tech3-hive-23", "term": "hive", "read_mode": "word", "text_tts": "hive 的结论写进文档。", "text_label": "hive 的结论写进文档"}
+{"id": "tech3-hive-24", "term": "hive", "read_mode": "word", "text_tts": "hive 的容错要测。", "text_label": "hive 的容错要测"}
+{"id": "tech3-hive-25", "term": "hive", "read_mode": "word", "text_tts": "你先确认 hive 的版本。", "text_label": "你先确认 hive 的版本"}
+{"id": "tech3-hive-26", "term": "hive", "read_mode": "word", "text_tts": "hive 的坑在小文件。", "text_label": "hive 的坑在小文件"}
+{"id": "tech3-hive-27", "term": "hive", "read_mode": "word", "text_tts": "hive 的文档很全。", "text_label": "hive 的文档很全"}
+{"id": "tech3-hive-28", "term": "hive", "read_mode": "word", "text_tts": "hive 适合离线分析。", "text_label": "hive 适合离线分析"}
+{"id": "tech3-hive-29", "term": "hive", "read_mode": "word", "text_tts": "hive 的扩展性一般。", "text_label": "hive 的扩展性一般"}
+{"id": "tech3-hive-30", "term": "hive", "read_mode": "word", "text_tts": "hive 的成本看集群。", "text_label": "hive 的成本看集群"}
+{"id": "tech3-airflow-01", "term": "airflow", "read_mode": "word", "text_tts": "airflow 是任务调度平台。", "text_label": "airflow 是任务调度平台"}
+{"id": "tech3-airflow-02", "term": "airflow", "read_mode": "word", "text_tts": "我们用 airflow 排数据任务。", "text_label": "我们用 airflow 排数据任务"}
+{"id": "tech3-airflow-03", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的 dag 要写清楚。", "text_label": "airflow 的 dag 要写清楚"}
+{"id": "tech3-airflow-04", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的依赖要配。", "text_label": "airflow 的依赖要配"}
+{"id": "tech3-airflow-05", "term": "airflow", "read_mode": "word", "text_tts": "这条任务在 airflow 上失败了。", "text_label": "这条任务在 airflow 上失败了"}
+{"id": "tech3-airflow-06", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的调度有延迟。", "text_label": "airflow 的调度有延迟"}
+{"id": "tech3-airflow-07", "term": "airflow", "read_mode": "word", "text_tts": "你把 airflow 的 dag 发我。", "text_label": "你把 airflow 的 dag 发我"}
+{"id": "tech3-airflow-08", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的版本要固定。", "text_label": "airflow 的版本要固定"}
+{"id": "tech3-airflow-09", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的日志在数据库里。", "text_label": "airflow 的日志在数据库里"}
+{"id": "tech3-airflow-10", "term": "airflow", "read_mode": "word", "text_tts": "我用 airflow 排过离线任务。", "text_label": "我用 airflow 排过离线任务"}
+{"id": "tech3-airflow-11", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的界面好用。", "text_label": "airflow 的界面好用"}
+{"id": "tech3-airflow-12", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的执行器要选。", "text_label": "airflow 的执行器要选"}
+{"id": "tech3-airflow-13", "term": "airflow", "read_mode": "word", "text_tts": "这条任务是 airflow 触发的。", "text_label": "这条任务是 airflow 触发的"}
+{"id": "tech3-airflow-14", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的告警要配。", "text_label": "airflow 的告警要配"}
+{"id": "tech3-airflow-15", "term": "airflow", "read_mode": "word", "text_tts": "你先用 airflow 跑一个 dag。", "text_label": "你先用 airflow 跑一个 dag"}
+{"id": "tech3-airflow-16", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的变量要集中管。", "text_label": "airflow 的变量要集中管"}
+{"id": "tech3-airflow-17", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的权限要分。", "text_label": "airflow 的权限要分"}
+{"id": "tech3-airflow-18", "term": "airflow", "read_mode": "word", "text_tts": "airflow 对重跑要设计。", "text_label": "airflow 对重跑要设计"}
+{"id": "tech3-airflow-19", "term": "airflow", "read_mode": "word", "text_tts": "我把 airflow 写进方案。", "text_label": "我把 airflow 写进方案"}
+{"id": "tech3-airflow-20", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的部署不轻。", "text_label": "airflow 的部署不轻"}
+{"id": "tech3-airflow-21", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的吞吐看执行器。", "text_label": "airflow 的吞吐看执行器"}
+{"id": "tech3-airflow-22", "term": "airflow", "read_mode": "word", "text_tts": "客户现场用 airflow。", "text_label": "客户现场用 airflow"}
+{"id": "tech3-airflow-23", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的结论写进文档。", "text_label": "airflow 的结论写进文档"}
+{"id": "tech3-airflow-24", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的容错要测。", "text_label": "airflow 的容错要测"}
+{"id": "tech3-airflow-25", "term": "airflow", "read_mode": "word", "text_tts": "你先确认 airflow 的版本。", "text_label": "你先确认 airflow 的版本"}
+{"id": "tech3-airflow-26", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的坑在时区。", "text_label": "airflow 的坑在时区"}
+{"id": "tech3-airflow-27", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的文档很全。", "text_label": "airflow 的文档很全"}
+{"id": "tech3-airflow-28", "term": "airflow", "read_mode": "word", "text_tts": "airflow 适合离线调度。", "text_label": "airflow 适合离线调度"}
+{"id": "tech3-airflow-29", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的扩展性好。", "text_label": "airflow 的扩展性好"}
+{"id": "tech3-airflow-30", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的成本看部署。", "text_label": "airflow 的成本看部署"}
+{"id": "tech3-dbt-01", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 是数据转换工具。", "text_label": "dbt 是数据转换工具"}
+{"id": "tech3-dbt-02", "term": "dbt", "read_mode": "letters", "text_tts": "我们用 dbt 管 sql 模型。", "text_label": "我们用 dbt 管 sql 模型"}
+{"id": "tech3-dbt-03", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的模型要分层。", "text_label": "dbt 的模型要分层"}
+{"id": "tech3-dbt-04", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的测试要写。", "text_label": "dbt 的测试要写"}
+{"id": "tech3-dbt-05", "term": "dbt", "read_mode": "letters", "text_tts": "这条模型在 dbt 上跑。", "text_label": "这条模型在 dbt 上跑"}
+{"id": "tech3-dbt-06", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的文档能自动生成。", "text_label": "dbt 的文档能自动生成"}
+{"id": "tech3-dbt-07", "term": "dbt", "read_mode": "letters", "text_tts": "你把 dbt 的项目发我。", "text_label": "你把 dbt 的项目发我"}
+{"id": "tech3-dbt-08", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的版本要固定。", "text_label": "dbt 的版本要固定"}
+{"id": "tech3-dbt-09", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的依赖要声明。", "text_label": "dbt 的依赖要声明"}
+{"id": "tech3-dbt-10", "term": "dbt", "read_mode": "letters", "text_tts": "我用 dbt 做过指标层。", "text_label": "我用 dbt 做过指标层"}
+{"id": "tech3-dbt-11", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的增量模型要配。", "text_label": "dbt 的增量模型要配"}
+{"id": "tech3-dbt-12", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的 lineage 很好用。", "text_label": "dbt 的 lineage 很好用"}
+{"id": "tech3-dbt-13", "term": "dbt", "read_mode": "letters", "text_tts": "这条数据是 dbt 出的。", "text_label": "这条数据是 dbt 出的"}
+{"id": "tech3-dbt-14", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的日志要留。", "text_label": "dbt 的日志要留"}
+{"id": "tech3-dbt-15", "term": "dbt", "read_mode": "letters", "text_tts": "你先用 dbt 跑一次。", "text_label": "你先用 dbt 跑一次"}
+{"id": "tech3-dbt-16", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的 profile 要配。", "text_label": "dbt 的 profile 要配"}
+{"id": "tech3-dbt-17", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的权限要分。", "text_label": "dbt 的权限要分"}
+{"id": "tech3-dbt-18", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 对 sql 方言要适配。", "text_label": "dbt 对 sql 方言要适配"}
+{"id": "tech3-dbt-19", "term": "dbt", "read_mode": "letters", "text_tts": "我把 dbt 写进方案。", "text_label": "我把 dbt 写进方案"}
+{"id": "tech3-dbt-20", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的学习成本不高。", "text_label": "dbt 的学习成本不高"}
+{"id": "tech3-dbt-21", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的吞吐看仓库。", "text_label": "dbt 的吞吐看仓库"}
+{"id": "tech3-dbt-22", "term": "dbt", "read_mode": "letters", "text_tts": "客户现场用 dbt。", "text_label": "客户现场用 dbt"}
+{"id": "tech3-dbt-23", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的结论写进文档。", "text_label": "dbt 的结论写进文档"}
+{"id": "tech3-dbt-24", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的容错要测。", "text_label": "dbt 的容错要测"}
+{"id": "tech3-dbt-25", "term": "dbt", "read_mode": "letters", "text_tts": "你先确认 dbt 的版本。", "text_label": "你先确认 dbt 的版本"}
+{"id": "tech3-dbt-26", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的坑在增量。", "text_label": "dbt 的坑在增量"}
+{"id": "tech3-dbt-27", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的文档清楚。", "text_label": "dbt 的文档清楚"}
+{"id": "tech3-dbt-28", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 适合数据建模。", "text_label": "dbt 适合数据建模"}
+{"id": "tech3-dbt-29", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的扩展性好。", "text_label": "dbt 的扩展性好"}
+{"id": "tech3-dbt-30", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的成本低。", "text_label": "dbt 的成本低"}
+{"id": "tech3-doris-01", "term": "doris", "read_mode": "word", "text_tts": "doris 是国产的分析型数据库。", "text_label": "doris 是国产的分析型数据库"}
+{"id": "tech3-doris-02", "term": "doris", "read_mode": "word", "text_tts": "我们用 doris 做实时报表。", "text_label": "我们用 doris 做实时报表"}
+{"id": "tech3-doris-03", "term": "doris", "read_mode": "word", "text_tts": "doris 的建表要设计。", "text_label": "doris 的建表要设计"}
+{"id": "tech3-doris-04", "term": "doris", "read_mode": "word", "text_tts": "doris 的导入有几种方式。", "text_label": "doris 的导入有几种方式"}
+{"id": "tech3-doris-05", "term": "doris", "read_mode": "word", "text_tts": "这条查询在 doris 上很快。", "text_label": "这条查询在 doris 上很快"}
+{"id": "tech3-doris-06", "term": "doris", "read_mode": "word", "text_tts": "doris 的版本要固定。", "text_label": "doris 的版本要固定"}
+{"id": "tech3-doris-07", "term": "doris", "read_mode": "word", "text_tts": "你把 doris 的表结构发我。", "text_label": "你把 doris 的表结构发我"}
+{"id": "tech3-doris-08", "term": "doris", "read_mode": "word", "text_tts": "doris 的副本要配。", "text_label": "doris 的副本要配"}
+{"id": "tech3-doris-09", "term": "doris", "read_mode": "word", "text_tts": "doris 的延迟很低。", "text_label": "doris 的延迟很低"}
+{"id": "tech3-doris-10", "term": "doris", "read_mode": "word", "text_tts": "我用 doris 做过看板。", "text_label": "我用 doris 做过看板"}
+{"id": "tech3-doris-11", "term": "doris", "read_mode": "word", "text_tts": "doris 的 sql 兼容 mysql。", "text_label": "doris 的 sql 兼容 mysql"}
+{"id": "tech3-doris-12", "term": "doris", "read_mode": "word", "text_tts": "doris 的内存要留足。", "text_label": "doris 的内存要留足"}
+{"id": "tech3-doris-13", "term": "doris", "read_mode": "word", "text_tts": "这条数据在 doris 里。", "text_label": "这条数据在 doris 里"}
+{"id": "tech3-doris-14", "term": "doris", "read_mode": "word", "text_tts": "doris 的监控要接。", "text_label": "doris 的监控要接"}
+{"id": "tech3-doris-15", "term": "doris", "read_mode": "word", "text_tts": "你先用 doris 跑一条查询。", "text_label": "你先用 doris 跑一条查询"}
+{"id": "tech3-doris-16", "term": "doris", "read_mode": "word", "text_tts": "doris 的分区分桶要设计。", "text_label": "doris 的分区分桶要设计"}
+{"id": "tech3-doris-17", "term": "doris", "read_mode": "word", "text_tts": "doris 的权限要配。", "text_label": "doris 的权限要配"}
+{"id": "tech3-doris-18", "term": "doris", "read_mode": "word", "text_tts": "doris 对高并发支持好。", "text_label": "doris 对高并发支持好"}
+{"id": "tech3-doris-19", "term": "doris", "read_mode": "word", "text_tts": "我把 doris 写进选型。", "text_label": "我把 doris 写进选型"}
+{"id": "tech3-doris-20", "term": "doris", "read_mode": "word", "text_tts": "doris 的运维不算轻。", "text_label": "doris 的运维不算轻"}
+{"id": "tech3-doris-21", "term": "doris", "read_mode": "word", "text_tts": "doris 的吞吐看集群。", "text_label": "doris 的吞吐看集群"}
+{"id": "tech3-doris-22", "term": "doris", "read_mode": "word", "text_tts": "客户现场用 doris。", "text_label": "客户现场用 doris"}
+{"id": "tech3-doris-23", "term": "doris", "read_mode": "word", "text_tts": "doris 的结论写进方案。", "text_label": "doris 的结论写进方案"}
+{"id": "tech3-doris-24", "term": "doris", "read_mode": "word", "text_tts": "doris 的容错要测。", "text_label": "doris 的容错要测"}
+{"id": "tech3-doris-25", "term": "doris", "read_mode": "word", "text_tts": "你先确认 doris 的版本。", "text_label": "你先确认 doris 的版本"}
+{"id": "tech3-doris-26", "term": "doris", "read_mode": "word", "text_tts": "doris 的坑在导入。", "text_label": "doris 的坑在导入"}
+{"id": "tech3-doris-27", "term": "doris", "read_mode": "word", "text_tts": "doris 的文档中文全。", "text_label": "doris 的文档中文全"}
+{"id": "tech3-doris-28", "term": "doris", "read_mode": "word", "text_tts": "doris 适合实时分析。", "text_label": "doris 适合实时分析"}
+{"id": "tech3-doris-29", "term": "doris", "read_mode": "word", "text_tts": "doris 的扩展性好。", "text_label": "doris 的扩展性好"}
+{"id": "tech3-doris-30", "term": "doris", "read_mode": "word", "text_tts": "doris 的成本看集群。", "text_label": "doris 的成本看集群"}
+{"id": "tech3-starrocks-01", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 是国产的 olap 数据库。", "text_label": "starrocks 是国产的 olap 数据库"}
+{"id": "tech3-starrocks-02", "term": "starrocks", "read_mode": "word", "text_tts": "我们用 starrocks 做分析。", "text_label": "我们用 starrocks 做分析"}
+{"id": "tech3-starrocks-03", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的建表模型要选。", "text_label": "starrocks 的建表模型要选"}
+{"id": "tech3-starrocks-04", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的导入要配。", "text_label": "starrocks 的导入要配"}
+{"id": "tech3-starrocks-05", "term": "starrocks", "read_mode": "word", "text_tts": "这条查询在 starrocks 上秒出。", "text_label": "这条查询在 starrocks 上秒出"}
+{"id": "tech3-starrocks-06", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的版本要固定。", "text_label": "starrocks 的版本要固定"}
+{"id": "tech3-starrocks-07", "term": "starrocks", "read_mode": "word", "text_tts": "你把 starrocks 的表结构发我。", "text_label": "你把 starrocks 的表结构发我"}
+{"id": "tech3-starrocks-08", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的副本要配。", "text_label": "starrocks 的副本要配"}
+{"id": "tech3-starrocks-09", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的延迟很低。", "text_label": "starrocks 的延迟很低"}
+{"id": "tech3-starrocks-10", "term": "starrocks", "read_mode": "word", "text_tts": "我用 starrocks 做过报表。", "text_label": "我用 starrocks 做过报表"}
+{"id": "tech3-starrocks-11", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的物化视图很好用。", "text_label": "starrocks 的物化视图很好用"}
+{"id": "tech3-starrocks-12", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的内存要留足。", "text_label": "starrocks 的内存要留足"}
+{"id": "tech3-starrocks-13", "term": "starrocks", "read_mode": "word", "text_tts": "这条数据在 starrocks 里。", "text_label": "这条数据在 starrocks 里"}
+{"id": "tech3-starrocks-14", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的监控要接。", "text_label": "starrocks 的监控要接"}
+{"id": "tech3-starrocks-15", "term": "starrocks", "read_mode": "word", "text_tts": "你先用 starrocks 跑一条查询。", "text_label": "你先用 starrocks 跑一条查询"}
+{"id": "tech3-starrocks-16", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的分区要设计。", "text_label": "starrocks 的分区要设计"}
+{"id": "tech3-starrocks-17", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的权限要配。", "text_label": "starrocks 的权限要配"}
+{"id": "tech3-starrocks-18", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 对高并发支持好。", "text_label": "starrocks 对高并发支持好"}
+{"id": "tech3-starrocks-19", "term": "starrocks", "read_mode": "word", "text_tts": "我把 starrocks 写进选型。", "text_label": "我把 starrocks 写进选型"}
+{"id": "tech3-starrocks-20", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的运维不难。", "text_label": "starrocks 的运维不难"}
+{"id": "tech3-starrocks-21", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的吞吐看集群。", "text_label": "starrocks 的吞吐看集群"}
+{"id": "tech3-starrocks-22", "term": "starrocks", "read_mode": "word", "text_tts": "客户现场用 starrocks。", "text_label": "客户现场用 starrocks"}
+{"id": "tech3-starrocks-23", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的结论写进方案。", "text_label": "starrocks 的结论写进方案"}
+{"id": "tech3-starrocks-24", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的容错要测。", "text_label": "starrocks 的容错要测"}
+{"id": "tech3-starrocks-25", "term": "starrocks", "read_mode": "word", "text_tts": "你先确认 starrocks 的版本。", "text_label": "你先确认 starrocks 的版本"}
+{"id": "tech3-starrocks-26", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的坑在导入。", "text_label": "starrocks 的坑在导入"}
+{"id": "tech3-starrocks-27", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的文档中文全。", "text_label": "starrocks 的文档中文全"}
+{"id": "tech3-starrocks-28", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 适合实时分析。", "text_label": "starrocks 适合实时分析"}
+{"id": "tech3-starrocks-29", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的扩展性好。", "text_label": "starrocks 的扩展性好"}
+{"id": "tech3-starrocks-30", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的成本看集群。", "text_label": "starrocks 的成本看集群"}

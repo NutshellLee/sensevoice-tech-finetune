@@ -1,0 +1,210 @@
+{"id": "tech3-langsmith-01", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 是用来调试 agent 的平台。", "text_label": "langsmith 是用来调试 agent 的平台"}
+{"id": "tech3-langsmith-02", "term": "langsmith", "read_mode": "word", "text_tts": "我用 langsmith 追过调用链。", "text_label": "我用 langsmith 追过调用链"}
+{"id": "tech3-langsmith-03", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的链路视图很清楚。", "text_label": "langsmith 的链路视图很清楚"}
+{"id": "tech3-langsmith-04", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的接入要 key。", "text_label": "langsmith 的接入要 key"}
+{"id": "tech3-langsmith-05", "term": "langsmith", "read_mode": "word", "text_tts": "这条报错是 langsmith 的 key 没配。", "text_label": "这条报错是 langsmith 的 key 没配"}
+{"id": "tech3-langsmith-06", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 能记录每次工具调用。", "text_label": "langsmith 能记录每次工具调用"}
+{"id": "tech3-langsmith-07", "term": "langsmith", "read_mode": "word", "text_tts": "你把 langsmith 的配置发我。", "text_label": "你把 langsmith 的配置发我"}
+{"id": "tech3-langsmith-08", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的采样率要调。", "text_label": "langsmith 的采样率要调"}
+{"id": "tech3-langsmith-09", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 支持自部署吗。", "text_label": "langsmith 支持自部署吗"}
+{"id": "tech3-langsmith-10", "term": "langsmith", "read_mode": "word", "text_tts": "我用 langsmith 做过评测。", "text_label": "我用 langsmith 做过评测"}
+{"id": "tech3-langsmith-11", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的版本更新快。", "text_label": "langsmith 的版本更新快"}
+{"id": "tech3-langsmith-12", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的数据要脱敏。", "text_label": "langsmith 的数据要脱敏"}
+{"id": "tech3-langsmith-13", "term": "langsmith", "read_mode": "word", "text_tts": "这条轨迹在 langsmith 里。", "text_label": "这条轨迹在 langsmith 里"}
+{"id": "tech3-langsmith-14", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的延迟统计很好用。", "text_label": "langsmith 的延迟统计很好用"}
+{"id": "tech3-langsmith-15", "term": "langsmith", "read_mode": "word", "text_tts": "你先用 langsmith 跑一段。", "text_label": "你先用 langsmith 跑一段"}
+{"id": "tech3-langsmith-16", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的告警要配。", "text_label": "langsmith 的告警要配"}
+{"id": "tech3-langsmith-17", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 能对比两次实验。", "text_label": "langsmith 能对比两次实验"}
+{"id": "tech3-langsmith-18", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 和 langfuse 要对比。", "text_label": "langsmith 和 langfuse 要对比"}
+{"id": "tech3-langsmith-19", "term": "langsmith", "read_mode": "word", "text_tts": "我把 langsmith 的接入写进文档。", "text_label": "我把 langsmith 的接入写进文档"}
+{"id": "tech3-langsmith-20", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的免费额度够测试。", "text_label": "langsmith 的免费额度够测试"}
+{"id": "tech3-langsmith-21", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的数据存在云端。", "text_label": "langsmith 的数据存在云端"}
+{"id": "tech3-langsmith-22", "term": "langsmith", "read_mode": "word", "text_tts": "客户内网用不了 langsmith。", "text_label": "客户内网用不了 langsmith"}
+{"id": "tech3-langsmith-23", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的结论写进方案。", "text_label": "langsmith 的结论写进方案"}
+{"id": "tech3-langsmith-24", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 适合调多步任务。", "text_label": "langsmith 适合调多步任务"}
+{"id": "tech3-langsmith-25", "term": "langsmith", "read_mode": "word", "text_tts": "你先确认 langsmith 的 key。", "text_label": "你先确认 langsmith 的 key"}
+{"id": "tech3-langsmith-26", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的坑在网络。", "text_label": "langsmith 的坑在网络"}
+{"id": "tech3-langsmith-27", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的文档有示例。", "text_label": "langsmith 的文档有示例"}
+{"id": "tech3-langsmith-28", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的追踪要关掉敏感字段。", "text_label": "langsmith 的追踪要关掉敏感字段"}
+{"id": "tech3-langsmith-29", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的成本不高。", "text_label": "langsmith 的成本不高"}
+{"id": "tech3-langsmith-30", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 的接入只改几行。", "text_label": "langsmith 的接入只改几行"}
+{"id": "tech3-llamaindex-01", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 是常用的 rag 框架。", "text_label": "llamaindex 是常用的 rag 框架"}
+{"id": "tech3-llamaindex-02", "term": "llamaindex", "read_mode": "word", "text_tts": "我们用 llamaindex 搭检索。", "text_label": "我们用 llamaindex 搭检索"}
+{"id": "tech3-llamaindex-03", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的抽象层比较多。", "text_label": "llamaindex 的抽象层比较多"}
+{"id": "tech3-llamaindex-04", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的版本更新快。", "text_label": "llamaindex 的版本更新快"}
+{"id": "tech3-llamaindex-05", "term": "llamaindex", "read_mode": "word", "text_tts": "这条报错是 llamaindex 的依赖冲突。", "text_label": "这条报错是 llamaindex 的依赖冲突"}
+{"id": "tech3-llamaindex-06", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 支持多种向量库。", "text_label": "llamaindex 支持多种向量库"}
+{"id": "tech3-llamaindex-07", "term": "llamaindex", "read_mode": "word", "text_tts": "你把 llamaindex 的配置发我。", "text_label": "你把 llamaindex 的配置发我"}
+{"id": "tech3-llamaindex-08", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的切分策略要调。", "text_label": "llamaindex 的切分策略要调"}
+{"id": "tech3-llamaindex-09", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的评测工具挺好用。", "text_label": "llamaindex 的评测工具挺好用"}
+{"id": "tech3-llamaindex-10", "term": "llamaindex", "read_mode": "word", "text_tts": "我用 llamaindex 做过知识库。", "text_label": "我用 llamaindex 做过知识库"}
+{"id": "tech3-llamaindex-11", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的索引要重建。", "text_label": "llamaindex 的索引要重建"}
+{"id": "tech3-llamaindex-12", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的检索延迟不低。", "text_label": "llamaindex 的检索延迟不低"}
+{"id": "tech3-llamaindex-13", "term": "llamaindex", "read_mode": "word", "text_tts": "这条结果是 llamaindex 跑的。", "text_label": "这条结果是 llamaindex 跑的"}
+{"id": "tech3-llamaindex-14", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的文档很全。", "text_label": "llamaindex 的文档很全"}
+{"id": "tech3-llamaindex-15", "term": "llamaindex", "read_mode": "word", "text_tts": "你先用 llamaindex 跑通。", "text_label": "你先用 llamaindex 跑通"}
+{"id": "tech3-llamaindex-16", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的缓存要配。", "text_label": "llamaindex 的缓存要配"}
+{"id": "tech3-llamaindex-17", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 对中文分词一般。", "text_label": "llamaindex 对中文分词一般"}
+{"id": "tech3-llamaindex-18", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的回调能接监控。", "text_label": "llamaindex 的回调能接监控"}
+{"id": "tech3-llamaindex-19", "term": "llamaindex", "read_mode": "word", "text_tts": "我把 llamaindex 写进方案。", "text_label": "我把 llamaindex 写进方案"}
+{"id": "tech3-llamaindex-20", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的依赖要锁死。", "text_label": "llamaindex 的依赖要锁死"}
+{"id": "tech3-llamaindex-21", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的吞吐要看向量库。", "text_label": "llamaindex 的吞吐要看向量库"}
+{"id": "tech3-llamaindex-22", "term": "llamaindex", "read_mode": "word", "text_tts": "客户要求用 llamaindex。", "text_label": "客户要求用 llamaindex"}
+{"id": "tech3-llamaindex-23", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的容错要配。", "text_label": "llamaindex 的容错要配"}
+{"id": "tech3-llamaindex-24", "term": "llamaindex", "read_mode": "word", "text_tts": "这条延迟和 llamaindex 无关。", "text_label": "这条延迟和 llamaindex 无关"}
+{"id": "tech3-llamaindex-25", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 适合快速原型。", "text_label": "llamaindex 适合快速原型"}
+{"id": "tech3-llamaindex-26", "term": "llamaindex", "read_mode": "word", "text_tts": "你先确认 llamaindex 的版本。", "text_label": "你先确认 llamaindex 的版本"}
+{"id": "tech3-llamaindex-27", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的结论写进报告。", "text_label": "llamaindex 的结论写进报告"}
+{"id": "tech3-llamaindex-28", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 和 langchain 要分清。", "text_label": "llamaindex 和 langchain 要分清"}
+{"id": "tech3-llamaindex-29", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的坑在依赖。", "text_label": "llamaindex 的坑在依赖"}
+{"id": "tech3-llamaindex-30", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的教程不少。", "text_label": "llamaindex 的教程不少"}
+{"id": "tech3-dify-01", "term": "dify", "read_mode": "word", "text_tts": "dify 是低代码的 agent 平台。", "text_label": "dify 是低代码的 agent 平台"}
+{"id": "tech3-dify-02", "term": "dify", "read_mode": "word", "text_tts": "我们用 dify 搭过客服。", "text_label": "我们用 dify 搭过客服"}
+{"id": "tech3-dify-03", "term": "dify", "read_mode": "word", "text_tts": "dify 的界面很直观。", "text_label": "dify 的界面很直观"}
+{"id": "tech3-dify-04", "term": "dify", "read_mode": "word", "text_tts": "dify 的工作流能编排。", "text_label": "dify 的工作流能编排"}
+{"id": "tech3-dify-05", "term": "dify", "read_mode": "word", "text_tts": "这条报错是 dify 的模型配置不对。", "text_label": "这条报错是 dify 的模型配置不对"}
+{"id": "tech3-dify-06", "term": "dify", "read_mode": "word", "text_tts": "dify 支持本地模型吗。", "text_label": "dify 支持本地模型吗"}
+{"id": "tech3-dify-07", "term": "dify", "read_mode": "word", "text_tts": "你把 dify 的部署文档发我。", "text_label": "你把 dify 的部署文档发我"}
+{"id": "tech3-dify-08", "term": "dify", "read_mode": "word", "text_tts": "dify 的版本升级要备份。", "text_label": "dify 的版本升级要备份"}
+{"id": "tech3-dify-09", "term": "dify", "read_mode": "word", "text_tts": "dify 的插件生态一般。", "text_label": "dify 的插件生态一般"}
+{"id": "tech3-dify-10", "term": "dify", "read_mode": "word", "text_tts": "我用 dify 做过原型。", "text_label": "我用 dify 做过原型"}
+{"id": "tech3-dify-11", "term": "dify", "read_mode": "word", "text_tts": "dify 的 api 可以对接业务。", "text_label": "dify 的 api 可以对接业务"}
+{"id": "tech3-dify-12", "term": "dify", "read_mode": "word", "text_tts": "dify 的日志要看容器。", "text_label": "dify 的日志要看容器"}
+{"id": "tech3-dify-13", "term": "dify", "read_mode": "word", "text_tts": "这条结果是 dify 出的。", "text_label": "这条结果是 dify 出的"}
+{"id": "tech3-dify-14", "term": "dify", "read_mode": "word", "text_tts": "dify 的并发要压测。", "text_label": "dify 的并发要压测"}
+{"id": "tech3-dify-15", "term": "dify", "read_mode": "word", "text_tts": "你先用 dify 跑个 demo。", "text_label": "你先用 dify 跑个 demo"}
+{"id": "tech3-dify-16", "term": "dify", "read_mode": "word", "text_tts": "dify 的知识库检索一般。", "text_label": "dify 的知识库检索一般"}
+{"id": "tech3-dify-17", "term": "dify", "read_mode": "word", "text_tts": "dify 的权限要配。", "text_label": "dify 的权限要配"}
+{"id": "tech3-dify-18", "term": "dify", "read_mode": "word", "text_tts": "dify 对长文档支持有限。", "text_label": "dify 对长文档支持有限"}
+{"id": "tech3-dify-19", "term": "dify", "read_mode": "word", "text_tts": "我把 dify 写进了选型报告。", "text_label": "我把 dify 写进了选型报告"}
+{"id": "tech3-dify-20", "term": "dify", "read_mode": "word", "text_tts": "dify 的部署不算轻。", "text_label": "dify 的部署不算轻"}
+{"id": "tech3-dify-21", "term": "dify", "read_mode": "word", "text_tts": "dify 的社区版够用吗。", "text_label": "dify 的社区版够用吗"}
+{"id": "tech3-dify-22", "term": "dify", "read_mode": "word", "text_tts": "客户想用 dify 做中台。", "text_label": "客户想用 dify 做中台"}
+{"id": "tech3-dify-23", "term": "dify", "read_mode": "word", "text_tts": "dify 的结论要再评估。", "text_label": "dify 的结论要再评估"}
+{"id": "tech3-dify-24", "term": "dify", "read_mode": "word", "text_tts": "dify 的多租户要改。", "text_label": "dify 的多租户要改"}
+{"id": "tech3-dify-25", "term": "dify", "read_mode": "word", "text_tts": "你先确认 dify 的版本。", "text_label": "你先确认 dify 的版本"}
+{"id": "tech3-dify-26", "term": "dify", "read_mode": "word", "text_tts": "dify 的坑在模型对接。", "text_label": "dify 的坑在模型对接"}
+{"id": "tech3-dify-27", "term": "dify", "read_mode": "word", "text_tts": "dify 的文档还行。", "text_label": "dify 的文档还行"}
+{"id": "tech3-dify-28", "term": "dify", "read_mode": "word", "text_tts": "dify 适合业务同学用。", "text_label": "dify 适合业务同学用"}
+{"id": "tech3-dify-29", "term": "dify", "read_mode": "word", "text_tts": "dify 的扩展性有限。", "text_label": "dify 的扩展性有限"}
+{"id": "tech3-dify-30", "term": "dify", "read_mode": "word", "text_tts": "dify 的成本主要在模型。", "text_label": "dify 的成本主要在模型"}
+{"id": "tech3-coze-01", "term": "coze", "read_mode": "word", "text_tts": "coze 是字节的 bot 平台。", "text_label": "coze 是字节的 bot 平台"}
+{"id": "tech3-coze-02", "term": "coze", "read_mode": "word", "text_tts": "我用 coze 搭过一个问答。", "text_label": "我用 coze 搭过一个问答"}
+{"id": "tech3-coze-03", "term": "coze", "read_mode": "word", "text_tts": "coze 的上手很快。", "text_label": "coze 的上手很快"}
+{"id": "tech3-coze-04", "term": "coze", "read_mode": "word", "text_tts": "coze 的插件市场挺全。", "text_label": "coze 的插件市场挺全"}
+{"id": "tech3-coze-05", "term": "coze", "read_mode": "word", "text_tts": "这条报错是 coze 的接口限流。", "text_label": "这条报错是 coze 的接口限流"}
+{"id": "tech3-coze-06", "term": "coze", "read_mode": "word", "text_tts": "coze 支持自定义 api 吗。", "text_label": "coze 支持自定义 api 吗"}
+{"id": "tech3-coze-07", "term": "coze", "read_mode": "word", "text_tts": "你把 coze 的配置截图发我。", "text_label": "你把 coze 的配置截图发我"}
+{"id": "tech3-coze-08", "term": "coze", "read_mode": "word", "text_tts": "coze 的发布流程简单。", "text_label": "coze 的发布流程简单"}
+{"id": "tech3-coze-09", "term": "coze", "read_mode": "word", "text_tts": "coze 的额度要控制。", "text_label": "coze 的额度要控制"}
+{"id": "tech3-coze-10", "term": "coze", "read_mode": "word", "text_tts": "我用 coze 做过内部工具。", "text_label": "我用 coze 做过内部工具"}
+{"id": "tech3-coze-11", "term": "coze", "read_mode": "word", "text_tts": "coze 的模型选择有限。", "text_label": "coze 的模型选择有限"}
+{"id": "tech3-coze-12", "term": "coze", "read_mode": "word", "text_tts": "coze 的数据在云端。", "text_label": "coze 的数据在云端"}
+{"id": "tech3-coze-13", "term": "coze", "read_mode": "word", "text_tts": "这条结果是 coze 跑的。", "text_label": "这条结果是 coze 跑的"}
+{"id": "tech3-coze-14", "term": "coze", "read_mode": "word", "text_tts": "coze 的延迟受平台影响。", "text_label": "coze 的延迟受平台影响"}
+{"id": "tech3-coze-15", "term": "coze", "read_mode": "word", "text_tts": "你先用 coze 试一下。", "text_label": "你先用 coze 试一下"}
+{"id": "tech3-coze-16", "term": "coze", "read_mode": "word", "text_tts": "coze 的知识库导入要清洗。", "text_label": "coze 的知识库导入要清洗"}
+{"id": "tech3-coze-17", "term": "coze", "read_mode": "word", "text_tts": "coze 的权限要配。", "text_label": "coze 的权限要配"}
+{"id": "tech3-coze-18", "term": "coze", "read_mode": "word", "text_tts": "coze 对私有化支持差。", "text_label": "coze 对私有化支持差"}
+{"id": "tech3-coze-19", "term": "coze", "read_mode": "word", "text_tts": "我把 coze 写进对比表。", "text_label": "我把 coze 写进对比表"}
+{"id": "tech3-coze-20", "term": "coze", "read_mode": "word", "text_tts": "coze 的免费额度偏少。", "text_label": "coze 的免费额度偏少"}
+{"id": "tech3-coze-21", "term": "coze", "read_mode": "word", "text_tts": "coze 的调试面板好用。", "text_label": "coze 的调试面板好用"}
+{"id": "tech3-coze-22", "term": "coze", "read_mode": "word", "text_tts": "客户问能不能私有化部署。", "text_label": "客户问能不能私有化部署"}
+{"id": "tech3-coze-23", "term": "coze", "read_mode": "word", "text_tts": "coze 的结论是只做原型。", "text_label": "coze 的结论是只做原型"}
+{"id": "tech3-coze-24", "term": "coze", "read_mode": "word", "text_tts": "coze 的对话记录要脱敏。", "text_label": "coze 的对话记录要脱敏"}
+{"id": "tech3-coze-25", "term": "coze", "read_mode": "word", "text_tts": "你先确认 coze 的账号。", "text_label": "你先确认 coze 的账号"}
+{"id": "tech3-coze-26", "term": "coze", "read_mode": "word", "text_tts": "coze 的坑在额度。", "text_label": "coze 的坑在额度"}
+{"id": "tech3-coze-27", "term": "coze", "read_mode": "word", "text_tts": "coze 的文档有中文。", "text_label": "coze 的文档有中文"}
+{"id": "tech3-coze-28", "term": "coze", "read_mode": "word", "text_tts": "coze 适合快速验证。", "text_label": "coze 适合快速验证"}
+{"id": "tech3-coze-29", "term": "coze", "read_mode": "word", "text_tts": "coze 的扩展性一般。", "text_label": "coze 的扩展性一般"}
+{"id": "tech3-coze-30", "term": "coze", "read_mode": "word", "text_tts": "coze 的成本按量算。", "text_label": "coze 的成本按量算"}
+{"id": "tech3-n8n-01", "term": "n8n", "read_mode": "word", "text_tts": "n8n 是开源的工作流工具。", "text_label": "n8n 是开源的工作流工具"}
+{"id": "tech3-n8n-02", "term": "n8n", "read_mode": "word", "text_tts": "我们用 n8n 串过接口。", "text_label": "我们用 n8n 串过接口"}
+{"id": "tech3-n8n-03", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的节点很丰富。", "text_label": "n8n 的节点很丰富"}
+{"id": "tech3-n8n-04", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的部署要配数据库。", "text_label": "n8n 的部署要配数据库"}
+{"id": "tech3-n8n-05", "term": "n8n", "read_mode": "word", "text_tts": "这条报错是 n8n 的节点版本不对。", "text_label": "这条报错是 n8n 的节点版本不对"}
+{"id": "tech3-n8n-06", "term": "n8n", "read_mode": "word", "text_tts": "n8n 支持自定义代码节点。", "text_label": "n8n 支持自定义代码节点"}
+{"id": "tech3-n8n-07", "term": "n8n", "read_mode": "word", "text_tts": "你把 n8n 的流程导出给我。", "text_label": "你把 n8n 的流程导出给我"}
+{"id": "tech3-n8n-08", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的调度要配时区。", "text_label": "n8n 的调度要配时区"}
+{"id": "tech3-n8n-09", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的并发要注意。", "text_label": "n8n 的并发要注意"}
+{"id": "tech3-n8n-10", "term": "n8n", "read_mode": "word", "text_tts": "我用 n8n 做过数据同步。", "text_label": "我用 n8n 做过数据同步"}
+{"id": "tech3-n8n-11", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的 webhook 很好用。", "text_label": "n8n 的 webhook 很好用"}
+{"id": "tech3-n8n-12", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的日志在数据库里。", "text_label": "n8n 的日志在数据库里"}
+{"id": "tech3-n8n-13", "term": "n8n", "read_mode": "word", "text_tts": "这条任务是 n8n 触发的。", "text_label": "这条任务是 n8n 触发的"}
+{"id": "tech3-n8n-14", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的版本升级要备份。", "text_label": "n8n 的版本升级要备份"}
+{"id": "tech3-n8n-15", "term": "n8n", "read_mode": "word", "text_tts": "你先用 n8n 跑通一条流。", "text_label": "你先用 n8n 跑通一条流"}
+{"id": "tech3-n8n-16", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的凭据要单独管。", "text_label": "n8n 的凭据要单独管"}
+{"id": "tech3-n8n-17", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的错误处理要配。", "text_label": "n8n 的错误处理要配"}
+{"id": "tech3-n8n-18", "term": "n8n", "read_mode": "word", "text_tts": "n8n 对长任务支持一般。", "text_label": "n8n 对长任务支持一般"}
+{"id": "tech3-n8n-19", "term": "n8n", "read_mode": "word", "text_tts": "我把 n8n 写进方案。", "text_label": "我把 n8n 写进方案"}
+{"id": "tech3-n8n-20", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的界面有点复杂。", "text_label": "n8n 的界面有点复杂"}
+{"id": "tech3-n8n-21", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的自托管成本低。", "text_label": "n8n 的自托管成本低"}
+{"id": "tech3-n8n-22", "term": "n8n", "read_mode": "word", "text_tts": "客户现场用 n8n 做集成。", "text_label": "客户现场用 n8n 做集成"}
+{"id": "tech3-n8n-23", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的结论写进对比。", "text_label": "n8n 的结论写进对比"}
+{"id": "tech3-n8n-24", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的社区节点质量不一。", "text_label": "n8n 的社区节点质量不一"}
+{"id": "tech3-n8n-25", "term": "n8n", "read_mode": "word", "text_tts": "你先确认 n8n 的版本。", "text_label": "你先确认 n8n 的版本"}
+{"id": "tech3-n8n-26", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的坑在升级。", "text_label": "n8n 的坑在升级"}
+{"id": "tech3-n8n-27", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的文档很全。", "text_label": "n8n 的文档很全"}
+{"id": "tech3-n8n-28", "term": "n8n", "read_mode": "word", "text_tts": "n8n 适合轻量自动化。", "text_label": "n8n 适合轻量自动化"}
+{"id": "tech3-n8n-29", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的扩展性强。", "text_label": "n8n 的扩展性强"}
+{"id": "tech3-n8n-30", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的稳定性要看部署。", "text_label": "n8n 的稳定性要看部署"}
+{"id": "tech3-autogen-01", "term": "autogen", "read_mode": "word", "text_tts": "autogen 是多 agent 的框架。", "text_label": "autogen 是多 agent 的框架"}
+{"id": "tech3-autogen-02", "term": "autogen", "read_mode": "word", "text_tts": "我用 autogen 搭过协作流程。", "text_label": "我用 autogen 搭过协作流程"}
+{"id": "tech3-autogen-03", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的角色定义很灵活。", "text_label": "autogen 的角色定义很灵活"}
+{"id": "tech3-autogen-04", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的对话要控制轮数。", "text_label": "autogen 的对话要控制轮数"}
+{"id": "tech3-autogen-05", "term": "autogen", "read_mode": "word", "text_tts": "这条报错是 autogen 的版本问题。", "text_label": "这条报错是 autogen 的版本问题"}
+{"id": "tech3-autogen-06", "term": "autogen", "read_mode": "word", "text_tts": "autogen 支持工具调用。", "text_label": "autogen 支持工具调用"}
+{"id": "tech3-autogen-07", "term": "autogen", "read_mode": "word", "text_tts": "你把 autogen 的配置发我。", "text_label": "你把 autogen 的配置发我"}
+{"id": "tech3-autogen-08", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的成本不好控。", "text_label": "autogen 的成本不好控"}
+{"id": "tech3-autogen-09", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的调试要开日志。", "text_label": "autogen 的调试要开日志"}
+{"id": "tech3-autogen-10", "term": "autogen", "read_mode": "word", "text_tts": "我用 autogen 做过代码评审。", "text_label": "我用 autogen 做过代码评审"}
+{"id": "tech3-autogen-11", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的多 agent 容易发散。", "text_label": "autogen 的多 agent 容易发散"}
+{"id": "tech3-autogen-12", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的 api 变化大。", "text_label": "autogen 的 api 变化大"}
+{"id": "tech3-autogen-13", "term": "autogen", "read_mode": "word", "text_tts": "这条结果是 autogen 出的。", "text_label": "这条结果是 autogen 出的"}
+{"id": "tech3-autogen-14", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的延迟叠加明显。", "text_label": "autogen 的延迟叠加明显"}
+{"id": "tech3-autogen-15", "term": "autogen", "read_mode": "word", "text_tts": "你先用 autogen 跑个例子。", "text_label": "你先用 autogen 跑个例子"}
+{"id": "tech3-autogen-16", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的终止条件要写。", "text_label": "autogen 的终止条件要写"}
+{"id": "tech3-autogen-17", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的提示词要分工。", "text_label": "autogen 的提示词要分工"}
+{"id": "tech3-autogen-18", "term": "autogen", "read_mode": "word", "text_tts": "autogen 适合研究场景。", "text_label": "autogen 适合研究场景"}
+{"id": "tech3-autogen-19", "term": "autogen", "read_mode": "word", "text_tts": "我把 autogen 写进评估。", "text_label": "我把 autogen 写进评估"}
+{"id": "tech3-autogen-20", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的文档偏学术。", "text_label": "autogen 的文档偏学术"}
+{"id": "tech3-autogen-21", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的稳定性一般。", "text_label": "autogen 的稳定性一般"}
+{"id": "tech3-autogen-22", "term": "autogen", "read_mode": "word", "text_tts": "客户问多 agent 值不值。", "text_label": "客户问多 agent 值不值"}
+{"id": "tech3-autogen-23", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的结论是谨慎用。", "text_label": "autogen 的结论是谨慎用"}
+{"id": "tech3-autogen-24", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的 token 消耗大。", "text_label": "autogen 的 token 消耗大"}
+{"id": "tech3-autogen-25", "term": "autogen", "read_mode": "word", "text_tts": "你先确认 autogen 的版本。", "text_label": "你先确认 autogen 的版本"}
+{"id": "tech3-autogen-26", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的坑在角色冲突。", "text_label": "autogen 的坑在角色冲突"}
+{"id": "tech3-autogen-27", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的示例很多。", "text_label": "autogen 的示例很多"}
+{"id": "tech3-autogen-28", "term": "autogen", "read_mode": "word", "text_tts": "autogen 适合任务拆解。", "text_label": "autogen 适合任务拆解"}
+{"id": "tech3-autogen-29", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的扩展性一般。", "text_label": "autogen 的扩展性一般"}
+{"id": "tech3-autogen-30", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的成本要算清。", "text_label": "autogen 的成本要算清"}
+{"id": "tech3-crewai-01", "term": "crewai", "read_mode": "word", "text_tts": "crewai 是 agent 协作框架。", "text_label": "crewai 是 agent 协作框架"}
+{"id": "tech3-crewai-02", "term": "crewai", "read_mode": "word", "text_tts": "我们用 crewai 做过流程编排。", "text_label": "我们用 crewai 做过流程编排"}
+{"id": "tech3-crewai-03", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的角色和任务分离。", "text_label": "crewai 的角色和任务分离"}
+{"id": "tech3-crewai-04", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的上手比较快。", "text_label": "crewai 的上手比较快"}
+{"id": "tech3-crewai-05", "term": "crewai", "read_mode": "word", "text_tts": "这条报错是 crewai 的依赖问题。", "text_label": "这条报错是 crewai 的依赖问题"}
+{"id": "tech3-crewai-06", "term": "crewai", "read_mode": "word", "text_tts": "crewai 支持工具和记忆。", "text_label": "crewai 支持工具和记忆"}
+{"id": "tech3-crewai-07", "term": "crewai", "read_mode": "word", "text_tts": "你把 crewai 的配置发我。", "text_label": "你把 crewai 的配置发我"}
+{"id": "tech3-crewai-08", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的流程要画清楚。", "text_label": "crewai 的流程要画清楚"}
+{"id": "tech3-crewai-09", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的调试一般。", "text_label": "crewai 的调试一般"}
+{"id": "tech3-crewai-10", "term": "crewai", "read_mode": "word", "text_tts": "我用 crewai 做过报告生成。", "text_label": "我用 crewai 做过报告生成"}
+{"id": "tech3-crewai-11", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的多 agent 要限轮。", "text_label": "crewai 的多 agent 要限轮"}
+{"id": "tech3-crewai-12", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的版本更新快。", "text_label": "crewai 的版本更新快"}
+{"id": "tech3-crewai-13", "term": "crewai", "read_mode": "word", "text_tts": "这条结果是 crewai 跑的。", "text_label": "这条结果是 crewai 跑的"}
+{"id": "tech3-crewai-14", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的成本不好控。", "text_label": "crewai 的成本不好控"}
+{"id": "tech3-crewai-15", "term": "crewai", "read_mode": "word", "text_tts": "你先用 crewai 跑通。", "text_label": "你先用 crewai 跑通"}
+{"id": "tech3-crewai-16", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的提示词要写细。", "text_label": "crewai 的提示词要写细"}
+{"id": "tech3-crewai-17", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的终止条件要配。", "text_label": "crewai 的终止条件要配"}
+{"id": "tech3-crewai-18", "term": "crewai", "read_mode": "word", "text_tts": "crewai 对长任务支持一般。", "text_label": "crewai 对长任务支持一般"}
+{"id": "tech3-crewai-19", "term": "crewai", "read_mode": "word", "text_tts": "我把 crewai 写进对比。", "text_label": "我把 crewai 写进对比"}
+{"id": "tech3-crewai-20", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的文档还行。", "text_label": "crewai 的文档还行"}
+{"id": "tech3-crewai-21", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的稳定性一般。", "text_label": "crewai 的稳定性一般"}
+{"id": "tech3-crewai-22", "term": "crewai", "read_mode": "word", "text_tts": "客户想用 crewai 做中台。", "text_label": "客户想用 crewai 做中台"}
+{"id": "tech3-crewai-23", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的结论要再测。", "text_label": "crewai 的结论要再测"}
+{"id": "tech3-crewai-24", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的 token 消耗大。", "text_label": "crewai 的 token 消耗大"}
+{"id": "tech3-crewai-25", "term": "crewai", "read_mode": "word", "text_tts": "你先确认 crewai 的版本。", "text_label": "你先确认 crewai 的版本"}
+{"id": "tech3-crewai-26", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的坑在角色定义。", "text_label": "crewai 的坑在角色定义"}
+{"id": "tech3-crewai-27", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的示例很直观。", "text_label": "crewai 的示例很直观"}
+{"id": "tech3-crewai-28", "term": "crewai", "read_mode": "word", "text_tts": "crewai 适合固定流程。", "text_label": "crewai 适合固定流程"}
+{"id": "tech3-crewai-29", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的扩展性有限。", "text_label": "crewai 的扩展性有限"}
+{"id": "tech3-crewai-30", "term": "crewai", "read_mode": "word", "text_tts": "crewai 的成本要评估。", "text_label": "crewai 的成本要评估"}

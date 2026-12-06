@@ -1,0 +1,210 @@
+{"id": "tech3-ascend-01", "term": "ascend", "read_mode": "word", "text_tts": "ascend 是华为的算力卡。", "text_label": "ascend 是华为的算力卡"}
+{"id": "tech3-ascend-02", "term": "ascend", "read_mode": "word", "text_tts": "我们在 ascend 上跑过推理。", "text_label": "我们在 ascend 上跑过推理"}
+{"id": "tech3-ascend-03", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的驱动要装对。", "text_label": "ascend 的驱动要装对"}
+{"id": "tech3-ascend-04", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的显存比同级 gpu 小。", "text_label": "ascend 的显存比同级 gpu 小"}
+{"id": "tech3-ascend-05", "term": "ascend", "read_mode": "word", "text_tts": "这条报错是 ascend 的算子不支持。", "text_label": "这条报错是 ascend 的算子不支持"}
+{"id": "tech3-ascend-06", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的镜像要去官网下。", "text_label": "ascend 的镜像要去官网下"}
+{"id": "tech3-ascend-07", "term": "ascend", "read_mode": "word", "text_tts": "你把 ascend 的部署文档发我。", "text_label": "你把 ascend 的部署文档发我"}
+{"id": "tech3-ascend-08", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的版本要和框架对齐。", "text_label": "ascend 的版本要和框架对齐"}
+{"id": "tech3-ascend-09", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的功耗低一些。", "text_label": "ascend 的功耗低一些"}
+{"id": "tech3-ascend-10", "term": "ascend", "read_mode": "word", "text_tts": "我用 ascend 做过语音推理。", "text_label": "我用 ascend 做过语音推理"}
+{"id": "tech3-ascend-11", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的编译工具链要配。", "text_label": "ascend 的编译工具链要配"}
+{"id": "tech3-ascend-12", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的吞吐还行。", "text_label": "ascend 的吞吐还行"}
+{"id": "tech3-ascend-13", "term": "ascend", "read_mode": "word", "text_tts": "这条延迟是在 ascend 上测的。", "text_label": "这条延迟是在 ascend 上测的"}
+{"id": "tech3-ascend-14", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的监控要看 npu。", "text_label": "ascend 的监控要看 npu"}
+{"id": "tech3-ascend-15", "term": "ascend", "read_mode": "word", "text_tts": "你先在 ascend 上跑通。", "text_label": "你先在 ascend 上跑通"}
+{"id": "tech3-ascend-16", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的模型要转格式。", "text_label": "ascend 的模型要转格式"}
+{"id": "tech3-ascend-17", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的算子覆盖不全。", "text_label": "ascend 的算子覆盖不全"}
+{"id": "tech3-ascend-18", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的多卡通信要配。", "text_label": "ascend 的多卡通信要配"}
+{"id": "tech3-ascend-19", "term": "ascend", "read_mode": "word", "text_tts": "我把 ascend 写进选型。", "text_label": "我把 ascend 写进选型"}
+{"id": "tech3-ascend-20", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的适配工作量不小。", "text_label": "ascend 的适配工作量不小"}
+{"id": "tech3-ascend-21", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的算力看型号。", "text_label": "ascend 的算力看型号"}
+{"id": "tech3-ascend-22", "term": "ascend", "read_mode": "word", "text_tts": "客户指定用 ascend。", "text_label": "客户指定用 ascend"}
+{"id": "tech3-ascend-23", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的结论写进报告。", "text_label": "ascend 的结论写进报告"}
+{"id": "tech3-ascend-24", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的容错要测。", "text_label": "ascend 的容错要测"}
+{"id": "tech3-ascend-25", "term": "ascend", "read_mode": "word", "text_tts": "你先确认 ascend 的型号。", "text_label": "你先确认 ascend 的型号"}
+{"id": "tech3-ascend-26", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的坑在算子。", "text_label": "ascend 的坑在算子"}
+{"id": "tech3-ascend-27", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的文档在社区。", "text_label": "ascend 的文档在社区"}
+{"id": "tech3-ascend-28", "term": "ascend", "read_mode": "word", "text_tts": "ascend 适合国产化。", "text_label": "ascend 适合国产化"}
+{"id": "tech3-ascend-29", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的扩展性一般。", "text_label": "ascend 的扩展性一般"}
+{"id": "tech3-ascend-30", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的成本看卡数。", "text_label": "ascend 的成本看卡数"}
+{"id": "tech3-cann-01", "term": "cann", "read_mode": "letters", "text_tts": "cann 是华为的异构计算架构。", "text_label": "cann 是华为的异构计算架构"}
+{"id": "tech3-cann-02", "term": "cann", "read_mode": "letters", "text_tts": "我们用 cann 做算子适配。", "text_label": "我们用 cann 做算子适配"}
+{"id": "tech3-cann-03", "term": "cann", "read_mode": "letters", "text_tts": "cann 的版本要和驱动对齐。", "text_label": "cann 的版本要和驱动对齐"}
+{"id": "tech3-cann-04", "term": "cann", "read_mode": "letters", "text_tts": "cann 的环境变量要配。", "text_label": "cann 的环境变量要配"}
+{"id": "tech3-cann-05", "term": "cann", "read_mode": "letters", "text_tts": "这条报错是 cann 的路径没设。", "text_label": "这条报错是 cann 的路径没设"}
+{"id": "tech3-cann-06", "term": "cann", "read_mode": "letters", "text_tts": "cann 的算子要自己编。", "text_label": "cann 的算子要自己编"}
+{"id": "tech3-cann-07", "term": "cann", "read_mode": "letters", "text_tts": "你把 cann 的安装文档发我。", "text_label": "你把 cann 的安装文档发我"}
+{"id": "tech3-cann-08", "term": "cann", "read_mode": "letters", "text_tts": "cann 的工具链不小。", "text_label": "cann 的工具链不小"}
+{"id": "tech3-cann-09", "term": "cann", "read_mode": "letters", "text_tts": "cann 的推理要转 om 模型。", "text_label": "cann 的推理要转 om 模型"}
+{"id": "tech3-cann-10", "term": "cann", "read_mode": "letters", "text_tts": "我在 cann 上踩过坑。", "text_label": "我在 cann 上踩过坑"}
+{"id": "tech3-cann-11", "term": "cann", "read_mode": "letters", "text_tts": "cann 的版本更新慢。", "text_label": "cann 的版本更新慢"}
+{"id": "tech3-cann-12", "term": "cann", "read_mode": "letters", "text_tts": "cann 的日志在系统里。", "text_label": "cann 的日志在系统里"}
+{"id": "tech3-cann-13", "term": "cann", "read_mode": "letters", "text_tts": "这条结果是 cann 跑的。", "text_label": "这条结果是 cann 跑的"}
+{"id": "tech3-cann-14", "term": "cann", "read_mode": "letters", "text_tts": "cann 的监控要看 npu。", "text_label": "cann 的监控要看 npu"}
+{"id": "tech3-cann-15", "term": "cann", "read_mode": "letters", "text_tts": "你先确认 cann 的版本。", "text_label": "你先确认 cann 的版本"}
+{"id": "tech3-cann-16", "term": "cann", "read_mode": "letters", "text_tts": "cann 的算子覆盖有限。", "text_label": "cann 的算子覆盖有限"}
+{"id": "tech3-cann-17", "term": "cann", "read_mode": "letters", "text_tts": "cann 的模型转换要调。", "text_label": "cann 的模型转换要调"}
+{"id": "tech3-cann-18", "term": "cann", "read_mode": "letters", "text_tts": "cann 对 pytorch 支持一般。", "text_label": "cann 对 pytorch 支持一般"}
+{"id": "tech3-cann-19", "term": "cann", "read_mode": "letters", "text_tts": "我把 cann 写进部署文档。", "text_label": "我把 cann 写进部署文档"}
+{"id": "tech3-cann-20", "term": "cann", "read_mode": "letters", "text_tts": "cann 的安装很麻烦。", "text_label": "cann 的安装很麻烦"}
+{"id": "tech3-cann-21", "term": "cann", "read_mode": "letters", "text_tts": "cann 的吞吐看模型。", "text_label": "cann 的吞吐看模型"}
+{"id": "tech3-cann-22", "term": "cann", "read_mode": "letters", "text_tts": "客户现场用 cann。", "text_label": "客户现场用 cann"}
+{"id": "tech3-cann-23", "term": "cann", "read_mode": "letters", "text_tts": "cann 的结论写进报告。", "text_label": "cann 的结论写进报告"}
+{"id": "tech3-cann-24", "term": "cann", "read_mode": "letters", "text_tts": "cann 的容错要测。", "text_label": "cann 的容错要测"}
+{"id": "tech3-cann-25", "term": "cann", "read_mode": "letters", "text_tts": "你先装好 cann 再说。", "text_label": "你先装好 cann 再说"}
+{"id": "tech3-cann-26", "term": "cann", "read_mode": "letters", "text_tts": "cann 的坑在版本。", "text_label": "cann 的坑在版本"}
+{"id": "tech3-cann-27", "term": "cann", "read_mode": "letters", "text_tts": "cann 的文档在社区。", "text_label": "cann 的文档在社区"}
+{"id": "tech3-cann-28", "term": "cann", "read_mode": "letters", "text_tts": "cann 适合国产算力。", "text_label": "cann 适合国产算力"}
+{"id": "tech3-cann-29", "term": "cann", "read_mode": "letters", "text_tts": "cann 的扩展性一般。", "text_label": "cann 的扩展性一般"}
+{"id": "tech3-cann-30", "term": "cann", "read_mode": "letters", "text_tts": "cann 的成本看卡。", "text_label": "cann 的成本看卡"}
+{"id": "tech3-mindspore-01", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 是华为的深度学习框架。", "text_label": "mindspore 是华为的深度学习框架"}
+{"id": "tech3-mindspore-02", "term": "mindspore", "read_mode": "word", "text_tts": "我们用 mindspore 跑过训练。", "text_label": "我们用 mindspore 跑过训练"}
+{"id": "tech3-mindspore-03", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的 api 和 pytorch 像。", "text_label": "mindspore 的 api 和 pytorch 像"}
+{"id": "tech3-mindspore-04", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的算子覆盖不全。", "text_label": "mindspore 的算子覆盖不全"}
+{"id": "tech3-mindspore-05", "term": "mindspore", "read_mode": "word", "text_tts": "这条报错是 mindspore 的版本问题。", "text_label": "这条报错是 mindspore 的版本问题"}
+{"id": "tech3-mindspore-06", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的分布式要配。", "text_label": "mindspore 的分布式要配"}
+{"id": "tech3-mindspore-07", "term": "mindspore", "read_mode": "word", "text_tts": "你把 mindspore 的示例发我。", "text_label": "你把 mindspore 的示例发我"}
+{"id": "tech3-mindspore-08", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的模型要转格式。", "text_label": "mindspore 的模型要转格式"}
+{"id": "tech3-mindspore-09", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的推理部署要看后端。", "text_label": "mindspore 的推理部署要看后端"}
+{"id": "tech3-mindspore-10", "term": "mindspore", "read_mode": "word", "text_tts": "我用 mindspore 复现过模型。", "text_label": "我用 mindspore 复现过模型"}
+{"id": "tech3-mindspore-11", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的文档还行。", "text_label": "mindspore 的文档还行"}
+{"id": "tech3-mindspore-12", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的社区小。", "text_label": "mindspore 的社区小"}
+{"id": "tech3-mindspore-13", "term": "mindspore", "read_mode": "word", "text_tts": "这条结果是 mindspore 训的。", "text_label": "这条结果是 mindspore 训的"}
+{"id": "tech3-mindspore-14", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的调试工具有限。", "text_label": "mindspore 的调试工具有限"}
+{"id": "tech3-mindspore-15", "term": "mindspore", "read_mode": "word", "text_tts": "你先用 mindspore 跑通。", "text_label": "你先用 mindspore 跑通"}
+{"id": "tech3-mindspore-16", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的动态图支持一般。", "text_label": "mindspore 的动态图支持一般"}
+{"id": "tech3-mindspore-17", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的算子要自己写。", "text_label": "mindspore 的算子要自己写"}
+{"id": "tech3-mindspore-18", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 对 cuda 支持有限。", "text_label": "mindspore 对 cuda 支持有限"}
+{"id": "tech3-mindspore-19", "term": "mindspore", "read_mode": "word", "text_tts": "我把 mindspore 写进选型。", "text_label": "我把 mindspore 写进选型"}
+{"id": "tech3-mindspore-20", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的迁移成本高。", "text_label": "mindspore 的迁移成本高"}
+{"id": "tech3-mindspore-21", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的吞吐看硬件。", "text_label": "mindspore 的吞吐看硬件"}
+{"id": "tech3-mindspore-22", "term": "mindspore", "read_mode": "word", "text_tts": "客户要求用 mindspore。", "text_label": "客户要求用 mindspore"}
+{"id": "tech3-mindspore-23", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的结论要谨慎。", "text_label": "mindspore 的结论要谨慎"}
+{"id": "tech3-mindspore-24", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的容错要测。", "text_label": "mindspore 的容错要测"}
+{"id": "tech3-mindspore-25", "term": "mindspore", "read_mode": "word", "text_tts": "你先确认 mindspore 的版本。", "text_label": "你先确认 mindspore 的版本"}
+{"id": "tech3-mindspore-26", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的坑在算子。", "text_label": "mindspore 的坑在算子"}
+{"id": "tech3-mindspore-27", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的文档在官网。", "text_label": "mindspore 的文档在官网"}
+{"id": "tech3-mindspore-28", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 适合国产化。", "text_label": "mindspore 适合国产化"}
+{"id": "tech3-mindspore-29", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的扩展性一般。", "text_label": "mindspore 的扩展性一般"}
+{"id": "tech3-mindspore-30", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的成本看硬件。", "text_label": "mindspore 的成本看硬件"}
+{"id": "tech3-rknn-01", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 是瑞芯微的推理工具链。", "text_label": "rknn 是瑞芯微的推理工具链"}
+{"id": "tech3-rknn-02", "term": "rknn", "read_mode": "letters", "text_tts": "我们用 rknn 部署端侧模型。", "text_label": "我们用 rknn 部署端侧模型"}
+{"id": "tech3-rknn-03", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的模型要先转。", "text_label": "rknn 的模型要先转"}
+{"id": "tech3-rknn-04", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的量化要校准。", "text_label": "rknn 的量化要校准"}
+{"id": "tech3-rknn-05", "term": "rknn", "read_mode": "letters", "text_tts": "这条报错是 rknn 的算子不支持。", "text_label": "这条报错是 rknn 的算子不支持"}
+{"id": "tech3-rknn-06", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的工具链在 pc 上跑。", "text_label": "rknn 的工具链在 pc 上跑"}
+{"id": "tech3-rknn-07", "term": "rknn", "read_mode": "letters", "text_tts": "你把 rknn 的转换脚本发我。", "text_label": "你把 rknn 的转换脚本发我"}
+{"id": "tech3-rknn-08", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的版本要和板子对齐。", "text_label": "rknn 的版本要和板子对齐"}
+{"id": "tech3-rknn-09", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的推理延迟很低。", "text_label": "rknn 的推理延迟很低"}
+{"id": "tech3-rknn-10", "term": "rknn", "read_mode": "letters", "text_tts": "我用 rknn 部署过检测模型。", "text_label": "我用 rknn 部署过检测模型"}
+{"id": "tech3-rknn-11", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的量化精度掉得多。", "text_label": "rknn 的量化精度掉得多"}
+{"id": "tech3-rknn-12", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的日志要看转换输出。", "text_label": "rknn 的日志要看转换输出"}
+{"id": "tech3-rknn-13", "term": "rknn", "read_mode": "letters", "text_tts": "这条结果是 rknn 跑的。", "text_label": "这条结果是 rknn 跑的"}
+{"id": "tech3-rknn-14", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的板子内存有限。", "text_label": "rknn 的板子内存有限"}
+{"id": "tech3-rknn-15", "term": "rknn", "read_mode": "letters", "text_tts": "你先用 rknn 转一个模型。", "text_label": "你先用 rknn 转一个模型"}
+{"id": "tech3-rknn-16", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的算子要规避。", "text_label": "rknn 的算子要规避"}
+{"id": "tech3-rknn-17", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的输入格式要固定。", "text_label": "rknn 的输入格式要固定"}
+{"id": "tech3-rknn-18", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 对动态输入支持差。", "text_label": "rknn 对动态输入支持差"}
+{"id": "tech3-rknn-19", "term": "rknn", "read_mode": "letters", "text_tts": "我把 rknn 写进部署文档。", "text_label": "我把 rknn 写进部署文档"}
+{"id": "tech3-rknn-20", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的文档在社区。", "text_label": "rknn 的文档在社区"}
+{"id": "tech3-rknn-21", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的吞吐看板子。", "text_label": "rknn 的吞吐看板子"}
+{"id": "tech3-rknn-22", "term": "rknn", "read_mode": "letters", "text_tts": "客户现场用 rknn。", "text_label": "客户现场用 rknn"}
+{"id": "tech3-rknn-23", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的结论写进报告。", "text_label": "rknn 的结论写进报告"}
+{"id": "tech3-rknn-24", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的容错要测。", "text_label": "rknn 的容错要测"}
+{"id": "tech3-rknn-25", "term": "rknn", "read_mode": "letters", "text_tts": "你先确认 rknn 的版本。", "text_label": "你先确认 rknn 的版本"}
+{"id": "tech3-rknn-26", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的坑在量化。", "text_label": "rknn 的坑在量化"}
+{"id": "tech3-rknn-27", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的文档有示例。", "text_label": "rknn 的文档有示例"}
+{"id": "tech3-rknn-28", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 适合端侧部署。", "text_label": "rknn 适合端侧部署"}
+{"id": "tech3-rknn-29", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的扩展性一般。", "text_label": "rknn 的扩展性一般"}
+{"id": "tech3-rknn-30", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的成本低。", "text_label": "rknn 的成本低"}
+{"id": "tech3-rockchip-01", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 是瑞芯微的芯片系列。", "text_label": "rockchip 是瑞芯微的芯片系列"}
+{"id": "tech3-rockchip-02", "term": "rockchip", "read_mode": "word", "text_tts": "我们用的板子是 rockchip 的。", "text_label": "我们用的板子是 rockchip 的"}
+{"id": "tech3-rockchip-03", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的 sdk 要装。", "text_label": "rockchip 的 sdk 要装"}
+{"id": "tech3-rockchip-04", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的文档在社区。", "text_label": "rockchip 的文档在社区"}
+{"id": "tech3-rockchip-05", "term": "rockchip", "read_mode": "word", "text_tts": "这条报错是 rockchip 的驱动问题。", "text_label": "这条报错是 rockchip 的驱动问题"}
+{"id": "tech3-rockchip-06", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的功耗很低。", "text_label": "rockchip 的功耗很低"}
+{"id": "tech3-rockchip-07", "term": "rockchip", "read_mode": "word", "text_tts": "你把 rockchip 的烧录工具发我。", "text_label": "你把 rockchip 的烧录工具发我"}
+{"id": "tech3-rockchip-08", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的板子要接串口。", "text_label": "rockchip 的板子要接串口"}
+{"id": "tech3-rockchip-09", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的算力有限。", "text_label": "rockchip 的算力有限"}
+{"id": "tech3-rockchip-10", "term": "rockchip", "read_mode": "word", "text_tts": "我用 rockchip 板子跑过模型。", "text_label": "我用 rockchip 板子跑过模型"}
+{"id": "tech3-rockchip-11", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的镜像要自己编。", "text_label": "rockchip 的镜像要自己编"}
+{"id": "tech3-rockchip-12", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的散热不用管。", "text_label": "rockchip 的散热不用管"}
+{"id": "tech3-rockchip-13", "term": "rockchip", "read_mode": "word", "text_tts": "这条延迟是在 rockchip 上测的。", "text_label": "这条延迟是在 rockchip 上测的"}
+{"id": "tech3-rockchip-14", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的内存看型号。", "text_label": "rockchip 的内存看型号"}
+{"id": "tech3-rockchip-15", "term": "rockchip", "read_mode": "word", "text_tts": "你先在 rockchip 上跑通。", "text_label": "你先在 rockchip 上跑通"}
+{"id": "tech3-rockchip-16", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的 npu 要调。", "text_label": "rockchip 的 npu 要调"}
+{"id": "tech3-rockchip-17", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的价格便宜。", "text_label": "rockchip 的价格便宜"}
+{"id": "tech3-rockchip-18", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 对摄像头支持好。", "text_label": "rockchip 对摄像头支持好"}
+{"id": "tech3-rockchip-19", "term": "rockchip", "read_mode": "word", "text_tts": "我把 rockchip 写进选型。", "text_label": "我把 rockchip 写进选型"}
+{"id": "tech3-rockchip-20", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的适配要时间。", "text_label": "rockchip 的适配要时间"}
+{"id": "tech3-rockchip-21", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的算力看 npu。", "text_label": "rockchip 的算力看 npu"}
+{"id": "tech3-rockchip-22", "term": "rockchip", "read_mode": "word", "text_tts": "客户现场用 rockchip。", "text_label": "客户现场用 rockchip"}
+{"id": "tech3-rockchip-23", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的结论写进报告。", "text_label": "rockchip 的结论写进报告"}
+{"id": "tech3-rockchip-24", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的容错要测。", "text_label": "rockchip 的容错要测"}
+{"id": "tech3-rockchip-25", "term": "rockchip", "read_mode": "word", "text_tts": "你先确认 rockchip 的型号。", "text_label": "你先确认 rockchip 的型号"}
+{"id": "tech3-rockchip-26", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的坑在驱动。", "text_label": "rockchip 的坑在驱动"}
+{"id": "tech3-rockchip-27", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的文档偏少。", "text_label": "rockchip 的文档偏少"}
+{"id": "tech3-rockchip-28", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 适合端侧产品。", "text_label": "rockchip 适合端侧产品"}
+{"id": "tech3-rockchip-29", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的扩展性一般。", "text_label": "rockchip 的扩展性一般"}
+{"id": "tech3-rockchip-30", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的成本低。", "text_label": "rockchip 的成本低"}
+{"id": "tech3-opencv-01", "term": "opencv", "read_mode": "word", "text_tts": "opencv 是常用的图像处理库。", "text_label": "opencv 是常用的图像处理库"}
+{"id": "tech3-opencv-02", "term": "opencv", "read_mode": "word", "text_tts": "我们用 opencv 读摄像头。", "text_label": "我们用 opencv 读摄像头"}
+{"id": "tech3-opencv-03", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的版本要固定。", "text_label": "opencv 的版本要固定"}
+{"id": "tech3-opencv-04", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的编码支持很全。", "text_label": "opencv 的编码支持很全"}
+{"id": "tech3-opencv-05", "term": "opencv", "read_mode": "word", "text_tts": "这条报错是 opencv 找不到编码器。", "text_label": "这条报错是 opencv 找不到编码器"}
+{"id": "tech3-opencv-06", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的读取要设缓冲。", "text_label": "opencv 的读取要设缓冲"}
+{"id": "tech3-opencv-07", "term": "opencv", "read_mode": "word", "text_tts": "你把 opencv 的示例发我。", "text_label": "你把 opencv 的示例发我"}
+{"id": "tech3-opencv-08", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的性能看编译选项。", "text_label": "opencv 的性能看编译选项"}
+{"id": "tech3-opencv-09", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的 gpu 支持要编。", "text_label": "opencv 的 gpu 支持要编"}
+{"id": "tech3-opencv-10", "term": "opencv", "read_mode": "word", "text_tts": "我用 opencv 做过预处理。", "text_label": "我用 opencv 做过预处理"}
+{"id": "tech3-opencv-11", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的接口很稳定。", "text_label": "opencv 的接口很稳定"}
+{"id": "tech3-opencv-12", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的彩色空间要转。", "text_label": "opencv 的彩色空间要转"}
+{"id": "tech3-opencv-13", "term": "opencv", "read_mode": "word", "text_tts": "这条结果是 opencv 处理的。", "text_label": "这条结果是 opencv 处理的"}
+{"id": "tech3-opencv-14", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的日志不多。", "text_label": "opencv 的日志不多"}
+{"id": "tech3-opencv-15", "term": "opencv", "read_mode": "word", "text_tts": "你先用 opencv 读一段视频。", "text_label": "你先用 opencv 读一段视频"}
+{"id": "tech3-opencv-16", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的 resize 很快。", "text_label": "opencv 的 resize 很快"}
+{"id": "tech3-opencv-17", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的依赖在 windows 上麻烦。", "text_label": "opencv 的依赖在 windows 上麻烦"}
+{"id": "tech3-opencv-18", "term": "opencv", "read_mode": "word", "text_tts": "opencv 对 h 二六五支持一般。", "text_label": "opencv 对 h 二六五支持一般"}
+{"id": "tech3-opencv-19", "term": "opencv", "read_mode": "word", "text_tts": "我把 opencv 写进方案。", "text_label": "我把 opencv 写进方案"}
+{"id": "tech3-opencv-20", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的编译很费时间。", "text_label": "opencv 的编译很费时间"}
+{"id": "tech3-opencv-21", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的吞吐看 cpu。", "text_label": "opencv 的吞吐看 cpu"}
+{"id": "tech3-opencv-22", "term": "opencv", "read_mode": "word", "text_tts": "客户现场用 opencv。", "text_label": "客户现场用 opencv"}
+{"id": "tech3-opencv-23", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的结论写进文档。", "text_label": "opencv 的结论写进文档"}
+{"id": "tech3-opencv-24", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的容错要测。", "text_label": "opencv 的容错要测"}
+{"id": "tech3-opencv-25", "term": "opencv", "read_mode": "word", "text_tts": "你先确认 opencv 的版本。", "text_label": "你先确认 opencv 的版本"}
+{"id": "tech3-opencv-26", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的坑在编码器。", "text_label": "opencv 的坑在编码器"}
+{"id": "tech3-opencv-27", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的文档很全。", "text_label": "opencv 的文档很全"}
+{"id": "tech3-opencv-28", "term": "opencv", "read_mode": "word", "text_tts": "opencv 适合图像处理。", "text_label": "opencv 适合图像处理"}
+{"id": "tech3-opencv-29", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的扩展性好。", "text_label": "opencv 的扩展性好"}
+{"id": "tech3-opencv-30", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的成本低。", "text_label": "opencv 的成本低"}
+{"id": "tech3-onnxruntime-01", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 是常用的推理引擎。", "text_label": "onnxruntime 是常用的推理引擎"}
+{"id": "tech3-onnxruntime-02", "term": "onnxruntime", "read_mode": "word", "text_tts": "我们用 onnxruntime 跑模型。", "text_label": "我们用 onnxruntime 跑模型"}
+{"id": "tech3-onnxruntime-03", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的版本要和 onnx 对齐。", "text_label": "onnxruntime 的版本要和 onnx 对齐"}
+{"id": "tech3-onnxruntime-04", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的线程数要调。", "text_label": "onnxruntime 的线程数要调"}
+{"id": "tech3-onnxruntime-05", "term": "onnxruntime", "read_mode": "word", "text_tts": "这条报错是 onnxruntime 的算子不支持。", "text_label": "这条报错是 onnxruntime 的算子不支持"}
+{"id": "tech3-onnxruntime-06", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的量化很方便。", "text_label": "onnxruntime 的量化很方便"}
+{"id": "tech3-onnxruntime-07", "term": "onnxruntime", "read_mode": "word", "text_tts": "你把 onnxruntime 的配置发我。", "text_label": "你把 onnxruntime 的配置发我"}
+{"id": "tech3-onnxruntime-08", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 支持多种后端。", "text_label": "onnxruntime 支持多种后端"}
+{"id": "tech3-onnxruntime-09", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的延迟很稳。", "text_label": "onnxruntime 的延迟很稳"}
+{"id": "tech3-onnxruntime-10", "term": "onnxruntime", "read_mode": "word", "text_tts": "我用 onnxruntime 部署过识别。", "text_label": "我用 onnxruntime 部署过识别"}
+{"id": "tech3-onnxruntime-11", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的显存占用低。", "text_label": "onnxruntime 的显存占用低"}
+{"id": "tech3-onnxruntime-12", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的日志要开。", "text_label": "onnxruntime 的日志要开"}
+{"id": "tech3-onnxruntime-13", "term": "onnxruntime", "read_mode": "word", "text_tts": "这条结果是 onnxruntime 跑的。", "text_label": "这条结果是 onnxruntime 跑的"}
+{"id": "tech3-onnxruntime-14", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的模型要优化。", "text_label": "onnxruntime 的模型要优化"}
+{"id": "tech3-onnxruntime-15", "term": "onnxruntime", "read_mode": "word", "text_tts": "你先用 onnxruntime 跑通。", "text_label": "你先用 onnxruntime 跑通"}
+{"id": "tech3-onnxruntime-16", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的批处理要配。", "text_label": "onnxruntime 的批处理要配"}
+{"id": "tech3-onnxruntime-17", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的动态形状要设。", "text_label": "onnxruntime 的动态形状要设"}
+{"id": "tech3-onnxruntime-18", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 对 gpu 支持好。", "text_label": "onnxruntime 对 gpu 支持好"}
+{"id": "tech3-onnxruntime-19", "term": "onnxruntime", "read_mode": "word", "text_tts": "我把 onnxruntime 写进部署文档。", "text_label": "我把 onnxruntime 写进部署文档"}
+{"id": "tech3-onnxruntime-20", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的部署包要带库。", "text_label": "onnxruntime 的部署包要带库"}
+{"id": "tech3-onnxruntime-21", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的吞吐看线程。", "text_label": "onnxruntime 的吞吐看线程"}
+{"id": "tech3-onnxruntime-22", "term": "onnxruntime", "read_mode": "word", "text_tts": "客户现场用 onnxruntime。", "text_label": "客户现场用 onnxruntime"}
+{"id": "tech3-onnxruntime-23", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的结论写进文档。", "text_label": "onnxruntime 的结论写进文档"}
+{"id": "tech3-onnxruntime-24", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的容错要测。", "text_label": "onnxruntime 的容错要测"}
+{"id": "tech3-onnxruntime-25", "term": "onnxruntime", "read_mode": "word", "text_tts": "你先确认 onnxruntime 的版本。", "text_label": "你先确认 onnxruntime 的版本"}
+{"id": "tech3-onnxruntime-26", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的坑在版本。", "text_label": "onnxruntime 的坑在版本"}
+{"id": "tech3-onnxruntime-27", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的文档很全。", "text_label": "onnxruntime 的文档很全"}
+{"id": "tech3-onnxruntime-28", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 适合跨平台。", "text_label": "onnxruntime 适合跨平台"}
+{"id": "tech3-onnxruntime-29", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的扩展性好。", "text_label": "onnxruntime 的扩展性好"}
+{"id": "tech3-onnxruntime-30", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的成本低。", "text_label": "onnxruntime 的成本低"}

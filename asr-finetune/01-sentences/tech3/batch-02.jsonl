@@ -1,0 +1,210 @@
+{"id": "tech3-sglang-01", "term": "sglang", "read_mode": "word", "text_tts": "sglang 是高吞吐的推理框架。", "text_label": "sglang 是高吞吐的推理框架"}
+{"id": "tech3-sglang-02", "term": "sglang", "read_mode": "word", "text_tts": "我用 sglang 压测过吞吐。", "text_label": "我用 sglang 压测过吞吐"}
+{"id": "tech3-sglang-03", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的部署比 vllm 简单。", "text_label": "sglang 的部署比 vllm 简单"}
+{"id": "tech3-sglang-04", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的版本要和模型匹配。", "text_label": "sglang 的版本要和模型匹配"}
+{"id": "tech3-sglang-05", "term": "sglang", "read_mode": "word", "text_tts": "这条报错是 sglang 的显存不够。", "text_label": "这条报错是 sglang 的显存不够"}
+{"id": "tech3-sglang-06", "term": "sglang", "read_mode": "word", "text_tts": "sglang 支持前缀缓存。", "text_label": "sglang 支持前缀缓存"}
+{"id": "tech3-sglang-07", "term": "sglang", "read_mode": "word", "text_tts": "你把 sglang 的启动参数发我。", "text_label": "你把 sglang 的启动参数发我"}
+{"id": "tech3-sglang-08", "term": "sglang", "read_mode": "word", "text_tts": "sglang 在多卡上要配环境。", "text_label": "sglang 在多卡上要配环境"}
+{"id": "tech3-sglang-09", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的延迟比 vllm 低一点。", "text_label": "sglang 的延迟比 vllm 低一点"}
+{"id": "tech3-sglang-10", "term": "sglang", "read_mode": "word", "text_tts": "我用 sglang 跑过七 b 模型。", "text_label": "我用 sglang 跑过七 b 模型"}
+{"id": "tech3-sglang-11", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的文档更新很快。", "text_label": "sglang 的文档更新很快"}
+{"id": "tech3-sglang-12", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的并发要压测。", "text_label": "sglang 的并发要压测"}
+{"id": "tech3-sglang-13", "term": "sglang", "read_mode": "word", "text_tts": "这条结果是 sglang 出的。", "text_label": "这条结果是 sglang 出的"}
+{"id": "tech3-sglang-14", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的量化支持有限。", "text_label": "sglang 的量化支持有限"}
+{"id": "tech3-sglang-15", "term": "sglang", "read_mode": "word", "text_tts": "你先用 sglang 搭个服务。", "text_label": "你先用 sglang 搭个服务"}
+{"id": "tech3-sglang-16", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的日志要看启动段。", "text_label": "sglang 的日志要看启动段"}
+{"id": "tech3-sglang-17", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的显存占用要监控。", "text_label": "sglang 的显存占用要监控"}
+{"id": "tech3-sglang-18", "term": "sglang", "read_mode": "word", "text_tts": "sglang 适合做线上服务。", "text_label": "sglang 适合做线上服务"}
+{"id": "tech3-sglang-19", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的镜像要固定版本。", "text_label": "sglang 的镜像要固定版本"}
+{"id": "tech3-sglang-20", "term": "sglang", "read_mode": "word", "text_tts": "我用 sglang 做过对比实验。", "text_label": "我用 sglang 做过对比实验"}
+{"id": "tech3-sglang-21", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的报错多半是参数。", "text_label": "sglang 的报错多半是参数"}
+{"id": "tech3-sglang-22", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的吞吐和 batch 有关。", "text_label": "sglang 的吞吐和 batch 有关"}
+{"id": "tech3-sglang-23", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的上下文要设上限。", "text_label": "sglang 的上下文要设上限"}
+{"id": "tech3-sglang-24", "term": "sglang", "read_mode": "word", "text_tts": "这条延迟是 sglang 层的。", "text_label": "这条延迟是 sglang 层的"}
+{"id": "tech3-sglang-25", "term": "sglang", "read_mode": "word", "text_tts": "客户要求用 sglang 部署。", "text_label": "客户要求用 sglang 部署"}
+{"id": "tech3-sglang-26", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的启动有点慢。", "text_label": "sglang 的启动有点慢"}
+{"id": "tech3-sglang-27", "term": "sglang", "read_mode": "word", "text_tts": "你先确认 sglang 的版本。", "text_label": "你先确认 sglang 的版本"}
+{"id": "tech3-sglang-28", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的结论写进选型报告。", "text_label": "sglang 的结论写进选型报告"}
+{"id": "tech3-sglang-29", "term": "sglang", "read_mode": "word", "text_tts": "sglang 和 vllm 各有取舍。", "text_label": "sglang 和 vllm 各有取舍"}
+{"id": "tech3-sglang-30", "term": "sglang", "read_mode": "word", "text_tts": "sglang 的坑在依赖冲突。", "text_label": "sglang 的坑在依赖冲突"}
+{"id": "tech3-triton-01", "term": "triton", "read_mode": "word", "text_tts": "triton 是英伟达的推理服务框架。", "text_label": "triton 是英伟达的推理服务框架"}
+{"id": "tech3-triton-02", "term": "triton", "read_mode": "word", "text_tts": "我们用 triton 部署模型。", "text_label": "我们用 triton 部署模型"}
+{"id": "tech3-triton-03", "term": "triton", "read_mode": "word", "text_tts": "triton 支持多种后端。", "text_label": "triton 支持多种后端"}
+{"id": "tech3-triton-04", "term": "triton", "read_mode": "word", "text_tts": "triton 的配置文件要写对。", "text_label": "triton 的配置文件要写对"}
+{"id": "tech3-triton-05", "term": "triton", "read_mode": "word", "text_tts": "这条报错是 triton 加载模型失败。", "text_label": "这条报错是 triton 加载模型失败"}
+{"id": "tech3-triton-06", "term": "triton", "read_mode": "word", "text_tts": "triton 的并发模型很好用。", "text_label": "triton 的并发模型很好用"}
+{"id": "tech3-triton-07", "term": "triton", "read_mode": "word", "text_tts": "你把 triton 的配置发我。", "text_label": "你把 triton 的配置发我"}
+{"id": "tech3-triton-08", "term": "triton", "read_mode": "word", "text_tts": "triton 的显存管理要调。", "text_label": "triton 的显存管理要调"}
+{"id": "tech3-triton-09", "term": "triton", "read_mode": "word", "text_tts": "triton 的延迟很稳。", "text_label": "triton 的延迟很稳"}
+{"id": "tech3-triton-10", "term": "triton", "read_mode": "word", "text_tts": "我用 triton 部署过语音模型。", "text_label": "我用 triton 部署过语音模型"}
+{"id": "tech3-triton-11", "term": "triton", "read_mode": "word", "text_tts": "triton 的模型仓库要规划。", "text_label": "triton 的模型仓库要规划"}
+{"id": "tech3-triton-12", "term": "triton", "read_mode": "word", "text_tts": "triton 的版本要和 cuda 对齐。", "text_label": "triton 的版本要和 cuda 对齐"}
+{"id": "tech3-triton-13", "term": "triton", "read_mode": "word", "text_tts": "这条结果是 triton 跑的。", "text_label": "这条结果是 triton 跑的"}
+{"id": "tech3-triton-14", "term": "triton", "read_mode": "word", "text_tts": "triton 的监控要接上。", "text_label": "triton 的监控要接上"}
+{"id": "tech3-triton-15", "term": "triton", "read_mode": "word", "text_tts": "你先用 triton 跑个 demo。", "text_label": "你先用 triton 跑个 demo"}
+{"id": "tech3-triton-16", "term": "triton", "read_mode": "word", "text_tts": "triton 的客户端要写重试。", "text_label": "triton 的客户端要写重试"}
+{"id": "tech3-triton-17", "term": "triton", "read_mode": "word", "text_tts": "triton 的批处理能提吞吐。", "text_label": "triton 的批处理能提吞吐"}
+{"id": "tech3-triton-18", "term": "triton", "read_mode": "word", "text_tts": "triton 对动态输入支持一般。", "text_label": "triton 对动态输入支持一般"}
+{"id": "tech3-triton-19", "term": "triton", "read_mode": "word", "text_tts": "我把 triton 的部署写进文档。", "text_label": "我把 triton 的部署写进文档"}
+{"id": "tech3-triton-20", "term": "triton", "read_mode": "word", "text_tts": "triton 的镜像很大。", "text_label": "triton 的镜像很大"}
+{"id": "tech3-triton-21", "term": "triton", "read_mode": "word", "text_tts": "triton 的启动时间偏长。", "text_label": "triton 的启动时间偏长"}
+{"id": "tech3-triton-22", "term": "triton", "read_mode": "word", "text_tts": "客户现场用 triton 做推理。", "text_label": "客户现场用 triton 做推理"}
+{"id": "tech3-triton-23", "term": "triton", "read_mode": "word", "text_tts": "triton 的日志在容器里。", "text_label": "triton 的日志在容器里"}
+{"id": "tech3-triton-24", "term": "triton", "read_mode": "word", "text_tts": "这条延迟是 triton 层的。", "text_label": "这条延迟是 triton 层的"}
+{"id": "tech3-triton-25", "term": "triton", "read_mode": "word", "text_tts": "triton 的 health 接口要配。", "text_label": "triton 的 health 接口要配"}
+{"id": "tech3-triton-26", "term": "triton", "read_mode": "word", "text_tts": "你先确认 triton 的端口。", "text_label": "你先确认 triton 的端口"}
+{"id": "tech3-triton-27", "term": "triton", "read_mode": "word", "text_tts": "triton 的结论写进部署方案。", "text_label": "triton 的结论写进部署方案"}
+{"id": "tech3-triton-28", "term": "triton", "read_mode": "word", "text_tts": "triton 和 tensorrt 要配合。", "text_label": "triton 和 tensorrt 要配合"}
+{"id": "tech3-triton-29", "term": "triton", "read_mode": "word", "text_tts": "triton 的坑在模型配置。", "text_label": "triton 的坑在模型配置"}
+{"id": "tech3-triton-30", "term": "triton", "read_mode": "word", "text_tts": "triton 的资源要预留。", "text_label": "triton 的资源要预留"}
+{"id": "tech3-ray-01", "term": "ray", "read_mode": "word", "text_tts": "ray 是分布式的任务框架。", "text_label": "ray 是分布式的任务框架"}
+{"id": "tech3-ray-02", "term": "ray", "read_mode": "word", "text_tts": "我们用 ray 做批量推理。", "text_label": "我们用 ray 做批量推理"}
+{"id": "tech3-ray-03", "term": "ray", "read_mode": "word", "text_tts": "ray 的集群要配好。", "text_label": "ray 的集群要配好"}
+{"id": "tech3-ray-04", "term": "ray", "read_mode": "word", "text_tts": "ray 的调度很灵活。", "text_label": "ray 的调度很灵活"}
+{"id": "tech3-ray-05", "term": "ray", "read_mode": "word", "text_tts": "这条报错是 ray 的节点掉了。", "text_label": "这条报错是 ray 的节点掉了"}
+{"id": "tech3-ray-06", "term": "ray", "read_mode": "word", "text_tts": "ray 的 api 有点重。", "text_label": "ray 的 api 有点重"}
+{"id": "tech3-ray-07", "term": "ray", "read_mode": "word", "text_tts": "你把 ray 的集群状态发我。", "text_label": "你把 ray 的集群状态发我"}
+{"id": "tech3-ray-08", "term": "ray", "read_mode": "word", "text_tts": "ray 的 dashboard 很好用。", "text_label": "ray 的 dashboard 很好用"}
+{"id": "tech3-ray-09", "term": "ray", "read_mode": "word", "text_tts": "ray 在单机上也能跑。", "text_label": "ray 在单机上也能跑"}
+{"id": "tech3-ray-10", "term": "ray", "read_mode": "word", "text_tts": "我用 ray 做过数据并行。", "text_label": "我用 ray 做过数据并行"}
+{"id": "tech3-ray-11", "term": "ray", "read_mode": "word", "text_tts": "ray 的版本要和 python 对齐。", "text_label": "ray 的版本要和 python 对齐"}
+{"id": "tech3-ray-12", "term": "ray", "read_mode": "word", "text_tts": "ray 的显存要按任务分。", "text_label": "ray 的显存要按任务分"}
+{"id": "tech3-ray-13", "term": "ray", "read_mode": "word", "text_tts": "这条任务是 ray 调度的。", "text_label": "这条任务是 ray 调度的"}
+{"id": "tech3-ray-14", "term": "ray", "read_mode": "word", "text_tts": "ray 的日志分散在各节点。", "text_label": "ray 的日志分散在各节点"}
+{"id": "tech3-ray-15", "term": "ray", "read_mode": "word", "text_tts": "你先用 ray 跑通小规模。", "text_label": "你先用 ray 跑通小规模"}
+{"id": "tech3-ray-16", "term": "ray", "read_mode": "word", "text_tts": "ray 的对象存储要设上限。", "text_label": "ray 的对象存储要设上限"}
+{"id": "tech3-ray-17", "term": "ray", "read_mode": "word", "text_tts": "ray 的重试要配。", "text_label": "ray 的重试要配"}
+{"id": "tech3-ray-18", "term": "ray", "read_mode": "word", "text_tts": "ray 对 gpu 的调度要标签。", "text_label": "ray 对 gpu 的调度要标签"}
+{"id": "tech3-ray-19", "term": "ray", "read_mode": "word", "text_tts": "我把 ray 的部署写进文档。", "text_label": "我把 ray 的部署写进文档"}
+{"id": "tech3-ray-20", "term": "ray", "read_mode": "word", "text_tts": "ray 的启动很慢。", "text_label": "ray 的启动很慢"}
+{"id": "tech3-ray-21", "term": "ray", "read_mode": "word", "text_tts": "ray 的依赖容易冲突。", "text_label": "ray 的依赖容易冲突"}
+{"id": "tech3-ray-22", "term": "ray", "read_mode": "word", "text_tts": "客户环境没有 ray。", "text_label": "客户环境没有 ray"}
+{"id": "tech3-ray-23", "term": "ray", "read_mode": "word", "text_tts": "ray 的容错要设计。", "text_label": "ray 的容错要设计"}
+{"id": "tech3-ray-24", "term": "ray", "read_mode": "word", "text_tts": "这条延迟里有 ray 的开销。", "text_label": "这条延迟里有 ray 的开销"}
+{"id": "tech3-ray-25", "term": "ray", "read_mode": "word", "text_tts": "ray 适合离线批处理。", "text_label": "ray 适合离线批处理"}
+{"id": "tech3-ray-26", "term": "ray", "read_mode": "word", "text_tts": "你先评估要不要上 ray。", "text_label": "你先评估要不要上 ray"}
+{"id": "tech3-ray-27", "term": "ray", "read_mode": "word", "text_tts": "ray 的结论写进架构文档。", "text_label": "ray 的结论写进架构文档"}
+{"id": "tech3-ray-28", "term": "ray", "read_mode": "word", "text_tts": "ray 和 k8s 能配合。", "text_label": "ray 和 k8s 能配合"}
+{"id": "tech3-ray-29", "term": "ray", "read_mode": "word", "text_tts": "ray 的坑在版本。", "text_label": "ray 的坑在版本"}
+{"id": "tech3-ray-30", "term": "ray", "read_mode": "word", "text_tts": "ray 的学习成本不低。", "text_label": "ray 的学习成本不低"}
+{"id": "tech3-deepspeed-01", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 是训练加速框架。", "text_label": "deepspeed 是训练加速框架"}
+{"id": "tech3-deepspeed-02", "term": "deepspeed", "read_mode": "word", "text_tts": "我们用 deepspeed 训过大模型。", "text_label": "我们用 deepspeed 训过大模型"}
+{"id": "tech3-deepspeed-03", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的配置有很多项。", "text_label": "deepspeed 的配置有很多项"}
+{"id": "tech3-deepspeed-04", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的显存优化很明显。", "text_label": "deepspeed 的显存优化很明显"}
+{"id": "tech3-deepspeed-05", "term": "deepspeed", "read_mode": "word", "text_tts": "这条报错是 deepspeed 的配置不对。", "text_label": "这条报错是 deepspeed 的配置不对"}
+{"id": "tech3-deepspeed-06", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的 zero 阶段要选。", "text_label": "deepspeed 的 zero 阶段要选"}
+{"id": "tech3-deepspeed-07", "term": "deepspeed", "read_mode": "word", "text_tts": "你把 deepspeed 的配置发我。", "text_label": "你把 deepspeed 的配置发我"}
+{"id": "tech3-deepspeed-08", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 在单卡上收益小。", "text_label": "deepspeed 在单卡上收益小"}
+{"id": "tech3-deepspeed-09", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的通信开销不小。", "text_label": "deepspeed 的通信开销不小"}
+{"id": "tech3-deepspeed-10", "term": "deepspeed", "read_mode": "word", "text_tts": "我用 deepspeed 训过语音模型。", "text_label": "我用 deepspeed 训过语音模型"}
+{"id": "tech3-deepspeed-11", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的版本要和 torch 对齐。", "text_label": "deepspeed 的版本要和 torch 对齐"}
+{"id": "tech3-deepspeed-12", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的日志要开。", "text_label": "deepspeed 的日志要开"}
+{"id": "tech3-deepspeed-13", "term": "deepspeed", "read_mode": "word", "text_tts": "这条任务是 deepspeed 跑的。", "text_label": "这条任务是 deepspeed 跑的"}
+{"id": "tech3-deepspeed-14", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的 checkpoint 很大。", "text_label": "deepspeed 的 checkpoint 很大"}
+{"id": "tech3-deepspeed-15", "term": "deepspeed", "read_mode": "word", "text_tts": "你先用 deepspeed 跑通。", "text_label": "你先用 deepspeed 跑通"}
+{"id": "tech3-deepspeed-16", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的 offload 很吃内存。", "text_label": "deepspeed 的 offload 很吃内存"}
+{"id": "tech3-deepspeed-17", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的 batch 要调。", "text_label": "deepspeed 的 batch 要调"}
+{"id": "tech3-deepspeed-18", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 对 windows 支持差。", "text_label": "deepspeed 对 windows 支持差"}
+{"id": "tech3-deepspeed-19", "term": "deepspeed", "read_mode": "word", "text_tts": "我把 deepspeed 写进训练脚本。", "text_label": "我把 deepspeed 写进训练脚本"}
+{"id": "tech3-deepspeed-20", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的启动要指定 hostfile。", "text_label": "deepspeed 的启动要指定 hostfile"}
+{"id": "tech3-deepspeed-21", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的吞吐提升有限。", "text_label": "deepspeed 的吞吐提升有限"}
+{"id": "tech3-deepspeed-22", "term": "deepspeed", "read_mode": "word", "text_tts": "客户不用 deepspeed。", "text_label": "客户不用 deepspeed"}
+{"id": "tech3-deepspeed-23", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的容错要配。", "text_label": "deepspeed 的容错要配"}
+{"id": "tech3-deepspeed-24", "term": "deepspeed", "read_mode": "word", "text_tts": "这条延迟和 deepspeed 无关。", "text_label": "这条延迟和 deepspeed 无关"}
+{"id": "tech3-deepspeed-25", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 适合多卡。", "text_label": "deepspeed 适合多卡"}
+{"id": "tech3-deepspeed-26", "term": "deepspeed", "read_mode": "word", "text_tts": "你先确认 deepspeed 的版本。", "text_label": "你先确认 deepspeed 的版本"}
+{"id": "tech3-deepspeed-27", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的结论写进训练方案。", "text_label": "deepspeed 的结论写进训练方案"}
+{"id": "tech3-deepspeed-28", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 和 fsdp 要对比。", "text_label": "deepspeed 和 fsdp 要对比"}
+{"id": "tech3-deepspeed-29", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的坑在依赖。", "text_label": "deepspeed 的坑在依赖"}
+{"id": "tech3-deepspeed-30", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的文档很细。", "text_label": "deepspeed 的文档很细"}
+{"id": "tech3-fsdp-01", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 是 pytorch 的分片训练。", "text_label": "fsdp 是 pytorch 的分片训练"}
+{"id": "tech3-fsdp-02", "term": "fsdp", "read_mode": "letters", "text_tts": "我们用 fsdp 省显存。", "text_label": "我们用 fsdp 省显存"}
+{"id": "tech3-fsdp-03", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的配置比 deepspeed 简单。", "text_label": "fsdp 的配置比 deepspeed 简单"}
+{"id": "tech3-fsdp-04", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的分片策略要选。", "text_label": "fsdp 的分片策略要选"}
+{"id": "tech3-fsdp-05", "term": "fsdp", "read_mode": "letters", "text_tts": "这条报错是 fsdp 的版本问题。", "text_label": "这条报错是 fsdp 的版本问题"}
+{"id": "tech3-fsdp-06", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 在多卡上很稳。", "text_label": "fsdp 在多卡上很稳"}
+{"id": "tech3-fsdp-07", "term": "fsdp", "read_mode": "letters", "text_tts": "你把 fsdp 的启动命令发我。", "text_label": "你把 fsdp 的启动命令发我"}
+{"id": "tech3-fsdp-08", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的通信开销要看网络。", "text_label": "fsdp 的通信开销要看网络"}
+{"id": "tech3-fsdp-09", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的 checkpoint 要合并。", "text_label": "fsdp 的 checkpoint 要合并"}
+{"id": "tech3-fsdp-10", "term": "fsdp", "read_mode": "letters", "text_tts": "我用 fsdp 训过一版模型。", "text_label": "我用 fsdp 训过一版模型"}
+{"id": "tech3-fsdp-11", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 和 zero 三很像。", "text_label": "fsdp 和 zero 三很像"}
+{"id": "tech3-fsdp-12", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的显存占用低很多。", "text_label": "fsdp 的显存占用低很多"}
+{"id": "tech3-fsdp-13", "term": "fsdp", "read_mode": "letters", "text_tts": "这条任务是 fsdp 跑的。", "text_label": "这条任务是 fsdp 跑的"}
+{"id": "tech3-fsdp-14", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的日志要开。", "text_label": "fsdp 的日志要开"}
+{"id": "tech3-fsdp-15", "term": "fsdp", "read_mode": "letters", "text_tts": "你先用 fsdp 跑通。", "text_label": "你先用 fsdp 跑通"}
+{"id": "tech3-fsdp-16", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的 batch 要按卡数调。", "text_label": "fsdp 的 batch 要按卡数调"}
+{"id": "tech3-fsdp-17", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的混合精度要开。", "text_label": "fsdp 的混合精度要开"}
+{"id": "tech3-fsdp-18", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 对自定义模型要求高。", "text_label": "fsdp 对自定义模型要求高"}
+{"id": "tech3-fsdp-19", "term": "fsdp", "read_mode": "letters", "text_tts": "我把 fsdp 写进训练脚本。", "text_label": "我把 fsdp 写进训练脚本"}
+{"id": "tech3-fsdp-20", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的启动比 deepspeed 快。", "text_label": "fsdp 的启动比 deepspeed 快"}
+{"id": "tech3-fsdp-21", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的吞吐和卡数有关。", "text_label": "fsdp 的吞吐和卡数有关"}
+{"id": "tech3-fsdp-22", "term": "fsdp", "read_mode": "letters", "text_tts": "客户那边用 fsdp 训练。", "text_label": "客户那边用 fsdp 训练"}
+{"id": "tech3-fsdp-23", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的容错要配。", "text_label": "fsdp 的容错要配"}
+{"id": "tech3-fsdp-24", "term": "fsdp", "read_mode": "letters", "text_tts": "这条延迟和 fsdp 无关。", "text_label": "这条延迟和 fsdp 无关"}
+{"id": "tech3-fsdp-25", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 适合大模型。", "text_label": "fsdp 适合大模型"}
+{"id": "tech3-fsdp-26", "term": "fsdp", "read_mode": "letters", "text_tts": "你先确认 fsdp 的版本。", "text_label": "你先确认 fsdp 的版本"}
+{"id": "tech3-fsdp-27", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的结论写进训练方案。", "text_label": "fsdp 的结论写进训练方案"}
+{"id": "tech3-fsdp-28", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 和 deepspeed 各有取舍。", "text_label": "fsdp 和 deepspeed 各有取舍"}
+{"id": "tech3-fsdp-29", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的坑在模型并行。", "text_label": "fsdp 的坑在模型并行"}
+{"id": "tech3-fsdp-30", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 的文档在 pytorch 官网。", "text_label": "fsdp 的文档在 pytorch 官网"}
+{"id": "tech3-peft-01", "term": "peft", "read_mode": "letters", "text_tts": "peft 是参数高效微调库。", "text_label": "peft 是参数高效微调库"}
+{"id": "tech3-peft-02", "term": "peft", "read_mode": "letters", "text_tts": "我们用 peft 做 lora。", "text_label": "我们用 peft 做 lora"}
+{"id": "tech3-peft-03", "term": "peft", "read_mode": "letters", "text_tts": "peft 的接口很统一。", "text_label": "peft 的接口很统一"}
+{"id": "tech3-peft-04", "term": "peft", "read_mode": "letters", "text_tts": "peft 的版本要和 transformers 对齐。", "text_label": "peft 的版本要和 transformers 对齐"}
+{"id": "tech3-peft-05", "term": "peft", "read_mode": "letters", "text_tts": "这条报错是 peft 的配置不对。", "text_label": "这条报错是 peft 的配置不对"}
+{"id": "tech3-peft-06", "term": "peft", "read_mode": "letters", "text_tts": "peft 支持多种微调方法。", "text_label": "peft 支持多种微调方法"}
+{"id": "tech3-peft-07", "term": "peft", "read_mode": "letters", "text_tts": "你把 peft 的配置发我。", "text_label": "你把 peft 的配置发我"}
+{"id": "tech3-peft-08", "term": "peft", "read_mode": "letters", "text_tts": "peft 的 checkpoint 很小。", "text_label": "peft 的 checkpoint 很小"}
+{"id": "tech3-peft-09", "term": "peft", "read_mode": "letters", "text_tts": "peft 的合并要单独做。", "text_label": "peft 的合并要单独做"}
+{"id": "tech3-peft-10", "term": "peft", "read_mode": "letters", "text_tts": "我用 peft 微调过语音模型。", "text_label": "我用 peft 微调过语音模型"}
+{"id": "tech3-peft-11", "term": "peft", "read_mode": "letters", "text_tts": "peft 的 lora 秩要调。", "text_label": "peft 的 lora 秩要调"}
+{"id": "tech3-peft-12", "term": "peft", "read_mode": "letters", "text_tts": "peft 的推理要加载适配器。", "text_label": "peft 的推理要加载适配器"}
+{"id": "tech3-peft-13", "term": "peft", "read_mode": "letters", "text_tts": "这条结果是 peft 训的。", "text_label": "这条结果是 peft 训的"}
+{"id": "tech3-peft-14", "term": "peft", "read_mode": "letters", "text_tts": "peft 的显存占用低。", "text_label": "peft 的显存占用低"}
+{"id": "tech3-peft-15", "term": "peft", "read_mode": "letters", "text_tts": "你先用 peft 跑通。", "text_label": "你先用 peft 跑通"}
+{"id": "tech3-peft-16", "term": "peft", "read_mode": "letters", "text_tts": "peft 的文档有示例。", "text_label": "peft 的文档有示例"}
+{"id": "tech3-peft-17", "term": "peft", "read_mode": "letters", "text_tts": "peft 的适配器能热插拔。", "text_label": "peft 的适配器能热插拔"}
+{"id": "tech3-peft-18", "term": "peft", "read_mode": "letters", "text_tts": "peft 对量化模型要配。", "text_label": "peft 对量化模型要配"}
+{"id": "tech3-peft-19", "term": "peft", "read_mode": "letters", "text_tts": "我把 peft 写进训练脚本。", "text_label": "我把 peft 写进训练脚本"}
+{"id": "tech3-peft-20", "term": "peft", "read_mode": "letters", "text_tts": "peft 的版本升级要测。", "text_label": "peft 的版本升级要测"}
+{"id": "tech3-peft-21", "term": "peft", "read_mode": "letters", "text_tts": "peft 的吞吐比全参高。", "text_label": "peft 的吞吐比全参高"}
+{"id": "tech3-peft-22", "term": "peft", "read_mode": "letters", "text_tts": "客户要求用 peft。", "text_label": "客户要求用 peft"}
+{"id": "tech3-peft-23", "term": "peft", "read_mode": "letters", "text_tts": "peft 的容错要配。", "text_label": "peft 的容错要配"}
+{"id": "tech3-peft-24", "term": "peft", "read_mode": "letters", "text_tts": "这条延迟和 peft 无关。", "text_label": "这条延迟和 peft 无关"}
+{"id": "tech3-peft-25", "term": "peft", "read_mode": "letters", "text_tts": "peft 适合小数据。", "text_label": "peft 适合小数据"}
+{"id": "tech3-peft-26", "term": "peft", "read_mode": "letters", "text_tts": "你先确认 peft 的版本。", "text_label": "你先确认 peft 的版本"}
+{"id": "tech3-peft-27", "term": "peft", "read_mode": "letters", "text_tts": "peft 的结论写进方案。", "text_label": "peft 的结论写进方案"}
+{"id": "tech3-peft-28", "term": "peft", "read_mode": "letters", "text_tts": "peft 和 lora 是一起的。", "text_label": "peft 和 lora 是一起的"}
+{"id": "tech3-peft-29", "term": "peft", "read_mode": "letters", "text_tts": "peft 的坑在版本兼容。", "text_label": "peft 的坑在版本兼容"}
+{"id": "tech3-peft-30", "term": "peft", "read_mode": "letters", "text_tts": "peft 的文档更新快。", "text_label": "peft 的文档更新快"}
+{"id": "tech3-qlora-01", "term": "qlora", "read_mode": "word", "text_tts": "qlora 是量化加 lora 的微调方法。", "text_label": "qlora 是量化加 lora 的微调方法"}
+{"id": "tech3-qlora-02", "term": "qlora", "read_mode": "word", "text_tts": "我们用 qlora 省显存。", "text_label": "我们用 qlora 省显存"}
+{"id": "tech3-qlora-03", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的量化位数要选。", "text_label": "qlora 的量化位数要选"}
+{"id": "tech3-qlora-04", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的精度损失可以接受。", "text_label": "qlora 的精度损失可以接受"}
+{"id": "tech3-qlora-05", "term": "qlora", "read_mode": "word", "text_tts": "这条报错是 qlora 的依赖不对。", "text_label": "这条报错是 qlora 的依赖不对"}
+{"id": "tech3-qlora-06", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的配置有几项要调。", "text_label": "qlora 的配置有几项要调"}
+{"id": "tech3-qlora-07", "term": "qlora", "read_mode": "word", "text_tts": "你把 qlora 的参数发我。", "text_label": "你把 qlora 的参数发我"}
+{"id": "tech3-qlora-08", "term": "qlora", "read_mode": "word", "text_tts": "qlora 在单卡上就能跑。", "text_label": "qlora 在单卡上就能跑"}
+{"id": "tech3-qlora-09", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的训练速度慢一些。", "text_label": "qlora 的训练速度慢一些"}
+{"id": "tech3-qlora-10", "term": "qlora", "read_mode": "word", "text_tts": "我用 qlora 微调过七 b 模型。", "text_label": "我用 qlora 微调过七 b 模型"}
+{"id": "tech3-qlora-11", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的适配器可以合并。", "text_label": "qlora 的适配器可以合并"}
+{"id": "tech3-qlora-12", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的显存占用低很多。", "text_label": "qlora 的显存占用低很多"}
+{"id": "tech3-qlora-13", "term": "qlora", "read_mode": "word", "text_tts": "这条结果是 qlora 训的。", "text_label": "这条结果是 qlora 训的"}
+{"id": "tech3-qlora-14", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的 batch 要调小。", "text_label": "qlora 的 batch 要调小"}
+{"id": "tech3-qlora-15", "term": "qlora", "read_mode": "word", "text_tts": "你先用 qlora 跑通。", "text_label": "你先用 qlora 跑通"}
+{"id": "tech3-qlora-16", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的文档在 peft 里。", "text_label": "qlora 的文档在 peft 里"}
+{"id": "tech3-qlora-17", "term": "qlora", "read_mode": "word", "text_tts": "qlora 对数据量要求不高。", "text_label": "qlora 对数据量要求不高"}
+{"id": "tech3-qlora-18", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的推理要反量化。", "text_label": "qlora 的推理要反量化"}
+{"id": "tech3-qlora-19", "term": "qlora", "read_mode": "word", "text_tts": "我把 qlora 写进训练脚本。", "text_label": "我把 qlora 写进训练脚本"}
+{"id": "tech3-qlora-20", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的版本要固定。", "text_label": "qlora 的版本要固定"}
+{"id": "tech3-qlora-21", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的吞吐比全参低。", "text_label": "qlora 的吞吐比全参低"}
+{"id": "tech3-qlora-22", "term": "qlora", "read_mode": "word", "text_tts": "客户要求用 qlora。", "text_label": "客户要求用 qlora"}
+{"id": "tech3-qlora-23", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的容错要配。", "text_label": "qlora 的容错要配"}
+{"id": "tech3-qlora-24", "term": "qlora", "read_mode": "word", "text_tts": "这条延迟和 qlora 无关。", "text_label": "这条延迟和 qlora 无关"}
+{"id": "tech3-qlora-25", "term": "qlora", "read_mode": "word", "text_tts": "qlora 适合消费级显卡。", "text_label": "qlora 适合消费级显卡"}
+{"id": "tech3-qlora-26", "term": "qlora", "read_mode": "word", "text_tts": "你先确认 qlora 的依赖。", "text_label": "你先确认 qlora 的依赖"}
+{"id": "tech3-qlora-27", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的结论写进方案。", "text_label": "qlora 的结论写进方案"}
+{"id": "tech3-qlora-28", "term": "qlora", "read_mode": "word", "text_tts": "qlora 和 lora 的区别在量化。", "text_label": "qlora 和 lora 的区别在量化"}
+{"id": "tech3-qlora-29", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的坑在 bitsandbytes。", "text_label": "qlora 的坑在 bitsandbytes"}
+{"id": "tech3-qlora-30", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的文档有坑。", "text_label": "qlora 的文档有坑"}

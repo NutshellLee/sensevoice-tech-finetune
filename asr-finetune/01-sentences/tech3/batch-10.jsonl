@@ -1,0 +1,210 @@
+{"id": "tech3-openvino-01", "term": "openvino", "read_mode": "word", "text_tts": "openvino 是英特尔的推理工具。", "text_label": "openvino 是英特尔的推理工具"}
+{"id": "tech3-openvino-02", "term": "openvino", "read_mode": "word", "text_tts": "我们用 openvino 在 cpu 上加速。", "text_label": "我们用 openvino 在 cpu 上加速"}
+{"id": "tech3-openvino-03", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的模型要转格式。", "text_label": "openvino 的模型要转格式"}
+{"id": "tech3-openvino-04", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的版本要和驱动对齐。", "text_label": "openvino 的版本要和驱动对齐"}
+{"id": "tech3-openvino-05", "term": "openvino", "read_mode": "word", "text_tts": "这条报错是 openvino 的算子不支持。", "text_label": "这条报错是 openvino 的算子不支持"}
+{"id": "tech3-openvino-06", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的量化很方便。", "text_label": "openvino 的量化很方便"}
+{"id": "tech3-openvino-07", "term": "openvino", "read_mode": "word", "text_tts": "你把 openvino 的转换命令发我。", "text_label": "你把 openvino 的转换命令发我"}
+{"id": "tech3-openvino-08", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的线程数要调。", "text_label": "openvino 的线程数要调"}
+{"id": "tech3-openvino-09", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的延迟比原生低。", "text_label": "openvino 的延迟比原生低"}
+{"id": "tech3-openvino-10", "term": "openvino", "read_mode": "word", "text_tts": "我用 openvino 部署过识别。", "text_label": "我用 openvino 部署过识别"}
+{"id": "tech3-openvino-11", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的文档很细。", "text_label": "openvino 的文档很细"}
+{"id": "tech3-openvino-12", "term": "openvino", "read_mode": "word", "text_tts": "openvino 对 arm 支持一般。", "text_label": "openvino 对 arm 支持一般"}
+{"id": "tech3-openvino-13", "term": "openvino", "read_mode": "word", "text_tts": "这条结果是 openvino 跑的。", "text_label": "这条结果是 openvino 跑的"}
+{"id": "tech3-openvino-14", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的显存不需要。", "text_label": "openvino 的显存不需要"}
+{"id": "tech3-openvino-15", "term": "openvino", "read_mode": "word", "text_tts": "你先用 openvino 跑通。", "text_label": "你先用 openvino 跑通"}
+{"id": "tech3-openvino-16", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的批处理要配。", "text_label": "openvino 的批处理要配"}
+{"id": "tech3-openvino-17", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的动态形状要设。", "text_label": "openvino 的动态形状要设"}
+{"id": "tech3-openvino-18", "term": "openvino", "read_mode": "word", "text_tts": "openvino 对 pytorch 支持一般。", "text_label": "openvino 对 pytorch 支持一般"}
+{"id": "tech3-openvino-19", "term": "openvino", "read_mode": "word", "text_tts": "我把 openvino 写进部署文档。", "text_label": "我把 openvino 写进部署文档"}
+{"id": "tech3-openvino-20", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的安装包不小。", "text_label": "openvino 的安装包不小"}
+{"id": "tech3-openvino-21", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的吞吐看 cpu。", "text_label": "openvino 的吞吐看 cpu"}
+{"id": "tech3-openvino-22", "term": "openvino", "read_mode": "word", "text_tts": "客户现场用 openvino。", "text_label": "客户现场用 openvino"}
+{"id": "tech3-openvino-23", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的结论写进报告。", "text_label": "openvino 的结论写进报告"}
+{"id": "tech3-openvino-24", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的容错要测。", "text_label": "openvino 的容错要测"}
+{"id": "tech3-openvino-25", "term": "openvino", "read_mode": "word", "text_tts": "你先确认 openvino 的版本。", "text_label": "你先确认 openvino 的版本"}
+{"id": "tech3-openvino-26", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的坑在算子。", "text_label": "openvino 的坑在算子"}
+{"id": "tech3-openvino-27", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的文档在官网。", "text_label": "openvino 的文档在官网"}
+{"id": "tech3-openvino-28", "term": "openvino", "read_mode": "word", "text_tts": "openvino 适合 cpu 推理。", "text_label": "openvino 适合 cpu 推理"}
+{"id": "tech3-openvino-29", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的扩展性一般。", "text_label": "openvino 的扩展性一般"}
+{"id": "tech3-openvino-30", "term": "openvino", "read_mode": "word", "text_tts": "openvino 的成本低。", "text_label": "openvino 的成本低"}
+{"id": "tech3-tflite-01", "term": "tflite", "read_mode": "word", "text_tts": "tflite 是安卓端的推理格式。", "text_label": "tflite 是安卓端的推理格式"}
+{"id": "tech3-tflite-02", "term": "tflite", "read_mode": "word", "text_tts": "我们用 tflite 部署端侧模型。", "text_label": "我们用 tflite 部署端侧模型"}
+{"id": "tech3-tflite-03", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的模型要转。", "text_label": "tflite 的模型要转"}
+{"id": "tech3-tflite-04", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的量化要校准。", "text_label": "tflite 的量化要校准"}
+{"id": "tech3-tflite-05", "term": "tflite", "read_mode": "word", "text_tts": "这条报错是 tflite 的算子不支持。", "text_label": "这条报错是 tflite 的算子不支持"}
+{"id": "tech3-tflite-06", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的推理延迟很低。", "text_label": "tflite 的推理延迟很低"}
+{"id": "tech3-tflite-07", "term": "tflite", "read_mode": "word", "text_tts": "你把 tflite 的转换脚本发我。", "text_label": "你把 tflite 的转换脚本发我"}
+{"id": "tech3-tflite-08", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的版本要和安卓对齐。", "text_label": "tflite 的版本要和安卓对齐"}
+{"id": "tech3-tflite-09", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的模型很小。", "text_label": "tflite 的模型很小"}
+{"id": "tech3-tflite-10", "term": "tflite", "read_mode": "word", "text_tts": "我用 tflite 跑过检测模型。", "text_label": "我用 tflite 跑过检测模型"}
+{"id": "tech3-tflite-11", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的量化精度掉得少。", "text_label": "tflite 的量化精度掉得少"}
+{"id": "tech3-tflite-12", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的日志不多。", "text_label": "tflite 的日志不多"}
+{"id": "tech3-tflite-13", "term": "tflite", "read_mode": "word", "text_tts": "这条结果是 tflite 跑的。", "text_label": "这条结果是 tflite 跑的"}
+{"id": "tech3-tflite-14", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的内存占用低。", "text_label": "tflite 的内存占用低"}
+{"id": "tech3-tflite-15", "term": "tflite", "read_mode": "word", "text_tts": "你先用 tflite 跑通。", "text_label": "你先用 tflite 跑通"}
+{"id": "tech3-tflite-16", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的输入要固定。", "text_label": "tflite 的输入要固定"}
+{"id": "tech3-tflite-17", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的线程要调。", "text_label": "tflite 的线程要调"}
+{"id": "tech3-tflite-18", "term": "tflite", "read_mode": "word", "text_tts": "tflite 对动态输入支持差。", "text_label": "tflite 对动态输入支持差"}
+{"id": "tech3-tflite-19", "term": "tflite", "read_mode": "word", "text_tts": "我把 tflite 写进部署文档。", "text_label": "我把 tflite 写进部署文档"}
+{"id": "tech3-tflite-20", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的文档清楚。", "text_label": "tflite 的文档清楚"}
+{"id": "tech3-tflite-21", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的吞吐看设备。", "text_label": "tflite 的吞吐看设备"}
+{"id": "tech3-tflite-22", "term": "tflite", "read_mode": "word", "text_tts": "客户现场用 tflite。", "text_label": "客户现场用 tflite"}
+{"id": "tech3-tflite-23", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的结论写进报告。", "text_label": "tflite 的结论写进报告"}
+{"id": "tech3-tflite-24", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的容错要测。", "text_label": "tflite 的容错要测"}
+{"id": "tech3-tflite-25", "term": "tflite", "read_mode": "word", "text_tts": "你先确认 tflite 的版本。", "text_label": "你先确认 tflite 的版本"}
+{"id": "tech3-tflite-26", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的坑在量化。", "text_label": "tflite 的坑在量化"}
+{"id": "tech3-tflite-27", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的文档有示例。", "text_label": "tflite 的文档有示例"}
+{"id": "tech3-tflite-28", "term": "tflite", "read_mode": "word", "text_tts": "tflite 适合移动端。", "text_label": "tflite 适合移动端"}
+{"id": "tech3-tflite-29", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的扩展性一般。", "text_label": "tflite 的扩展性一般"}
+{"id": "tech3-tflite-30", "term": "tflite", "read_mode": "word", "text_tts": "tflite 的成本低。", "text_label": "tflite 的成本低"}
+{"id": "tech3-mediapipe-01", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 是谷歌的多模态管线。", "text_label": "mediapipe 是谷歌的多模态管线"}
+{"id": "tech3-mediapipe-02", "term": "mediapipe", "read_mode": "word", "text_tts": "我们用 mediapipe 做人脸检测。", "text_label": "我们用 mediapipe 做人脸检测"}
+{"id": "tech3-mediapipe-03", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的管线可以自定义。", "text_label": "mediapipe 的管线可以自定义"}
+{"id": "tech3-mediapipe-04", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的模型很小。", "text_label": "mediapipe 的模型很小"}
+{"id": "tech3-mediapipe-05", "term": "mediapipe", "read_mode": "word", "text_tts": "这条报错是 mediapipe 的版本问题。", "text_label": "这条报错是 mediapipe 的版本问题"}
+{"id": "tech3-mediapipe-06", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的推理很快。", "text_label": "mediapipe 的推理很快"}
+{"id": "tech3-mediapipe-07", "term": "mediapipe", "read_mode": "word", "text_tts": "你把 mediapipe 的示例发我。", "text_label": "你把 mediapipe 的示例发我"}
+{"id": "tech3-mediapipe-08", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的依赖比较多。", "text_label": "mediapipe 的依赖比较多"}
+{"id": "tech3-mediapipe-09", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 支持手部和姿态。", "text_label": "mediapipe 支持手部和姿态"}
+{"id": "tech3-mediapipe-10", "term": "mediapipe", "read_mode": "word", "text_tts": "我用 mediapipe 做过实时检测。", "text_label": "我用 mediapipe 做过实时检测"}
+{"id": "tech3-mediapipe-11", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的接口很友好。", "text_label": "mediapipe 的接口很友好"}
+{"id": "tech3-mediapipe-12", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的日志不多。", "text_label": "mediapipe 的日志不多"}
+{"id": "tech3-mediapipe-13", "term": "mediapipe", "read_mode": "word", "text_tts": "这条结果是 mediapipe 跑的。", "text_label": "这条结果是 mediapipe 跑的"}
+{"id": "tech3-mediapipe-14", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的延迟很低。", "text_label": "mediapipe 的延迟很低"}
+{"id": "tech3-mediapipe-15", "term": "mediapipe", "read_mode": "word", "text_tts": "你先用 mediapipe 跑通。", "text_label": "你先用 mediapipe 跑通"}
+{"id": "tech3-mediapipe-16", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 换成自己的模型要改配置。", "text_label": "mediapipe 换成自己的模型要改配置"}
+{"id": "tech3-mediapipe-17", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的跨平台支持好。", "text_label": "mediapipe 的跨平台支持好"}
+{"id": "tech3-mediapipe-18", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 对自定义模型要求高。", "text_label": "mediapipe 对自定义模型要求高"}
+{"id": "tech3-mediapipe-19", "term": "mediapipe", "read_mode": "word", "text_tts": "我把 mediapipe 写进方案。", "text_label": "我把 mediapipe 写进方案"}
+{"id": "tech3-mediapipe-20", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的部署不难。", "text_label": "mediapipe 的部署不难"}
+{"id": "tech3-mediapipe-21", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的吞吐看设备。", "text_label": "mediapipe 的吞吐看设备"}
+{"id": "tech3-mediapipe-22", "term": "mediapipe", "read_mode": "word", "text_tts": "客户现场用 mediapipe。", "text_label": "客户现场用 mediapipe"}
+{"id": "tech3-mediapipe-23", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的结论写进报告。", "text_label": "mediapipe 的结论写进报告"}
+{"id": "tech3-mediapipe-24", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的容错要测。", "text_label": "mediapipe 的容错要测"}
+{"id": "tech3-mediapipe-25", "term": "mediapipe", "read_mode": "word", "text_tts": "你先确认 mediapipe 的版本。", "text_label": "你先确认 mediapipe 的版本"}
+{"id": "tech3-mediapipe-26", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的坑在依赖。", "text_label": "mediapipe 的坑在依赖"}
+{"id": "tech3-mediapipe-27", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的文档清楚。", "text_label": "mediapipe 的文档清楚"}
+{"id": "tech3-mediapipe-28", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 适合实时场景。", "text_label": "mediapipe 适合实时场景"}
+{"id": "tech3-mediapipe-29", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的扩展性一般。", "text_label": "mediapipe 的扩展性一般"}
+{"id": "tech3-mediapipe-30", "term": "mediapipe", "read_mode": "word", "text_tts": "mediapipe 的成本低。", "text_label": "mediapipe 的成本低"}
+{"id": "tech3-arcface-01", "term": "arcface", "read_mode": "word", "text_tts": "arcface 是人脸识别的损失函数。", "text_label": "arcface 是人脸识别的损失函数"}
+{"id": "tech3-arcface-02", "term": "arcface", "read_mode": "word", "text_tts": "我们的人脸模型用 arcface 训。", "text_label": "我们的人脸模型用 arcface 训"}
+{"id": "tech3-arcface-03", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的间隔参数要调。", "text_label": "arcface 的间隔参数要调"}
+{"id": "tech3-arcface-04", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的识别效果很好。", "text_label": "arcface 的识别效果很好"}
+{"id": "tech3-arcface-05", "term": "arcface", "read_mode": "word", "text_tts": "这条结果是 arcface 模型的。", "text_label": "这条结果是 arcface 模型的"}
+{"id": "tech3-arcface-06", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的输入要固定尺寸。", "text_label": "arcface 的输入要固定尺寸"}
+{"id": "tech3-arcface-07", "term": "arcface", "read_mode": "word", "text_tts": "你把 arcface 的配置发我。", "text_label": "你把 arcface 的配置发我"}
+{"id": "tech3-arcface-08", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的版本要固定。", "text_label": "arcface 的版本要固定"}
+{"id": "tech3-arcface-09", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的嵌入维度要选。", "text_label": "arcface 的嵌入维度要选"}
+{"id": "tech3-arcface-10", "term": "arcface", "read_mode": "word", "text_tts": "我用 arcface 做过人脸比对。", "text_label": "我用 arcface 做过人脸比对"}
+{"id": "tech3-arcface-11", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的训练要大数据。", "text_label": "arcface 的训练要大数据"}
+{"id": "tech3-arcface-12", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的量化后掉点少。", "text_label": "arcface 的量化后掉点少"}
+{"id": "tech3-arcface-13", "term": "arcface", "read_mode": "word", "text_tts": "这条是 arcface 的嵌入。", "text_label": "这条是 arcface 的嵌入"}
+{"id": "tech3-arcface-14", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的评估用 ijb 系列。", "text_label": "arcface 的评估用 ijb 系列"}
+{"id": "tech3-arcface-15", "term": "arcface", "read_mode": "word", "text_tts": "你先跑 arcface 的基线。", "text_label": "你先跑 arcface 的基线"}
+{"id": "tech3-arcface-16", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的损失曲线要看。", "text_label": "arcface 的损失曲线要看"}
+{"id": "tech3-arcface-17", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的阈值要标定。", "text_label": "arcface 的阈值要标定"}
+{"id": "tech3-arcface-18", "term": "arcface", "read_mode": "word", "text_tts": "arcface 对侧脸效果一般。", "text_label": "arcface 对侧脸效果一般"}
+{"id": "tech3-arcface-19", "term": "arcface", "read_mode": "word", "text_tts": "我把 arcface 写进报告。", "text_label": "我把 arcface 写进报告"}
+{"id": "tech3-arcface-20", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的部署成本不高。", "text_label": "arcface 的部署成本不高"}
+{"id": "tech3-arcface-21", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的吞吐看模型。", "text_label": "arcface 的吞吐看模型"}
+{"id": "tech3-arcface-22", "term": "arcface", "read_mode": "word", "text_tts": "客户现场用 arcface。", "text_label": "客户现场用 arcface"}
+{"id": "tech3-arcface-23", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的结论写进报告。", "text_label": "arcface 的结论写进报告"}
+{"id": "tech3-arcface-24", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的容错要测。", "text_label": "arcface 的容错要测"}
+{"id": "tech3-arcface-25", "term": "arcface", "read_mode": "word", "text_tts": "你先确认 arcface 的版本。", "text_label": "你先确认 arcface 的版本"}
+{"id": "tech3-arcface-26", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的坑在数据。", "text_label": "arcface 的坑在数据"}
+{"id": "tech3-arcface-27", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的论文写得很清楚。", "text_label": "arcface 的论文写得很清楚"}
+{"id": "tech3-arcface-28", "term": "arcface", "read_mode": "word", "text_tts": "arcface 适合人脸识别。", "text_label": "arcface 适合人脸识别"}
+{"id": "tech3-arcface-29", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的扩展性一般。", "text_label": "arcface 的扩展性一般"}
+{"id": "tech3-arcface-30", "term": "arcface", "read_mode": "word", "text_tts": "arcface 的成本看数据。", "text_label": "arcface 的成本看数据"}
+{"id": "tech3-retinaface-01", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 是人脸检测模型。", "text_label": "retinaface 是人脸检测模型"}
+{"id": "tech3-retinaface-02", "term": "retinaface", "read_mode": "word", "text_tts": "我们用 retinaface 做人脸框。", "text_label": "我们用 retinaface 做人脸框"}
+{"id": "tech3-retinaface-03", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的模型很小。", "text_label": "retinaface 的模型很小"}
+{"id": "tech3-retinaface-04", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的检测速度很快。", "text_label": "retinaface 的检测速度很快"}
+{"id": "tech3-retinaface-05", "term": "retinaface", "read_mode": "word", "text_tts": "这条结果是 retinaface 跑的。", "text_label": "这条结果是 retinaface 跑的"}
+{"id": "tech3-retinaface-06", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的阈值要调。", "text_label": "retinaface 的阈值要调"}
+{"id": "tech3-retinaface-07", "term": "retinaface", "read_mode": "word", "text_tts": "你把 retinaface 的配置发我。", "text_label": "你把 retinaface 的配置发我"}
+{"id": "tech3-retinaface-08", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的版本要固定。", "text_label": "retinaface 的版本要固定"}
+{"id": "tech3-retinaface-09", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 对小脸效果好。", "text_label": "retinaface 对小脸效果好"}
+{"id": "tech3-retinaface-10", "term": "retinaface", "read_mode": "word", "text_tts": "我用 retinaface 做过预处理。", "text_label": "我用 retinaface 做过预处理"}
+{"id": "tech3-retinaface-11", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的输入尺寸要定。", "text_label": "retinaface 的输入尺寸要定"}
+{"id": "tech3-retinaface-12", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的量化后掉点少。", "text_label": "retinaface 的量化后掉点少"}
+{"id": "tech3-retinaface-13", "term": "retinaface", "read_mode": "word", "text_tts": "这条人脸框是 retinaface 的。", "text_label": "这条人脸框是 retinaface 的"}
+{"id": "tech3-retinaface-14", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的评估要看召回。", "text_label": "retinaface 的评估要看召回"}
+{"id": "tech3-retinaface-15", "term": "retinaface", "read_mode": "word", "text_tts": "你先跑 retinaface 的基线。", "text_label": "你先跑 retinaface 的基线"}
+{"id": "tech3-retinaface-16", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的后处理要写。", "text_label": "retinaface 的后处理要写"}
+{"id": "tech3-retinaface-17", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的关键点也能出。", "text_label": "retinaface 的关键点也能出"}
+{"id": "tech3-retinaface-18", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 对遮挡一般。", "text_label": "retinaface 对遮挡一般"}
+{"id": "tech3-retinaface-19", "term": "retinaface", "read_mode": "word", "text_tts": "我把 retinaface 写进方案。", "text_label": "我把 retinaface 写进方案"}
+{"id": "tech3-retinaface-20", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的部署不难。", "text_label": "retinaface 的部署不难"}
+{"id": "tech3-retinaface-21", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的吞吐看设备。", "text_label": "retinaface 的吞吐看设备"}
+{"id": "tech3-retinaface-22", "term": "retinaface", "read_mode": "word", "text_tts": "客户现场用 retinaface。", "text_label": "客户现场用 retinaface"}
+{"id": "tech3-retinaface-23", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的结论写进报告。", "text_label": "retinaface 的结论写进报告"}
+{"id": "tech3-retinaface-24", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的容错要测。", "text_label": "retinaface 的容错要测"}
+{"id": "tech3-retinaface-25", "term": "retinaface", "read_mode": "word", "text_tts": "你先确认 retinaface 的版本。", "text_label": "你先确认 retinaface 的版本"}
+{"id": "tech3-retinaface-26", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的坑在小脸。", "text_label": "retinaface 的坑在小脸"}
+{"id": "tech3-retinaface-27", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的文档有示例。", "text_label": "retinaface 的文档有示例"}
+{"id": "tech3-retinaface-28", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 适合人脸检测。", "text_label": "retinaface 适合人脸检测"}
+{"id": "tech3-retinaface-29", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的扩展性一般。", "text_label": "retinaface 的扩展性一般"}
+{"id": "tech3-retinaface-30", "term": "retinaface", "read_mode": "word", "text_tts": "retinaface 的成本低。", "text_label": "retinaface 的成本低"}
+{"id": "tech3-tensorboard-01", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 是常用的训练可视化。", "text_label": "tensorboard 是常用的训练可视化"}
+{"id": "tech3-tensorboard-02", "term": "tensorboard", "read_mode": "word", "text_tts": "我们用 tensorboard 看曲线。", "text_label": "我们用 tensorboard 看曲线"}
+{"id": "tech3-tensorboard-03", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的日志要写。", "text_label": "tensorboard 的日志要写"}
+{"id": "tech3-tensorboard-04", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的端口要开放。", "text_label": "tensorboard 的端口要开放"}
+{"id": "tech3-tensorboard-05", "term": "tensorboard", "read_mode": "word", "text_tts": "这条曲线在 tensorboard 里。", "text_label": "这条曲线在 tensorboard 里"}
+{"id": "tech3-tensorboard-06", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的显存占用小。", "text_label": "tensorboard 的显存占用小"}
+{"id": "tech3-tensorboard-07", "term": "tensorboard", "read_mode": "word", "text_tts": "你把 tensorboard 的地址发我。", "text_label": "你把 tensorboard 的地址发我"}
+{"id": "tech3-tensorboard-08", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的版本要和 torch 对齐。", "text_label": "tensorboard 的版本要和 torch 对齐"}
+{"id": "tech3-tensorboard-09", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 跑久了日志会占几个 g。", "text_label": "tensorboard 跑久了日志会占几个 g"}
+{"id": "tech3-tensorboard-10", "term": "tensorboard", "read_mode": "word", "text_tts": "我用 tensorboard 追过 loss。", "text_label": "我用 tensorboard 追过 loss"}
+{"id": "tech3-tensorboard-11", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的标量很好用。", "text_label": "tensorboard 的标量很好用"}
+{"id": "tech3-tensorboard-12", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的图像能上传。", "text_label": "tensorboard 的图像能上传"}
+{"id": "tech3-tensorboard-13", "term": "tensorboard", "read_mode": "word", "text_tts": "这条指标在 tensorboard 里。", "text_label": "这条指标在 tensorboard 里"}
+{"id": "tech3-tensorboard-14", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的权限要配。", "text_label": "tensorboard 的权限要配"}
+{"id": "tech3-tensorboard-15", "term": "tensorboard", "read_mode": "word", "text_tts": "你先启动 tensorboard。", "text_label": "你先启动 tensorboard"}
+{"id": "tech3-tensorboard-16", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 按实验分目录存。", "text_label": "tensorboard 按实验分目录存"}
+{"id": "tech3-tensorboard-17", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的对比功能不错。", "text_label": "tensorboard 的对比功能不错"}
+{"id": "tech3-tensorboard-18", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 对远程访问要转发。", "text_label": "tensorboard 对远程访问要转发"}
+{"id": "tech3-tensorboard-19", "term": "tensorboard", "read_mode": "word", "text_tts": "我把 tensorboard 写进训练文档。", "text_label": "我把 tensorboard 写进训练文档"}
+{"id": "tech3-tensorboard-20", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的启动很快。", "text_label": "tensorboard 的启动很快"}
+{"id": "tech3-tensorboard-21", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的历史日志定期删。", "text_label": "tensorboard 的历史日志定期删"}
+{"id": "tech3-tensorboard-22", "term": "tensorboard", "read_mode": "word", "text_tts": "客户现场用 tensorboard。", "text_label": "客户现场用 tensorboard"}
+{"id": "tech3-tensorboard-23", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的结论写进文档。", "text_label": "tensorboard 的结论写进文档"}
+{"id": "tech3-tensorboard-24", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的容错一般。", "text_label": "tensorboard 的容错一般"}
+{"id": "tech3-tensorboard-25", "term": "tensorboard", "read_mode": "word", "text_tts": "你先确认 tensorboard 的版本。", "text_label": "你先确认 tensorboard 的版本"}
+{"id": "tech3-tensorboard-26", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的坑在端口。", "text_label": "tensorboard 的坑在端口"}
+{"id": "tech3-tensorboard-27", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的文档清楚。", "text_label": "tensorboard 的文档清楚"}
+{"id": "tech3-tensorboard-28", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 适合看训练。", "text_label": "tensorboard 适合看训练"}
+{"id": "tech3-tensorboard-29", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的扩展性一般。", "text_label": "tensorboard 的扩展性一般"}
+{"id": "tech3-tensorboard-30", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的成本低。", "text_label": "tensorboard 的成本低"}
+{"id": "tech3-wandb-01", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 是云端实验跟踪工具。", "text_label": "wandb 是云端实验跟踪工具"}
+{"id": "tech3-wandb-02", "term": "wandb", "read_mode": "letters", "text_tts": "我们用 wandb 记实验。", "text_label": "我们用 wandb 记实验"}
+{"id": "tech3-wandb-03", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的上传要联网。", "text_label": "wandb 的上传要联网"}
+{"id": "tech3-wandb-04", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的图表很好用。", "text_label": "wandb 的图表很好用"}
+{"id": "tech3-wandb-05", "term": "wandb", "read_mode": "letters", "text_tts": "这条实验在 wandb 上。", "text_label": "这条实验在 wandb 上"}
+{"id": "tech3-wandb-06", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的额度要算。", "text_label": "wandb 的额度要算"}
+{"id": "tech3-wandb-07", "term": "wandb", "read_mode": "letters", "text_tts": "你把 wandb 的项目名发我。", "text_label": "你把 wandb 的项目名发我"}
+{"id": "tech3-wandb-08", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的版本要固定。", "text_label": "wandb 的版本要固定"}
+{"id": "tech3-wandb-09", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的数据在云端。", "text_label": "wandb 的数据在云端"}
+{"id": "tech3-wandb-10", "term": "wandb", "read_mode": "letters", "text_tts": "我用 wandb 对比过实验。", "text_label": "我用 wandb 对比过实验"}
+{"id": "tech3-wandb-11", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的采样要配。", "text_label": "wandb 的采样要配"}
+{"id": "tech3-wandb-12", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的离线模式能用。", "text_label": "wandb 的离线模式能用"}
+{"id": "tech3-wandb-13", "term": "wandb", "read_mode": "letters", "text_tts": "这条指标在 wandb 里。", "text_label": "这条指标在 wandb 里"}
+{"id": "tech3-wandb-14", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的权限要配。", "text_label": "wandb 的权限要配"}
+{"id": "tech3-wandb-15", "term": "wandb", "read_mode": "letters", "text_tts": "你先用 wandb 跑一版。", "text_label": "你先用 wandb 跑一版"}
+{"id": "tech3-wandb-16", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的日志要脱敏。", "text_label": "wandb 的日志要脱敏"}
+{"id": "tech3-wandb-17", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的 sweep 很好用。", "text_label": "wandb 的 sweep 很好用"}
+{"id": "tech3-wandb-18", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 对网络要求高。", "text_label": "wandb 对网络要求高"}
+{"id": "tech3-wandb-19", "term": "wandb", "read_mode": "letters", "text_tts": "我把 wandb 写进训练文档。", "text_label": "我把 wandb 写进训练文档"}
+{"id": "tech3-wandb-20", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的接入只改几行。", "text_label": "wandb 的接入只改几行"}
+{"id": "tech3-wandb-21", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的成本看用量。", "text_label": "wandb 的成本看用量"}
+{"id": "tech3-wandb-22", "term": "wandb", "read_mode": "letters", "text_tts": "客户内网用不了 wandb。", "text_label": "客户内网用不了 wandb"}
+{"id": "tech3-wandb-23", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的结论写进文档。", "text_label": "wandb 的结论写进文档"}
+{"id": "tech3-wandb-24", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的容错一般。", "text_label": "wandb 的容错一般"}
+{"id": "tech3-wandb-25", "term": "wandb", "read_mode": "letters", "text_tts": "你先确认 wandb 的版本。", "text_label": "你先确认 wandb 的版本"}
+{"id": "tech3-wandb-26", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的坑在网络。", "text_label": "wandb 的坑在网络"}
+{"id": "tech3-wandb-27", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的文档清楚。", "text_label": "wandb 的文档清楚"}
+{"id": "tech3-wandb-28", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 适合实验管理。", "text_label": "wandb 适合实验管理"}
+{"id": "tech3-wandb-29", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的扩展性好。", "text_label": "wandb 的扩展性好"}
+{"id": "tech3-wandb-30", "term": "wandb", "read_mode": "letters", "text_tts": "wandb 的成本按量算。", "text_label": "wandb 的成本按量算"}

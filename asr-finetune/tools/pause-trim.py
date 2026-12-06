@@ -6,6 +6,29 @@
 import sys, os, glob, json
 import numpy as np, soundfile as sf
 
+# 多实例互斥：同一时间只允许一个进程处理目标目录
+import time as _time, atexit as _atexit
+_LOCK = r'D:\Study\asr-finetune\tmp\.work.lock'
+def _acquire():
+    for _ in range(7200):
+        try:
+            _fd = os.open(_LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.write(_fd, str(os.getpid()).encode()); os.close(_fd); return
+        except FileExistsError:
+            try:
+                if _time.time() - os.path.getmtime(_LOCK) > 3 * 3600:
+                    os.remove(_LOCK); continue
+            except OSError:
+                pass
+            _time.sleep(1)
+    raise SystemExit('lock timeout')
+def _release():
+    try:
+        if os.path.exists(_LOCK): os.remove(_LOCK)
+    except OSError:
+        pass
+_acquire(); _atexit.register(_release)
+
 src, dst = sys.argv[1], sys.argv[2]
 max_keep = float(sys.argv[3]) if len(sys.argv) > 3 else 0.7
 target = float(sys.argv[4]) if len(sys.argv) > 4 else 0.35

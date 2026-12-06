@@ -1,0 +1,180 @@
+{"id": "tech3-vim-01", "term": "vim", "read_mode": "word", "text_tts": "vim 的快捷键要练熟。", "text_label": "vim 的快捷键要练熟"}
+{"id": "tech3-vim-02", "term": "vim", "read_mode": "word", "text_tts": "vim 的配置在用户目录。", "text_label": "vim 的配置在用户目录"}
+{"id": "tech3-vim-03", "term": "vim", "read_mode": "word", "text_tts": "vim 的插件要少装。", "text_label": "vim 的插件要少装"}
+{"id": "tech3-vim-04", "term": "vim", "read_mode": "word", "text_tts": "vim 的搜索要会用。", "text_label": "vim 的搜索要会用"}
+{"id": "tech3-vim-05", "term": "vim", "read_mode": "word", "text_tts": "我用 vim 改配置文件。", "text_label": "我用 vim 改配置文件"}
+{"id": "tech3-vim-06", "term": "vim", "read_mode": "word", "text_tts": "vim 的缩进要设。", "text_label": "vim 的缩进要设"}
+{"id": "tech3-vim-07", "term": "vim", "read_mode": "word", "text_tts": "vim 的编码要配。", "text_label": "vim 的编码要配"}
+{"id": "tech3-vim-08", "term": "vim", "read_mode": "word", "text_tts": "vim 的宏能提效。", "text_label": "vim 的宏能提效"}
+{"id": "tech3-vim-09", "term": "vim", "read_mode": "word", "text_tts": "vim 的版本差异不大。", "text_label": "vim 的版本差异不大"}
+{"id": "tech3-vim-10", "term": "vim", "read_mode": "word", "text_tts": "这条改动是 vim 编辑的。", "text_label": "这条改动是 vim 编辑的"}
+{"id": "tech3-vim-11", "term": "vim", "read_mode": "word", "text_tts": "vim 的复制粘贴要配。", "text_label": "vim 的复制粘贴要配"}
+{"id": "tech3-vim-12", "term": "vim", "read_mode": "word", "text_tts": "vim 的分屏很好用。", "text_label": "vim 的分屏很好用"}
+{"id": "tech3-vim-13", "term": "vim", "read_mode": "word", "text_tts": "vim 的自动补全要装。", "text_label": "vim 的自动补全要装"}
+{"id": "tech3-vim-14", "term": "vim", "read_mode": "word", "text_tts": "vim 的语法高亮要开。", "text_label": "vim 的语法高亮要开"}
+{"id": "tech3-vim-15", "term": "vim", "read_mode": "word", "text_tts": "vim 的替换命令要记。", "text_label": "vim 的替换命令要记"}
+{"id": "tech3-vim-16", "term": "vim", "read_mode": "word", "text_tts": "vim 的多光标插件不错。", "text_label": "vim 的多光标插件不错"}
+{"id": "tech3-vim-17", "term": "vim", "read_mode": "word", "text_tts": "vim 的配置要版本化。", "text_label": "vim 的配置要版本化"}
+{"id": "tech3-vim-18", "term": "vim", "read_mode": "word", "text_tts": "vim 的启动很快。", "text_label": "vim 的启动很快"}
+{"id": "tech3-vim-19", "term": "vim", "read_mode": "word", "text_tts": "vim 的学习曲线陡。", "text_label": "vim 的学习曲线陡"}
+{"id": "tech3-vim-20", "term": "vim", "read_mode": "word", "text_tts": "vim 的成本低。", "text_label": "vim 的成本低"}
+{"id": "tech3-vim-21", "term": "vim", "read_mode": "word", "text_tts": "vim 的文档很全。", "text_label": "vim 的文档很全"}
+{"id": "tech3-vim-22", "term": "vim", "read_mode": "word", "text_tts": "vim 的生态一般。", "text_label": "vim 的生态一般"}
+{"id": "tech3-vim-23", "term": "vim", "read_mode": "word", "text_tts": "vim 适合服务器上改文件。", "text_label": "vim 适合服务器上改文件"}
+{"id": "tech3-vim-24", "term": "vim", "read_mode": "word", "text_tts": "vim 的撤销树要装插件。", "text_label": "vim 的撤销树要装插件"}
+{"id": "tech3-vim-25", "term": "vim", "read_mode": "word", "text_tts": "vim 的换行符要看。", "text_label": "vim 的换行符要看"}
+{"id": "tech3-vim-26", "term": "vim", "read_mode": "word", "text_tts": "vim 的终端的兼容要测。", "text_label": "vim 的终端的兼容要测"}
+{"id": "tech3-vim-27", "term": "vim", "read_mode": "word", "text_tts": "vim 的行号要开。", "text_label": "vim 的行号要开"}
+{"id": "tech3-vim-28", "term": "vim", "read_mode": "word", "text_tts": "vim 的配色能改。", "text_label": "vim 的配色能改"}
+{"id": "tech3-vim-29", "term": "vim", "read_mode": "word", "text_tts": "vim 的快捷操作能练成肌肉记忆。", "text_label": "vim 的快捷操作能练成肌肉记忆"}
+{"id": "tech3-vim-30", "term": "vim", "read_mode": "word", "text_tts": "vim 的配置能同步。", "text_label": "vim 的配置能同步"}
+{"id": "tech3-vscode-01", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的插件要挑。", "text_label": "vscode 的插件要挑"}
+{"id": "tech3-vscode-02", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的远程开发很好用。", "text_label": "vscode 的远程开发很好用"}
+{"id": "tech3-vscode-03", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的配置要同步。", "text_label": "vscode 的配置要同步"}
+{"id": "tech3-vscode-04", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的调试要会。", "text_label": "vscode 的调试要会"}
+{"id": "tech3-vscode-05", "term": "vscode", "read_mode": "word", "text_tts": "我用 vscode 写脚本。", "text_label": "我用 vscode 写脚本"}
+{"id": "tech3-vscode-06", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的终端要配。", "text_label": "vscode 的终端要配"}
+{"id": "tech3-vscode-07", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的格式化要装插件。", "text_label": "vscode 的格式化要装插件"}
+{"id": "tech3-vscode-08", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的搜索很快。", "text_label": "vscode 的搜索很快"}
+{"id": "tech3-vscode-09", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的版本要固定。", "text_label": "vscode 的版本要固定"}
+{"id": "tech3-vscode-10", "term": "vscode", "read_mode": "word", "text_tts": "这条代码是 vscode 写的。", "text_label": "这条代码是 vscode 写的"}
+{"id": "tech3-vscode-11", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的提示会影响输入。", "text_label": "vscode 的提示会影响输入"}
+{"id": "tech3-vscode-12", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的 git 集成好用。", "text_label": "vscode 的 git 集成好用"}
+{"id": "tech3-vscode-13", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的多光标很好用。", "text_label": "vscode 的多光标很好用"}
+{"id": "tech3-vscode-14", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的配置要备份。", "text_label": "vscode 的配置要备份"}
+{"id": "tech3-vscode-15", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的连接要网络。", "text_label": "vscode 的连接要网络"}
+{"id": "tech3-vscode-16", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的插件会拖慢。", "text_label": "vscode 的插件会拖慢"}
+{"id": "tech3-vscode-17", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的代码片段能省时间。", "text_label": "vscode 的代码片段能省时间"}
+{"id": "tech3-vscode-18", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的 lint 要配。", "text_label": "vscode 的 lint 要配"}
+{"id": "tech3-vscode-19", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的启动很快。", "text_label": "vscode 的启动很快"}
+{"id": "tech3-vscode-20", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的文档清楚。", "text_label": "vscode 的文档清楚"}
+{"id": "tech3-vscode-21", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的生态大。", "text_label": "vscode 的生态大"}
+{"id": "tech3-vscode-22", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的成本低。", "text_label": "vscode 的成本低"}
+{"id": "tech3-vscode-23", "term": "vscode", "read_mode": "word", "text_tts": "vscode 适合日常开发。", "text_label": "vscode 适合日常开发"}
+{"id": "tech3-vscode-24", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的更新频繁。", "text_label": "vscode 的更新频繁"}
+{"id": "tech3-vscode-25", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的配色方案多。", "text_label": "vscode 的配色方案多"}
+{"id": "tech3-vscode-26", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的快捷键能改。", "text_label": "vscode 的快捷键能改"}
+{"id": "tech3-vscode-27", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的同步要账号。", "text_label": "vscode 的同步要账号"}
+{"id": "tech3-vscode-28", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的远程要装服务端。", "text_label": "vscode 的远程要装服务端"}
+{"id": "tech3-vscode-29", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的终端编码要设。", "text_label": "vscode 的终端编码要设"}
+{"id": "tech3-vscode-30", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的插件市场很大。", "text_label": "vscode 的插件市场很大"}
+{"id": "tech3-postman-01", "term": "postman", "read_mode": "word", "text_tts": "postman 的接口能存成集合。", "text_label": "postman 的接口能存成集合"}
+{"id": "tech3-postman-02", "term": "postman", "read_mode": "word", "text_tts": "postman 的环境变量要分。", "text_label": "postman 的环境变量要分"}
+{"id": "tech3-postman-03", "term": "postman", "read_mode": "word", "text_tts": "postman 的脚本能写断言。", "text_label": "postman 的脚本能写断言"}
+{"id": "tech3-postman-04", "term": "postman", "read_mode": "word", "text_tts": "postman 的请求要版本化。", "text_label": "postman 的请求要版本化"}
+{"id": "tech3-postman-05", "term": "postman", "read_mode": "word", "text_tts": "我用 postman 调接口。", "text_label": "我用 postman 调接口"}
+{"id": "tech3-postman-06", "term": "postman", "read_mode": "word", "text_tts": "postman 的 cookie 要清。", "text_label": "postman 的 cookie 要清"}
+{"id": "tech3-postman-07", "term": "postman", "read_mode": "word", "text_tts": "postman 的证书要忽略。", "text_label": "postman 的证书要忽略"}
+{"id": "tech3-postman-08", "term": "postman", "read_mode": "word", "text_tts": "postman 的并发测试不够。", "text_label": "postman 的并发测试不够"}
+{"id": "tech3-postman-09", "term": "postman", "read_mode": "word", "text_tts": "postman 的分享要权限。", "text_label": "postman 的分享要权限"}
+{"id": "tech3-postman-10", "term": "postman", "read_mode": "word", "text_tts": "这条请求是 postman 发的。", "text_label": "这条请求是 postman 发的"}
+{"id": "tech3-postman-11", "term": "postman", "read_mode": "word", "text_tts": "postman 的响应要保存。", "text_label": "postman 的响应要保存"}
+{"id": "tech3-postman-12", "term": "postman", "read_mode": "word", "text_tts": "postman 的 token 要自动更新。", "text_label": "postman 的 token 要自动更新"}
+{"id": "tech3-postman-13", "term": "postman", "read_mode": "word", "text_tts": "postman 的代理要配。", "text_label": "postman 的代理要配"}
+{"id": "tech3-postman-14", "term": "postman", "read_mode": "word", "text_tts": "postman 的文件上传要调。", "text_label": "postman 的文件上传要调"}
+{"id": "tech3-postman-15", "term": "postman", "read_mode": "word", "text_tts": "postman 的版本要固定。", "text_label": "postman 的版本要固定"}
+{"id": "tech3-postman-16", "term": "postman", "read_mode": "word", "text_tts": "postman 的团队空间要花钱。", "text_label": "postman 的团队空间要花钱"}
+{"id": "tech3-postman-17", "term": "postman", "read_mode": "word", "text_tts": "postman 的导入导出很方便。", "text_label": "postman 的导入导出很方便"}
+{"id": "tech3-postman-18", "term": "postman", "read_mode": "word", "text_tts": "postman 的日志要看。", "text_label": "postman 的日志要看"}
+{"id": "tech3-postman-19", "term": "postman", "read_mode": "word", "text_tts": "postman 的启动一般。", "text_label": "postman 的启动一般"}
+{"id": "tech3-postman-20", "term": "postman", "read_mode": "word", "text_tts": "postman 适合调试接口。", "text_label": "postman 适合调试接口"}
+{"id": "tech3-postman-21", "term": "postman", "read_mode": "word", "text_tts": "postman 的文档清楚。", "text_label": "postman 的文档清楚"}
+{"id": "tech3-postman-22", "term": "postman", "read_mode": "word", "text_tts": "postman 的成本低。", "text_label": "postman 的成本低"}
+{"id": "tech3-postman-23", "term": "postman", "read_mode": "word", "text_tts": "postman 的替代有 apifox。", "text_label": "postman 的替代有 apifox"}
+{"id": "tech3-postman-24", "term": "postman", "read_mode": "word", "text_tts": "postman 的脚本语言是 js。", "text_label": "postman 的脚本语言是 js"}
+{"id": "tech3-postman-25", "term": "postman", "read_mode": "word", "text_tts": "postman 的断言要写。", "text_label": "postman 的断言要写"}
+{"id": "tech3-postman-26", "term": "postman", "read_mode": "word", "text_tts": "postman 的集合能跑回归。", "text_label": "postman 的集合能跑回归"}
+{"id": "tech3-postman-27", "term": "postman", "read_mode": "word", "text_tts": "postman 的延迟看网络。", "text_label": "postman 的延迟看网络"}
+{"id": "tech3-postman-28", "term": "postman", "read_mode": "word", "text_tts": "postman 的证书配置麻烦。", "text_label": "postman 的证书配置麻烦"}
+{"id": "tech3-postman-29", "term": "postman", "read_mode": "word", "text_tts": "postman 的环境能共享。", "text_label": "postman 的环境能共享"}
+{"id": "tech3-postman-30", "term": "postman", "read_mode": "word", "text_tts": "postman 的测试要分类。", "text_label": "postman 的测试要分类"}
+{"id": "tech3-yapi-01", "term": "yapi", "read_mode": "word", "text_tts": "yapi 用来管接口文档。", "text_label": "yapi 用来管接口文档"}
+{"id": "tech3-yapi-02", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的接口要写示例。", "text_label": "yapi 的接口要写示例"}
+{"id": "tech3-yapi-03", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的权限要按项目分。", "text_label": "yapi 的权限要按项目分"}
+{"id": "tech3-yapi-04", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的 mock 很好用。", "text_label": "yapi 的 mock 很好用"}
+{"id": "tech3-yapi-05", "term": "yapi", "read_mode": "word", "text_tts": "这个接口在 yapi 上。", "text_label": "这个接口在 yapi 上"}
+{"id": "tech3-yapi-06", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的版本要固定。", "text_label": "yapi 的版本要固定"}
+{"id": "tech3-yapi-07", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的部署要配数据库。", "text_label": "yapi 的部署要配数据库"}
+{"id": "tech3-yapi-08", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的导入要写脚本。", "text_label": "yapi 的导入要写脚本"}
+{"id": "tech3-yapi-09", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的文档要和代码同步。", "text_label": "yapi 的文档要和代码同步"}
+{"id": "tech3-yapi-10", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的结论写进流程。", "text_label": "yapi 的结论写进流程"}
+{"id": "tech3-yapi-11", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的坑在同步。", "text_label": "yapi 的坑在同步"}
+{"id": "tech3-yapi-12", "term": "yapi", "read_mode": "word", "text_tts": "yapi 适合做接口管理。", "text_label": "yapi 适合做接口管理"}
+{"id": "tech3-yapi-13", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的界面一般。", "text_label": "yapi 的界面一般"}
+{"id": "tech3-yapi-14", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的插件不多。", "text_label": "yapi 的插件不多"}
+{"id": "tech3-yapi-15", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的搜索要能用。", "text_label": "yapi 的搜索要能用"}
+{"id": "tech3-yapi-16", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的测试能跑。", "text_label": "yapi 的测试能跑"}
+{"id": "tech3-yapi-17", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的成员要管理。", "text_label": "yapi 的成员要管理"}
+{"id": "tech3-yapi-18", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的备份要定期。", "text_label": "yapi 的备份要定期"}
+{"id": "tech3-yapi-19", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的成本看部署。", "text_label": "yapi 的成本看部署"}
+{"id": "tech3-yapi-20", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的文档中文全。", "text_label": "yapi 的文档中文全"}
+{"id": "tech3-yapi-21", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的迁移要评估。", "text_label": "yapi 的迁移要评估"}
+{"id": "tech3-yapi-22", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的接口要分组。", "text_label": "yapi 的接口要分组"}
+{"id": "tech3-yapi-23", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的注释要写。", "text_label": "yapi 的注释要写"}
+{"id": "tech3-yapi-24", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的变更要通知。", "text_label": "yapi 的变更要通知"}
+{"id": "tech3-yapi-25", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的权限要收紧。", "text_label": "yapi 的权限要收紧"}
+{"id": "tech3-yapi-26", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的接口能导出。", "text_label": "yapi 的接口能导出"}
+{"id": "tech3-yapi-27", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的团队协作方便。", "text_label": "yapi 的团队协作方便"}
+{"id": "tech3-yapi-28", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的稳定性一般。", "text_label": "yapi 的稳定性一般"}
+{"id": "tech3-yapi-29", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的更新慢。", "text_label": "yapi 的更新慢"}
+{"id": "tech3-yapi-30", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的替代有 swagger。", "text_label": "yapi 的替代有 swagger"}
+{"id": "tech3-swagger-01", "term": "swagger", "read_mode": "word", "text_tts": "swagger 能自动生成接口文档。", "text_label": "swagger 能自动生成接口文档"}
+{"id": "tech3-swagger-02", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的注解要写全。", "text_label": "swagger 的注解要写全"}
+{"id": "tech3-swagger-03", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的版本要固定。", "text_label": "swagger 的版本要固定"}
+{"id": "tech3-swagger-04", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的界面能调接口。", "text_label": "swagger 的界面能调接口"}
+{"id": "tech3-swagger-05", "term": "swagger", "read_mode": "word", "text_tts": "这个服务用 swagger 暴露。", "text_label": "这个服务用 swagger 暴露"}
+{"id": "tech3-swagger-06", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的鉴权要配。", "text_label": "swagger 的鉴权要配"}
+{"id": "tech3-swagger-07", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的示例要写。", "text_label": "swagger 的示例要写"}
+{"id": "tech3-swagger-08", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的线上要关掉。", "text_label": "swagger 的线上要关掉"}
+{"id": "tech3-swagger-09", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的配置在代码里。", "text_label": "swagger 的配置在代码里"}
+{"id": "tech3-swagger-10", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的文档要和代码一致。", "text_label": "swagger 的文档要和代码一致"}
+{"id": "tech3-swagger-11", "term": "swagger", "read_mode": "word", "text_tts": "这条接口在 swagger 上。", "text_label": "这条接口在 swagger 上"}
+{"id": "tech3-swagger-12", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的生成要配。", "text_label": "swagger 的生成要配"}
+{"id": "tech3-swagger-13", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的注解不难写。", "text_label": "swagger 的注解不难写"}
+{"id": "tech3-swagger-14", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的测试能直接用。", "text_label": "swagger 的测试能直接用"}
+{"id": "tech3-swagger-15", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的权限要控。", "text_label": "swagger 的权限要控"}
+{"id": "tech3-swagger-16", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的版本升级要测。", "text_label": "swagger 的版本升级要测"}
+{"id": "tech3-swagger-17", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的导出要检查。", "text_label": "swagger 的导出要检查"}
+{"id": "tech3-swagger-18", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的团队规范要统一。", "text_label": "swagger 的团队规范要统一"}
+{"id": "tech3-swagger-19", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的结论写进文档。", "text_label": "swagger 的结论写进文档"}
+{"id": "tech3-swagger-20", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的坑在注解。", "text_label": "swagger 的坑在注解"}
+{"id": "tech3-swagger-21", "term": "swagger", "read_mode": "word", "text_tts": "swagger 适合后端接口。", "text_label": "swagger 适合后端接口"}
+{"id": "tech3-swagger-22", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的界面清楚。", "text_label": "swagger 的界面清楚"}
+{"id": "tech3-swagger-23", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的成本低。", "text_label": "swagger 的成本低"}
+{"id": "tech3-swagger-24", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的替代有 apifox。", "text_label": "swagger 的替代有 apifox"}
+{"id": "tech3-swagger-25", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的代码侵入小。", "text_label": "swagger 的代码侵入小"}
+{"id": "tech3-swagger-26", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的文档能导出。", "text_label": "swagger 的文档能导出"}
+{"id": "tech3-swagger-27", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的接口要分组。", "text_label": "swagger 的接口要分组"}
+{"id": "tech3-swagger-28", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的多环境要配。", "text_label": "swagger 的多环境要配"}
+{"id": "tech3-swagger-29", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的字段要说明。", "text_label": "swagger 的字段要说明"}
+{"id": "tech3-swagger-30", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的维护要跟代码。", "text_label": "swagger 的维护要跟代码"}
+{"id": "tech3-locust-01", "term": "locust", "read_mode": "word", "text_tts": "locust 是压测工具。", "text_label": "locust 是压测工具"}
+{"id": "tech3-locust-02", "term": "locust", "read_mode": "word", "text_tts": "我们用 locust 做并发测试。", "text_label": "我们用 locust 做并发测试"}
+{"id": "tech3-locust-03", "term": "locust", "read_mode": "word", "text_tts": "locust 的脚本用 python 写。", "text_label": "locust 的脚本用 python 写"}
+{"id": "tech3-locust-04", "term": "locust", "read_mode": "word", "text_tts": "locust 的并发数要调。", "text_label": "locust 的并发数要调"}
+{"id": "tech3-locust-05", "term": "locust", "read_mode": "word", "text_tts": "这条压测是 locust 跑的。", "text_label": "这条压测是 locust 跑的"}
+{"id": "tech3-locust-06", "term": "locust", "read_mode": "word", "text_tts": "locust 的结果要分析。", "text_label": "locust 的结果要分析"}
+{"id": "tech3-locust-07", "term": "locust", "read_mode": "word", "text_tts": "locust 的分布式要配。", "text_label": "locust 的分布式要配"}
+{"id": "tech3-locust-08", "term": "locust", "read_mode": "word", "text_tts": "locust 的界面能看实时。", "text_label": "locust 的界面能看实时"}
+{"id": "tech3-locust-09", "term": "locust", "read_mode": "word", "text_tts": "locust 的版本要固定。", "text_label": "locust 的版本要固定"}
+{"id": "tech3-locust-10", "term": "locust", "read_mode": "word", "text_tts": "locust 的依赖要装。", "text_label": "locust 的依赖要装"}
+{"id": "tech3-locust-11", "term": "locust", "read_mode": "word", "text_tts": "locust 的请求要参数化。", "text_label": "locust 的请求要参数化"}
+{"id": "tech3-locust-12", "term": "locust", "read_mode": "word", "text_tts": "locust 的断言要写。", "text_label": "locust 的断言要写"}
+{"id": "tech3-locust-13", "term": "locust", "read_mode": "word", "text_tts": "locust 的日志要看。", "text_label": "locust 的日志要看"}
+{"id": "tech3-locust-14", "term": "locust", "read_mode": "word", "text_tts": "locust 的端口要开放。", "text_label": "locust 的端口要开放"}
+{"id": "tech3-locust-15", "term": "locust", "read_mode": "word", "text_tts": "locust 的脚本要版本化。", "text_label": "locust 的脚本要版本化"}
+{"id": "tech3-locust-16", "term": "locust", "read_mode": "word", "text_tts": "locust 的测试要分场景。", "text_label": "locust 的测试要分场景"}
+{"id": "tech3-locust-17", "term": "locust", "read_mode": "word", "text_tts": "locust 的压测要限时。", "text_label": "locust 的压测要限时"}
+{"id": "tech3-locust-18", "term": "locust", "read_mode": "word", "text_tts": "locust 的数据要准备。", "text_label": "locust 的数据要准备"}
+{"id": "tech3-locust-19", "term": "locust", "read_mode": "word", "text_tts": "locust 的结论写进报告。", "text_label": "locust 的结论写进报告"}
+{"id": "tech3-locust-20", "term": "locust", "read_mode": "word", "text_tts": "locust 的坑在分布式。", "text_label": "locust 的坑在分布式"}
+{"id": "tech3-locust-21", "term": "locust", "read_mode": "word", "text_tts": "locust 适合接口压测。", "text_label": "locust 适合接口压测"}
+{"id": "tech3-locust-22", "term": "locust", "read_mode": "word", "text_tts": "locust 的报告一般。", "text_label": "locust 的报告一般"}
+{"id": "tech3-locust-23", "term": "locust", "read_mode": "word", "text_tts": "locust 的成本低。", "text_label": "locust 的成本低"}
+{"id": "tech3-locust-24", "term": "locust", "read_mode": "word", "text_tts": "locust 的文档清楚。", "text_label": "locust 的文档清楚"}
+{"id": "tech3-locust-25", "term": "locust", "read_mode": "word", "text_tts": "locust 的扩展性好。", "text_label": "locust 的扩展性好"}
+{"id": "tech3-locust-26", "term": "locust", "read_mode": "word", "text_tts": "locust 的替代有 jmeter。", "text_label": "locust 的替代有 jmeter"}
+{"id": "tech3-locust-27", "term": "locust", "read_mode": "word", "text_tts": "locust 的脚本能复用。", "text_label": "locust 的脚本能复用"}
+{"id": "tech3-locust-28", "term": "locust", "read_mode": "word", "text_tts": "locust 的并发看机器。", "text_label": "locust 的并发看机器"}
+{"id": "tech3-locust-29", "term": "locust", "read_mode": "word", "text_tts": "locust 的监控要接。", "text_label": "locust 的监控要接"}
+{"id": "tech3-locust-30", "term": "locust", "read_mode": "word", "text_tts": "locust 的测试要隔离环境。", "text_label": "locust 的测试要隔离环境"}

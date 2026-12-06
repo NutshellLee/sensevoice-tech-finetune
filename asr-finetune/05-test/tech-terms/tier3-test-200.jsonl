@@ -1,0 +1,200 @@
+{"id": "t3test-001", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的重采样参数怎么写。", "text_label": "ffmpeg 的重采样参数怎么写"}
+{"id": "t3test-002", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 切一段音频要多久。", "text_label": "ffmpeg 切一段音频要多久"}
+{"id": "t3test-003", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 能看采样率吗。", "text_label": "ffprobe 能看采样率吗"}
+{"id": "t3test-004", "term": "ffprobe", "read_mode": "word", "text_tts": "这条时长用 ffprobe 查的。", "text_label": "这条时长用 ffprobe 查的"}
+{"id": "t3test-005", "term": "librosa", "read_mode": "word", "text_tts": "librosa 读音频比 soundfile 慢吗。", "text_label": "librosa 读音频比 soundfile 慢吗"}
+{"id": "t3test-006", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的梅尔谱怎么算。", "text_label": "librosa 的梅尔谱怎么算"}
+{"id": "t3test-007", "term": "sox", "read_mode": "word", "text_tts": "sox 能做降噪吗。", "text_label": "sox 能做降噪吗"}
+{"id": "t3test-008", "term": "sox", "read_mode": "word", "text_tts": "sox 的批量脚本怎么写。", "text_label": "sox 的批量脚本怎么写"}
+{"id": "t3test-009", "term": "hotword", "read_mode": "word", "text_tts": "hotword 列表要放哪。", "text_label": "hotword 列表要放哪"}
+{"id": "t3test-010", "term": "hotword", "read_mode": "word", "text_tts": "hotword 加多了会误触发吗。", "text_label": "hotword 加多了会误触发吗"}
+{"id": "t3test-011", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的维度是多少。", "text_label": "fbank 的维度是多少"}
+{"id": "t3test-012", "term": "fbank", "read_mode": "word", "text_tts": "fbank 和梅尔谱差在哪。", "text_label": "fbank 和梅尔谱差在哪"}
+{"id": "t3test-013", "term": "sglang", "read_mode": "word", "text_tts": "sglang 和 vllm 比怎么样。", "text_label": "sglang 和 vllm 比怎么样"}
+{"id": "t3test-014", "term": "sglang", "read_mode": "word", "text_tts": "sglang 部署要改模型吗。", "text_label": "sglang 部署要改模型吗"}
+{"id": "t3test-015", "term": "triton", "read_mode": "word", "text_tts": "triton 的模型仓库怎么建。", "text_label": "triton 的模型仓库怎么建"}
+{"id": "t3test-016", "term": "triton", "read_mode": "word", "text_tts": "triton 支持动态批处理吗。", "text_label": "triton 支持动态批处理吗"}
+{"id": "t3test-017", "term": "ray", "read_mode": "word", "text_tts": "ray 的集群怎么起。", "text_label": "ray 的集群怎么起"}
+{"id": "t3test-018", "term": "ray", "read_mode": "word", "text_tts": "ray 在 windows 上能用吗。", "text_label": "ray 在 windows 上能用吗"}
+{"id": "t3test-019", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的 zero 几怎么选。", "text_label": "deepspeed 的 zero 几怎么选"}
+{"id": "t3test-020", "term": "deepspeed", "read_mode": "word", "text_tts": "deepspeed 的配置文件在哪。", "text_label": "deepspeed 的配置文件在哪"}
+{"id": "t3test-021", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 和 deepspeed 哪个好。", "text_label": "fsdp 和 deepspeed 哪个好"}
+{"id": "t3test-022", "term": "fsdp", "read_mode": "letters", "text_tts": "fsdp 要改多少代码。", "text_label": "fsdp 要改多少代码"}
+{"id": "t3test-023", "term": "peft", "read_mode": "word", "text_tts": "peft 支持哪些微调方式。", "text_label": "peft 支持哪些微调方式"}
+{"id": "t3test-024", "term": "peft", "read_mode": "word", "text_tts": "peft 的适配器怎么保存。", "text_label": "peft 的适配器怎么保存"}
+{"id": "t3test-025", "term": "qlora", "read_mode": "word", "text_tts": "qlora 的显存要求多少。", "text_label": "qlora 的显存要求多少"}
+{"id": "t3test-026", "term": "qlora", "read_mode": "word", "text_tts": "qlora 训出来的精度怎么样。", "text_label": "qlora 训出来的精度怎么样"}
+{"id": "t3test-027", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 是收费的吗。", "text_label": "langsmith 是收费的吗"}
+{"id": "t3test-028", "term": "langsmith", "read_mode": "word", "text_tts": "langsmith 能看每次调用吗。", "text_label": "langsmith 能看每次调用吗"}
+{"id": "t3test-029", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 的切片怎么配。", "text_label": "llamaindex 的切片怎么配"}
+{"id": "t3test-030", "term": "llamaindex", "read_mode": "word", "text_tts": "llamaindex 支持哪些向量库。", "text_label": "llamaindex 支持哪些向量库"}
+{"id": "t3test-031", "term": "dify", "read_mode": "word", "text_tts": "dify 能私有化部署吗。", "text_label": "dify 能私有化部署吗"}
+{"id": "t3test-032", "term": "dify", "read_mode": "word", "text_tts": "dify 的工作流好用吗。", "text_label": "dify 的工作流好用吗"}
+{"id": "t3test-033", "term": "coze", "read_mode": "word", "text_tts": "coze 的插件生态怎么样。", "text_label": "coze 的插件生态怎么样"}
+{"id": "t3test-034", "term": "coze", "read_mode": "word", "text_tts": "coze 能导出流程吗。", "text_label": "coze 能导出流程吗"}
+{"id": "t3test-035", "term": "n8n", "read_mode": "word", "text_tts": "n8n 的节点够用吗。", "text_label": "n8n 的节点够用吗"}
+{"id": "t3test-036", "term": "n8n", "read_mode": "word", "text_tts": "n8n 部署要多大内存。", "text_label": "n8n 部署要多大内存"}
+{"id": "t3test-037", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的多智能体怎么编排。", "text_label": "autogen 的多智能体怎么编排"}
+{"id": "t3test-038", "term": "autogen", "read_mode": "word", "text_tts": "autogen 的代码执行安全吗。", "text_label": "autogen 的代码执行安全吗"}
+{"id": "t3test-039", "term": "crewai", "read_mode": "word", "text_tts": "crewai 适合做什么任务。", "text_label": "crewai 适合做什么任务"}
+{"id": "t3test-040", "term": "crewai", "read_mode": "word", "text_tts": "crewai 和 autogen 怎么选。", "text_label": "crewai 和 autogen 怎么选"}
+{"id": "t3test-041", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的部署要写什么。", "text_label": "kubernetes 的部署要写什么"}
+{"id": "t3test-042", "term": "kubernetes", "read_mode": "word", "text_tts": "kubernetes 的 pod 一直重启怎么办。", "text_label": "kubernetes 的 pod 一直重启怎么办"}
+{"id": "t3test-043", "term": "helm", "read_mode": "word", "text_tts": "helm 的 chart 怎么改。", "text_label": "helm 的 chart 怎么改"}
+{"id": "t3test-044", "term": "helm", "read_mode": "word", "text_tts": "helm 升级会中断吗。", "text_label": "helm 升级会中断吗"}
+{"id": "t3test-045", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的分区怎么设。", "text_label": "kafka 的分区怎么设"}
+{"id": "t3test-046", "term": "kafka", "read_mode": "word", "text_tts": "kafka 的消息积压怎么查。", "text_label": "kafka 的消息积压怎么查"}
+{"id": "t3test-047", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的队列怎么规划。", "text_label": "rabbitmq 的队列怎么规划"}
+{"id": "t3test-048", "term": "rabbitmq", "read_mode": "word", "text_tts": "rabbitmq 的消息丢了怎么查。", "text_label": "rabbitmq 的消息丢了怎么查"}
+{"id": "t3test-049", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的选举要多久。", "text_label": "zookeeper 的选举要多久"}
+{"id": "t3test-050", "term": "zookeeper", "read_mode": "word", "text_tts": "zookeeper 的日志很大要清吗。", "text_label": "zookeeper 的日志很大要清吗"}
+{"id": "t3test-051", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的索引怎么建。", "text_label": "mysql 的索引怎么建"}
+{"id": "t3test-052", "term": "mysql", "read_mode": "word", "text_tts": "mysql 的慢查询怎么开。", "text_label": "mysql 的慢查询怎么开"}
+{"id": "t3test-053", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的文档模型怎么设计。", "text_label": "mongodb 的文档模型怎么设计"}
+{"id": "t3test-054", "term": "mongodb", "read_mode": "word", "text_tts": "mongodb 的副本集怎么配。", "text_label": "mongodb 的副本集怎么配"}
+{"id": "t3test-055", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 改字段类型要重建索引吗。", "text_label": "elasticsearch 改字段类型要重建索引吗"}
+{"id": "t3test-056", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的数据怎么备份。", "text_label": "elasticsearch 的数据怎么备份"}
+{"id": "t3test-057", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的物化视图怎么用。", "text_label": "clickhouse 的物化视图怎么用"}
+{"id": "t3test-058", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的写入要攒批吗。", "text_label": "clickhouse 的写入要攒批吗"}
+{"id": "t3test-059", "term": "minio", "read_mode": "word", "text_tts": "minio 的桶策略怎么写。", "text_label": "minio 的桶策略怎么写"}
+{"id": "t3test-060", "term": "minio", "read_mode": "word", "text_tts": "minio 的纠删码要几个盘。", "text_label": "minio 的纠删码要几个盘"}
+{"id": "t3test-061", "term": "celery", "read_mode": "word", "text_tts": "celery 的任务怎么重试。", "text_label": "celery 的任务怎么重试"}
+{"id": "t3test-062", "term": "celery", "read_mode": "word", "text_tts": "celery 的 broker 挂了怎么办。", "text_label": "celery 的 broker 挂了怎么办"}
+{"id": "t3test-063", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的 worker 怎么配。", "text_label": "uvicorn 的 worker 怎么配"}
+{"id": "t3test-064", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 支持 http2 吗。", "text_label": "uvicorn 支持 http2 吗"}
+{"id": "t3test-065", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的 worker 数怎么算。", "text_label": "gunicorn 的 worker 数怎么算"}
+{"id": "t3test-066", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的超时怎么设。", "text_label": "gunicorn 的超时怎么设"}
+{"id": "t3test-067", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的日志怎么分。", "text_label": "supervisor 的日志怎么分"}
+{"id": "t3test-068", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 能给进程发信号吗。", "text_label": "supervisor 能给进程发信号吗"}
+{"id": "t3test-069", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的抓取超时怎么设。", "text_label": "prometheus 的抓取超时怎么设"}
+{"id": "t3test-070", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的告警怎么静默。", "text_label": "prometheus 的告警怎么静默"}
+{"id": "t3test-071", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的数据源怎么加。", "text_label": "grafana 的数据源怎么加"}
+{"id": "t3test-072", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的看板能导入吗。", "text_label": "grafana 的看板能导入吗"}
+{"id": "t3test-073", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 采样率调低会影响排错吗。", "text_label": "opentelemetry 采样率调低会影响排错吗"}
+{"id": "t3test-074", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 支持 java 吗。", "text_label": "opentelemetry 支持 java 吗"}
+{"id": "t3test-075", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的采样怎么设。", "text_label": "sentry 的采样怎么设"}
+{"id": "t3test-076", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的告警怎么接企业微信。", "text_label": "sentry 的告警怎么接企业微信"}
+{"id": "t3test-077", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的 runner 怎么注册。", "text_label": "gitlab 的 runner 怎么注册"}
+{"id": "t3test-078", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的流水线怎么缓存。", "text_label": "gitlab 的流水线怎么缓存"}
+{"id": "t3test-079", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的凭据怎么管。", "text_label": "jenkins 的凭据怎么管"}
+{"id": "t3test-080", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的构建怎么并行。", "text_label": "jenkins 的构建怎么并行"}
+{"id": "t3test-081", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的剧本怎么调。", "text_label": "ansible 的剧本怎么调"}
+{"id": "t3test-082", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的 vault 怎么用。", "text_label": "ansible 的 vault 怎么用"}
+{"id": "t3test-083", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的状态怎么迁移。", "text_label": "terraform 的状态怎么迁移"}
+{"id": "t3test-084", "term": "terraform", "read_mode": "word", "text_tts": "terraform 的模块怎么引用。", "text_label": "terraform 的模块怎么引用"}
+{"id": "t3test-085", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的密钥怎么生成。", "text_label": "ssh 的密钥怎么生成"}
+{"id": "t3test-086", "term": "ssh", "read_mode": "letters", "text_tts": "ssh 的端口转发怎么写。", "text_label": "ssh 的端口转发怎么写"}
+{"id": "t3test-087", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的内存怎么限。", "text_label": "wsl 的内存怎么限"}
+{"id": "t3test-088", "term": "wsl", "read_mode": "letters", "text_tts": "wsl 的文件怎么拷出来。", "text_label": "wsl 的文件怎么拷出来"}
+{"id": "t3test-089", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的排除怎么写。", "text_label": "rsync 的排除怎么写"}
+{"id": "t3test-090", "term": "rsync", "read_mode": "word", "text_tts": "rsync 的带宽怎么限。", "text_label": "rsync 的带宽怎么限"}
+{"id": "t3test-091", "term": "cron", "read_mode": "word", "text_tts": "cron 的日志去哪看。", "text_label": "cron 的日志去哪看"}
+{"id": "t3test-092", "term": "cron", "read_mode": "word", "text_tts": "cron 的任务为什么没跑。", "text_label": "cron 的任务为什么没跑"}
+{"id": "t3test-093", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的会话怎么恢复。", "text_label": "tmux 的会话怎么恢复"}
+{"id": "t3test-094", "term": "tmux", "read_mode": "word", "text_tts": "tmux 的面板怎么切。", "text_label": "tmux 的面板怎么切"}
+{"id": "t3test-095", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的锚点怎么用。", "text_label": "yaml 的锚点怎么用"}
+{"id": "t3test-096", "term": "yaml", "read_mode": "word", "text_tts": "yaml 的缩进错了会怎样。", "text_label": "yaml 的缩进错了会怎样"}
+{"id": "t3test-097", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的日志在哪。", "text_label": "pm二的日志在哪"}
+{"id": "t3test-098", "term": "pm2", "read_mode": "special", "text_tts": "pm2 怎么开机自启。", "text_label": "pm二怎么开机自启"}
+{"id": "t3test-099", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的配置怎么灰度。", "text_label": "nacos 的配置怎么灰度"}
+{"id": "t3test-100", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的服务列表在哪看。", "text_label": "nacos 的服务列表在哪看"}
+{"id": "t3test-101", "term": "springboot", "read_mode": "word", "text_tts": "springboot 怎么做优雅停机。", "text_label": "springboot 怎么做优雅停机"}
+{"id": "t3test-102", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的配置能热更新吗。", "text_label": "springboot 的配置能热更新吗"}
+{"id": "t3test-103", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的顺序消息怎么保证。", "text_label": "rocketmq 的顺序消息怎么保证"}
+{"id": "t3test-104", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的消息怎么重放。", "text_label": "rocketmq 的消息怎么重放"}
+{"id": "t3test-105", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的插件怎么开发。", "text_label": "mybatis 的插件怎么开发"}
+{"id": "t3test-106", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的多数据源怎么配。", "text_label": "mybatis 的多数据源怎么配"}
+{"id": "t3test-107", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的服务怎么降级。", "text_label": "dubbo 的服务怎么降级"}
+{"id": "t3test-108", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的泛化调用怎么用。", "text_label": "dubbo 的泛化调用怎么用"}
+{"id": "t3test-109", "term": "canal", "read_mode": "word", "text_tts": "canal 的位点怎么重置。", "text_label": "canal 的位点怎么重置"}
+{"id": "t3test-110", "term": "canal", "read_mode": "word", "text_tts": "canal 能同步到别的库吗。", "text_label": "canal 能同步到别的库吗"}
+{"id": "t3test-111", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 上线后还能换分片键吗。", "text_label": "shardingsphere 上线后还能换分片键吗"}
+{"id": "t3test-112", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的广播表怎么配。", "text_label": "shardingsphere 的广播表怎么配"}
+{"id": "t3test-113", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的卡怎么装驱动。", "text_label": "ascend 的卡怎么装驱动"}
+{"id": "t3test-114", "term": "ascend", "read_mode": "word", "text_tts": "ascend 的算力跑识别够吗。", "text_label": "ascend 的算力跑识别够吗"}
+{"id": "t3test-115", "term": "cann", "read_mode": "letters", "text_tts": "cann 的版本怎么查。", "text_label": "cann 的版本怎么查"}
+{"id": "t3test-116", "term": "cann", "read_mode": "letters", "text_tts": "cann 装错了会怎样。", "text_label": "cann 装错了会怎样"}
+{"id": "t3test-117", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 的模型怎么转。", "text_label": "mindspore 的模型怎么转"}
+{"id": "t3test-118", "term": "mindspore", "read_mode": "word", "text_tts": "mindspore 和 pytorch 差多少。", "text_label": "mindspore 和 pytorch 差多少"}
+{"id": "t3test-119", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 的模型怎么转。", "text_label": "rknn 的模型怎么转"}
+{"id": "t3test-120", "term": "rknn", "read_mode": "letters", "text_tts": "rknn 量化前要准备多少张图。", "text_label": "rknn 量化前要准备多少张图"}
+{"id": "t3test-121", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的板子性价比怎么样。", "text_label": "rockchip 的板子性价比怎么样"}
+{"id": "t3test-122", "term": "rockchip", "read_mode": "word", "text_tts": "rockchip 的 sdk 要签协议才能拿吗。", "text_label": "rockchip 的 sdk 要签协议才能拿吗"}
+{"id": "t3test-123", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的编译要多久。", "text_label": "opencv 的编译要多久"}
+{"id": "t3test-124", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的 dnn 能跑 onnx 吗。", "text_label": "opencv 的 dnn 能跑 onnx 吗"}
+{"id": "t3test-125", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的线程怎么设。", "text_label": "onnxruntime 的线程怎么设"}
+{"id": "t3test-126", "term": "onnxruntime", "read_mode": "word", "text_tts": "onnxruntime 的 gpu 支持要装什么。", "text_label": "onnxruntime 的 gpu 支持要装什么"}
+{"id": "t3test-127", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 的端口怎么改。", "text_label": "tensorboard 的端口怎么改"}
+{"id": "t3test-128", "term": "tensorboard", "read_mode": "word", "text_tts": "tensorboard 能看多个实验吗。", "text_label": "tensorboard 能看多个实验吗"}
+{"id": "t3test-129", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 怎么启动多卡。", "text_label": "accelerate 怎么启动多卡"}
+{"id": "t3test-130", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的配置放在哪。", "text_label": "accelerate 的配置放在哪"}
+{"id": "t3test-131", "term": "megatron", "read_mode": "word", "text_tts": "megatron 切多少卡合适。", "text_label": "megatron 切多少卡合适"}
+{"id": "t3test-132", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的训练成本高吗。", "text_label": "megatron 的训练成本高吗"}
+{"id": "t3test-133", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的数据存在哪。", "text_label": "dvc 的数据存在哪"}
+{"id": "t3test-134", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 能管大文件吗。", "text_label": "dvc 能管大文件吗"}
+{"id": "t3test-135", "term": "uos", "read_mode": "letters", "text_tts": "uos 上能装 docker 吗。", "text_label": "uos 上能装 docker 吗"}
+{"id": "t3test-136", "term": "uos", "read_mode": "letters", "text_tts": "uos 的包管理是什么。", "text_label": "uos 的包管理是什么"}
+{"id": "t3test-137", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 读无损格式要装库吗。", "text_label": "soundfile 读无损格式要装库吗"}
+{"id": "t3test-138", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的采样率会变吗。", "text_label": "soundfile 的采样率会变吗"}
+{"id": "t3test-139", "term": "npu", "read_mode": "letters", "text_tts": "npu 的算力怎么算。", "text_label": "npu 的算力怎么算"}
+{"id": "t3test-140", "term": "npu", "read_mode": "letters", "text_tts": "npu 和 gpu 的差别在哪。", "text_label": "npu 和 gpu 的差别在哪"}
+{"id": "t3test-141", "term": "spark", "read_mode": "word", "text_tts": "spark 的任务怎么调优。", "text_label": "spark 的任务怎么调优"}
+{"id": "t3test-142", "term": "spark", "read_mode": "word", "text_tts": "spark 的 shuffle 很慢怎么办。", "text_label": "spark 的 shuffle 很慢怎么办"}
+{"id": "t3test-143", "term": "flink", "read_mode": "word", "text_tts": "flink 的窗口怎么设。", "text_label": "flink 的窗口怎么设"}
+{"id": "t3test-144", "term": "flink", "read_mode": "word", "text_tts": "flink 的状态怎么存。", "text_label": "flink 的状态怎么存"}
+{"id": "t3test-145", "term": "hive", "read_mode": "word", "text_tts": "hive 的分区怎么建。", "text_label": "hive 的分区怎么建"}
+{"id": "t3test-146", "term": "hive", "read_mode": "word", "text_tts": "hive 的查询为什么慢。", "text_label": "hive 的查询为什么慢"}
+{"id": "t3test-147", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的 dag 怎么写。", "text_label": "airflow 的 dag 怎么写"}
+{"id": "t3test-148", "term": "airflow", "read_mode": "word", "text_tts": "airflow 的任务一直排队。", "text_label": "airflow 的任务一直排队"}
+{"id": "t3test-149", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的模型怎么分层。", "text_label": "dbt 的模型怎么分层"}
+{"id": "t3test-150", "term": "dbt", "read_mode": "letters", "text_tts": "dbt 的测试怎么写。", "text_label": "dbt 的测试怎么写"}
+{"id": "t3test-151", "term": "doris", "read_mode": "word", "text_tts": "doris 的建表要注意什么。", "text_label": "doris 的建表要注意什么"}
+{"id": "t3test-152", "term": "doris", "read_mode": "word", "text_tts": "doris 的导入怎么调。", "text_label": "doris 的导入怎么调"}
+{"id": "t3test-153", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 的物化视图怎么用。", "text_label": "starrocks 的物化视图怎么用"}
+{"id": "t3test-154", "term": "starrocks", "read_mode": "word", "text_tts": "starrocks 和 doris 怎么选。", "text_label": "starrocks 和 doris 怎么选"}
+{"id": "t3test-155", "term": "webrtc", "read_mode": "word", "text_tts": "webrtc 的延迟能压到多少。", "text_label": "webrtc 的延迟能压到多少"}
+{"id": "t3test-156", "term": "webrtc", "read_mode": "word", "text_tts": "webrtc 的音频怎么处理。", "text_label": "webrtc 的音频怎么处理"}
+{"id": "t3test-157", "term": "rtsp", "read_mode": "letters", "text_tts": "rtsp 的流怎么拉。", "text_label": "rtsp 的流怎么拉"}
+{"id": "t3test-158", "term": "rtsp", "read_mode": "letters", "text_tts": "rtsp 的地址格式是什么。", "text_label": "rtsp 的地址格式是什么"}
+{"id": "t3test-159", "term": "rtp", "read_mode": "letters", "text_tts": "rtp 的包怎么解析。", "text_label": "rtp 的包怎么解析"}
+{"id": "t3test-160", "term": "rtp", "read_mode": "letters", "text_tts": "rtp 的丢包怎么处理。", "text_label": "rtp 的丢包怎么处理"}
+{"id": "t3test-161", "term": "rvc", "read_mode": "letters", "text_tts": "rvc 的模型要多少数据。", "text_label": "rvc 的模型要多少数据"}
+{"id": "t3test-162", "term": "rvc", "read_mode": "letters", "text_tts": "rvc 变声的延迟大吗。", "text_label": "rvc 变声的延迟大吗"}
+{"id": "t3test-163", "term": "vits", "read_mode": "word", "text_tts": "vits 的合成质量怎么样。", "text_label": "vits 的合成质量怎么样"}
+{"id": "t3test-164", "term": "vits", "read_mode": "word", "text_tts": "vits 的训练要多久。", "text_label": "vits 的训练要多久"}
+{"id": "t3test-165", "term": "vocoder", "read_mode": "word", "text_tts": "vocoder 的作用是什么。", "text_label": "vocoder 的作用是什么"}
+{"id": "t3test-166", "term": "vocoder", "read_mode": "word", "text_tts": "vocoder 的采样率影响音质吗。", "text_label": "vocoder 的采样率影响音质吗"}
+{"id": "t3test-167", "term": "kaldi", "read_mode": "word", "text_tts": "kaldi 的安装很难吗。", "text_label": "kaldi 的安装很难吗"}
+{"id": "t3test-168", "term": "kaldi", "read_mode": "word", "text_tts": "kaldi 的脚本怎么读。", "text_label": "kaldi 的脚本怎么读"}
+{"id": "t3test-169", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的端口怎么开。", "text_label": "jupyter 的端口怎么开"}
+{"id": "t3test-170", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 能远程访问吗。", "text_label": "jupyter 能远程访问吗"}
+{"id": "t3test-171", "term": "conda", "read_mode": "word", "text_tts": "conda 的环境怎么导出。", "text_label": "conda 的环境怎么导出"}
+{"id": "t3test-172", "term": "conda", "read_mode": "word", "text_tts": "conda 装包很慢怎么办。", "text_label": "conda 装包很慢怎么办"}
+{"id": "t3test-173", "term": "pip", "read_mode": "word", "text_tts": "pip 的源怎么换。", "text_label": "pip 的源怎么换"}
+{"id": "t3test-174", "term": "pip", "read_mode": "word", "text_tts": "pip 的依赖冲突怎么查。", "text_label": "pip 的依赖冲突怎么查"}
+{"id": "t3test-175", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的版本怎么切。", "text_label": "nodejs 的版本怎么切"}
+{"id": "t3test-176", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的内存怎么调。", "text_label": "nodejs 的内存怎么调"}
+{"id": "t3test-177", "term": "npm", "read_mode": "word", "text_tts": "npm 的镜像怎么配。", "text_label": "npm 的镜像怎么配"}
+{"id": "t3test-178", "term": "npm", "read_mode": "word", "text_tts": "npm 的依赖树怎么看。", "text_label": "npm 的依赖树怎么看"}
+{"id": "t3test-179", "term": "bash", "read_mode": "word", "text_tts": "bash 的脚本怎么调试。", "text_label": "bash 的脚本怎么调试"}
+{"id": "t3test-180", "term": "bash", "read_mode": "word", "text_tts": "bash 的数组怎么用。", "text_label": "bash 的数组怎么用"}
+{"id": "t3test-181", "term": "wheel", "read_mode": "word", "text_tts": "wheel 包怎么构建。", "text_label": "wheel 包怎么构建"}
+{"id": "t3test-182", "term": "wheel", "read_mode": "word", "text_tts": "wheel 打包漏了依赖会怎样。", "text_label": "wheel 打包漏了依赖会怎样"}
+{"id": "t3test-183", "term": "vim", "read_mode": "word", "text_tts": "vim 的配置怎么同步。", "text_label": "vim 的配置怎么同步"}
+{"id": "t3test-184", "term": "vim", "read_mode": "word", "text_tts": "vim 的快捷键有哪些。", "text_label": "vim 的快捷键有哪些"}
+{"id": "t3test-185", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的远程开发怎么连。", "text_label": "vscode 的远程开发怎么连"}
+{"id": "t3test-186", "term": "vscode", "read_mode": "word", "text_tts": "vscode 的插件太多会卡吗。", "text_label": "vscode 的插件太多会卡吗"}
+{"id": "t3test-187", "term": "postman", "read_mode": "word", "text_tts": "postman 的集合怎么导出。", "text_label": "postman 的集合怎么导出"}
+{"id": "t3test-188", "term": "postman", "read_mode": "word", "text_tts": "postman 能测 websocket 吗。", "text_label": "postman 能测 websocket 吗"}
+{"id": "t3test-189", "term": "yapi", "read_mode": "word", "text_tts": "yapi 的接口文档怎么同步。", "text_label": "yapi 的接口文档怎么同步"}
+{"id": "t3test-190", "term": "yapi", "read_mode": "word", "text_tts": "yapi 能私有化部署吗。", "text_label": "yapi 能私有化部署吗"}
+{"id": "t3test-191", "term": "swagger", "read_mode": "word", "text_tts": "swagger 的注释怎么写。", "text_label": "swagger 的注释怎么写"}
+{"id": "t3test-192", "term": "swagger", "read_mode": "word", "text_tts": "swagger 生成的接口能转成 markdown 吗。", "text_label": "swagger 生成的接口能转成 markdown 吗"}
+{"id": "t3test-193", "term": "locust", "read_mode": "word", "text_tts": "locust 的压测脚本怎么写。", "text_label": "locust 的压测脚本怎么写"}
+{"id": "t3test-194", "term": "locust", "read_mode": "word", "text_tts": "locust 的并发怎么调。", "text_label": "locust 的并发怎么调"}
+{"id": "t3test-195", "term": "bash", "read_mode": "word", "text_tts": "bash 的管道怎么用。", "text_label": "bash 的管道怎么用"}
+{"id": "t3test-196", "term": "bash", "read_mode": "word", "text_tts": "bash 的退出码怎么看。", "text_label": "bash 的退出码怎么看"}
+{"id": "t3test-197", "term": "pip", "read_mode": "word", "text_tts": "pip 的缓存怎么清。", "text_label": "pip 的缓存怎么清"}
+{"id": "t3test-198", "term": "pip", "read_mode": "word", "text_tts": "pip 的版本冲突怎么解。", "text_label": "pip 的版本冲突怎么解"}
+{"id": "t3test-199", "term": "opencv", "read_mode": "word", "text_tts": "opencv 读视频很慢怎么办。", "text_label": "opencv 读视频很慢怎么办"}
+{"id": "t3test-200", "term": "opencv", "read_mode": "word", "text_tts": "opencv 的安装包多大。", "text_label": "opencv 的安装包多大"}

@@ -1,0 +1,210 @@
+{"id": "tech3-megatron-01", "term": "megatron", "read_mode": "word", "text_tts": "megatron 是训练大模型的框架。", "text_label": "megatron 是训练大模型的框架"}
+{"id": "tech3-megatron-02", "term": "megatron", "read_mode": "word", "text_tts": "我们用 megatron 训过多卡模型。", "text_label": "我们用 megatron 训过多卡模型"}
+{"id": "tech3-megatron-03", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的并行策略要选。", "text_label": "megatron 的并行策略要选"}
+{"id": "tech3-megatron-04", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的配置很复杂。", "text_label": "megatron 的配置很复杂"}
+{"id": "tech3-megatron-05", "term": "megatron", "read_mode": "word", "text_tts": "这条报错是 megatron 的通信失败。", "text_label": "这条报错是 megatron 的通信失败"}
+{"id": "tech3-megatron-06", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的吞吐很高。", "text_label": "megatron 的吞吐很高"}
+{"id": "tech3-megatron-07", "term": "megatron", "read_mode": "word", "text_tts": "你把 megatron 的配置发我。", "text_label": "你把 megatron 的配置发我"}
+{"id": "tech3-megatron-08", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的版本要和 torch 对齐。", "text_label": "megatron 的版本要和 torch 对齐"}
+{"id": "tech3-megatron-09", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的日志要分层。", "text_label": "megatron 的日志要分层"}
+{"id": "tech3-megatron-10", "term": "megatron", "read_mode": "word", "text_tts": "我用 megatron 跑过小规模实验。", "text_label": "我用 megatron 跑过小规模实验"}
+{"id": "tech3-megatron-11", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的检查点很大。", "text_label": "megatron 的检查点很大"}
+{"id": "tech3-megatron-12", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的显存优化靠切分。", "text_label": "megatron 的显存优化靠切分"}
+{"id": "tech3-megatron-13", "term": "megatron", "read_mode": "word", "text_tts": "这条任务是 megatron 跑的。", "text_label": "这条任务是 megatron 跑的"}
+{"id": "tech3-megatron-14", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的监控要看 rdma。", "text_label": "megatron 的监控要看 rdma"}
+{"id": "tech3-megatron-15", "term": "megatron", "read_mode": "word", "text_tts": "你先用 megatron 跑通。", "text_label": "你先用 megatron 跑通"}
+{"id": "tech3-megatron-16", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的并行度要按卡数调。", "text_label": "megatron 的并行度要按卡数调"}
+{"id": "tech3-megatron-17", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的容错要配。", "text_label": "megatron 的容错要配"}
+{"id": "tech3-megatron-18", "term": "megatron", "read_mode": "word", "text_tts": "megatron 对网络要求高。", "text_label": "megatron 对网络要求高"}
+{"id": "tech3-megatron-19", "term": "megatron", "read_mode": "word", "text_tts": "我把 megatron 写进训练方案。", "text_label": "我把 megatron 写进训练方案"}
+{"id": "tech3-megatron-20", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的部署门槛高。", "text_label": "megatron 的部署门槛高"}
+{"id": "tech3-megatron-21", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的吞吐看集群。", "text_label": "megatron 的吞吐看集群"}
+{"id": "tech3-megatron-22", "term": "megatron", "read_mode": "word", "text_tts": "客户那边用 megatron 训练。", "text_label": "客户那边用 megatron 训练"}
+{"id": "tech3-megatron-23", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的结论写进报告。", "text_label": "megatron 的结论写进报告"}
+{"id": "tech3-megatron-24", "term": "megatron", "read_mode": "word", "text_tts": "megatron 训练中断要能恢复。", "text_label": "megatron 训练中断要能恢复"}
+{"id": "tech3-megatron-25", "term": "megatron", "read_mode": "word", "text_tts": "你先确认 megatron 的版本。", "text_label": "你先确认 megatron 的版本"}
+{"id": "tech3-megatron-26", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的坑在并行配置。", "text_label": "megatron 的坑在并行配置"}
+{"id": "tech3-megatron-27", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的文档偏深。", "text_label": "megatron 的文档偏深"}
+{"id": "tech3-megatron-28", "term": "megatron", "read_mode": "word", "text_tts": "megatron 适合大模型。", "text_label": "megatron 适合大模型"}
+{"id": "tech3-megatron-29", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的扩展性好。", "text_label": "megatron 的扩展性好"}
+{"id": "tech3-megatron-30", "term": "megatron", "read_mode": "word", "text_tts": "megatron 的成本看卡时。", "text_label": "megatron 的成本看卡时"}
+{"id": "tech3-dvc-01", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 是数据版本管理工具。", "text_label": "dvc 是数据版本管理工具"}
+{"id": "tech3-dvc-02", "term": "dvc", "read_mode": "letters", "text_tts": "我们用 dvc 管数据集。", "text_label": "我们用 dvc 管数据集"}
+{"id": "tech3-dvc-03", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的缓存要配置。", "text_label": "dvc 的缓存要配置"}
+{"id": "tech3-dvc-04", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的远程存储要接。", "text_label": "dvc 的远程存储要接"}
+{"id": "tech3-dvc-05", "term": "dvc", "read_mode": "letters", "text_tts": "这条报错是 dvc 的指针文件不对。", "text_label": "这条报错是 dvc 的指针文件不对"}
+{"id": "tech3-dvc-06", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 能和 git 配合。", "text_label": "dvc 能和 git 配合"}
+{"id": "tech3-dvc-07", "term": "dvc", "read_mode": "letters", "text_tts": "你把 dvc 的配置发我。", "text_label": "你把 dvc 的配置发我"}
+{"id": "tech3-dvc-08", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的版本要固定。", "text_label": "dvc 的版本要固定"}
+{"id": "tech3-dvc-09", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的数据拉取要看网络。", "text_label": "dvc 的数据拉取要看网络"}
+{"id": "tech3-dvc-10", "term": "dvc", "read_mode": "letters", "text_tts": "我用 dvc 管过训练数据。", "text_label": "我用 dvc 管过训练数据"}
+{"id": "tech3-dvc-11", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的流水线能复用。", "text_label": "dvc 的流水线能复用"}
+{"id": "tech3-dvc-12", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的体积控制很好。", "text_label": "dvc 的体积控制很好"}
+{"id": "tech3-dvc-13", "term": "dvc", "read_mode": "letters", "text_tts": "这条数据是 dvc 管的。", "text_label": "这条数据是 dvc 管的"}
+{"id": "tech3-dvc-14", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的日志不多。", "text_label": "dvc 的日志不多"}
+{"id": "tech3-dvc-15", "term": "dvc", "read_mode": "letters", "text_tts": "你先用 dvc 初始化仓库。", "text_label": "你先用 dvc 初始化仓库"}
+{"id": "tech3-dvc-16", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的缓存要清理。", "text_label": "dvc 的缓存要清理"}
+{"id": "tech3-dvc-17", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的权限要配。", "text_label": "dvc 的权限要配"}
+{"id": "tech3-dvc-18", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 对二进制文件友好。", "text_label": "dvc 对二进制文件友好"}
+{"id": "tech3-dvc-19", "term": "dvc", "read_mode": "letters", "text_tts": "我把 dvc 写进流程。", "text_label": "我把 dvc 写进流程"}
+{"id": "tech3-dvc-20", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的学习成本不高。", "text_label": "dvc 的学习成本不高"}
+{"id": "tech3-dvc-21", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的吞吐看存储。", "text_label": "dvc 的吞吐看存储"}
+{"id": "tech3-dvc-22", "term": "dvc", "read_mode": "letters", "text_tts": "客户现场用 dvc。", "text_label": "客户现场用 dvc"}
+{"id": "tech3-dvc-23", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的结论写进文档。", "text_label": "dvc 的结论写进文档"}
+{"id": "tech3-dvc-24", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的容错要测。", "text_label": "dvc 的容错要测"}
+{"id": "tech3-dvc-25", "term": "dvc", "read_mode": "letters", "text_tts": "你先确认 dvc 的版本。", "text_label": "你先确认 dvc 的版本"}
+{"id": "tech3-dvc-26", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的坑在缓存。", "text_label": "dvc 的坑在缓存"}
+{"id": "tech3-dvc-27", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的文档很全。", "text_label": "dvc 的文档很全"}
+{"id": "tech3-dvc-28", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 适合数据工程。", "text_label": "dvc 适合数据工程"}
+{"id": "tech3-dvc-29", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的扩展性一般。", "text_label": "dvc 的扩展性一般"}
+{"id": "tech3-dvc-30", "term": "dvc", "read_mode": "letters", "text_tts": "dvc 的成本低。", "text_label": "dvc 的成本低"}
+{"id": "tech3-accelerate-01", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 是 hugging face 的训练加速库。", "text_label": "accelerate 是 hugging face 的训练加速库"}
+{"id": "tech3-accelerate-02", "term": "accelerate", "read_mode": "word", "text_tts": "我们用 accelerate 起多卡训练。", "text_label": "我们用 accelerate 起多卡训练"}
+{"id": "tech3-accelerate-03", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的配置命令很好用。", "text_label": "accelerate 的配置命令很好用"}
+{"id": "tech3-accelerate-04", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的混合精度要开。", "text_label": "accelerate 的混合精度要开"}
+{"id": "tech3-accelerate-05", "term": "accelerate", "read_mode": "word", "text_tts": "这条报错是 accelerate 的配置不对。", "text_label": "这条报错是 accelerate 的配置不对"}
+{"id": "tech3-accelerate-06", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的分布式要配。", "text_label": "accelerate 的分布式要配"}
+{"id": "tech3-accelerate-07", "term": "accelerate", "read_mode": "word", "text_tts": "你把 accelerate 的配置发我。", "text_label": "你把 accelerate 的配置发我"}
+{"id": "tech3-accelerate-08", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的版本要和 torch 对齐。", "text_label": "accelerate 的版本要和 torch 对齐"}
+{"id": "tech3-accelerate-09", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的显存优化有限。", "text_label": "accelerate 的显存优化有限"}
+{"id": "tech3-accelerate-10", "term": "accelerate", "read_mode": "word", "text_tts": "我用 accelerate 跑过微调。", "text_label": "我用 accelerate 跑过微调"}
+{"id": "tech3-accelerate-11", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的启动很简单。", "text_label": "accelerate 的启动很简单"}
+{"id": "tech3-accelerate-12", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的日志在终端。", "text_label": "accelerate 的日志在终端"}
+{"id": "tech3-accelerate-13", "term": "accelerate", "read_mode": "word", "text_tts": "这条任务是 accelerate 起的。", "text_label": "这条任务是 accelerate 起的"}
+{"id": "tech3-accelerate-14", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的容错一般。", "text_label": "accelerate 的容错一般"}
+{"id": "tech3-accelerate-15", "term": "accelerate", "read_mode": "word", "text_tts": "你先用 accelerate 跑通。", "text_label": "你先用 accelerate 跑通"}
+{"id": "tech3-accelerate-16", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的 batch 要按卡调。", "text_label": "accelerate 的 batch 要按卡调"}
+{"id": "tech3-accelerate-17", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的保存要配。", "text_label": "accelerate 的保存要配"}
+{"id": "tech3-accelerate-18", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 对自定义训练循环友好。", "text_label": "accelerate 对自定义训练循环友好"}
+{"id": "tech3-accelerate-19", "term": "accelerate", "read_mode": "word", "text_tts": "我把 accelerate 写进脚本。", "text_label": "我把 accelerate 写进脚本"}
+{"id": "tech3-accelerate-20", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的依赖不多。", "text_label": "accelerate 的依赖不多"}
+{"id": "tech3-accelerate-21", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的吞吐看卡数。", "text_label": "accelerate 的吞吐看卡数"}
+{"id": "tech3-accelerate-22", "term": "accelerate", "read_mode": "word", "text_tts": "客户那边用 accelerate。", "text_label": "客户那边用 accelerate"}
+{"id": "tech3-accelerate-23", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的结论写进文档。", "text_label": "accelerate 的结论写进文档"}
+{"id": "tech3-accelerate-24", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 训练中断的处理要补。", "text_label": "accelerate 训练中断的处理要补"}
+{"id": "tech3-accelerate-25", "term": "accelerate", "read_mode": "word", "text_tts": "你先确认 accelerate 的版本。", "text_label": "你先确认 accelerate 的版本"}
+{"id": "tech3-accelerate-26", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的坑在配置。", "text_label": "accelerate 的坑在配置"}
+{"id": "tech3-accelerate-27", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的文档清楚。", "text_label": "accelerate 的文档清楚"}
+{"id": "tech3-accelerate-28", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 适合快速训练。", "text_label": "accelerate 适合快速训练"}
+{"id": "tech3-accelerate-29", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的扩展性一般。", "text_label": "accelerate 的扩展性一般"}
+{"id": "tech3-accelerate-30", "term": "accelerate", "read_mode": "word", "text_tts": "accelerate 的成本低。", "text_label": "accelerate 的成本低"}
+{"id": "tech3-uos-01", "term": "uos", "read_mode": "letters", "text_tts": "uos 是统信的操作系统。", "text_label": "uos 是统信的操作系统"}
+{"id": "tech3-uos-02", "term": "uos", "read_mode": "letters", "text_tts": "客户现场装的是 uos。", "text_label": "客户现场装的是 uos"}
+{"id": "tech3-uos-03", "term": "uos", "read_mode": "letters", "text_tts": "uos 的软件源要配。", "text_label": "uos 的软件源要配"}
+{"id": "tech3-uos-04", "term": "uos", "read_mode": "letters", "text_tts": "uos 的驱动要单独装。", "text_label": "uos 的驱动要单独装"}
+{"id": "tech3-uos-05", "term": "uos", "read_mode": "letters", "text_tts": "这条报错是 uos 的库版本不匹配。", "text_label": "这条报错是 uos 的库版本不匹配"}
+{"id": "tech3-uos-06", "term": "uos", "read_mode": "letters", "text_tts": "uos 的权限管理比较严。", "text_label": "uos 的权限管理比较严"}
+{"id": "tech3-uos-07", "term": "uos", "read_mode": "letters", "text_tts": "你把 uos 的版本确认一下。", "text_label": "你把 uos 的版本确认一下"}
+{"id": "tech3-uos-08", "term": "uos", "read_mode": "letters", "text_tts": "uos 的安装包格式不同。", "text_label": "uos 的安装包格式不同"}
+{"id": "tech3-uos-09", "term": "uos", "read_mode": "letters", "text_tts": "uos 的桌面和服务器版有差别。", "text_label": "uos 的桌面和服务器版有差别"}
+{"id": "tech3-uos-10", "term": "uos", "read_mode": "letters", "text_tts": "我在 uos 上部署过服务。", "text_label": "我在 uos 上部署过服务"}
+{"id": "tech3-uos-11", "term": "uos", "read_mode": "letters", "text_tts": "uos 的 python 版本偏旧。", "text_label": "uos 的 python 版本偏旧"}
+{"id": "tech3-uos-12", "term": "uos", "read_mode": "letters", "text_tts": "uos 的防火墙要配。", "text_label": "uos 的防火墙要配"}
+{"id": "tech3-uos-13", "term": "uos", "read_mode": "letters", "text_tts": "这条命令在 uos 上不生效。", "text_label": "这条命令在 uos 上不生效"}
+{"id": "tech3-uos-14", "term": "uos", "read_mode": "letters", "text_tts": "uos 的日志路径和 ubuntu 不同。", "text_label": "uos 的日志路径和 ubuntu 不同"}
+{"id": "tech3-uos-15", "term": "uos", "read_mode": "letters", "text_tts": "你先在 uos 上跑通。", "text_label": "你先在 uos 上跑通"}
+{"id": "tech3-uos-16", "term": "uos", "read_mode": "letters", "text_tts": "uos 的依赖要离线装。", "text_label": "uos 的依赖要离线装"}
+{"id": "tech3-uos-17", "term": "uos", "read_mode": "letters", "text_tts": "uos 的系统服务要注册。", "text_label": "uos 的系统服务要注册"}
+{"id": "tech3-uos-18", "term": "uos", "read_mode": "letters", "text_tts": "uos 对 docker 支持一般。", "text_label": "uos 对 docker 支持一般"}
+{"id": "tech3-uos-19", "term": "uos", "read_mode": "letters", "text_tts": "我把 uos 写进兼容说明。", "text_label": "我把 uos 写进兼容说明"}
+{"id": "tech3-uos-20", "term": "uos", "read_mode": "letters", "text_tts": "uos 的适配要时间。", "text_label": "uos 的适配要时间"}
+{"id": "tech3-uos-21", "term": "uos", "read_mode": "letters", "text_tts": "uos 的稳定性还行。", "text_label": "uos 的稳定性还行"}
+{"id": "tech3-uos-22", "term": "uos", "read_mode": "letters", "text_tts": "客户指定用 uos。", "text_label": "客户指定用 uos"}
+{"id": "tech3-uos-23", "term": "uos", "read_mode": "letters", "text_tts": "uos 的结论写进报告。", "text_label": "uos 的结论写进报告"}
+{"id": "tech3-uos-24", "term": "uos", "read_mode": "letters", "text_tts": "uos 的容错要测。", "text_label": "uos 的容错要测"}
+{"id": "tech3-uos-25", "term": "uos", "read_mode": "letters", "text_tts": "你先确认 uos 的版本。", "text_label": "你先确认 uos 的版本"}
+{"id": "tech3-uos-26", "term": "uos", "read_mode": "letters", "text_tts": "uos 的坑在软件源。", "text_label": "uos 的坑在软件源"}
+{"id": "tech3-uos-27", "term": "uos", "read_mode": "letters", "text_tts": "uos 的文档在官网。", "text_label": "uos 的文档在官网"}
+{"id": "tech3-uos-28", "term": "uos", "read_mode": "letters", "text_tts": "uos 适合信创环境。", "text_label": "uos 适合信创环境"}
+{"id": "tech3-uos-29", "term": "uos", "read_mode": "letters", "text_tts": "uos 的扩展性一般。", "text_label": "uos 的扩展性一般"}
+{"id": "tech3-uos-30", "term": "uos", "read_mode": "letters", "text_tts": "uos 的成本看授权。", "text_label": "uos 的成本看授权"}
+{"id": "tech3-pm2-01", "term": "pm2", "read_mode": "special", "text_tts": "pm2 用来守护 node 服务。", "text_label": "pm二用来守护 node 服务"}
+{"id": "tech3-pm2-02", "term": "pm2", "read_mode": "special", "text_tts": "我们用 pm2 管前端服务。", "text_label": "我们用 pm二管前端服务"}
+{"id": "tech3-pm2-03", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的配置要写文件。", "text_label": "pm二的配置要写文件"}
+{"id": "tech3-pm2-04", "term": "pm2", "read_mode": "special", "text_tts": "pm2 能自动重启进程。", "text_label": "pm二能自动重启进程"}
+{"id": "tech3-pm2-05", "term": "pm2", "read_mode": "special", "text_tts": "这条报错是 pm2 的日志满了。", "text_label": "这条报错是 pm二的日志满了"}
+{"id": "tech3-pm2-06", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的集群模式要开。", "text_label": "pm二的集群模式要开"}
+{"id": "tech3-pm2-07", "term": "pm2", "read_mode": "special", "text_tts": "你把 pm2 的配置发我。", "text_label": "你把 pm二的配置发我"}
+{"id": "tech3-pm2-08", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的重启要平滑。", "text_label": "pm二的重启要平滑"}
+{"id": "tech3-pm2-09", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的日志要切割。", "text_label": "pm二的日志要切割"}
+{"id": "tech3-pm2-10", "term": "pm2", "read_mode": "special", "text_tts": "我用 pm2 管过接口服务。", "text_label": "我用 pm二管过接口服务"}
+{"id": "tech3-pm2-11", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的开机自启要配。", "text_label": "pm二的开机自启要配"}
+{"id": "tech3-pm2-12", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的版本要固定。", "text_label": "pm二的版本要固定"}
+{"id": "tech3-pm2-13", "term": "pm2", "read_mode": "special", "text_tts": "这条服务是 pm2 拉起的。", "text_label": "这条服务是 pm二拉起的"}
+{"id": "tech3-pm2-14", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的监控要接。", "text_label": "pm二的监控要接"}
+{"id": "tech3-pm2-15", "term": "pm2", "read_mode": "special", "text_tts": "你先用 pm2 起一个进程。", "text_label": "你先用 pm二起一个进程"}
+{"id": "tech3-pm2-16", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的环境变量要写。", "text_label": "pm二的环境变量要写"}
+{"id": "tech3-pm2-17", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的进程数看核数。", "text_label": "pm二的进程数看核数"}
+{"id": "tech3-pm2-18", "term": "pm2", "read_mode": "special", "text_tts": "pm2 对 python 服务也能管。", "text_label": "pm二对 python 服务也能管"}
+{"id": "tech3-pm2-19", "term": "pm2", "read_mode": "special", "text_tts": "我把 pm2 写进部署文档。", "text_label": "我把 pm二写进部署文档"}
+{"id": "tech3-pm2-20", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的配置要版本化。", "text_label": "pm二的配置要版本化"}
+{"id": "tech3-pm2-21", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的日志会膨胀。", "text_label": "pm二的日志会膨胀"}
+{"id": "tech3-pm2-22", "term": "pm2", "read_mode": "special", "text_tts": "客户现场用 pm2。", "text_label": "客户现场用 pm二"}
+{"id": "tech3-pm2-23", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的结论写进文档。", "text_label": "pm二的结论写进文档"}
+{"id": "tech3-pm2-24", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的容错要配。", "text_label": "pm二的容错要配"}
+{"id": "tech3-pm2-25", "term": "pm2", "read_mode": "special", "text_tts": "你先确认 pm2 的版本。", "text_label": "你先确认 pm二的版本"}
+{"id": "tech3-pm2-26", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的坑在日志。", "text_label": "pm二的坑在日志"}
+{"id": "tech3-pm2-27", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的文档清楚。", "text_label": "pm二的文档清楚"}
+{"id": "tech3-pm2-28", "term": "pm2", "read_mode": "special", "text_tts": "pm2 适合 node 服务。", "text_label": "pm二适合 node 服务"}
+{"id": "tech3-pm2-29", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的扩展性一般。", "text_label": "pm二的扩展性一般"}
+{"id": "tech3-pm2-30", "term": "pm2", "read_mode": "special", "text_tts": "pm2 的成本低。", "text_label": "pm二的成本低"}
+{"id": "tech3-soundfile-01", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 是读音频的 python 库。", "text_label": "soundfile 是读音频的 python 库"}
+{"id": "tech3-soundfile-02", "term": "soundfile", "read_mode": "word", "text_tts": "我用 soundfile 读 wav。", "text_label": "我用 soundfile 读 wav"}
+{"id": "tech3-soundfile-03", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的接口很简单。", "text_label": "soundfile 的接口很简单"}
+{"id": "tech3-soundfile-04", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的版本要固定。", "text_label": "soundfile 的版本要固定"}
+{"id": "tech3-soundfile-05", "term": "soundfile", "read_mode": "word", "text_tts": "这条报错是 soundfile 不支持该格式。", "text_label": "这条报错是 soundfile 不支持该格式"}
+{"id": "tech3-soundfile-06", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的读写很快。", "text_label": "soundfile 的读写很快"}
+{"id": "tech3-soundfile-07", "term": "soundfile", "read_mode": "word", "text_tts": "你把 soundfile 的示例发我。", "text_label": "你把 soundfile 的示例发我"}
+{"id": "tech3-soundfile-08", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的采样率要读对。", "text_label": "soundfile 的采样率要读对"}
+{"id": "tech3-soundfile-09", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 对多声道要处理。", "text_label": "soundfile 对多声道要处理"}
+{"id": "tech3-soundfile-10", "term": "soundfile", "read_mode": "word", "text_tts": "我用 soundfile 做过批量读取。", "text_label": "我用 soundfile 做过批量读取"}
+{"id": "tech3-soundfile-11", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的依赖是 libsndfile。", "text_label": "soundfile 的依赖是 libsndfile"}
+{"id": "tech3-soundfile-12", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的 dtype 要指定。", "text_label": "soundfile 的 dtype 要指定"}
+{"id": "tech3-soundfile-13", "term": "soundfile", "read_mode": "word", "text_tts": "这条数据是 soundfile 读的。", "text_label": "这条数据是 soundfile 读的"}
+{"id": "tech3-soundfile-14", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的日志不多。", "text_label": "soundfile 的日志不多"}
+{"id": "tech3-soundfile-15", "term": "soundfile", "read_mode": "word", "text_tts": "你先用 soundfile 读一个文件。", "text_label": "你先用 soundfile 读一个文件"}
+{"id": "tech3-soundfile-16", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的写入要指定格式。", "text_label": "soundfile 的写入要指定格式"}
+{"id": "tech3-soundfile-17", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 对 mp 三支持差。", "text_label": "soundfile 对 mp 三支持差"}
+{"id": "tech3-soundfile-18", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的缓冲要设。", "text_label": "soundfile 的缓冲要设"}
+{"id": "tech3-soundfile-19", "term": "soundfile", "read_mode": "word", "text_tts": "我把 soundfile 写进脚本。", "text_label": "我把 soundfile 写进脚本"}
+{"id": "tech3-soundfile-20", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的安装很简单。", "text_label": "soundfile 的安装很简单"}
+{"id": "tech3-soundfile-21", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的吞吐看磁盘。", "text_label": "soundfile 的吞吐看磁盘"}
+{"id": "tech3-soundfile-22", "term": "soundfile", "read_mode": "word", "text_tts": "客户现场用 soundfile。", "text_label": "客户现场用 soundfile"}
+{"id": "tech3-soundfile-23", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的结论写进文档。", "text_label": "soundfile 的结论写进文档"}
+{"id": "tech3-soundfile-24", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的容错一般。", "text_label": "soundfile 的容错一般"}
+{"id": "tech3-soundfile-25", "term": "soundfile", "read_mode": "word", "text_tts": "你先确认 soundfile 的版本。", "text_label": "你先确认 soundfile 的版本"}
+{"id": "tech3-soundfile-26", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的坑在格式。", "text_label": "soundfile 的坑在格式"}
+{"id": "tech3-soundfile-27", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的文档清楚。", "text_label": "soundfile 的文档清楚"}
+{"id": "tech3-soundfile-28", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 适合离线处理。", "text_label": "soundfile 适合离线处理"}
+{"id": "tech3-soundfile-29", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的扩展性一般。", "text_label": "soundfile 的扩展性一般"}
+{"id": "tech3-soundfile-30", "term": "soundfile", "read_mode": "word", "text_tts": "soundfile 的成本低。", "text_label": "soundfile 的成本低"}
+{"id": "tech3-npu-01", "term": "npu", "read_mode": "letters", "text_tts": "npu 是神经网络加速单元。", "text_label": "npu 是神经网络加速单元"}
+{"id": "tech3-npu-02", "term": "npu", "read_mode": "letters", "text_tts": "这颗芯片自带 npu。", "text_label": "这颗芯片自带 npu"}
+{"id": "tech3-npu-03", "term": "npu", "read_mode": "letters", "text_tts": "npu 的算力按型号不同。", "text_label": "npu 的算力按型号不同"}
+{"id": "tech3-npu-04", "term": "npu", "read_mode": "letters", "text_tts": "npu 的驱动要装。", "text_label": "npu 的驱动要装"}
+{"id": "tech3-npu-05", "term": "npu", "read_mode": "letters", "text_tts": "这条模型跑不动是 npu 不支持。", "text_label": "这条模型跑不动是 npu 不支持"}
+{"id": "tech3-npu-06", "term": "npu", "read_mode": "letters", "text_tts": "npu 的量化要校准。", "text_label": "npu 的量化要校准"}
+{"id": "tech3-npu-07", "term": "npu", "read_mode": "letters", "text_tts": "你把 npu 的手册发我。", "text_label": "你把 npu 的手册发我"}
+{"id": "tech3-npu-08", "term": "npu", "read_mode": "letters", "text_tts": "npu 的版本要看固件。", "text_label": "npu 的版本要看固件"}
+{"id": "tech3-npu-09", "term": "npu", "read_mode": "letters", "text_tts": "npu 的功耗很低。", "text_label": "npu 的功耗很低"}
+{"id": "tech3-npu-10", "term": "npu", "read_mode": "letters", "text_tts": "我用 npu 跑过识别模型。", "text_label": "我用 npu 跑过识别模型"}
+{"id": "tech3-npu-11", "term": "npu", "read_mode": "letters", "text_tts": "npu 的算子覆盖有限。", "text_label": "npu 的算子覆盖有限"}
+{"id": "tech3-npu-12", "term": "npu", "read_mode": "letters", "text_tts": "npu 的推理延迟很低。", "text_label": "npu 的推理延迟很低"}
+{"id": "tech3-npu-13", "term": "npu", "read_mode": "letters", "text_tts": "这条延迟是在 npu 上测的。", "text_label": "这条延迟是在 npu 上测的"}
+{"id": "tech3-npu-14", "term": "npu", "read_mode": "letters", "text_tts": "npu 的监控要看工具。", "text_label": "npu 的监控要看工具"}
+{"id": "tech3-npu-15", "term": "npu", "read_mode": "letters", "text_tts": "你先在 npu 上跑通。", "text_label": "你先在 npu 上跑通"}
+{"id": "tech3-npu-16", "term": "npu", "read_mode": "letters", "text_tts": "npu 的模型要转格式。", "text_label": "npu 的模型要转格式"}
+{"id": "tech3-npu-17", "term": "npu", "read_mode": "letters", "text_tts": "npu 的多核要调度。", "text_label": "npu 的多核要调度"}
+{"id": "tech3-npu-18", "term": "npu", "read_mode": "letters", "text_tts": "npu 对动态输入支持差。", "text_label": "npu 对动态输入支持差"}
+{"id": "tech3-npu-19", "term": "npu", "read_mode": "letters", "text_tts": "我把 npu 写进部署文档。", "text_label": "我把 npu 写进部署文档"}
+{"id": "tech3-npu-20", "term": "npu", "read_mode": "letters", "text_tts": "npu 的适配要时间。", "text_label": "npu 的适配要时间"}
+{"id": "tech3-npu-21", "term": "npu", "read_mode": "letters", "text_tts": "npu 的吞吐看型号。", "text_label": "npu 的吞吐看型号"}
+{"id": "tech3-npu-22", "term": "npu", "read_mode": "letters", "text_tts": "客户现场用 npu。", "text_label": "客户现场用 npu"}
+{"id": "tech3-npu-23", "term": "npu", "read_mode": "letters", "text_tts": "npu 的结论写进报告。", "text_label": "npu 的结论写进报告"}
+{"id": "tech3-npu-24", "term": "npu", "read_mode": "letters", "text_tts": "npu 的容错要测。", "text_label": "npu 的容错要测"}
+{"id": "tech3-npu-25", "term": "npu", "read_mode": "letters", "text_tts": "你先确认 npu 的型号。", "text_label": "你先确认 npu 的型号"}
+{"id": "tech3-npu-26", "term": "npu", "read_mode": "letters", "text_tts": "npu 的坑在算子。", "text_label": "npu 的坑在算子"}
+{"id": "tech3-npu-27", "term": "npu", "read_mode": "letters", "text_tts": "npu 的文档少。", "text_label": "npu 的文档少"}
+{"id": "tech3-npu-28", "term": "npu", "read_mode": "letters", "text_tts": "npu 适合端侧。", "text_label": "npu 适合端侧"}
+{"id": "tech3-npu-29", "term": "npu", "read_mode": "letters", "text_tts": "npu 的扩展性一般。", "text_label": "npu 的扩展性一般"}
+{"id": "tech3-npu-30", "term": "npu", "read_mode": "letters", "text_tts": "npu 的成本低。", "text_label": "npu 的成本低"}

@@ -1,0 +1,210 @@
+{"id": "tech3-prometheus-01", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 是用来采集指标的系统。", "text_label": "prometheus 是用来采集指标的系统"}
+{"id": "tech3-prometheus-02", "term": "prometheus", "read_mode": "word", "text_tts": "我们用 prometheus 监控服务。", "text_label": "我们用 prometheus 监控服务"}
+{"id": "tech3-prometheus-03", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的抓取间隔要调。", "text_label": "prometheus 的抓取间隔要调"}
+{"id": "tech3-prometheus-04", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的告警规则要写。", "text_label": "prometheus 的告警规则要写"}
+{"id": "tech3-prometheus-05", "term": "prometheus", "read_mode": "word", "text_tts": "这条告警是 prometheus 发的。", "text_label": "这条告警是 prometheus 发的"}
+{"id": "tech3-prometheus-06", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的存储会膨胀。", "text_label": "prometheus 的存储会膨胀"}
+{"id": "tech3-prometheus-07", "term": "prometheus", "read_mode": "word", "text_tts": "你把 prometheus 的配置发我。", "text_label": "你把 prometheus 的配置发我"}
+{"id": "tech3-prometheus-08", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的指标名要规范。", "text_label": "prometheus 的指标名要规范"}
+{"id": "tech3-prometheus-09", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的查询语言是 promql。", "text_label": "prometheus 的查询语言是 promql"}
+{"id": "tech3-prometheus-10", "term": "prometheus", "read_mode": "word", "text_tts": "我用 prometheus 看过延迟。", "text_label": "我用 prometheus 看过延迟"}
+{"id": "tech3-prometheus-11", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的版本要固定。", "text_label": "prometheus 的版本要固定"}
+{"id": "tech3-prometheus-12", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的联邦要配。", "text_label": "prometheus 的联邦要配"}
+{"id": "tech3-prometheus-13", "term": "prometheus", "read_mode": "word", "text_tts": "这条数据在 prometheus 里。", "text_label": "这条数据在 prometheus 里"}
+{"id": "tech3-prometheus-14", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的告警要分级。", "text_label": "prometheus 的告警要分级"}
+{"id": "tech3-prometheus-15", "term": "prometheus", "read_mode": "word", "text_tts": "你先用 prometheus 采一个指标。", "text_label": "你先用 prometheus 采一个指标"}
+{"id": "tech3-prometheus-16", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的标签要控。", "text_label": "prometheus 的标签要控"}
+{"id": "tech3-prometheus-17", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的权限要配。", "text_label": "prometheus 的权限要配"}
+{"id": "tech3-prometheus-18", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的采集和日志分开。", "text_label": "prometheus 的采集和日志分开"}
+{"id": "tech3-prometheus-19", "term": "prometheus", "read_mode": "word", "text_tts": "我把 prometheus 写进监控方案。", "text_label": "我把 prometheus 写进监控方案"}
+{"id": "tech3-prometheus-20", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的单点要备份。", "text_label": "prometheus 的单点要备份"}
+{"id": "tech3-prometheus-21", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的吞吐看规模。", "text_label": "prometheus 的吞吐看规模"}
+{"id": "tech3-prometheus-22", "term": "prometheus", "read_mode": "word", "text_tts": "客户现场用 prometheus。", "text_label": "客户现场用 prometheus"}
+{"id": "tech3-prometheus-23", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的结论写进运维文档。", "text_label": "prometheus 的结论写进运维文档"}
+{"id": "tech3-prometheus-24", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的容错要测。", "text_label": "prometheus 的容错要测"}
+{"id": "tech3-prometheus-25", "term": "prometheus", "read_mode": "word", "text_tts": "你先确认 prometheus 的版本。", "text_label": "你先确认 prometheus 的版本"}
+{"id": "tech3-prometheus-26", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的坑在标签爆炸。", "text_label": "prometheus 的坑在标签爆炸"}
+{"id": "tech3-prometheus-27", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的文档很全。", "text_label": "prometheus 的文档很全"}
+{"id": "tech3-prometheus-28", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 适合时序指标。", "text_label": "prometheus 适合时序指标"}
+{"id": "tech3-prometheus-29", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的扩展性一般。", "text_label": "prometheus 的扩展性一般"}
+{"id": "tech3-prometheus-30", "term": "prometheus", "read_mode": "word", "text_tts": "prometheus 的成本看存储。", "text_label": "prometheus 的成本看存储"}
+{"id": "tech3-grafana-01", "term": "grafana", "read_mode": "word", "text_tts": "grafana 是常用的可视化面板。", "text_label": "grafana 是常用的可视化面板"}
+{"id": "tech3-grafana-02", "term": "grafana", "read_mode": "word", "text_tts": "我们用 grafana 看监控。", "text_label": "我们用 grafana 看监控"}
+{"id": "tech3-grafana-03", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的看板要按服务分。", "text_label": "grafana 的看板要按服务分"}
+{"id": "tech3-grafana-04", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的数据源要配。", "text_label": "grafana 的数据源要配"}
+{"id": "tech3-grafana-05", "term": "grafana", "read_mode": "word", "text_tts": "这条图是 grafana 出的。", "text_label": "这条图是 grafana 出的"}
+{"id": "tech3-grafana-06", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的告警也能配。", "text_label": "grafana 的告警也能配"}
+{"id": "tech3-grafana-07", "term": "grafana", "read_mode": "word", "text_tts": "你把 grafana 的看板导出给我。", "text_label": "你把 grafana 的看板导出给我"}
+{"id": "tech3-grafana-08", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的权限要按组配。", "text_label": "grafana 的权限要按组配"}
+{"id": "tech3-grafana-09", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的查询要优化。", "text_label": "grafana 的查询要优化"}
+{"id": "tech3-grafana-10", "term": "grafana", "read_mode": "word", "text_tts": "我用 grafana 做过延迟看板。", "text_label": "我用 grafana 做过延迟看板"}
+{"id": "tech3-grafana-11", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的版本要固定。", "text_label": "grafana 的版本要固定"}
+{"id": "tech3-grafana-12", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的插件要少装。", "text_label": "grafana 的插件要少装"}
+{"id": "tech3-grafana-13", "term": "grafana", "read_mode": "word", "text_tts": "这条指标在 grafana 上。", "text_label": "这条指标在 grafana 上"}
+{"id": "tech3-grafana-14", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的刷新要控。", "text_label": "grafana 的刷新要控"}
+{"id": "tech3-grafana-15", "term": "grafana", "read_mode": "word", "text_tts": "你先用 grafana 连上数据源。", "text_label": "你先用 grafana 连上数据源"}
+{"id": "tech3-grafana-16", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的变量很好用。", "text_label": "grafana 的变量很好用"}
+{"id": "tech3-grafana-17", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的告警会重复发。", "text_label": "grafana 的告警会重复发"}
+{"id": "tech3-grafana-18", "term": "grafana", "read_mode": "word", "text_tts": "grafana 对移动端一般。", "text_label": "grafana 对移动端一般"}
+{"id": "tech3-grafana-19", "term": "grafana", "read_mode": "word", "text_tts": "我把 grafana 写进运维文档。", "text_label": "我把 grafana 写进运维文档"}
+{"id": "tech3-grafana-20", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的部署很轻。", "text_label": "grafana 的部署很轻"}
+{"id": "tech3-grafana-21", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的看板要版本化。", "text_label": "grafana 的看板要版本化"}
+{"id": "tech3-grafana-22", "term": "grafana", "read_mode": "word", "text_tts": "客户现场用 grafana。", "text_label": "客户现场用 grafana"}
+{"id": "tech3-grafana-23", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的结论写进运维文档。", "text_label": "grafana 的结论写进运维文档"}
+{"id": "tech3-grafana-24", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的容错要配。", "text_label": "grafana 的容错要配"}
+{"id": "tech3-grafana-25", "term": "grafana", "read_mode": "word", "text_tts": "你先确认 grafana 的版本。", "text_label": "你先确认 grafana 的版本"}
+{"id": "tech3-grafana-26", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的坑在权限。", "text_label": "grafana 的坑在权限"}
+{"id": "tech3-grafana-27", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的文档清楚。", "text_label": "grafana 的文档清楚"}
+{"id": "tech3-grafana-28", "term": "grafana", "read_mode": "word", "text_tts": "grafana 适合展示指标。", "text_label": "grafana 适合展示指标"}
+{"id": "tech3-grafana-29", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的扩展性好。", "text_label": "grafana 的扩展性好"}
+{"id": "tech3-grafana-30", "term": "grafana", "read_mode": "word", "text_tts": "grafana 的成本低。", "text_label": "grafana 的成本低"}
+{"id": "tech3-opentelemetry-01", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 是统一的遥测标准。", "text_label": "opentelemetry 是统一的遥测标准"}
+{"id": "tech3-opentelemetry-02", "term": "opentelemetry", "read_mode": "word", "text_tts": "我们用 opentelemetry 做链路追踪。", "text_label": "我们用 opentelemetry 做链路追踪"}
+{"id": "tech3-opentelemetry-03", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的采集器要部署。", "text_label": "opentelemetry 的采集器要部署"}
+{"id": "tech3-opentelemetry-04", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的埋点要规范。", "text_label": "opentelemetry 的埋点要规范"}
+{"id": "tech3-opentelemetry-05", "term": "opentelemetry", "read_mode": "word", "text_tts": "这条链路是 opentelemetry 采的。", "text_label": "这条链路是 opentelemetry 采的"}
+{"id": "tech3-opentelemetry-06", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 支持多种后端。", "text_label": "opentelemetry 支持多种后端"}
+{"id": "tech3-opentelemetry-07", "term": "opentelemetry", "read_mode": "word", "text_tts": "你把 opentelemetry 的配置发我。", "text_label": "你把 opentelemetry 的配置发我"}
+{"id": "tech3-opentelemetry-08", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的采样率要调。", "text_label": "opentelemetry 的采样率要调"}
+{"id": "tech3-opentelemetry-09", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的版本更新快。", "text_label": "opentelemetry 的版本更新快"}
+{"id": "tech3-opentelemetry-10", "term": "opentelemetry", "read_mode": "word", "text_tts": "我用 opentelemetry 追过慢请求。", "text_label": "我用 opentelemetry 追过慢请求"}
+{"id": "tech3-opentelemetry-11", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的协议要选。", "text_label": "opentelemetry 的协议要选"}
+{"id": "tech3-opentelemetry-12", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的开销不大。", "text_label": "opentelemetry 的开销不大"}
+{"id": "tech3-opentelemetry-13", "term": "opentelemetry", "read_mode": "word", "text_tts": "这条延迟在 opentelemetry 里有。", "text_label": "这条延迟在 opentelemetry 里有"}
+{"id": "tech3-opentelemetry-14", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的日志要分开。", "text_label": "opentelemetry 的日志要分开"}
+{"id": "tech3-opentelemetry-15", "term": "opentelemetry", "read_mode": "word", "text_tts": "你先用 opentelemetry 采一段。", "text_label": "你先用 opentelemetry 采一段"}
+{"id": "tech3-opentelemetry-16", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的语义约定要跟。", "text_label": "opentelemetry 的语义约定要跟"}
+{"id": "tech3-opentelemetry-17", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的资源属性要写。", "text_label": "opentelemetry 的资源属性要写"}
+{"id": "tech3-opentelemetry-18", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 对老框架要适配。", "text_label": "opentelemetry 对老框架要适配"}
+{"id": "tech3-opentelemetry-19", "term": "opentelemetry", "read_mode": "word", "text_tts": "我把 opentelemetry 写进方案。", "text_label": "我把 opentelemetry 写进方案"}
+{"id": "tech3-opentelemetry-20", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的部署不轻。", "text_label": "opentelemetry 的部署不轻"}
+{"id": "tech3-opentelemetry-21", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的吞吐看采集器。", "text_label": "opentelemetry 的吞吐看采集器"}
+{"id": "tech3-opentelemetry-22", "term": "opentelemetry", "read_mode": "word", "text_tts": "客户现场用 opentelemetry。", "text_label": "客户现场用 opentelemetry"}
+{"id": "tech3-opentelemetry-23", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的结论写进架构。", "text_label": "opentelemetry 的结论写进架构"}
+{"id": "tech3-opentelemetry-24", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的容错要配。", "text_label": "opentelemetry 的容错要配"}
+{"id": "tech3-opentelemetry-25", "term": "opentelemetry", "read_mode": "word", "text_tts": "你先确认 opentelemetry 的版本。", "text_label": "你先确认 opentelemetry 的版本"}
+{"id": "tech3-opentelemetry-26", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的坑在采样。", "text_label": "opentelemetry 的坑在采样"}
+{"id": "tech3-opentelemetry-27", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的文档在官网。", "text_label": "opentelemetry 的文档在官网"}
+{"id": "tech3-opentelemetry-28", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 适合微服务。", "text_label": "opentelemetry 适合微服务"}
+{"id": "tech3-opentelemetry-29", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的扩展性好。", "text_label": "opentelemetry 的扩展性好"}
+{"id": "tech3-opentelemetry-30", "term": "opentelemetry", "read_mode": "word", "text_tts": "opentelemetry 的成本看量。", "text_label": "opentelemetry 的成本看量"}
+{"id": "tech3-sentry-01", "term": "sentry", "read_mode": "word", "text_tts": "sentry 是用来收集错误的应用。", "text_label": "sentry 是用来收集错误的应用"}
+{"id": "tech3-sentry-02", "term": "sentry", "read_mode": "word", "text_tts": "我们把异常上报到 sentry。", "text_label": "我们把异常上报到 sentry"}
+{"id": "tech3-sentry-03", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的告警要分级。", "text_label": "sentry 的告警要分级"}
+{"id": "tech3-sentry-04", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的采样率要调。", "text_label": "sentry 的采样率要调"}
+{"id": "tech3-sentry-05", "term": "sentry", "read_mode": "word", "text_tts": "这条报错在 sentry 上有记录。", "text_label": "这条报错在 sentry 上有记录"}
+{"id": "tech3-sentry-06", "term": "sentry", "read_mode": "word", "text_tts": "sentry 能关联源码版本。", "text_label": "sentry 能关联源码版本"}
+{"id": "tech3-sentry-07", "term": "sentry", "read_mode": "word", "text_tts": "你把 sentry 的接入方式发我。", "text_label": "你把 sentry 的接入方式发我"}
+{"id": "tech3-sentry-08", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的遮罩要配。", "text_label": "sentry 的遮罩要配"}
+{"id": "tech3-sentry-09", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的事件会占额度。", "text_label": "sentry 的事件会占额度"}
+{"id": "tech3-sentry-10", "term": "sentry", "read_mode": "word", "text_tts": "我用 sentry 追过线上崩溃。", "text_label": "我用 sentry 追过线上崩溃"}
+{"id": "tech3-sentry-11", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的版本要固定。", "text_label": "sentry 的版本要固定"}
+{"id": "tech3-sentry-12", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的私有化要部署。", "text_label": "sentry 的私有化要部署"}
+{"id": "tech3-sentry-13", "term": "sentry", "read_mode": "word", "text_tts": "这条异常在 sentry 里。", "text_label": "这条异常在 sentry 里"}
+{"id": "tech3-sentry-14", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的告警要接群。", "text_label": "sentry 的告警要接群"}
+{"id": "tech3-sentry-15", "term": "sentry", "read_mode": "word", "text_tts": "你先用 sentry 接一个服务。", "text_label": "你先用 sentry 接一个服务"}
+{"id": "tech3-sentry-16", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的性能监控是单独收费。", "text_label": "sentry 的性能监控是单独收费"}
+{"id": "tech3-sentry-17", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的权限要配。", "text_label": "sentry 的权限要配"}
+{"id": "tech3-sentry-18", "term": "sentry", "read_mode": "word", "text_tts": "sentry 对前端支持很好。", "text_label": "sentry 对前端支持很好"}
+{"id": "tech3-sentry-19", "term": "sentry", "read_mode": "word", "text_tts": "我把 sentry 写进方案。", "text_label": "我把 sentry 写进方案"}
+{"id": "tech3-sentry-20", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的额度要算。", "text_label": "sentry 的额度要算"}
+{"id": "tech3-sentry-21", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的部署有成本。", "text_label": "sentry 的部署有成本"}
+{"id": "tech3-sentry-22", "term": "sentry", "read_mode": "word", "text_tts": "客户现场用 sentry。", "text_label": "客户现场用 sentry"}
+{"id": "tech3-sentry-23", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的结论写进运维文档。", "text_label": "sentry 的结论写进运维文档"}
+{"id": "tech3-sentry-24", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的容错要测。", "text_label": "sentry 的容错要测"}
+{"id": "tech3-sentry-25", "term": "sentry", "read_mode": "word", "text_tts": "你先确认 sentry 的版本。", "text_label": "你先确认 sentry 的版本"}
+{"id": "tech3-sentry-26", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的坑在采样。", "text_label": "sentry 的坑在采样"}
+{"id": "tech3-sentry-27", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的文档清楚。", "text_label": "sentry 的文档清楚"}
+{"id": "tech3-sentry-28", "term": "sentry", "read_mode": "word", "text_tts": "sentry 适合线上排错。", "text_label": "sentry 适合线上排错"}
+{"id": "tech3-sentry-29", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的扩展性好。", "text_label": "sentry 的扩展性好"}
+{"id": "tech3-sentry-30", "term": "sentry", "read_mode": "word", "text_tts": "sentry 的成本按事件算。", "text_label": "sentry 的成本按事件算"}
+{"id": "tech3-gitlab-01", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 是自建的代码托管。", "text_label": "gitlab 是自建的代码托管"}
+{"id": "tech3-gitlab-02", "term": "gitlab", "read_mode": "word", "text_tts": "我们用 gitlab 管代码。", "text_label": "我们用 gitlab 管代码"}
+{"id": "tech3-gitlab-03", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的流水线要写。", "text_label": "gitlab 的流水线要写"}
+{"id": "tech3-gitlab-04", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的权限要按组配。", "text_label": "gitlab 的权限要按组配"}
+{"id": "tech3-gitlab-05", "term": "gitlab", "read_mode": "word", "text_tts": "这条流水线在 gitlab 上跑。", "text_label": "这条流水线在 gitlab 上跑"}
+{"id": "tech3-gitlab-06", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的 runner 要装到独立机器上。", "text_label": "gitlab 的 runner 要装到独立机器上"}
+{"id": "tech3-gitlab-07", "term": "gitlab", "read_mode": "word", "text_tts": "你把 gitlab 的仓库地址发我。", "text_label": "你把 gitlab 的仓库地址发我"}
+{"id": "tech3-gitlab-08", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的备份要定期做。", "text_label": "gitlab 的备份要定期做"}
+{"id": "tech3-gitlab-09", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的版本升级要停机。", "text_label": "gitlab 的版本升级要停机"}
+{"id": "tech3-gitlab-10", "term": "gitlab", "read_mode": "word", "text_tts": "我用 gitlab 做过代码评审。", "text_label": "我用 gitlab 做过代码评审"}
+{"id": "tech3-gitlab-11", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的 issue 能管需求。", "text_label": "gitlab 的 issue 能管需求"}
+{"id": "tech3-gitlab-12", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的 ci 配置要复用。", "text_label": "gitlab 的 ci 配置要复用"}
+{"id": "tech3-gitlab-13", "term": "gitlab", "read_mode": "word", "text_tts": "这条提交在 gitlab 上。", "text_label": "这条提交在 gitlab 上"}
+{"id": "tech3-gitlab-14", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的监控要接。", "text_label": "gitlab 的监控要接"}
+{"id": "tech3-gitlab-15", "term": "gitlab", "read_mode": "word", "text_tts": "你先在 gitlab 上建仓库。", "text_label": "你先在 gitlab 上建仓库"}
+{"id": "tech3-gitlab-16", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的 runner 要打标签。", "text_label": "gitlab 的 runner 要打标签"}
+{"id": "tech3-gitlab-17", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的权限要最小化。", "text_label": "gitlab 的权限要最小化"}
+{"id": "tech3-gitlab-18", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 支持容器镜像仓库。", "text_label": "gitlab 支持容器镜像仓库"}
+{"id": "tech3-gitlab-19", "term": "gitlab", "read_mode": "word", "text_tts": "我把 gitlab 写进流程文档。", "text_label": "我把 gitlab 写进流程文档"}
+{"id": "tech3-gitlab-20", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的部署不轻。", "text_label": "gitlab 的部署不轻"}
+{"id": "tech3-gitlab-21", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的升级路径要查。", "text_label": "gitlab 的升级路径要查"}
+{"id": "tech3-gitlab-22", "term": "gitlab", "read_mode": "word", "text_tts": "客户现场用 gitlab。", "text_label": "客户现场用 gitlab"}
+{"id": "tech3-gitlab-23", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的结论写进流程。", "text_label": "gitlab 的结论写进流程"}
+{"id": "tech3-gitlab-24", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的容错要测。", "text_label": "gitlab 的容错要测"}
+{"id": "tech3-gitlab-25", "term": "gitlab", "read_mode": "word", "text_tts": "你先确认 gitlab 的版本。", "text_label": "你先确认 gitlab 的版本"}
+{"id": "tech3-gitlab-26", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的坑在升级。", "text_label": "gitlab 的坑在升级"}
+{"id": "tech3-gitlab-27", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的文档很全。", "text_label": "gitlab 的文档很全"}
+{"id": "tech3-gitlab-28", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 适合私有化。", "text_label": "gitlab 适合私有化"}
+{"id": "tech3-gitlab-29", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的扩展性一般。", "text_label": "gitlab 的扩展性一般"}
+{"id": "tech3-gitlab-30", "term": "gitlab", "read_mode": "word", "text_tts": "gitlab 的成本看部署。", "text_label": "gitlab 的成本看部署"}
+{"id": "tech3-jenkins-01", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 是老牌的持续集成工具。", "text_label": "jenkins 是老牌的持续集成工具"}
+{"id": "tech3-jenkins-02", "term": "jenkins", "read_mode": "word", "text_tts": "我们用 jenkins 跑构建。", "text_label": "我们用 jenkins 跑构建"}
+{"id": "tech3-jenkins-03", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的插件很多。", "text_label": "jenkins 的插件很多"}
+{"id": "tech3-jenkins-04", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的流水线要写脚本。", "text_label": "jenkins 的流水线要写脚本"}
+{"id": "tech3-jenkins-05", "term": "jenkins", "read_mode": "word", "text_tts": "这条构建在 jenkins 上失败了。", "text_label": "这条构建在 jenkins 上失败了"}
+{"id": "tech3-jenkins-06", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的节点要加标签。", "text_label": "jenkins 的节点要加标签"}
+{"id": "tech3-jenkins-07", "term": "jenkins", "read_mode": "word", "text_tts": "你把 jenkins 的配置发我。", "text_label": "你把 jenkins 的配置发我"}
+{"id": "tech3-jenkins-08", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的凭据要单独管。", "text_label": "jenkins 的凭据要单独管"}
+{"id": "tech3-jenkins-09", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的版本升级要备份。", "text_label": "jenkins 的版本升级要备份"}
+{"id": "tech3-jenkins-10", "term": "jenkins", "read_mode": "word", "text_tts": "我用 jenkins 做过自动发布。", "text_label": "我用 jenkins 做过自动发布"}
+{"id": "tech3-jenkins-11", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的界面比较旧。", "text_label": "jenkins 的界面比较旧"}
+{"id": "tech3-jenkins-12", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的并发要配。", "text_label": "jenkins 的并发要配"}
+{"id": "tech3-jenkins-13", "term": "jenkins", "read_mode": "word", "text_tts": "这条任务是 jenkins 触发的。", "text_label": "这条任务是 jenkins 触发的"}
+{"id": "tech3-jenkins-14", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的日志要留。", "text_label": "jenkins 的日志要留"}
+{"id": "tech3-jenkins-15", "term": "jenkins", "read_mode": "word", "text_tts": "你先用 jenkins 跑通一条流水线。", "text_label": "你先用 jenkins 跑通一条流水线"}
+{"id": "tech3-jenkins-16", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的插件要锁定版本。", "text_label": "jenkins 的插件要锁定版本"}
+{"id": "tech3-jenkins-17", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的权限要配。", "text_label": "jenkins 的权限要配"}
+{"id": "tech3-jenkins-18", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的备份要定期做。", "text_label": "jenkins 的备份要定期做"}
+{"id": "tech3-jenkins-19", "term": "jenkins", "read_mode": "word", "text_tts": "我把 jenkins 写进流程文档。", "text_label": "我把 jenkins 写进流程文档"}
+{"id": "tech3-jenkins-20", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的运维有负担。", "text_label": "jenkins 的运维有负担"}
+{"id": "tech3-jenkins-21", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的构建看节点。", "text_label": "jenkins 的构建看节点"}
+{"id": "tech3-jenkins-22", "term": "jenkins", "read_mode": "word", "text_tts": "客户现场用 jenkins。", "text_label": "客户现场用 jenkins"}
+{"id": "tech3-jenkins-23", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的结论写进流程。", "text_label": "jenkins 的结论写进流程"}
+{"id": "tech3-jenkins-24", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的容错要测。", "text_label": "jenkins 的容错要测"}
+{"id": "tech3-jenkins-25", "term": "jenkins", "read_mode": "word", "text_tts": "你先确认 jenkins 的版本。", "text_label": "你先确认 jenkins 的版本"}
+{"id": "tech3-jenkins-26", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的坑在插件。", "text_label": "jenkins 的坑在插件"}
+{"id": "tech3-jenkins-27", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的文档很全。", "text_label": "jenkins 的文档很全"}
+{"id": "tech3-jenkins-28", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 适合老项目。", "text_label": "jenkins 适合老项目"}
+{"id": "tech3-jenkins-29", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的扩展性好。", "text_label": "jenkins 的扩展性好"}
+{"id": "tech3-jenkins-30", "term": "jenkins", "read_mode": "word", "text_tts": "jenkins 的成本看节点。", "text_label": "jenkins 的成本看节点"}
+{"id": "tech3-ansible-01", "term": "ansible", "read_mode": "word", "text_tts": "ansible 是用来做批量配置的。", "text_label": "ansible 是用来做批量配置的"}
+{"id": "tech3-ansible-02", "term": "ansible", "read_mode": "word", "text_tts": "我们用 ansible 初始化机器。", "text_label": "我们用 ansible 初始化机器"}
+{"id": "tech3-ansible-03", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的剧本要版本化。", "text_label": "ansible 的剧本要版本化"}
+{"id": "tech3-ansible-04", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的清单文件要维护。", "text_label": "ansible 的清单文件要维护"}
+{"id": "tech3-ansible-05", "term": "ansible", "read_mode": "word", "text_tts": "这条报错是 ansible 连不上主机。", "text_label": "这条报错是 ansible 连不上主机"}
+{"id": "tech3-ansible-06", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的模块很多。", "text_label": "ansible 的模块很多"}
+{"id": "tech3-ansible-07", "term": "ansible", "read_mode": "word", "text_tts": "你把 ansible 的剧本发我。", "text_label": "你把 ansible 的剧本发我"}
+{"id": "tech3-ansible-08", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的密码要放 vault。", "text_label": "ansible 的密码要放 vault"}
+{"id": "tech3-ansible-09", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的幂等要保证。", "text_label": "ansible 的幂等要保证"}
+{"id": "tech3-ansible-10", "term": "ansible", "read_mode": "word", "text_tts": "我用 ansible 部署过集群。", "text_label": "我用 ansible 部署过集群"}
+{"id": "tech3-ansible-11", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的版本要固定。", "text_label": "ansible 的版本要固定"}
+{"id": "tech3-ansible-12", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的执行要限并发。", "text_label": "ansible 的执行要限并发"}
+{"id": "tech3-ansible-13", "term": "ansible", "read_mode": "word", "text_tts": "这条配置是 ansible 推的。", "text_label": "这条配置是 ansible 推的"}
+{"id": "tech3-ansible-14", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的日志要看输出。", "text_label": "ansible 的日志要看输出"}
+{"id": "tech3-ansible-15", "term": "ansible", "read_mode": "word", "text_tts": "你先用 ansible 跑一个 ping。", "text_label": "你先用 ansible 跑一个 ping"}
+{"id": "tech3-ansible-16", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的变量要分层。", "text_label": "ansible 的变量要分层"}
+{"id": "tech3-ansible-17", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的权限要提权。", "text_label": "ansible 的权限要提权"}
+{"id": "tech3-ansible-18", "term": "ansible", "read_mode": "word", "text_tts": "ansible 对网络要求高。", "text_label": "ansible 对网络要求高"}
+{"id": "tech3-ansible-19", "term": "ansible", "read_mode": "word", "text_tts": "我把 ansible 写进运维文档。", "text_label": "我把 ansible 写进运维文档"}
+{"id": "tech3-ansible-20", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的学习成本不高。", "text_label": "ansible 的学习成本不高"}
+{"id": "tech3-ansible-21", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的规模看主机数。", "text_label": "ansible 的规模看主机数"}
+{"id": "tech3-ansible-22", "term": "ansible", "read_mode": "word", "text_tts": "客户现场用 ansible。", "text_label": "客户现场用 ansible"}
+{"id": "tech3-ansible-23", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的结论写进运维文档。", "text_label": "ansible 的结论写进运维文档"}
+{"id": "tech3-ansible-24", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的容错要测。", "text_label": "ansible 的容错要测"}
+{"id": "tech3-ansible-25", "term": "ansible", "read_mode": "word", "text_tts": "你先确认 ansible 的版本。", "text_label": "你先确认 ansible 的版本"}
+{"id": "tech3-ansible-26", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的坑在变量。", "text_label": "ansible 的坑在变量"}
+{"id": "tech3-ansible-27", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的文档很全。", "text_label": "ansible 的文档很全"}
+{"id": "tech3-ansible-28", "term": "ansible", "read_mode": "word", "text_tts": "ansible 适合批量配置。", "text_label": "ansible 适合批量配置"}
+{"id": "tech3-ansible-29", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的扩展性一般。", "text_label": "ansible 的扩展性一般"}
+{"id": "tech3-ansible-30", "term": "ansible", "read_mode": "word", "text_tts": "ansible 的成本低。", "text_label": "ansible 的成本低"}

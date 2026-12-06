@@ -1,0 +1,90 @@
+{"id":"tech2-whisper-01","term":"whisper","read_mode":"word","text_tts":"whisper 的模型比 funasr 大不少。","text_label":"whisper的模型比funasr大不少"}
+{"id":"tech2-whisper-02","term":"whisper","read_mode":"word","text_tts":"我们用 whisper 做过离线转写。","text_label":"我们用whisper做过离线转写"}
+{"id":"tech2-whisper-03","term":"whisper","read_mode":"word","text_tts":"whisper 对小语种支持一般。","text_label":"whisper对小语种支持一般"}
+{"id":"tech2-whisper-04","term":"whisper","read_mode":"word","text_tts":"这台机器跑 whisper 有点吃力。","text_label":"这台机器跑whisper有点吃力"}
+{"id":"tech2-whisper-05","term":"whisper","read_mode":"word","text_tts":"whisper 的中文标点会自动加。","text_label":"whisper的中文标点会自动加"}
+{"id":"tech2-whisper-06","term":"whisper","read_mode":"word","text_tts":"你对比过 whisper 和 paraformer 吗。","text_label":"你对比过whisper和paraformer吗"}
+{"id":"tech2-whisper-07","term":"whisper","read_mode":"word","text_tts":"whisper 的量化版本在 cpu 上能跑。","text_label":"whisper的量化版本在cpu上能跑"}
+{"id":"tech2-whisper-08","term":"whisper","read_mode":"word","text_tts":"我把 whisper 的输出接到后处理里。","text_label":"我把whisper的输出接到后处理里"}
+{"id":"tech2-whisper-09","term":"whisper","read_mode":"word","text_tts":"whisper 的长音频要切段。","text_label":"whisper的长音频要切段"}
+{"id":"tech2-whisper-10","term":"whisper","read_mode":"word","text_tts":"whisper 的幻觉问题挺烦人。","text_label":"whisper的幻觉问题挺烦人"}
+{"id":"tech2-whisper-11","term":"whisper","read_mode":"word","text_tts":"这个 whisper 模型是 large 吗。","text_label":"这个whisper模型是large吗"}
+{"id":"tech2-whisper-12","term":"whisper","read_mode":"word","text_tts":"whisper 的时间戳不够准。","text_label":"whisper的时间戳不够准"}
+{"id":"tech2-whisper-13","term":"whisper","read_mode":"word","text_tts":"用 whisper 转会议录音效果还行。","text_label":"用whisper转会议录音效果还行"}
+{"id":"tech2-whisper-14","term":"whisper","read_mode":"word","text_tts":"whisper 的显存占用比想象高。","text_label":"whisper的显存占用比想象高"}
+{"id":"tech2-whisper-15","term":"whisper","read_mode":"word","text_tts":"你先用 whisper 跑个基线。","text_label":"你先用whisper跑个基线"}
+{"id":"tech2-whisper-16","term":"whisper","read_mode":"word","text_tts":"whisper 在多语言识别上更强。","text_label":"whisper在多语言识别上更强"}
+{"id":"tech2-whisper-17","term":"whisper","read_mode":"word","text_tts":"我下载的 whisper 权重不完整。","text_label":"我下载的whisper权重不完整"}
+{"id":"tech2-whisper-18","term":"whisper","read_mode":"word","text_tts":"whisper 的推理速度比 funasr 慢。","text_label":"whisper的推理速度比funasr慢"}
+{"id":"tech2-whisper-19","term":"whisper","read_mode":"word","text_tts":"whisper 的输出要自己合并句号。","text_label":"whisper的输出要自己合并句号"}
+{"id":"tech2-whisper-20","term":"whisper","read_mode":"word","text_tts":"这个场景用 whisper 有点浪费。","text_label":"这个场景用whisper有点浪费"}
+{"id":"tech2-whisper-21","term":"whisper","read_mode":"word","text_tts":"whisper 在不同驱动上结果有差异。","text_label":"whisper在不同驱动上结果有差异"}
+{"id":"tech2-whisper-22","term":"whisper","read_mode":"word","text_tts":"我想试试 whisper 的流式版本。","text_label":"我想试试whisper的流式版本"}
+{"id":"tech2-whisper-23","term":"whisper","read_mode":"word","text_tts":"whisper 的 token 切分和中文字符对不齐。","text_label":"whisper的token切分和中文字符对不齐"}
+{"id":"tech2-whisper-24","term":"whisper","read_mode":"word","text_tts":"部署 whisper 用 docker 最省事。","text_label":"部署whisper用docker最省事"}
+{"id":"tech2-whisper-25","term":"whisper","read_mode":"word","text_tts":"whisper 的 beam size 调大更稳。","text_label":"whisper的beamsize调大更稳"}
+{"id":"tech2-whisper-26","term":"whisper","read_mode":"word","text_tts":"我给 whisper 加了个热词表。","text_label":"我给whisper加了个热词表"}
+{"id":"tech2-whisper-27","term":"whisper","read_mode":"word","text_tts":"这条结果明显是 whisper 编的。","text_label":"这条结果明显是whisper编的"}
+{"id":"tech2-whisper-28","term":"whisper","read_mode":"word","text_tts":"whisper 在安静环境里挺准。","text_label":"whisper在安静环境里挺准"}
+{"id":"tech2-whisper-29","term":"whisper","read_mode":"word","text_tts":"你测过 whisper 在 cpu 上的实时率吗。","text_label":"你测过whisper在cpu上的实时率吗"}
+{"id":"tech2-whisper-30","term":"whisper","read_mode":"word","text_tts":"先用 whisper 顶一下，后面再换。","text_label":"先用whisper顶一下后面再换"}
+{"id":"tech2-wekws-01","term":"wekws","read_mode":"letters","text_tts":"wekws 是专门训唤醒词的工具。","text_label":"wekws是专门训唤醒词的工具"}
+{"id":"tech2-wekws-02","term":"wekws","read_mode":"letters","text_tts":"我用 wekws 训过一版唤醒模型。","text_label":"我用wekws训过一版唤醒模型"}
+{"id":"tech2-wekws-03","term":"wekws","read_mode":"letters","text_tts":"wekws 的配置文件不用改太多。","text_label":"wekws的配置文件不用改太多"}
+{"id":"tech2-wekws-04","term":"wekws","read_mode":"letters","text_tts":"wekws 训练要准备正负样本。","text_label":"wekws训练要准备正负样本"}
+{"id":"tech2-wekws-05","term":"wekws","read_mode":"letters","text_tts":"这个 wekws 模型误唤醒有点高。","text_label":"这个wekws模型误唤醒有点高"}
+{"id":"tech2-wekws-06","term":"wekws","read_mode":"letters","text_tts":"wekws 的评测脚本在例子里。","text_label":"wekws的评测脚本在例子里"}
+{"id":"tech2-wekws-07","term":"wekws","read_mode":"letters","text_tts":"wekws 支持流式推理吗。","text_label":"wekws支持流式推理吗"}
+{"id":"tech2-wekws-08","term":"wekws","read_mode":"letters","text_tts":"我把 wekws 和 sherpa-onnx 拼在一起。","text_label":"我把wekws和sherpa-onnx拼在一起"}
+{"id":"tech2-wekws-09","term":"wekws","read_mode":"letters","text_tts":"wekws 的数据要按八十五十和五的比例划分。","text_label":"wekws的数据要按八十五十和五的比例划分"}
+{"id":"tech2-wekws-10","term":"wekws","read_mode":"letters","text_tts":"wekws 的正样本只有一万一。","text_label":"wekws的正样本只有一万一"}
+{"id":"tech2-wekws-11","term":"wekws","read_mode":"letters","text_tts":"wekws 训练用两张卡跑了一晚上。","text_label":"wekws训练用两张卡跑了一晚上"}
+{"id":"tech2-wekws-12","term":"wekws","read_mode":"letters","text_tts":"wekws 的阈值要按场景调。","text_label":"wekws的阈值要按场景调"}
+{"id":"tech2-wekws-13","term":"wekws","read_mode":"letters","text_tts":"wekws 对远场唤醒效果一般。","text_label":"wekws对远场唤醒效果一般"}
+{"id":"tech2-wekws-14","term":"wekws","read_mode":"letters","text_tts":"你先用 wekws 训个基线看看。","text_label":"你先用wekws训个基线看看"}
+{"id":"tech2-wekws-15","term":"wekws","read_mode":"letters","text_tts":"wekws 的输入特征是 fbank。","text_label":"wekws的输入特征是fbank"}
+{"id":"tech2-wekws-16","term":"wekws","read_mode":"letters","text_tts":"wekws 的模型很小，端侧能跑。","text_label":"wekws的模型很小端侧能跑"}
+{"id":"tech2-wekws-17","term":"wekws","read_mode":"letters","text_tts":"这条误唤醒是 wekws 出的。","text_label":"这条误唤醒是wekws出的"}
+{"id":"tech2-wekws-18","term":"wekws","read_mode":"letters","text_tts":"wekws 的误拒率指标要一起看。","text_label":"wekws的误拒率指标要一起看"}
+{"id":"tech2-wekws-19","term":"wekws","read_mode":"letters","text_tts":"我把 wekws 的输出接到打断逻辑。","text_label":"我把wekws的输出接到打断逻辑"}
+{"id":"tech2-wekws-20","term":"wekws","read_mode":"letters","text_tts":"wekws 的官方仓库更新不快。","text_label":"wekws的官方仓库更新不快"}
+{"id":"tech2-wekws-21","term":"wekws","read_mode":"letters","text_tts":"wekws 需要固定的采样率。","text_label":"wekws需要固定的采样率"}
+{"id":"tech2-wekws-22","term":"wekws","read_mode":"letters","text_tts":"这个 wekws 版本不支持中文拼音。","text_label":"这个wekws版本不支持中文拼音"}
+{"id":"tech2-wekws-23","term":"wekws","read_mode":"letters","text_tts":"wekws 的损失函数可以换。","text_label":"wekws的损失函数可以换"}
+{"id":"tech2-wekws-24","term":"wekws","read_mode":"letters","text_tts":"你先确认 wekws 的输入长度。","text_label":"你先确认wekws的输入长度"}
+{"id":"tech2-wekws-25","term":"wekws","read_mode":"letters","text_tts":"wekws 训完要转 onnx 才能上端侧。","text_label":"wekws训完要转onnx才能上端侧"}
+{"id":"tech2-wekws-26","term":"wekws","read_mode":"letters","text_tts":"wekws 的混淆词要单独测。","text_label":"wekws的混淆词要单独测"}
+{"id":"tech2-wekws-27","term":"wekws","read_mode":"letters","text_tts":"我用 wekws 对比过几个结构。","text_label":"我用wekws对比过几个结构"}
+{"id":"tech2-wekws-28","term":"wekws","read_mode":"letters","text_tts":"wekws 的显存占用很小。","text_label":"wekws的显存占用很小"}
+{"id":"tech2-wekws-29","term":"wekws","read_mode":"letters","text_tts":"这套流程 wekws 和 paddlespeech 都能做。","text_label":"这套流程wekws和paddlespeech都能做"}
+{"id":"tech2-wekws-30","term":"wekws","read_mode":"letters","text_tts":"你帮我看看 wekws 的日志。","text_label":"你帮我看看wekws的日志"}
+{"id":"tech2-ctc-fsmn-01","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 是我评测过的唤醒模型。","text_label":"ctc-fsmn是我评测过的唤醒模型"}
+{"id":"tech2-ctc-fsmn-02","term":"ctc-fsmn","read_mode":"letters","text_tts":"魔塔的 ctc-fsmn 在混淆词上表现一般。","text_label":"魔塔的ctc-fsmn在混淆词上表现一般"}
+{"id":"tech2-ctc-fsmn-03","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的结构比 transformer 简单。","text_label":"ctc-fsmn的结构比transformer简单"}
+{"id":"tech2-ctc-fsmn-04","term":"ctc-fsmn","read_mode":"letters","text_tts":"我拿 ctc-fsmn 和 wekws 做了对比。","text_label":"我拿ctc-fsmn和wekws做了对比"}
+{"id":"tech2-ctc-fsmn-05","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的唤醒率还行，误拒偏高。","text_label":"ctc-fsmn的唤醒率还行误拒偏高"}
+{"id":"tech2-ctc-fsmn-06","term":"ctc-fsmn","read_mode":"letters","text_tts":"这个 ctc-fsmn 模型是开源的。","text_label":"这个ctc-fsmn模型是开源的"}
+{"id":"tech2-ctc-fsmn-07","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 训练要用对齐好的数据。","text_label":"ctc-fsmn训练要用对齐好的数据"}
+{"id":"tech2-ctc-fsmn-08","term":"ctc-fsmn","read_mode":"letters","text_tts":"我复现过 ctc-fsmn 的论文结果。","text_label":"我复现过ctc-fsmn的论文结果"}
+{"id":"tech2-ctc-fsmn-09","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 在端侧跑得很轻。","text_label":"ctc-fsmn在端侧跑得很轻"}
+{"id":"tech2-ctc-fsmn-10","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的输入也是 fbank。","text_label":"ctc-fsmn的输入也是fbank"}
+{"id":"tech2-ctc-fsmn-11","term":"ctc-fsmn","read_mode":"letters","text_tts":"你了解 ctc-fsmn 的 fsmn 结构吗。","text_label":"你了解ctc-fsmn的fsmn结构吗"}
+{"id":"tech2-ctc-fsmn-12","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的参数量不到一兆。","text_label":"ctc-fsmn的参数量不到一兆"}
+{"id":"tech2-ctc-fsmn-13","term":"ctc-fsmn","read_mode":"letters","text_tts":"我用 ctc-fsmn 做了唤醒词选型。","text_label":"我用ctc-fsmn做了唤醒词选型"}
+{"id":"tech2-ctc-fsmn-14","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的误报率在阈值零点零一时偏高。","text_label":"ctc-fsmn的误报率在阈值零点零一时偏高"}
+{"id":"tech2-ctc-fsmn-15","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 训起来比 wekws 慢。","text_label":"ctc-fsmn训起来比wekws慢"}
+{"id":"tech2-ctc-fsmn-16","term":"ctc-fsmn","read_mode":"letters","text_tts":"这条测试集的 ctc-fsmn 结果是九十九点五四。","text_label":"这条测试集的ctc-fsmn结果是九十九点五四"}
+{"id":"tech2-ctc-fsmn-17","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 对噪声不敏感。","text_label":"ctc-fsmn对噪声不敏感"}
+{"id":"tech2-ctc-fsmn-18","term":"ctc-fsmn","read_mode":"letters","text_tts":"我把 ctc-fsmn 接到实时流里。","text_label":"我把ctc-fsmn接到实时流里"}
+{"id":"tech2-ctc-fsmn-19","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的部署比 pytorch 模型简单。","text_label":"ctc-fsmn的部署比pytorch模型简单"}
+{"id":"tech2-ctc-fsmn-20","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的官方实现是 paddle 的。","text_label":"ctc-fsmn的官方实现是paddle的"}
+{"id":"tech2-ctc-fsmn-21","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 和 kws 那套流程差不多。","text_label":"ctc-fsmn和kws那套流程差不多"}
+{"id":"tech2-ctc-fsmn-22","term":"ctc-fsmn","read_mode":"letters","text_tts":"你先看看 ctc-fsmn 的论文。","text_label":"你先看看ctc-fsmn的论文"}
+{"id":"tech2-ctc-fsmn-23","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的输出是每个关键词的概率。","text_label":"ctc-fsmn的输出是每个关键词的概率"}
+{"id":"tech2-ctc-fsmn-24","term":"ctc-fsmn","read_mode":"letters","text_tts":"我比较了 ctc-fsmn 和 tcn 的效果。","text_label":"我比较了ctc-fsmn和tcn的效果"}
+{"id":"tech2-ctc-fsmn-25","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 在小样本上有优势。","text_label":"ctc-fsmn在小样本上有优势"}
+{"id":"tech2-ctc-fsmn-26","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的滑窗大小要调。","text_label":"ctc-fsmn的滑窗大小要调"}
+{"id":"tech2-ctc-fsmn-27","term":"ctc-fsmn","read_mode":"letters","text_tts":"这版 ctc-fsmn 的阈值还没定。","text_label":"这版ctc-fsmn的阈值还没定"}
+{"id":"tech2-ctc-fsmn-28","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 和 fsmn 是两回事。","text_label":"ctc-fsmn和fsmn是两回事"}
+{"id":"tech2-ctc-fsmn-29","term":"ctc-fsmn","read_mode":"letters","text_tts":"你把 ctc-fsmn 的训练脚本整理一下。","text_label":"你把ctc-fsmn的训练脚本整理一下"}
+{"id":"tech2-ctc-fsmn-30","term":"ctc-fsmn","read_mode":"letters","text_tts":"ctc-fsmn 的结论写进报告了。","text_label":"ctc-fsmn的结论写进报告了"}

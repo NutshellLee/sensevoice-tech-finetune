@@ -1,0 +1,90 @@
+{"id":"tech2-wer-01","term":"wer","read_mode":"letters","text_tts":"wer 是词错误率。","text_label":"wer是词错误率"}
+{"id":"tech2-wer-02","term":"wer","read_mode":"letters","text_tts":"英文部分要看 wer，不是 cer。","text_label":"英文部分要看wer不是cer"}
+{"id":"tech2-wer-03","term":"wer","read_mode":"letters","text_tts":"wer 的分母是词数。","text_label":"wer的分母是词数"}
+{"id":"tech2-wer-04","term":"wer","read_mode":"letters","text_tts":"语音识别里 wer 和 cer 常一起报。","text_label":"语音识别里wer和cer常一起报"}
+{"id":"tech2-wer-05","term":"wer","read_mode":"letters","text_tts":"这个数据集的 wer 偏高。","text_label":"这个数据集的wer偏高"}
+{"id":"tech2-wer-06","term":"wer","read_mode":"letters","text_tts":"你把 wer 的脚本也跑一遍。","text_label":"你把wer的脚本也跑一遍"}
+{"id":"tech2-wer-07","term":"wer","read_mode":"letters","text_tts":"wer 对中文不太适用。","text_label":"wer对中文不太适用"}
+{"id":"tech2-wer-08","term":"wer","read_mode":"letters","text_tts":"我按 wer 排了模型顺序。","text_label":"我按wer排了模型顺序"}
+{"id":"tech2-wer-09","term":"wer","read_mode":"letters","text_tts":"wer 的统计要分词。","text_label":"wer的统计要分词"}
+{"id":"tech2-wer-10","term":"wer","read_mode":"letters","text_tts":"客户只看 wer，不看 cer。","text_label":"客户只看wer不看cer"}
+{"id":"tech2-wer-11","term":"wer","read_mode":"letters","text_tts":"wer 在粤英混合上很难看。","text_label":"wer在粤英混合上很难看"}
+{"id":"tech2-wer-12","term":"wer","read_mode":"letters","text_tts":"你算一下英文测试集的 wer。","text_label":"你算一下英文测试集的wer"}
+{"id":"tech2-wer-13","term":"wer","read_mode":"letters","text_tts":"wer 和 cer 的差距说明分词问题。","text_label":"wer和cer的差距说明分词问题"}
+{"id":"tech2-wer-14","term":"wer","read_mode":"letters","text_tts":"这轮 wer 降了百分之五。","text_label":"这轮wer降了百分之五"}
+{"id":"tech2-wer-15","term":"wer","read_mode":"letters","text_tts":"wer 的评测集只有五百条。","text_label":"wer的评测集只有五百条"}
+{"id":"tech2-wer-16","term":"wer","read_mode":"letters","text_tts":"我把 wer 和 rtf 写进报告。","text_label":"我把wer和rtf写进报告"}
+{"id":"tech2-wer-17","term":"wer","read_mode":"letters","text_tts":"wer 高说明词边界不对。","text_label":"wer高说明词边界不对"}
+{"id":"tech2-wer-18","term":"wer","read_mode":"letters","text_tts":"你先跑 wer 基线。","text_label":"你先跑wer基线"}
+{"id":"tech2-wer-19","term":"wer","read_mode":"letters","text_tts":"wer 的计算要用标准分词器。","text_label":"wer的计算要用标准分词器"}
+{"id":"tech2-wer-20","term":"wer","read_mode":"letters","text_tts":"这个模型的中文 wer 没有意义。","text_label":"这个模型的中文wer没有意义"}
+{"id":"tech2-wer-21","term":"wer","read_mode":"letters","text_tts":"wer 掉到多低才算好。","text_label":"wer掉到多低才算好"}
+{"id":"tech2-wer-22","term":"wer","read_mode":"letters","text_tts":"你对比一下两个引擎的 wer。","text_label":"你对比一下两个引擎的wer"}
+{"id":"tech2-wer-23","term":"wer","read_mode":"letters","text_tts":"wer 的差异主要集中在专有名词。","text_label":"wer的差异主要集中在专有名词"}
+{"id":"tech2-wer-24","term":"wer","read_mode":"letters","text_tts":"我们用 wer 做英文场景验收。","text_label":"我们用wer做英文场景验收"}
+{"id":"tech2-wer-25","term":"wer","read_mode":"letters","text_tts":"wer 的公式和 cer 类似。","text_label":"wer的公式和cer类似"}
+{"id":"tech2-wer-26","term":"wer","read_mode":"letters","text_tts":"这版 wer 没有明显改善。","text_label":"这版wer没有明显改善"}
+{"id":"tech2-wer-27","term":"wer","read_mode":"letters","text_tts":"你把 wer 的门槛定下来。","text_label":"你把wer的门槛定下来"}
+{"id":"tech2-wer-28","term":"wer","read_mode":"letters","text_tts":"wer 的统计口径要和客户对齐。","text_label":"wer的统计口径要和客户对齐"}
+{"id":"tech2-wer-29","term":"wer","read_mode":"letters","text_tts":"wer 和它对应的 cer 都要留档。","text_label":"wer和它对应的cer都要留档"}
+{"id":"tech2-wer-30","term":"wer","read_mode":"letters","text_tts":"wer 的结论已经写进评测报告。","text_label":"wer的结论已经写进评测报告"}
+{"id":"tech2-rtf-01","term":"rtf","read_mode":"letters","text_tts":"rtf 是实时率。","text_label":"rtf是实时率"}
+{"id":"tech2-rtf-02","term":"rtf","read_mode":"letters","text_tts":"这个模型的 rtf 小于一。","text_label":"这个模型的rtf小于一"}
+{"id":"tech2-rtf-03","term":"rtf","read_mode":"letters","text_tts":"rtf 越小推理越快。","text_label":"rtf越小推理越快"}
+{"id":"tech2-rtf-04","term":"rtf","read_mode":"letters","text_tts":"端侧部署要关注 rtf。","text_label":"端侧部署要关注rtf"}
+{"id":"tech2-rtf-05","term":"rtf","read_mode":"letters","text_tts":"你测一下这个配置的 rtf。","text_label":"你测一下这个配置的rtf"}
+{"id":"tech2-rtf-06","term":"rtf","read_mode":"letters","text_tts":"rtf 是推理时间除以音频时长。","text_label":"rtf是推理时间除以音频时长"}
+{"id":"tech2-rtf-07","term":"rtf","read_mode":"letters","text_tts":"我们的 rtf 在 cpu 上是一点三。","text_label":"我们的rtf在cpu上是一点三"}
+{"id":"tech2-rtf-08","term":"rtf","read_mode":"letters","text_tts":"rtf 和并发数要一起看。","text_label":"rtf和并发数要一起看"}
+{"id":"tech2-rtf-09","term":"rtf","read_mode":"letters","text_tts":"gpu 上的 rtf 比 cpu 低很多。","text_label":"gpu上的rtf比cpu低很多"}
+{"id":"tech2-rtf-10","term":"rtf","read_mode":"letters","text_tts":"这个 rtf 包含了前后处理。","text_label":"这个rtf包含了前后处理"}
+{"id":"tech2-rtf-11","term":"rtf","read_mode":"letters","text_tts":"你把 rtf 的测试条件写清楚。","text_label":"你把rtf的测试条件写清楚"}
+{"id":"tech2-rtf-12","term":"rtf","read_mode":"letters","text_tts":"rtf 高的时候要先看瓶颈。","text_label":"rtf高的时候要先看瓶颈"}
+{"id":"tech2-rtf-13","term":"rtf","read_mode":"letters","text_tts":"流式识别的 rtf 要按块算。","text_label":"流式识别的rtf要按块算"}
+{"id":"tech2-rtf-14","term":"rtf","read_mode":"letters","text_tts":"客户要求 rtf 小于零点五。","text_label":"客户要求rtf小于零点五"}
+{"id":"tech2-rtf-15","term":"rtf","read_mode":"letters","text_tts":"我把 rtf 和延迟分开统计。","text_label":"我把rtf和延迟分开统计"}
+{"id":"tech2-rtf-16","term":"rtf","read_mode":"letters","text_tts":"rtf 会随音频长度变化。","text_label":"rtf会随音频长度变化"}
+{"id":"tech2-rtf-17","term":"rtf","read_mode":"letters","text_tts":"这条测试的 rtf 是零点四八。","text_label":"这条测试的rtf是零点四八"}
+{"id":"tech2-rtf-18","term":"rtf","read_mode":"letters","text_tts":"rtf 的测量要固定线程数。","text_label":"rtf的测量要固定线程数"}
+{"id":"tech2-rtf-19","term":"rtf","read_mode":"letters","text_tts":"你比较一下两版的 rtf。","text_label":"你比较一下两版的rtf"}
+{"id":"tech2-rtf-20","term":"rtf","read_mode":"letters","text_tts":"rtf 和吞吐量不是一回事。","text_label":"rtf和吞吐量不是一回事"}
+{"id":"tech2-rtf-21","term":"rtf","read_mode":"letters","text_tts":"端侧 rtf 要留出余量。","text_label":"端侧rtf要留出余量"}
+{"id":"tech2-rtf-22","term":"rtf","read_mode":"letters","text_tts":"rtf 的统计要取多次平均。","text_label":"rtf的统计要取多次平均"}
+{"id":"tech2-rtf-23","term":"rtf","read_mode":"letters","text_tts":"这版优化把 rtf 降了三成。","text_label":"这版优化把rtf降了三成"}
+{"id":"tech2-rtf-24","term":"rtf","read_mode":"letters","text_tts":"你先跑 rtf 基准测试。","text_label":"你先跑rtf基准测试"}
+{"id":"tech2-rtf-25","term":"rtf","read_mode":"letters","text_tts":"rtf 和 cer 的取舍要写在报告里。","text_label":"rtf和cer的取舍要写在报告里"}
+{"id":"tech2-rtf-26","term":"rtf","read_mode":"letters","text_tts":"rtf 的瓶颈通常在解码。","text_label":"rtf的瓶颈通常在解码"}
+{"id":"tech2-rtf-27","term":"rtf","read_mode":"letters","text_tts":"我把 rtf 的监控加到服务里。","text_label":"我把rtf的监控加到服务里"}
+{"id":"tech2-rtf-28","term":"rtf","read_mode":"letters","text_tts":"rtf 超过一的配置不能上线。","text_label":"rtf超过一的配置不能上线"}
+{"id":"tech2-rtf-29","term":"rtf","read_mode":"letters","text_tts":"rtf 的结论要和压测结果对齐。","text_label":"rtf的结论要和压测结果对齐"}
+{"id":"tech2-rtf-30","term":"rtf","read_mode":"letters","text_tts":"rtf 的统计脚本已经提交。","text_label":"rtf的统计脚本已经提交"}
+{"id":"tech2-jetson-01","term":"jetson","read_mode":"word","text_tts":"jetson 是英伟达的端侧板子。","text_label":"jetson是英伟达的端侧板子"}
+{"id":"tech2-jetson-02","term":"jetson","read_mode":"word","text_tts":"我在 jetson 上部署过语音服务。","text_label":"我在jetson上部署过语音服务"}
+{"id":"tech2-jetson-03","term":"jetson","read_mode":"word","text_tts":"jetson orin nx 的算力够用。","text_label":"jetsonorinnx的算力够用"}
+{"id":"tech2-jetson-04","term":"jetson","read_mode":"word","text_tts":"jetson 的功耗只有十几瓦。","text_label":"jetson的功耗只有十几瓦"}
+{"id":"tech2-jetson-05","term":"jetson","read_mode":"word","text_tts":"这个模型在 jetson 上跑得动。","text_label":"这个模型在jetson上跑得动"}
+{"id":"tech2-jetson-06","term":"jetson","read_mode":"word","text_tts":"jetson 的 jetpack 版本要匹配。","text_label":"jetson的jetpack版本要匹配"}
+{"id":"tech2-jetson-07","term":"jetson","read_mode":"word","text_tts":"我用 jetson 做了端侧演示。","text_label":"我用jetson做了端侧演示"}
+{"id":"tech2-jetson-08","term":"jetson","read_mode":"word","text_tts":"jetson 的散热是个问题。","text_label":"jetson的散热是个问题"}
+{"id":"tech2-jetson-09","term":"jetson","read_mode":"word","text_tts":"你确认一下 jetson 的 cuda 版本。","text_label":"你确认一下jetson的cuda版本"}
+{"id":"tech2-jetson-10","term":"jetson","read_mode":"word","text_tts":"jetson 上的推理要用 tensorrt。","text_label":"jetson上的推理要用tensorrt"}
+{"id":"tech2-jetson-11","term":"jetson","read_mode":"word","text_tts":"jetson 的内存只有八个 g。","text_label":"jetson的内存只有八个g"}
+{"id":"tech2-jetson-12","term":"jetson","read_mode":"word","text_tts":"我把 jetson 的部署脚本整理好了。","text_label":"我把jetson的部署脚本整理好了"}
+{"id":"tech2-jetson-13","term":"jetson","read_mode":"word","text_tts":"jetson 的 cpu 性能一般。","text_label":"jetson的cpu性能一般"}
+{"id":"tech2-jetson-14","term":"jetson","read_mode":"word","text_tts":"客户现场用的就是 jetson。","text_label":"客户现场用的就是jetson"}
+{"id":"tech2-jetson-15","term":"jetson","read_mode":"word","text_tts":"jetson 上跑 piper-tts 很轻松。","text_label":"jetson上跑piper-tts很轻松"}
+{"id":"tech2-jetson-16","term":"jetson","read_mode":"word","text_tts":"jetson 的 jetpack 五要装旧版依赖。","text_label":"jetson的jetpack五要装旧版依赖"}
+{"id":"tech2-jetson-17","term":"jetson","read_mode":"word","text_tts":"你先在 jetson 上跑通推理。","text_label":"你先在jetson上跑通推理"}
+{"id":"tech2-jetson-18","term":"jetson","read_mode":"word","text_tts":"jetson 的 usb 摄像头驱动要装。","text_label":"jetson的usb摄像头驱动要装"}
+{"id":"tech2-jetson-19","term":"jetson","read_mode":"word","text_tts":"这版镜像适配了 jetson。","text_label":"这版镜像适配了jetson"}
+{"id":"tech2-jetson-20","term":"jetson","read_mode":"word","text_tts":"jetson 和算能设备的对比我做过。","text_label":"jetson和算能设备的对比我做过"}
+{"id":"tech2-jetson-21","term":"jetson","read_mode":"word","text_tts":"jetson 的启动时间有点长。","text_label":"jetson的启动时间有点长"}
+{"id":"tech2-jetson-22","term":"jetson","read_mode":"word","text_tts":"我把 jetson 的功耗模式调成最大。","text_label":"我把jetson的功耗模式调成最大"}
+{"id":"tech2-jetson-23","term":"jetson","read_mode":"word","text_tts":"jetson 的 gpu 占用要看实时。","text_label":"jetson的gpu占用要看实时"}
+{"id":"tech2-jetson-24","term":"jetson","read_mode":"word","text_tts":"用 jetson 做数字员工一体机。","text_label":"用jetson做数字员工一体机"}
+{"id":"tech2-jetson-25","term":"jetson","read_mode":"word","text_tts":"jetson 的部署文档我写了。","text_label":"jetson的部署文档我写了"}
+{"id":"tech2-jetson-26","term":"jetson","read_mode":"word","text_tts":"这条延迟是在 jetson 上测的。","text_label":"这条延迟是在jetson上测的"}
+{"id":"tech2-jetson-27","term":"jetson","read_mode":"word","text_tts":"jetson 的型号是 orin nx。","text_label":"jetson的型号是orinnx"}
+{"id":"tech2-jetson-28","term":"jetson","read_mode":"word","text_tts":"你先确认 jetson 的存储够不够。","text_label":"你先确认jetson的存储够不够"}
+{"id":"tech2-jetson-29","term":"jetson","read_mode":"word","text_tts":"jetson 上跑 funasr 要编译扩展。","text_label":"jetson上跑funasr要编译扩展"}
+{"id":"tech2-jetson-30","term":"jetson","read_mode":"word","text_tts":"jetson 的适配结论已经归档。","text_label":"jetson的适配结论已经归档"}

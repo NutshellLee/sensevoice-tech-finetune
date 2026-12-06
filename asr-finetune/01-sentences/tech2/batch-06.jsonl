@@ -1,0 +1,90 @@
+{"id":"tech2-wenetspeech-01","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 是开源的中文语音数据集。","text_label":"wenetspeech是开源的中文语音数据集"}
+{"id":"tech2-wenetspeech-02","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 有一万多小时。","text_label":"wenetspeech有一万多小时"}
+{"id":"tech2-wenetspeech-03","term":"wenetspeech","read_mode":"word","text_tts":"我们训练用了 wenetspeech 的一部分。","text_label":"我们训练用了wenetspeech的一部分"}
+{"id":"tech2-wenetspeech-04","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的标注质量还可以。","text_label":"wenetspeech的标注质量还可以"}
+{"id":"tech2-wenetspeech-05","term":"wenetspeech","read_mode":"word","text_tts":"这个模型是在 wenetspeech 上预训练的。","text_label":"这个模型是在wenetspeech上预训练的"}
+{"id":"tech2-wenetspeech-06","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 下载要占很多硬盘。","text_label":"wenetspeech下载要占很多硬盘"}
+{"id":"tech2-wenetspeech-07","term":"wenetspeech","read_mode":"word","text_tts":"我挑 wenetspeech 的清晰样本用。","text_label":"我挑wenetspeech的清晰样本用"}
+{"id":"tech2-wenetspeech-08","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的口音覆盖挺广。","text_label":"wenetspeech的口音覆盖挺广"}
+{"id":"tech2-wenetspeech-09","term":"wenetspeech","read_mode":"word","text_tts":"你对比过 wenetspeech 和 aishell 吗。","text_label":"你对比过wenetspeech和aishell吗"}
+{"id":"tech2-wenetspeech-10","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的数据要自己做清洗。","text_label":"wenetspeech的数据要自己做清洗"}
+{"id":"tech2-wenetspeech-11","term":"wenetspeech","read_mode":"word","text_tts":"我用 wenetspeech 训过一版基础模型。","text_label":"我用wenetspeech训过一版基础模型"}
+{"id":"tech2-wenetspeech-12","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的声音场景比较杂。","text_label":"wenetspeech的声音场景比较杂"}
+{"id":"tech2-wenetspeech-13","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 里电话录音质量差。","text_label":"wenetspeech里电话录音质量差"}
+{"id":"tech2-wenetspeech-14","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的文本有错字。","text_label":"wenetspeech的文本有错字"}
+{"id":"tech2-wenetspeech-15","term":"wenetspeech","read_mode":"word","text_tts":"我先用 wenetspeech 做 warmup。","text_label":"我先用wenetspeech做warmup"}
+{"id":"tech2-wenetspeech-16","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的时长统计要跑脚本。","text_label":"wenetspeech的时长统计要跑脚本"}
+{"id":"tech2-wenetspeech-17","term":"wenetspeech","read_mode":"word","text_tts":"这版模型用了 wenetspeech 的两千小时。","text_label":"这版模型用了wenetspeech的两千小时"}
+{"id":"tech2-wenetspeech-18","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的说话人很多。","text_label":"wenetspeech的说话人很多"}
+{"id":"tech2-wenetspeech-19","term":"wenetspeech","read_mode":"word","text_tts":"你确认 wenetspeech 的切分方式。","text_label":"你确认wenetspeech的切分方式"}
+{"id":"tech2-wenetspeech-20","term":"wenetspeech","read_mode":"word","text_tts":"我把 wenetspeech 转成了 manifest。","text_label":"我把wenetspeech转成了manifest"}
+{"id":"tech2-wenetspeech-21","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的采样率是十六 k。","text_label":"wenetspeech的采样率是十六k"}
+{"id":"tech2-wenetspeech-22","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的方言部分不多。","text_label":"wenetspeech的方言部分不多"}
+{"id":"tech2-wenetspeech-23","term":"wenetspeech","read_mode":"word","text_tts":"训练集里 wenetspeech 占一半。","text_label":"训练集里wenetspeech占一半"}
+{"id":"tech2-wenetspeech-24","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的噪声少，适合打底。","text_label":"wenetspeech的噪声少适合打底"}
+{"id":"tech2-wenetspeech-25","term":"wenetspeech","read_mode":"word","text_tts":"我用 wenetspeech 测过泛化。","text_label":"我用wenetspeech测过泛化"}
+{"id":"tech2-wenetspeech-26","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的 license 要注意。","text_label":"wenetspeech的license要注意"}
+{"id":"tech2-wenetspeech-27","term":"wenetspeech","read_mode":"word","text_tts":"这轮 wenetspeech 只用了免费部分。","text_label":"这轮wenetspeech只用了免费部分"}
+{"id":"tech2-wenetspeech-28","term":"wenetspeech","read_mode":"word","text_tts":"你先跑通 wenetspeech 的加载。","text_label":"你先跑通wenetspeech的加载"}
+{"id":"tech2-wenetspeech-29","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的音频格式是 wav。","text_label":"wenetspeech的音频格式是wav"}
+{"id":"tech2-wenetspeech-30","term":"wenetspeech","read_mode":"word","text_tts":"wenetspeech 的处理脚本我写好了。","text_label":"wenetspeech的处理脚本我写好了"}
+{"id":"tech2-musan-01","term":"musan","read_mode":"word","text_tts":"musan 是常用的噪声数据集。","text_label":"musan是常用的噪声数据集"}
+{"id":"tech2-musan-02","term":"musan","read_mode":"word","text_tts":"musan 里有一百多个小时。","text_label":"musan里有一百多个小时"}
+{"id":"tech2-musan-03","term":"musan","read_mode":"word","text_tts":"我用 musan 做加噪增强。","text_label":"我用musan做加噪增强"}
+{"id":"tech2-musan-04","term":"musan","read_mode":"word","text_tts":"musan 的噪声文件有九百多个。","text_label":"musan的噪声文件有九百多个"}
+{"id":"tech2-musan-05","term":"musan","read_mode":"word","text_tts":"训练时从 musan 随机抽噪声。","text_label":"训练时从musan随机抽噪声"}
+{"id":"tech2-musan-06","term":"musan","read_mode":"word","text_tts":"musan 的分类是噪声、音乐、人声。","text_label":"musan的分类是噪声音乐人声"}
+{"id":"tech2-musan-07","term":"musan","read_mode":"word","text_tts":"我把 musan 的采样率统一到十六 k。","text_label":"我把musan的采样率统一到十六k"}
+{"id":"tech2-musan-08","term":"musan","read_mode":"word","text_tts":"musan 的噪声强度要按信噪比调。","text_label":"musan的噪声强度要按信噪比调"}
+{"id":"tech2-musan-09","term":"musan","read_mode":"word","text_tts":"你确认 musan 的目录结构。","text_label":"你确认musan的目录结构"}
+{"id":"tech2-musan-10","term":"musan","read_mode":"word","text_tts":"musan 的文件命名有点乱。","text_label":"musan的文件命名有点乱"}
+{"id":"tech2-musan-11","term":"musan","read_mode":"word","text_tts":"我用 musan 做过鲁棒性测试。","text_label":"我用musan做过鲁棒性测试"}
+{"id":"tech2-musan-12","term":"musan","read_mode":"word","text_tts":"musan 里的音乐片段挺多。","text_label":"musan里的音乐片段挺多"}
+{"id":"tech2-musan-13","term":"musan","read_mode":"word","text_tts":"musan 的人声部分会干扰识别。","text_label":"musan的人声部分会干扰识别"}
+{"id":"tech2-musan-14","term":"musan","read_mode":"word","text_tts":"加噪比例要看 musan 的分布。","text_label":"加噪比例要看musan的分布"}
+{"id":"tech2-musan-15","term":"musan","read_mode":"word","text_tts":"这版模型加了 musan 的噪声。","text_label":"这版模型加了musan的噪声"}
+{"id":"tech2-musan-16","term":"musan","read_mode":"word","text_tts":"musan 的噪声不能盖过语音。","text_label":"musan的噪声不能盖过语音"}
+{"id":"tech2-musan-17","term":"musan","read_mode":"word","text_tts":"我用 musan 模拟过车载环境。","text_label":"我用musan模拟过车载环境"}
+{"id":"tech2-musan-18","term":"musan","read_mode":"word","text_tts":"musan 的时长加起来一百零九小时。","text_label":"musan的时长加起来一百零九小时"}
+{"id":"tech2-musan-19","term":"musan","read_mode":"word","text_tts":"你帮我把 musan 转成 wav。","text_label":"你帮我把musan转成wav"}
+{"id":"tech2-musan-20","term":"musan","read_mode":"word","text_tts":"musan 的格式是 flac。","text_label":"musan的格式是flac"}
+{"id":"tech2-musan-21","term":"musan","read_mode":"word","text_tts":"训练脚本里 musan 的路径要改。","text_label":"训练脚本里musan的路径要改"}
+{"id":"tech2-musan-22","term":"musan","read_mode":"word","text_tts":"musan 的噪声分四类。","text_label":"musan的噪声分四类"}
+{"id":"tech2-musan-23","term":"musan","read_mode":"word","text_tts":"我把 musan 和实测噪声混着用。","text_label":"我把musan和实测噪声混着用"}
+{"id":"tech2-musan-24","term":"musan","read_mode":"word","text_tts":"musan 的数据量对训练够用。","text_label":"musan的数据量对训练够用"}
+{"id":"tech2-musan-25","term":"musan","read_mode":"word","text_tts":"musan 的噪声要控制音量。","text_label":"musan的噪声要控制音量"}
+{"id":"tech2-musan-26","term":"musan","read_mode":"word","text_tts":"这条样本的噪声是从 musan 采的。","text_label":"这条样本的噪声是从musan采的"}
+{"id":"tech2-musan-27","term":"musan","read_mode":"word","text_tts":"musan 的版权是开放的。","text_label":"musan的版权是开放的"}
+{"id":"tech2-musan-28","term":"musan","read_mode":"word","text_tts":"我用 musan 做过对比实验。","text_label":"我用musan做过对比实验"}
+{"id":"tech2-musan-29","term":"musan","read_mode":"word","text_tts":"musan 里的 babble 噪声最像人声。","text_label":"musan里的babble噪声最像人声"}
+{"id":"tech2-musan-30","term":"musan","read_mode":"word","text_tts":"musan 的处理流程已经固化了。","text_label":"musan的处理流程已经固化了"}
+{"id":"tech2-kws-01","term":"kws","read_mode":"letters","text_tts":"kws 是关键词唤醒的缩写。","text_label":"kws是关键词唤醒的缩写"}
+{"id":"tech2-kws-02","term":"kws","read_mode":"letters","text_tts":"我们这条产品线靠 kws 唤醒。","text_label":"我们这条产品线靠kws唤醒"}
+{"id":"tech2-kws-03","term":"kws","read_mode":"letters","text_tts":"kws 的误唤醒要压到每小时一次以内。","text_label":"kws的误唤醒要压到每小时一次以内"}
+{"id":"tech2-kws-04","term":"kws","read_mode":"letters","text_tts":"这个 kws 模型在远场不行。","text_label":"这个kws模型在远场不行"}
+{"id":"tech2-kws-05","term":"kws","read_mode":"letters","text_tts":"训练 kws 要正负样本均衡。","text_label":"训练kws要正负样本均衡"}
+{"id":"tech2-kws-06","term":"kws","read_mode":"letters","text_tts":"kws 的阈值和唤醒率是跷跷板。","text_label":"kws的阈值和唤醒率是跷跷板"}
+{"id":"tech2-kws-07","term":"kws","read_mode":"letters","text_tts":"你解释一下 kws 的评测指标。","text_label":"你解释一下kws的评测指标"}
+{"id":"tech2-kws-08","term":"kws","read_mode":"letters","text_tts":"kws 的混淆词要单独设计。","text_label":"kws的混淆词要单独设计"}
+{"id":"tech2-kws-09","term":"kws","read_mode":"letters","text_tts":"我用 kws 做了打断场景。","text_label":"我用kws做了打断场景"}
+{"id":"tech2-kws-10","term":"kws","read_mode":"letters","text_tts":"kws 的延迟要控制在两百毫秒内。","text_label":"kws的延迟要控制在两百毫秒内"}
+{"id":"tech2-kws-11","term":"kws","read_mode":"letters","text_tts":"这个 kws 版本支持自定义唤醒词。","text_label":"这个kws版本支持自定义唤醒词"}
+{"id":"tech2-kws-12","term":"kws","read_mode":"letters","text_tts":"kws 的模型大小影响端侧内存。","text_label":"kws的模型大小影响端侧内存"}
+{"id":"tech2-kws-13","term":"kws","read_mode":"letters","text_tts":"我先跑 kws 的基线再调参。","text_label":"我先跑kws的基线再调参"}
+{"id":"tech2-kws-14","term":"kws","read_mode":"letters","text_tts":"kws 的负样本要从真实场景采。","text_label":"kws的负样本要从真实场景采"}
+{"id":"tech2-kws-15","term":"kws","read_mode":"letters","text_tts":"客户抱怨 kws 老是误唤醒。","text_label":"客户抱怨kws老是误唤醒"}
+{"id":"tech2-kws-16","term":"kws","read_mode":"letters","text_tts":"kws 的训练数据和测试数据要分开。","text_label":"kws的训练数据和测试数据要分开"}
+{"id":"tech2-kws-17","term":"kws","read_mode":"letters","text_tts":"你用 kws 的哪个结构。","text_label":"你用kws的哪个结构"}
+{"id":"tech2-kws-18","term":"kws","read_mode":"letters","text_tts":"kws 的输入要做端点检测。","text_label":"kws的输入要做端点检测"}
+{"id":"tech2-kws-19","term":"kws","read_mode":"letters","text_tts":"我把 kws 和 vad 串起来用。","text_label":"我把kws和vad串起来用"}
+{"id":"tech2-kws-20","term":"kws","read_mode":"letters","text_tts":"kws 的唤醒词发音要选清楚。","text_label":"kws的唤醒词发音要选清楚"}
+{"id":"tech2-kws-21","term":"kws","read_mode":"letters","text_tts":"这轮 kws 的误拒率降了一半。","text_label":"这轮kws的误拒率降了一半"}
+{"id":"tech2-kws-22","term":"kws","read_mode":"letters","text_tts":"kws 的部署要占一个 cpu 核。","text_label":"kws的部署要占一个cpu核"}
+{"id":"tech2-kws-23","term":"kws","read_mode":"letters","text_tts":"你确认 kws 的输出是概率还是标签。","text_label":"你确认kws的输出是概率还是标签"}
+{"id":"tech2-kws-24","term":"kws","read_mode":"letters","text_tts":"kws 在噪声环境下的召回会掉。","text_label":"kws在噪声环境下的召回会掉"}
+{"id":"tech2-kws-25","term":"kws","read_mode":"letters","text_tts":"我用 kws 做过十五个词的测试。","text_label":"我用kws做过十五个词的测试"}
+{"id":"tech2-kws-26","term":"kws","read_mode":"letters","text_tts":"kws 的模型要定期重训。","text_label":"kws的模型要定期重训"}
+{"id":"tech2-kws-27","term":"kws","read_mode":"letters","text_tts":"这条 kws 的误报是环境音触发的。","text_label":"这条kws的误报是环境音触发的"}
+{"id":"tech2-kws-28","term":"kws","read_mode":"letters","text_tts":"kws 的推理框架用 onnx 就行。","text_label":"kws的推理框架用onnx就行"}
+{"id":"tech2-kws-29","term":"kws","read_mode":"letters","text_tts":"kws 的结论要和 wekws 对齐。","text_label":"kws的结论要和wekws对齐"}
+{"id":"tech2-kws-30","term":"kws","read_mode":"letters","text_tts":"kws 的阈值先按零点零一定。","text_label":"kws的阈值先按零点零一定"}

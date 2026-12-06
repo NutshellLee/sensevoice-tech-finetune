@@ -1,0 +1,120 @@
+{"id":"tech2-rag-01","term":"rag","read_mode":"letters","text_tts":"rag 是检索增强生成。","text_label":"rag是检索增强生成"}
+{"id":"tech2-rag-02","term":"rag","read_mode":"letters","text_tts":"我们的客服用了 rag。","text_label":"我们的客服用了rag"}
+{"id":"tech2-rag-03","term":"rag","read_mode":"letters","text_tts":"rag 的效果取决于检索质量。","text_label":"rag的效果取决于检索质量"}
+{"id":"tech2-rag-04","term":"rag","read_mode":"letters","text_tts":"这个 rag 项目里向量库是 faiss。","text_label":"这个rag项目里向量库是faiss"}
+{"id":"tech2-rag-05","term":"rag","read_mode":"letters","text_tts":"你把 rag 的链路画一下。","text_label":"你把rag的链路画一下"}
+{"id":"tech2-rag-06","term":"rag","read_mode":"letters","text_tts":"rag 的召回率比准确率重要。","text_label":"rag的召回率比准确率重要"}
+{"id":"tech2-rag-07","term":"rag","read_mode":"letters","text_tts":"这条回答明显 rag 没检索到。","text_label":"这条回答明显rag没检索到"}
+{"id":"tech2-rag-08","term":"rag","read_mode":"letters","text_tts":"rag 的切片大小要调。","text_label":"rag的切片大小要调"}
+{"id":"tech2-rag-09","term":"rag","read_mode":"letters","text_tts":"我做过 rag 的评测。","text_label":"我做过rag的评测"}
+{"id":"tech2-rag-10","term":"rag","read_mode":"letters","text_tts":"rag 上线前要压测。","text_label":"rag上线前要压测"}
+{"id":"tech2-rag-11","term":"rag","read_mode":"letters","text_tts":"客户问 rag 和微调哪个好。","text_label":"客户问rag和微调哪个好"}
+{"id":"tech2-rag-12","term":"rag","read_mode":"letters","text_tts":"rag 的更新比微调快。","text_label":"rag的更新比微调快"}
+{"id":"tech2-rag-13","term":"rag","read_mode":"letters","text_tts":"这个 rag 的 embedding 换了模型。","text_label":"这个rag的embedding换了模型"}
+{"id":"tech2-rag-14","term":"rag","read_mode":"letters","text_tts":"rag 的提示词要约束引用来源。","text_label":"rag的提示词要约束引用来源"}
+{"id":"tech2-rag-15","term":"rag","read_mode":"letters","text_tts":"我加了 rerank 之后 rag 好多了。","text_label":"我加了rerank之后rag好多了"}
+{"id":"tech2-rag-16","term":"rag","read_mode":"letters","text_tts":"rag 的检索延迟要算进总时长。","text_label":"rag的检索延迟要算进总时长"}
+{"id":"tech2-rag-17","term":"rag","read_mode":"letters","text_tts":"你检查一下 rag 的召回逻辑。","text_label":"你检查一下rag的召回逻辑"}
+{"id":"tech2-rag-18","term":"rag","read_mode":"letters","text_tts":"rag 的成本主要在向量库。","text_label":"rag的成本主要在向量库"}
+{"id":"tech2-rag-19","term":"rag","read_mode":"letters","text_tts":"rag 对表格类问题效果差。","text_label":"rag对表格类问题效果差"}
+{"id":"tech2-rag-20","term":"rag","read_mode":"letters","text_tts":"我把 rag 的评测集建好了。","text_label":"我把rag的评测集建好了"}
+{"id":"tech2-rag-21","term":"rag","read_mode":"letters","text_tts":"rag 的 chunk 重叠要设置。","text_label":"rag的chunk重叠要设置"}
+{"id":"tech2-rag-22","term":"rag","read_mode":"letters","text_tts":"这个场景不适合用 rag。","text_label":"这个场景不适合用rag"}
+{"id":"tech2-rag-23","term":"rag","read_mode":"letters","text_tts":"rag 和 agent 结合能做多步检索。","text_label":"rag和agent结合能做多步检索"}
+{"id":"tech2-rag-24","term":"rag","read_mode":"letters","text_tts":"rag 的知识库要定期更新。","text_label":"rag的知识库要定期更新"}
+{"id":"tech2-rag-25","term":"rag","read_mode":"letters","text_tts":"你对比一下两种 rag 方案。","text_label":"你对比一下两种rag方案"}
+{"id":"tech2-rag-26","term":"rag","read_mode":"letters","text_tts":"rag 的幻觉比纯模型少。","text_label":"rag的幻觉比纯模型少"}
+{"id":"tech2-rag-27","term":"rag","read_mode":"letters","text_tts":"rag 在长文档问答上更稳。","text_label":"rag在长文档问答上更稳"}
+{"id":"tech2-rag-28","term":"rag","read_mode":"letters","text_tts":"我先跑通 rag 再优化。","text_label":"我先跑通rag再优化"}
+{"id":"tech2-rag-29","term":"rag","read_mode":"letters","text_tts":"rag 的结论写进方案里了。","text_label":"rag的结论写进方案里了"}
+{"id":"tech2-rag-30","term":"rag","read_mode":"letters","text_tts":"rag 的落地难点在数据治理。","text_label":"rag的落地难点在数据治理"}
+{"id":"tech2-langgraph-01","term":"langgraph","read_mode":"word","text_tts":"langgraph 是用来编排 agent 的框架。","text_label":"langgraph是用来编排agent的框架"}
+{"id":"tech2-langgraph-02","term":"langgraph","read_mode":"word","text_tts":"我用 langgraph 画过流程图。","text_label":"我用langgraph画过流程图"}
+{"id":"tech2-langgraph-03","term":"langgraph","read_mode":"word","text_tts":"langgraph 的状态管理挺方便。","text_label":"langgraph的状态管理挺方便"}
+{"id":"tech2-langgraph-04","term":"langgraph","read_mode":"word","text_tts":"这个项目用 langgraph 做多步任务。","text_label":"这个项目用langgraph做多步任务"}
+{"id":"tech2-langgraph-05","term":"langgraph","read_mode":"word","text_tts":"langgraph 的节点要自己写。","text_label":"langgraph的节点要自己写"}
+{"id":"tech2-langgraph-06","term":"langgraph","read_mode":"word","text_tts":"langgraph 支持循环和条件分支。","text_label":"langgraph支持循环和条件分支"}
+{"id":"tech2-langgraph-07","term":"langgraph","read_mode":"word","text_tts":"你把 langgraph 的图导出来看看。","text_label":"你把langgraph的图导出来看看"}
+{"id":"tech2-langgraph-08","term":"langgraph","read_mode":"word","text_tts":"langgraph 的调试有点麻烦。","text_label":"langgraph的调试有点麻烦"}
+{"id":"tech2-langgraph-09","term":"langgraph","read_mode":"word","text_tts":"我按 langgraph 的教程跑通了例子。","text_label":"我按langgraph的教程跑通了例子"}
+{"id":"tech2-langgraph-10","term":"langgraph","read_mode":"word","text_tts":"langgraph 和 langchain 是一套的。","text_label":"langgraph和langchain是一套的"}
+{"id":"tech2-langgraph-11","term":"langgraph","read_mode":"word","text_tts":"langgraph 的 checkpoint 能存状态。","text_label":"langgraph的checkpoint能存状态"}
+{"id":"tech2-langgraph-12","term":"langgraph","read_mode":"word","text_tts":"这个 agent 用 langgraph 编排。","text_label":"这个agent用langgraph编排"}
+{"id":"tech2-langgraph-13","term":"langgraph","read_mode":"word","text_tts":"langgraph 的版本更新快。","text_label":"langgraph的版本更新快"}
+{"id":"tech2-langgraph-14","term":"langgraph","read_mode":"word","text_tts":"你先用 langgraph 搭个原型。","text_label":"你先用langgraph搭个原型"}
+{"id":"tech2-langgraph-15","term":"langgraph","read_mode":"word","text_tts":"langgraph 的中断恢复要配。","text_label":"langgraph的中断恢复要配"}
+{"id":"tech2-langgraph-16","term":"langgraph","read_mode":"word","text_tts":"我把 langgraph 的节点拆细了。","text_label":"我把langgraph的节点拆细了"}
+{"id":"tech2-langgraph-17","term":"langgraph","read_mode":"word","text_tts":"langgraph 的并发要小心。","text_label":"langgraph的并发要小心"}
+{"id":"tech2-langgraph-18","term":"langgraph","read_mode":"word","text_tts":"客户那边要求用 langgraph。","text_label":"客户那边要求用langgraph"}
+{"id":"tech2-langgraph-19","term":"langgraph","read_mode":"word","text_tts":"langgraph 的文档比代码更新慢。","text_label":"langgraph的文档比代码更新慢"}
+{"id":"tech2-langgraph-20","term":"langgraph","read_mode":"word","text_tts":"这个报错是 langgraph 的状态冲突。","text_label":"这个报错是langgraph的状态冲突"}
+{"id":"tech2-langgraph-21","term":"langgraph","read_mode":"word","text_tts":"langgraph 适合做审批流。","text_label":"langgraph适合做审批流"}
+{"id":"tech2-langgraph-22","term":"langgraph","read_mode":"word","text_tts":"我对比过 langgraph 和手写编排。","text_label":"我对比过langgraph和手写编排"}
+{"id":"tech2-langgraph-23","term":"langgraph","read_mode":"word","text_tts":"langgraph 的人类介入要设计。","text_label":"langgraph的人类介入要设计"}
+{"id":"tech2-langgraph-24","term":"langgraph","read_mode":"word","text_tts":"你确认 langgraph 的入口在哪。","text_label":"你确认langgraph的入口在哪"}
+{"id":"tech2-langgraph-25","term":"langgraph","read_mode":"word","text_tts":"langgraph 的图太复杂会难维护。","text_label":"langgraph的图太复杂会难维护"}
+{"id":"tech2-langgraph-26","term":"langgraph","read_mode":"word","text_tts":"我用 langgraph 做了个客服机器人。","text_label":"我用langgraph做了个客服机器人"}
+{"id":"tech2-langgraph-27","term":"langgraph","read_mode":"word","text_tts":"langgraph 的测试要写单测。","text_label":"langgraph的测试要写单测"}
+{"id":"tech2-langgraph-28","term":"langgraph","read_mode":"word","text_tts":"你先跑通 langgraph 的最小例子。","text_label":"你先跑通langgraph的最小例子"}
+{"id":"tech2-langgraph-29","term":"langgraph","read_mode":"word","text_tts":"langgraph 的选型结论已经定了。","text_label":"langgraph的选型结论已经定了"}
+{"id":"tech2-langgraph-30","term":"langgraph","read_mode":"word","text_tts":"langgraph 的学习成本不低。","text_label":"langgraph的学习成本不低"}
+{"id":"tech2-langchain-01","term":"langchain","read_mode":"word","text_tts":"langchain 是最早的 agent 框架之一。","text_label":"langchain是最早的agent框架之一"}
+{"id":"tech2-langchain-02","term":"langchain","read_mode":"word","text_tts":"这个项目还在用 langchain。","text_label":"这个项目还在用langchain"}
+{"id":"tech2-langchain-03","term":"langchain","read_mode":"word","text_tts":"langchain 的抽象层太厚。","text_label":"langchain的抽象层太厚"}
+{"id":"tech2-langchain-04","term":"langchain","read_mode":"word","text_tts":"我用 langchain 接过向量库。","text_label":"我用langchain接过向量库"}
+{"id":"tech2-langchain-05","term":"langchain","read_mode":"word","text_tts":"langchain 的版本兼容很头疼。","text_label":"langchain的版本兼容很头疼"}
+{"id":"tech2-langchain-06","term":"langchain","read_mode":"word","text_tts":"你把 langchain 的依赖锁一下。","text_label":"你把langchain的依赖锁一下"}
+{"id":"tech2-langchain-07","term":"langchain","read_mode":"word","text_tts":"langchain 的 chain 写法现在不推荐了。","text_label":"langchain的chain写法现在不推荐了"}
+{"id":"tech2-langchain-08","term":"langchain","read_mode":"word","text_tts":"我按 langchain 的文档改了代码。","text_label":"我按langchain的文档改了代码"}
+{"id":"tech2-langchain-09","term":"langchain","read_mode":"word","text_tts":"langchain 支持很多模型接口。","text_label":"langchain支持很多模型接口"}
+{"id":"tech2-langchain-10","term":"langchain","read_mode":"word","text_tts":"langchain 的提示模板挺方便。","text_label":"langchain的提示模板挺方便"}
+{"id":"tech2-langchain-11","term":"langchain","read_mode":"word","text_tts":"这个报错是 langchain 的版本问题。","text_label":"这个报错是langchain的版本问题"}
+{"id":"tech2-langchain-12","term":"langchain","read_mode":"word","text_tts":"langchain 的文档和代码对不上。","text_label":"langchain的文档和代码对不上"}
+{"id":"tech2-langchain-13","term":"langchain","read_mode":"word","text_tts":"我用 langchain 做过 rag。","text_label":"我用langchain做过rag"}
+{"id":"tech2-langchain-14","term":"langchain","read_mode":"word","text_tts":"langchain 的社区很大。","text_label":"langchain的社区很大"}
+{"id":"tech2-langchain-15","term":"langchain","read_mode":"word","text_tts":"langchain 的 agent 不太稳。","text_label":"langchain的agent不太稳"}
+{"id":"tech2-langchain-16","term":"langchain","read_mode":"word","text_tts":"你先用 langchain 跑个 demo。","text_label":"你先用langchain跑个demo"}
+{"id":"tech2-langchain-17","term":"langchain","read_mode":"word","text_tts":"langchain 的流式输出要配。","text_label":"langchain的流式输出要配"}
+{"id":"tech2-langchain-18","term":"langchain","read_mode":"word","text_tts":"我把 langchain 换成了自己写的。","text_label":"我把langchain换成了自己写的"}
+{"id":"tech2-langchain-19","term":"langchain","read_mode":"word","text_tts":"langchain 的回调机制能做监控。","text_label":"langchain的回调机制能做监控"}
+{"id":"tech2-langchain-20","term":"langchain","read_mode":"word","text_tts":"langchain 的学习曲线有点陡。","text_label":"langchain的学习曲线有点陡"}
+{"id":"tech2-langchain-21","term":"langchain","read_mode":"word","text_tts":"客户问我们为什么用 langchain。","text_label":"客户问我们为什么用langchain"}
+{"id":"tech2-langchain-22","term":"langchain","read_mode":"word","text_tts":"langchain 的生态插件很多。","text_label":"langchain的生态插件很多"}
+{"id":"tech2-langchain-23","term":"langchain","read_mode":"word","text_tts":"这版代码去掉了 langchain。","text_label":"这版代码去掉了langchain"}
+{"id":"tech2-langchain-24","term":"langchain","read_mode":"word","text_tts":"langchain 的测试用例要补。","text_label":"langchain的测试用例要补"}
+{"id":"tech2-langchain-25","term":"langchain","read_mode":"word","text_tts":"你对比一下 langchain 和 langgraph。","text_label":"你对比一下langchain和langgraph"}
+{"id":"tech2-langchain-26","term":"langchain","read_mode":"word","text_tts":"langchain 的更新会破坏兼容。","text_label":"langchain的更新会破坏兼容"}
+{"id":"tech2-langchain-27","term":"langchain","read_mode":"word","text_tts":"我在 langchain 上踩过坑。","text_label":"我在langchain上踩过坑"}
+{"id":"tech2-langchain-28","term":"langchain","read_mode":"word","text_tts":"你先确认 langchain 的版本。","text_label":"你先确认langchain的版本"}
+{"id":"tech2-langchain-29","term":"langchain","read_mode":"word","text_tts":"langchain 的结论是能不用就不用。","text_label":"langchain的结论是能不用就不用"}
+{"id":"tech2-langchain-30","term":"langchain","read_mode":"word","text_tts":"langchain 适合快速原型。","text_label":"langchain适合快速原型"}
+{"id":"tech2-qwen3-01","term":"qwen3","read_mode":"word","text_tts":"qwen3 是阿里的开源模型。","text_label":"qwen三是阿里的开源模型"}
+{"id":"tech2-qwen3-02","term":"qwen3","read_mode":"word","text_tts":"我用 qwen3 做过本地部署。","text_label":"我用qwen三做过本地部署"}
+{"id":"tech2-qwen3-03","term":"qwen3","read_mode":"word","text_tts":"qwen3 的中文能力不错。","text_label":"qwen三的中文能力不错"}
+{"id":"tech2-qwen3-04","term":"qwen3","read_mode":"word","text_tts":"这个机器人用的就是 qwen3。","text_label":"这个机器人用的就是qwen三"}
+{"id":"tech2-qwen3-05","term":"qwen3","read_mode":"word","text_tts":"qwen3 的量化版本能跑在消费卡上。","text_label":"qwen三的量化版本能跑在消费卡上"}
+{"id":"tech2-qwen3-06","term":"qwen3","read_mode":"word","text_tts":"你把 qwen3 的推理参数调一下。","text_label":"你把qwen三的推理参数调一下"}
+{"id":"tech2-qwen3-07","term":"qwen3","read_mode":"word","text_tts":"qwen3 有不同尺寸的版本。","text_label":"qwen三有不同尺寸的版本"}
+{"id":"tech2-qwen3-08","term":"qwen3","read_mode":"word","text_tts":"qwen3 的上下文长度够用吗。","text_label":"qwen三的上下文长度够用吗"}
+{"id":"tech2-qwen3-09","term":"qwen3","read_mode":"word","text_tts":"我在 ollama 里跑过 qwen3。","text_label":"我在ollama里跑过qwen三"}
+{"id":"tech2-qwen3-10","term":"qwen3","read_mode":"word","text_tts":"qwen3 的思考模式要关掉。","text_label":"qwen三的思考模式要关掉"}
+{"id":"tech2-qwen3-11","term":"qwen3","read_mode":"word","text_tts":"这条回答是 qwen3 生成的。","text_label":"这条回答是qwen三生成的"}
+{"id":"tech2-qwen3-12","term":"qwen3","read_mode":"word","text_tts":"qwen3 的显存占用比想象高。","text_label":"qwen三的显存占用比想象高"}
+{"id":"tech2-qwen3-13","term":"qwen3","read_mode":"word","text_tts":"客户现场部署的是 qwen3 八 b。","text_label":"客户现场部署的是qwen三八b"}
+{"id":"tech2-qwen3-14","term":"qwen3","read_mode":"word","text_tts":"qwen3 的指令遵循比上代好。","text_label":"qwen三的指令遵循比上代好"}
+{"id":"tech2-qwen3-15","term":"qwen3","read_mode":"word","text_tts":"你对比一下 qwen3 和 deepseek。","text_label":"你对比一下qwen三和deepseek"}
+{"id":"tech2-qwen3-16","term":"qwen3","read_mode":"word","text_tts":"qwen3 的微调成本不高。","text_label":"qwen三的微调成本不高"}
+{"id":"tech2-qwen3-17","term":"qwen3","read_mode":"word","text_tts":"我用 qwen3 做了意图识别。","text_label":"我用qwen三做了意图识别"}
+{"id":"tech2-qwen3-18","term":"qwen3","read_mode":"word","text_tts":"qwen3 的量化精度掉得不多。","text_label":"qwen三的量化精度掉得不多"}
+{"id":"tech2-qwen3-19","term":"qwen3","read_mode":"word","text_tts":"qwen3 的推理速度还可以。","text_label":"qwen三的推理速度还可以"}
+{"id":"tech2-qwen3-20","term":"qwen3","read_mode":"word","text_tts":"你把 qwen3 的 prompt 模板给我。","text_label":"你把qwen三的prompt模板给我"}
+{"id":"tech2-qwen3-21","term":"qwen3","read_mode":"word","text_tts":"qwen3 在端侧跑不动。","text_label":"qwen三在端侧跑不动"}
+{"id":"tech2-qwen3-22","term":"qwen3","read_mode":"word","text_tts":"qwen3 的官方仓库更新挺快。","text_label":"qwen三的官方仓库更新挺快"}
+{"id":"tech2-qwen3-23","term":"qwen3","read_mode":"word","text_tts":"我先用 qwen3 顶一段时间。","text_label":"我先用qwen三顶一段时间"}
+{"id":"tech2-qwen3-24","term":"qwen3","read_mode":"word","text_tts":"qwen3 的多语言支持一般。","text_label":"qwen三的多语言支持一般"}
+{"id":"tech2-qwen3-25","term":"qwen3","read_mode":"word","text_tts":"这条 badcase 是 qwen3 的幻觉。","text_label":"这条badcase是qwen三的幻觉"}
+{"id":"tech2-qwen3-26","term":"qwen3","read_mode":"word","text_tts":"qwen3 的选型要做对比测试。","text_label":"qwen三的选型要做对比测试"}
+{"id":"tech2-qwen3-27","term":"qwen3","read_mode":"word","text_tts":"我把 qwen3 换成了更小的版本。","text_label":"我把qwen三换成了更小的版本"}
+{"id":"tech2-qwen3-28","term":"qwen3","read_mode":"word","text_tts":"你先在 qwen3 上试一下。","text_label":"你先在qwen三上试一下"}
+{"id":"tech2-qwen3-29","term":"qwen3","read_mode":"word","text_tts":"qwen3 的结论写进选型报告了。","text_label":"qwen三的结论写进选型报告了"}
+{"id":"tech2-qwen3-30","term":"qwen3","read_mode":"word","text_tts":"qwen3 和 qwen2.5 的接口一样吗。","text_label":"qwen三和qwen二.五的接口一样吗"}

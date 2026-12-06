@@ -1,0 +1,210 @@
+{"id": "tech3-elasticsearch-01", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 是常用的搜索库。", "text_label": "elasticsearch 是常用的搜索库"}
+{"id": "tech3-elasticsearch-02", "term": "elasticsearch", "read_mode": "word", "text_tts": "我们用 elasticsearch 做检索。", "text_label": "我们用 elasticsearch 做检索"}
+{"id": "tech3-elasticsearch-03", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的索引要设计。", "text_label": "elasticsearch 的索引要设计"}
+{"id": "tech3-elasticsearch-04", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的分片数要规划。", "text_label": "elasticsearch 的分片数要规划"}
+{"id": "tech3-elasticsearch-05", "term": "elasticsearch", "read_mode": "word", "text_tts": "这条查询在 elasticsearch 上很慢。", "text_label": "这条查询在 elasticsearch 上很慢"}
+{"id": "tech3-elasticsearch-06", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的写入有延迟。", "text_label": "elasticsearch 的写入有延迟"}
+{"id": "tech3-elasticsearch-07", "term": "elasticsearch", "read_mode": "word", "text_tts": "你把 elasticsearch 的配置发我。", "text_label": "你把 elasticsearch 的配置发我"}
+{"id": "tech3-elasticsearch-08", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的集群要三个节点。", "text_label": "elasticsearch 的集群要三个节点"}
+{"id": "tech3-elasticsearch-09", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的映射要写对。", "text_label": "elasticsearch 的映射要写对"}
+{"id": "tech3-elasticsearch-10", "term": "elasticsearch", "read_mode": "word", "text_tts": "我用 elasticsearch 做过日志检索。", "text_label": "我用 elasticsearch 做过日志检索"}
+{"id": "tech3-elasticsearch-11", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的版本要固定。", "text_label": "elasticsearch 的版本要固定"}
+{"id": "tech3-elasticsearch-12", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的内存很吃。", "text_label": "elasticsearch 的内存很吃"}
+{"id": "tech3-elasticsearch-13", "term": "elasticsearch", "read_mode": "word", "text_tts": "这条数据从 elasticsearch 查的。", "text_label": "这条数据从 elasticsearch 查的"}
+{"id": "tech3-elasticsearch-14", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的监控要接。", "text_label": "elasticsearch 的监控要接"}
+{"id": "tech3-elasticsearch-15", "term": "elasticsearch", "read_mode": "word", "text_tts": "你先用 elasticsearch 跑通。", "text_label": "你先用 elasticsearch 跑通"}
+{"id": "tech3-elasticsearch-16", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的中文分词要装插件。", "text_label": "elasticsearch 的中文分词要装插件"}
+{"id": "tech3-elasticsearch-17", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的权限要配。", "text_label": "elasticsearch 的权限要配"}
+{"id": "tech3-elasticsearch-18", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的备份要定期做。", "text_label": "elasticsearch 的备份要定期做"}
+{"id": "tech3-elasticsearch-19", "term": "elasticsearch", "read_mode": "word", "text_tts": "我把 elasticsearch 写进方案。", "text_label": "我把 elasticsearch 写进方案"}
+{"id": "tech3-elasticsearch-20", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的运维有门槛。", "text_label": "elasticsearch 的运维有门槛"}
+{"id": "tech3-elasticsearch-21", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的吞吐看磁盘。", "text_label": "elasticsearch 的吞吐看磁盘"}
+{"id": "tech3-elasticsearch-22", "term": "elasticsearch", "read_mode": "word", "text_tts": "客户现场用 elasticsearch。", "text_label": "客户现场用 elasticsearch"}
+{"id": "tech3-elasticsearch-23", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的结论写进方案。", "text_label": "elasticsearch 的结论写进方案"}
+{"id": "tech3-elasticsearch-24", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的容错要测。", "text_label": "elasticsearch 的容错要测"}
+{"id": "tech3-elasticsearch-25", "term": "elasticsearch", "read_mode": "word", "text_tts": "你先确认 elasticsearch 的版本。", "text_label": "你先确认 elasticsearch 的版本"}
+{"id": "tech3-elasticsearch-26", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的坑在分片。", "text_label": "elasticsearch 的坑在分片"}
+{"id": "tech3-elasticsearch-27", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的文档很全。", "text_label": "elasticsearch 的文档很全"}
+{"id": "tech3-elasticsearch-28", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 适合全文检索。", "text_label": "elasticsearch 适合全文检索"}
+{"id": "tech3-elasticsearch-29", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的扩展性好。", "text_label": "elasticsearch 的扩展性好"}
+{"id": "tech3-elasticsearch-30", "term": "elasticsearch", "read_mode": "word", "text_tts": "elasticsearch 的成本看规模。", "text_label": "elasticsearch 的成本看规模"}
+{"id": "tech3-clickhouse-01", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 是列式分析库。", "text_label": "clickhouse 是列式分析库"}
+{"id": "tech3-clickhouse-02", "term": "clickhouse", "read_mode": "word", "text_tts": "我们用 clickhouse 做报表。", "text_label": "我们用 clickhouse 做报表"}
+{"id": "tech3-clickhouse-03", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的写入很快。", "text_label": "clickhouse 的写入很快"}
+{"id": "tech3-clickhouse-04", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的查询要建对索引。", "text_label": "clickhouse 的查询要建对索引"}
+{"id": "tech3-clickhouse-05", "term": "clickhouse", "read_mode": "word", "text_tts": "这条查询在 clickhouse 上秒出。", "text_label": "这条查询在 clickhouse 上秒出"}
+{"id": "tech3-clickhouse-06", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的分区要设计。", "text_label": "clickhouse 的分区要设计"}
+{"id": "tech3-clickhouse-07", "term": "clickhouse", "read_mode": "word", "text_tts": "你把 clickhouse 的表结构发我。", "text_label": "你把 clickhouse 的表结构发我"}
+{"id": "tech3-clickhouse-08", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的副本要配。", "text_label": "clickhouse 的副本要配"}
+{"id": "tech3-clickhouse-09", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的版本要固定。", "text_label": "clickhouse 的版本要固定"}
+{"id": "tech3-clickhouse-10", "term": "clickhouse", "read_mode": "word", "text_tts": "我用 clickhouse 做过日志分析。", "text_label": "我用 clickhouse 做过日志分析"}
+{"id": "tech3-clickhouse-11", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的 sql 有点方言。", "text_label": "clickhouse 的 sql 有点方言"}
+{"id": "tech3-clickhouse-12", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的内存要留足。", "text_label": "clickhouse 的内存要留足"}
+{"id": "tech3-clickhouse-13", "term": "clickhouse", "read_mode": "word", "text_tts": "这条数据在 clickhouse 里。", "text_label": "这条数据在 clickhouse 里"}
+{"id": "tech3-clickhouse-14", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的监控要接。", "text_label": "clickhouse 的监控要接"}
+{"id": "tech3-clickhouse-15", "term": "clickhouse", "read_mode": "word", "text_tts": "你先用 clickhouse 跑通。", "text_label": "你先用 clickhouse 跑通"}
+{"id": "tech3-clickhouse-16", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的批量写入要大。", "text_label": "clickhouse 的批量写入要大"}
+{"id": "tech3-clickhouse-17", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的权限要按库分。", "text_label": "clickhouse 的权限要按库分"}
+{"id": "tech3-clickhouse-18", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的备份要定期。", "text_label": "clickhouse 的备份要定期"}
+{"id": "tech3-clickhouse-19", "term": "clickhouse", "read_mode": "word", "text_tts": "我把 clickhouse 写进选型。", "text_label": "我把 clickhouse 写进选型"}
+{"id": "tech3-clickhouse-20", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的运维不算轻。", "text_label": "clickhouse 的运维不算轻"}
+{"id": "tech3-clickhouse-21", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的吞吐很猛。", "text_label": "clickhouse 的吞吐很猛"}
+{"id": "tech3-clickhouse-22", "term": "clickhouse", "read_mode": "word", "text_tts": "客户现场用 clickhouse。", "text_label": "客户现场用 clickhouse"}
+{"id": "tech3-clickhouse-23", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的结论写进方案。", "text_label": "clickhouse 的结论写进方案"}
+{"id": "tech3-clickhouse-24", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的容错要测。", "text_label": "clickhouse 的容错要测"}
+{"id": "tech3-clickhouse-25", "term": "clickhouse", "read_mode": "word", "text_tts": "你先确认 clickhouse 的版本。", "text_label": "你先确认 clickhouse 的版本"}
+{"id": "tech3-clickhouse-26", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的坑在分区。", "text_label": "clickhouse 的坑在分区"}
+{"id": "tech3-clickhouse-27", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的文档很细。", "text_label": "clickhouse 的文档很细"}
+{"id": "tech3-clickhouse-28", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 适合olap。", "text_label": "clickhouse 适合 olap"}
+{"id": "tech3-clickhouse-29", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的扩展性好。", "text_label": "clickhouse 的扩展性好"}
+{"id": "tech3-clickhouse-30", "term": "clickhouse", "read_mode": "word", "text_tts": "clickhouse 的成本看磁盘。", "text_label": "clickhouse 的成本看磁盘"}
+{"id": "tech3-minio-01", "term": "minio", "read_mode": "word", "text_tts": "minio 是自建的 s3 存储。", "text_label": "minio 是自建的 s3 存储"}
+{"id": "tech3-minio-02", "term": "minio", "read_mode": "word", "text_tts": "我们用 minio 存音频。", "text_label": "我们用 minio 存音频"}
+{"id": "tech3-minio-03", "term": "minio", "read_mode": "word", "text_tts": "minio 的桶要规划。", "text_label": "minio 的桶要规划"}
+{"id": "tech3-minio-04", "term": "minio", "read_mode": "word", "text_tts": "minio 的权限要按桶分。", "text_label": "minio 的权限要按桶分"}
+{"id": "tech3-minio-05", "term": "minio", "read_mode": "word", "text_tts": "这条报错是 minio 的密钥不对。", "text_label": "这条报错是 minio 的密钥不对"}
+{"id": "tech3-minio-06", "term": "minio", "read_mode": "word", "text_tts": "minio 的部署很简单。", "text_label": "minio 的部署很简单"}
+{"id": "tech3-minio-07", "term": "minio", "read_mode": "word", "text_tts": "你把 minio 的连接信息发我。", "text_label": "你把 minio 的连接信息发我"}
+{"id": "tech3-minio-08", "term": "minio", "read_mode": "word", "text_tts": "minio 的纠删码要配。", "text_label": "minio 的纠删码要配"}
+{"id": "tech3-minio-09", "term": "minio", "read_mode": "word", "text_tts": "minio 的吞吐很高。", "text_label": "minio 的吞吐很高"}
+{"id": "tech3-minio-10", "term": "minio", "read_mode": "word", "text_tts": "我用 minio 做过文件服务。", "text_label": "我用 minio 做过文件服务"}
+{"id": "tech3-minio-11", "term": "minio", "read_mode": "word", "text_tts": "minio 的版本要固定。", "text_label": "minio 的版本要固定"}
+{"id": "tech3-minio-12", "term": "minio", "read_mode": "word", "text_tts": "minio 的备份要跨节点。", "text_label": "minio 的备份要跨节点"}
+{"id": "tech3-minio-13", "term": "minio", "read_mode": "word", "text_tts": "这条文件在 minio 里。", "text_label": "这条文件在 minio 里"}
+{"id": "tech3-minio-14", "term": "minio", "read_mode": "word", "text_tts": "minio 的监控要接。", "text_label": "minio 的监控要接"}
+{"id": "tech3-minio-15", "term": "minio", "read_mode": "word", "text_tts": "你先用 minio 传一个文件。", "text_label": "你先用 minio 传一个文件"}
+{"id": "tech3-minio-16", "term": "minio", "read_mode": "word", "text_tts": "minio 的签名地址会过期。", "text_label": "minio 的签名地址会过期"}
+{"id": "tech3-minio-17", "term": "minio", "read_mode": "word", "text_tts": "minio 的网关要配。", "text_label": "minio 的网关要配"}
+{"id": "tech3-minio-18", "term": "minio", "read_mode": "word", "text_tts": "minio 对海量小文件一般。", "text_label": "minio 对海量小文件一般"}
+{"id": "tech3-minio-19", "term": "minio", "read_mode": "word", "text_tts": "我把 minio 写进架构。", "text_label": "我把 minio 写进架构"}
+{"id": "tech3-minio-20", "term": "minio", "read_mode": "word", "text_tts": "minio 的运维成本低。", "text_label": "minio 的运维成本低"}
+{"id": "tech3-minio-21", "term": "minio", "read_mode": "word", "text_tts": "minio 的容量按盘算。", "text_label": "minio 的容量按盘算"}
+{"id": "tech3-minio-22", "term": "minio", "read_mode": "word", "text_tts": "客户现场用 minio。", "text_label": "客户现场用 minio"}
+{"id": "tech3-minio-23", "term": "minio", "read_mode": "word", "text_tts": "minio 的结论写进方案。", "text_label": "minio 的结论写进方案"}
+{"id": "tech3-minio-24", "term": "minio", "read_mode": "word", "text_tts": "minio 的容错要测。", "text_label": "minio 的容错要测"}
+{"id": "tech3-minio-25", "term": "minio", "read_mode": "word", "text_tts": "你先确认 minio 的版本。", "text_label": "你先确认 minio 的版本"}
+{"id": "tech3-minio-26", "term": "minio", "read_mode": "word", "text_tts": "minio 的坑在时间同步。", "text_label": "minio 的坑在时间同步"}
+{"id": "tech3-minio-27", "term": "minio", "read_mode": "word", "text_tts": "minio 的文档清楚。", "text_label": "minio 的文档清楚"}
+{"id": "tech3-minio-28", "term": "minio", "read_mode": "word", "text_tts": "minio 适合私有云。", "text_label": "minio 适合私有云"}
+{"id": "tech3-minio-29", "term": "minio", "read_mode": "word", "text_tts": "minio 的扩展性一般。", "text_label": "minio 的扩展性一般"}
+{"id": "tech3-minio-30", "term": "minio", "read_mode": "word", "text_tts": "minio 的成本低。", "text_label": "minio 的成本低"}
+{"id": "tech3-celery-01", "term": "celery", "read_mode": "word", "text_tts": "celery 是常用的异步任务队列。", "text_label": "celery 是常用的异步任务队列"}
+{"id": "tech3-celery-02", "term": "celery", "read_mode": "word", "text_tts": "我们用 celery 跑长任务。", "text_label": "我们用 celery 跑长任务"}
+{"id": "tech3-celery-03", "term": "celery", "read_mode": "word", "text_tts": "celery 的 broker 要选。", "text_label": "celery 的 broker 要选"}
+{"id": "tech3-celery-04", "term": "celery", "read_mode": "word", "text_tts": "celery 的任务要幂等。", "text_label": "celery 的任务要幂等"}
+{"id": "tech3-celery-05", "term": "celery", "read_mode": "word", "text_tts": "这条报错是 celery 的 worker 掉了。", "text_label": "这条报错是 celery 的 worker 掉了"}
+{"id": "tech3-celery-06", "term": "celery", "read_mode": "word", "text_tts": "celery 的重试要配。", "text_label": "celery 的重试要配"}
+{"id": "tech3-celery-07", "term": "celery", "read_mode": "word", "text_tts": "你把 celery 的配置发我。", "text_label": "你把 celery 的配置发我"}
+{"id": "tech3-celery-08", "term": "celery", "read_mode": "word", "text_tts": "celery 的并发要调。", "text_label": "celery 的并发要调"}
+{"id": "tech3-celery-09", "term": "celery", "read_mode": "word", "text_tts": "celery 的定时任务要单独跑。", "text_label": "celery 的定时任务要单独跑"}
+{"id": "tech3-celery-10", "term": "celery", "read_mode": "word", "text_tts": "我用 celery 做过数据清洗。", "text_label": "我用 celery 做过数据清洗"}
+{"id": "tech3-celery-11", "term": "celery", "read_mode": "word", "text_tts": "celery 的版本要和 broker 对齐。", "text_label": "celery 的版本要和 broker 对齐"}
+{"id": "tech3-celery-12", "term": "celery", "read_mode": "word", "text_tts": "celery 的结果要设过期。", "text_label": "celery 的结果要设过期"}
+{"id": "tech3-celery-13", "term": "celery", "read_mode": "word", "text_tts": "这条任务是 celery 触发的。", "text_label": "这条任务是 celery 触发的"}
+{"id": "tech3-celery-14", "term": "celery", "read_mode": "word", "text_tts": "celery 的监控要接。", "text_label": "celery 的监控要接"}
+{"id": "tech3-celery-15", "term": "celery", "read_mode": "word", "text_tts": "你先用 celery 跑一个任务。", "text_label": "你先用 celery 跑一个任务"}
+{"id": "tech3-celery-16", "term": "celery", "read_mode": "word", "text_tts": "celery 的队列要分优先级。", "text_label": "celery 的队列要分优先级"}
+{"id": "tech3-celery-17", "term": "celery", "read_mode": "word", "text_tts": "celery 的异常要记录。", "text_label": "celery 的异常要记录"}
+{"id": "tech3-celery-18", "term": "celery", "read_mode": "word", "text_tts": "celery 对 windows 支持一般。", "text_label": "celery 对 windows 支持一般"}
+{"id": "tech3-celery-19", "term": "celery", "read_mode": "word", "text_tts": "我把 celery 写进方案。", "text_label": "我把 celery 写进方案"}
+{"id": "tech3-celery-20", "term": "celery", "read_mode": "word", "text_tts": "celery 的运维要看 broker。", "text_label": "celery 的运维要看 broker"}
+{"id": "tech3-celery-21", "term": "celery", "read_mode": "word", "text_tts": "celery 的吞吐看 worker 数。", "text_label": "celery 的吞吐看 worker 数"}
+{"id": "tech3-celery-22", "term": "celery", "read_mode": "word", "text_tts": "客户现场用 celery。", "text_label": "客户现场用 celery"}
+{"id": "tech3-celery-23", "term": "celery", "read_mode": "word", "text_tts": "celery 的结论写进架构。", "text_label": "celery 的结论写进架构"}
+{"id": "tech3-celery-24", "term": "celery", "read_mode": "word", "text_tts": "celery 的容错要配。", "text_label": "celery 的容错要配"}
+{"id": "tech3-celery-25", "term": "celery", "read_mode": "word", "text_tts": "你先确认 celery 的版本。", "text_label": "你先确认 celery 的版本"}
+{"id": "tech3-celery-26", "term": "celery", "read_mode": "word", "text_tts": "celery 的坑在序列化。", "text_label": "celery 的坑在序列化"}
+{"id": "tech3-celery-27", "term": "celery", "read_mode": "word", "text_tts": "celery 的文档很全。", "text_label": "celery 的文档很全"}
+{"id": "tech3-celery-28", "term": "celery", "read_mode": "word", "text_tts": "celery 适合后台任务。", "text_label": "celery 适合后台任务"}
+{"id": "tech3-celery-29", "term": "celery", "read_mode": "word", "text_tts": "celery 的扩展性一般。", "text_label": "celery 的扩展性一般"}
+{"id": "tech3-celery-30", "term": "celery", "read_mode": "word", "text_tts": "celery 的成本低。", "text_label": "celery 的成本低"}
+{"id": "tech3-uvicorn-01", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 是 fastapi 的运行服务器。", "text_label": "uvicorn 是 fastapi 的运行服务器"}
+{"id": "tech3-uvicorn-02", "term": "uvicorn", "read_mode": "word", "text_tts": "我们用 uvicorn 起服务。", "text_label": "我们用 uvicorn 起服务"}
+{"id": "tech3-uvicorn-03", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的 worker 数要按核配。", "text_label": "uvicorn 的 worker 数要按核配"}
+{"id": "tech3-uvicorn-04", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的日志要配。", "text_label": "uvicorn 的日志要配"}
+{"id": "tech3-uvicorn-05", "term": "uvicorn", "read_mode": "word", "text_tts": "这条报错是 uvicorn 的端口被占。", "text_label": "这条报错是 uvicorn 的端口被占"}
+{"id": "tech3-uvicorn-06", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 支持热重载。", "text_label": "uvicorn 支持热重载"}
+{"id": "tech3-uvicorn-07", "term": "uvicorn", "read_mode": "word", "text_tts": "你把 uvicorn 的启动命令发我。", "text_label": "你把 uvicorn 的启动命令发我"}
+{"id": "tech3-uvicorn-08", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的性能比 flask 自带的好。", "text_label": "uvicorn 的性能比 flask 自带的好"}
+{"id": "tech3-uvicorn-09", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的超时要注意。", "text_label": "uvicorn 的超时要注意"}
+{"id": "tech3-uvicorn-10", "term": "uvicorn", "read_mode": "word", "text_tts": "我用 uvicorn 部署过接口。", "text_label": "我用 uvicorn 部署过接口"}
+{"id": "tech3-uvicorn-11", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的版本要固定。", "text_label": "uvicorn 的版本要固定"}
+{"id": "tech3-uvicorn-12", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的优雅退出要配。", "text_label": "uvicorn 的优雅退出要配"}
+{"id": "tech3-uvicorn-13", "term": "uvicorn", "read_mode": "word", "text_tts": "这条延迟是 uvicorn 层的。", "text_label": "这条延迟是 uvicorn 层的"}
+{"id": "tech3-uvicorn-14", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的监控要接。", "text_label": "uvicorn 的监控要接"}
+{"id": "tech3-uvicorn-15", "term": "uvicorn", "read_mode": "word", "text_tts": "你先用 uvicorn 跑起来。", "text_label": "你先用 uvicorn 跑起来"}
+{"id": "tech3-uvicorn-16", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的 https 要用前置代理。", "text_label": "uvicorn 的 https 要用前置代理"}
+{"id": "tech3-uvicorn-17", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的并发看 worker。", "text_label": "uvicorn 的并发看 worker"}
+{"id": "tech3-uvicorn-18", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 对 websocket 支持好。", "text_label": "uvicorn 对 websocket 支持好"}
+{"id": "tech3-uvicorn-19", "term": "uvicorn", "read_mode": "word", "text_tts": "我把 uvicorn 写进部署脚本。", "text_label": "我把 uvicorn 写进部署脚本"}
+{"id": "tech3-uvicorn-20", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的启动很快。", "text_label": "uvicorn 的启动很快"}
+{"id": "tech3-uvicorn-21", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的配置项不多。", "text_label": "uvicorn 的配置项不多"}
+{"id": "tech3-uvicorn-22", "term": "uvicorn", "read_mode": "word", "text_tts": "客户现场用 uvicorn。", "text_label": "客户现场用 uvicorn"}
+{"id": "tech3-uvicorn-23", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的结论写进部署文档。", "text_label": "uvicorn 的结论写进部署文档"}
+{"id": "tech3-uvicorn-24", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的容错要配。", "text_label": "uvicorn 的容错要配"}
+{"id": "tech3-uvicorn-25", "term": "uvicorn", "read_mode": "word", "text_tts": "你先确认 uvicorn 的版本。", "text_label": "你先确认 uvicorn 的版本"}
+{"id": "tech3-uvicorn-26", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的坑在 worker。", "text_label": "uvicorn 的坑在 worker"}
+{"id": "tech3-uvicorn-27", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的文档清楚。", "text_label": "uvicorn 的文档清楚"}
+{"id": "tech3-uvicorn-28", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 适合异步服务。", "text_label": "uvicorn 适合异步服务"}
+{"id": "tech3-uvicorn-29", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的扩展性一般。", "text_label": "uvicorn 的扩展性一般"}
+{"id": "tech3-uvicorn-30", "term": "uvicorn", "read_mode": "word", "text_tts": "uvicorn 的成本低。", "text_label": "uvicorn 的成本低"}
+{"id": "tech3-gunicorn-01", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 是常用的 wsgi 服务器。", "text_label": "gunicorn 是常用的 wsgi 服务器"}
+{"id": "tech3-gunicorn-02", "term": "gunicorn", "read_mode": "word", "text_tts": "我们用 gunicorn 起 flask。", "text_label": "我们用 gunicorn 起 flask"}
+{"id": "tech3-gunicorn-03", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的 worker 类型要选。", "text_label": "gunicorn 的 worker 类型要选"}
+{"id": "tech3-gunicorn-04", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的超时要调。", "text_label": "gunicorn 的超时要调"}
+{"id": "tech3-gunicorn-05", "term": "gunicorn", "read_mode": "word", "text_tts": "这条报错是 gunicorn 的 worker 超时。", "text_label": "这条报错是 gunicorn 的 worker 超时"}
+{"id": "tech3-gunicorn-06", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的日志要配。", "text_label": "gunicorn 的日志要配"}
+{"id": "tech3-gunicorn-07", "term": "gunicorn", "read_mode": "word", "text_tts": "你把 gunicorn 的配置发我。", "text_label": "你把 gunicorn 的配置发我"}
+{"id": "tech3-gunicorn-08", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的并发看 worker 数。", "text_label": "gunicorn 的并发看 worker 数"}
+{"id": "tech3-gunicorn-09", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 支持优雅重启。", "text_label": "gunicorn 支持优雅重启"}
+{"id": "tech3-gunicorn-10", "term": "gunicorn", "read_mode": "word", "text_tts": "我用 gunicorn 部署过服务。", "text_label": "我用 gunicorn 部署过服务"}
+{"id": "tech3-gunicorn-11", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的版本要固定。", "text_label": "gunicorn 的版本要固定"}
+{"id": "tech3-gunicorn-12", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的绑定地址要写对。", "text_label": "gunicorn 的绑定地址要写对"}
+{"id": "tech3-gunicorn-13", "term": "gunicorn", "read_mode": "word", "text_tts": "这条延迟是 gunicorn 层的。", "text_label": "这条延迟是 gunicorn 层的"}
+{"id": "tech3-gunicorn-14", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的监控要接。", "text_label": "gunicorn 的监控要接"}
+{"id": "tech3-gunicorn-15", "term": "gunicorn", "read_mode": "word", "text_tts": "你先用 gunicorn 跑起来。", "text_label": "你先用 gunicorn 跑起来"}
+{"id": "tech3-gunicorn-16", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 不适合异步框架。", "text_label": "gunicorn 不适合异步框架"}
+{"id": "tech3-gunicorn-17", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的权限要降。", "text_label": "gunicorn 的权限要降"}
+{"id": "tech3-gunicorn-18", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的请求大要调缓冲。", "text_label": "gunicorn 的请求大要调缓冲"}
+{"id": "tech3-gunicorn-19", "term": "gunicorn", "read_mode": "word", "text_tts": "我把 gunicorn 写进部署脚本。", "text_label": "我把 gunicorn 写进部署脚本"}
+{"id": "tech3-gunicorn-20", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的启动很快。", "text_label": "gunicorn 的启动很快"}
+{"id": "tech3-gunicorn-21", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的配置项很多。", "text_label": "gunicorn 的配置项很多"}
+{"id": "tech3-gunicorn-22", "term": "gunicorn", "read_mode": "word", "text_tts": "客户现场用 gunicorn。", "text_label": "客户现场用 gunicorn"}
+{"id": "tech3-gunicorn-23", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的结论写进文档。", "text_label": "gunicorn 的结论写进文档"}
+{"id": "tech3-gunicorn-24", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的容错要配。", "text_label": "gunicorn 的容错要配"}
+{"id": "tech3-gunicorn-25", "term": "gunicorn", "read_mode": "word", "text_tts": "你先确认 gunicorn 的版本。", "text_label": "你先确认 gunicorn 的版本"}
+{"id": "tech3-gunicorn-26", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的坑在 worker 类型。", "text_label": "gunicorn 的坑在 worker 类型"}
+{"id": "tech3-gunicorn-27", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的文档齐全。", "text_label": "gunicorn 的文档齐全"}
+{"id": "tech3-gunicorn-28", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 适合同步服务。", "text_label": "gunicorn 适合同步服务"}
+{"id": "tech3-gunicorn-29", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的扩展性一般。", "text_label": "gunicorn 的扩展性一般"}
+{"id": "tech3-gunicorn-30", "term": "gunicorn", "read_mode": "word", "text_tts": "gunicorn 的成本低。", "text_label": "gunicorn 的成本低"}
+{"id": "tech3-supervisor-01", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 用来守护进程。", "text_label": "supervisor 用来守护进程"}
+{"id": "tech3-supervisor-02", "term": "supervisor", "read_mode": "word", "text_tts": "我们用 supervisor 管服务。", "text_label": "我们用 supervisor 管服务"}
+{"id": "tech3-supervisor-03", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的配置要写对。", "text_label": "supervisor 的配置要写对"}
+{"id": "tech3-supervisor-04", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 能自动拉起进程。", "text_label": "supervisor 能自动拉起进程"}
+{"id": "tech3-supervisor-05", "term": "supervisor", "read_mode": "word", "text_tts": "这条报错是 supervisor 的配置语法错。", "text_label": "这条报错是 supervisor 的配置语法错"}
+{"id": "tech3-supervisor-06", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的日志要分开。", "text_label": "supervisor 的日志要分开"}
+{"id": "tech3-supervisor-07", "term": "supervisor", "read_mode": "word", "text_tts": "你把 supervisor 的配置发我。", "text_label": "你把 supervisor 的配置发我"}
+{"id": "tech3-supervisor-08", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的进程要限重试。", "text_label": "supervisor 的进程要限重试"}
+{"id": "tech3-supervisor-09", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的界面能用浏览器看。", "text_label": "supervisor 的界面能用浏览器看"}
+{"id": "tech3-supervisor-10", "term": "supervisor", "read_mode": "word", "text_tts": "我用 supervisor 管过推理服务。", "text_label": "我用 supervisor 管过推理服务"}
+{"id": "tech3-supervisor-11", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的版本要固定。", "text_label": "supervisor 的版本要固定"}
+{"id": "tech3-supervisor-12", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 不支持 windows。", "text_label": "supervisor 不支持 windows"}
+{"id": "tech3-supervisor-13", "term": "supervisor", "read_mode": "word", "text_tts": "这条服务是 supervisor 拉起的。", "text_label": "这条服务是 supervisor 拉起的"}
+{"id": "tech3-supervisor-14", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的监控要接。", "text_label": "supervisor 的监控要接"}
+{"id": "tech3-supervisor-15", "term": "supervisor", "read_mode": "word", "text_tts": "你先用 supervisor 起一个进程。", "text_label": "你先用 supervisor 起一个进程"}
+{"id": "tech3-supervisor-16", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的重启要配。", "text_label": "supervisor 的重启要配"}
+{"id": "tech3-supervisor-17", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的用户要指定。", "text_label": "supervisor 的用户要指定"}
+{"id": "tech3-supervisor-18", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的环境变量要写。", "text_label": "supervisor 的环境变量要写"}
+{"id": "tech3-supervisor-19", "term": "supervisor", "read_mode": "word", "text_tts": "我把 supervisor 写进部署文档。", "text_label": "我把 supervisor 写进部署文档"}
+{"id": "tech3-supervisor-20", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的参数要版本化。", "text_label": "supervisor 的参数要版本化"}
+{"id": "tech3-supervisor-21", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的日志会膨胀。", "text_label": "supervisor 的日志会膨胀"}
+{"id": "tech3-supervisor-22", "term": "supervisor", "read_mode": "word", "text_tts": "客户现场用 supervisor。", "text_label": "客户现场用 supervisor"}
+{"id": "tech3-supervisor-23", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的结论写进文档。", "text_label": "supervisor 的结论写进文档"}
+{"id": "tech3-supervisor-24", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的容错要配。", "text_label": "supervisor 的容错要配"}
+{"id": "tech3-supervisor-25", "term": "supervisor", "read_mode": "word", "text_tts": "你先确认 supervisor 的版本。", "text_label": "你先确认 supervisor 的版本"}
+{"id": "tech3-supervisor-26", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的坑在配置。", "text_label": "supervisor 的坑在配置"}
+{"id": "tech3-supervisor-27", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的文档清楚。", "text_label": "supervisor 的文档清楚"}
+{"id": "tech3-supervisor-28", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 适合单机守护。", "text_label": "supervisor 适合单机守护"}
+{"id": "tech3-supervisor-29", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的扩展性差。", "text_label": "supervisor 的扩展性差"}
+{"id": "tech3-supervisor-30", "term": "supervisor", "read_mode": "word", "text_tts": "supervisor 的成本低。", "text_label": "supervisor 的成本低"}

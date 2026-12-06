@@ -1,0 +1,120 @@
+{"id":"tech2-tensorrt-01","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 是英伟达的推理加速。","text_label":"tensorrt是英伟达的推理加速"}
+{"id":"tech2-tensorrt-02","term":"tensorrt","read_mode":"word","text_tts":"模型转 tensorrt 之后快很多。","text_label":"模型转tensorrt之后快很多"}
+{"id":"tech2-tensorrt-03","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的版本要和 cuda 对齐。","text_label":"tensorrt的版本要和cuda对齐"}
+{"id":"tech2-tensorrt-04","term":"tensorrt","read_mode":"word","text_tts":"你把 tensorrt 的转模型脚本给我。","text_label":"你把tensorrt的转模型脚本给我"}
+{"id":"tech2-tensorrt-05","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的精度有 fp16 和 int8。","text_label":"tensorrt的精度有fp一六和int八"}
+{"id":"tech2-tensorrt-06","term":"tensorrt","read_mode":"word","text_tts":"这版服务用 tensorrt 推理。","text_label":"这版服务用tensorrt推理"}
+{"id":"tech2-tensorrt-07","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的 engine 要按显卡编译。","text_label":"tensorrt的engine要按显卡编译"}
+{"id":"tech2-tensorrt-08","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的转换要固定输入尺寸。","text_label":"tensorrt的转换要固定输入尺寸"}
+{"id":"tech2-tensorrt-09","term":"tensorrt","read_mode":"word","text_tts":"我用 tensorrt 做过端侧加速。","text_label":"我用tensorrt做过端侧加速"}
+{"id":"tech2-tensorrt-10","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的显存占用比 pytorch 低。","text_label":"tensorrt的显存占用比pytorch低"}
+{"id":"tech2-tensorrt-11","term":"tensorrt","read_mode":"word","text_tts":"客户现场要 tensorrt 部署。","text_label":"客户现场要tensorrt部署"}
+{"id":"tech2-tensorrt-12","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的算子支持有限。","text_label":"tensorrt的算子支持有限"}
+{"id":"tech2-tensorrt-13","term":"tensorrt","read_mode":"word","text_tts":"这条报错是 tensorrt 的版本不匹配。","text_label":"这条报错是tensorrt的版本不匹配"}
+{"id":"tech2-tensorrt-14","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的 engine 不能跨卡用。","text_label":"tensorrt的engine不能跨卡用"}
+{"id":"tech2-tensorrt-15","term":"tensorrt","read_mode":"word","text_tts":"你先跑通 tensorrt 的转换。","text_label":"你先跑通tensorrt的转换"}
+{"id":"tech2-tensorrt-16","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的量化要校准数据。","text_label":"tensorrt的量化要校准数据"}
+{"id":"tech2-tensorrt-17","term":"tensorrt","read_mode":"word","text_tts":"我把 tensorrt 的耗时测了一遍。","text_label":"我把tensorrt的耗时测了一遍"}
+{"id":"tech2-tensorrt-18","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的推理延迟稳定。","text_label":"tensorrt的推理延迟稳定"}
+{"id":"tech2-tensorrt-19","term":"tensorrt","read_mode":"word","text_tts":"这条延迟是 tensorrt 下的。","text_label":"这条延迟是tensorrt下的"}
+{"id":"tech2-tensorrt-20","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的部署包要带库。","text_label":"tensorrt的部署包要带库"}
+{"id":"tech2-tensorrt-21","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 和 onnxruntime 要对比。","text_label":"tensorrt和onnxruntime要对比"}
+{"id":"tech2-tensorrt-22","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的引擎加载慢。","text_label":"tensorrt的引擎加载慢"}
+{"id":"tech2-tensorrt-23","term":"tensorrt","read_mode":"word","text_tts":"我用 tensorrt 做过压测。","text_label":"我用tensorrt做过压测"}
+{"id":"tech2-tensorrt-24","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的精度回归要测。","text_label":"tensorrt的精度回归要测"}
+{"id":"tech2-tensorrt-25","term":"tensorrt","read_mode":"word","text_tts":"客户要求 tensorrt 加 fp16。","text_label":"客户要求tensorrt加fp一六"}
+{"id":"tech2-tensorrt-26","term":"tensorrt","read_mode":"word","text_tts":"你把 tensorrt 的日志打开。","text_label":"你把tensorrt的日志打开"}
+{"id":"tech2-tensorrt-27","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的工作空间要设。","text_label":"tensorrt的工作空间要设"}
+{"id":"tech2-tensorrt-28","term":"tensorrt","read_mode":"word","text_tts":"你先确认 tensorrt 的版本。","text_label":"你先确认tensorrt的版本"}
+{"id":"tech2-tensorrt-29","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的结论写进加速方案。","text_label":"tensorrt的结论写进加速方案"}
+{"id":"tech2-tensorrt-30","term":"tensorrt","read_mode":"word","text_tts":"tensorrt 的坑主要在版本对齐。","text_label":"tensorrt的坑主要在版本对齐"}
+{"id":"tech2-gguf-01","term":"gguf","read_mode":"word","text_tts":"gguf 是 llama.cpp 用的模型格式。","text_label":"gguf是llama.cpp用的模型格式"}
+{"id":"tech2-gguf-02","term":"gguf","read_mode":"word","text_tts":"这个模型转成了 gguf。","text_label":"这个模型转成了gguf"}
+{"id":"tech2-gguf-03","term":"gguf","read_mode":"word","text_tts":"gguf 有不同量化等级。","text_label":"gguf有不同量化等级"}
+{"id":"tech2-gguf-04","term":"gguf","read_mode":"word","text_tts":"你把 gguf 的文件路径发我。","text_label":"你把gguf的文件路径发我"}
+{"id":"tech2-gguf-05","term":"gguf","read_mode":"word","text_tts":"gguf 的模型能在 cpu 上跑。","text_label":"gguf的模型能在cpu上跑"}
+{"id":"tech2-gguf-06","term":"gguf","read_mode":"word","text_tts":"这版用的是 gguf 的四位量化。","text_label":"这版用的是gguf的四位量化"}
+{"id":"tech2-gguf-07","term":"gguf","read_mode":"word","text_tts":"gguf 的转换要用官方脚本。","text_label":"gguf的转换要用官方脚本"}
+{"id":"tech2-gguf-08","term":"gguf","read_mode":"word","text_tts":"gguf 的文件比原模型小很多。","text_label":"gguf的文件比原模型小很多"}
+{"id":"tech2-gguf-09","term":"gguf","read_mode":"word","text_tts":"我用 gguf 在笔记本上跑过。","text_label":"我用gguf在笔记本上跑过"}
+{"id":"tech2-gguf-10","term":"gguf","read_mode":"word","text_tts":"gguf 的推理速度取决于内存。","text_label":"gguf的推理速度取决于内存"}
+{"id":"tech2-gguf-11","term":"gguf","read_mode":"word","text_tts":"客户要求 gguf 格式交付。","text_label":"客户要求gguf格式交付"}
+{"id":"tech2-gguf-12","term":"gguf","read_mode":"word","text_tts":"gguf 的量化等级要试。","text_label":"gguf的量化等级要试"}
+{"id":"tech2-gguf-13","term":"gguf","read_mode":"word","text_tts":"这条报错是 gguf 的版本太旧。","text_label":"这条报错是gguf的版本太旧"}
+{"id":"tech2-gguf-14","term":"gguf","read_mode":"word","text_tts":"gguf 的兼容性要按工具版本看。","text_label":"gguf的兼容性要按工具版本看"}
+{"id":"tech2-gguf-15","term":"gguf","read_mode":"word","text_tts":"你先下载一个 gguf 试试。","text_label":"你先下载一个gguf试试"}
+{"id":"tech2-gguf-16","term":"gguf","read_mode":"word","text_tts":"gguf 的加载速度比较慢。","text_label":"gguf的加载速度比较慢"}
+{"id":"tech2-gguf-17","term":"gguf","read_mode":"word","text_tts":"我把 gguf 的文件放到了本地。","text_label":"我把gguf的文件放到了本地"}
+{"id":"tech2-gguf-18","term":"gguf","read_mode":"word","text_tts":"gguf 支持多模态模型吗。","text_label":"gguf支持多模态模型吗"}
+{"id":"tech2-gguf-19","term":"gguf","read_mode":"word","text_tts":"这条延迟是 gguf 推理的。","text_label":"这条延迟是gguf推理的"}
+{"id":"tech2-gguf-20","term":"gguf","read_mode":"word","text_tts":"gguf 和 safetensors 要分清。","text_label":"gguf和safetensors要分清"}
+{"id":"tech2-gguf-21","term":"gguf","read_mode":"word","text_tts":"我用 gguf 做过端侧演示。","text_label":"我用gguf做过端侧演示"}
+{"id":"tech2-gguf-22","term":"gguf","read_mode":"word","text_tts":"gguf 的量化会掉一点精度。","text_label":"gguf的量化会掉一点精度"}
+{"id":"tech2-gguf-23","term":"gguf","read_mode":"word","text_tts":"客户现场只有 gguf 模型。","text_label":"客户现场只有gguf模型"}
+{"id":"tech2-gguf-24","term":"gguf","read_mode":"word","text_tts":"你把 gguf 的量化命令给我。","text_label":"你把gguf的量化命令给我"}
+{"id":"tech2-gguf-25","term":"gguf","read_mode":"word","text_tts":"gguf 的推理框架不止 llama.cpp。","text_label":"gguf的推理框架不止llama.cpp"}
+{"id":"tech2-gguf-26","term":"gguf","read_mode":"word","text_tts":"这条结果是 gguf 跑出来的。","text_label":"这条结果是gguf跑出来的"}
+{"id":"tech2-gguf-27","term":"gguf","read_mode":"word","text_tts":"gguf 的模型分发很方便。","text_label":"gguf的模型分发很方便"}
+{"id":"tech2-gguf-28","term":"gguf","read_mode":"word","text_tts":"你先确认 gguf 的量化等级。","text_label":"你先确认gguf的量化等级"}
+{"id":"tech2-gguf-29","term":"gguf","read_mode":"word","text_tts":"gguf 的结论写进部署说明。","text_label":"gguf的结论写进部署说明"}
+{"id":"tech2-gguf-30","term":"gguf","read_mode":"word","text_tts":"gguf 适合资源受限场景。","text_label":"gguf适合资源受限场景"}
+{"id":"tech2-yolov6-01","term":"yolov6","read_mode":"word","text_tts":"yolov6 是目标检测模型。","text_label":"yolov六是目标检测模型"}
+{"id":"tech2-yolov6-02","term":"yolov6","read_mode":"word","text_tts":"我用 yolov6 做过量化评测。","text_label":"我用yolov六做过量化评测"}
+{"id":"tech2-yolov6-03","term":"yolov6","read_mode":"word","text_tts":"yolov6 的部署要转 onnx。","text_label":"yolov六的部署要转onnx"}
+{"id":"tech2-yolov6-04","term":"yolov6","read_mode":"word","text_tts":"yolov6 的两种量化方法我试过。","text_label":"yolov六的两种量化方法我试过"}
+{"id":"tech2-yolov6-05","term":"yolov6","read_mode":"word","text_tts":"这个项目用的是 yolov6。","text_label":"这个项目用的是yolov六"}
+{"id":"tech2-yolov6-06","term":"yolov6","read_mode":"word","text_tts":"yolov6 的检测速度很快。","text_label":"yolov六的检测速度很快"}
+{"id":"tech2-yolov6-07","term":"yolov6","read_mode":"word","text_tts":"你把 yolov6 的配置文件发我。","text_label":"你把yolov六的配置文件发我"}
+{"id":"tech2-yolov6-08","term":"yolov6","read_mode":"word","text_tts":"yolov6 的输入尺寸要固定。","text_label":"yolov六的输入尺寸要固定"}
+{"id":"tech2-yolov6-09","term":"yolov6","read_mode":"word","text_tts":"yolov6 的精度在量化后掉了一点。","text_label":"yolov六的精度在量化后掉了一点"}
+{"id":"tech2-yolov6-10","term":"yolov6","read_mode":"word","text_tts":"客户要求用 yolov6 做检测。","text_label":"客户要求用yolov六做检测"}
+{"id":"tech2-yolov6-11","term":"yolov6","read_mode":"word","text_tts":"yolov6 的模型很小。","text_label":"yolov六的模型很小"}
+{"id":"tech2-yolov6-12","term":"yolov6","read_mode":"word","text_tts":"这条结果是 yolov6 跑出来的。","text_label":"这条结果是yolov六跑出来的"}
+{"id":"tech2-yolov6-13","term":"yolov6","read_mode":"word","text_tts":"yolov6 的训练要自己的数据。","text_label":"yolov六的训练要自己的数据"}
+{"id":"tech2-yolov6-14","term":"yolov6","read_mode":"word","text_tts":"我对比过 yolov6 和 yolov8。","text_label":"我对比过yolov六和yolov八"}
+{"id":"tech2-yolov6-15","term":"yolov6","read_mode":"word","text_tts":"yolov6 的标注格式要转换。","text_label":"yolov六的标注格式要转换"}
+{"id":"tech2-yolov6-16","term":"yolov6","read_mode":"word","text_tts":"这条报错是 yolov6 的依赖问题。","text_label":"这条报错是yolov六的依赖问题"}
+{"id":"tech2-yolov6-17","term":"yolov6","read_mode":"word","text_tts":"yolov6 在端侧部署很方便。","text_label":"yolov六在端侧部署很方便"}
+{"id":"tech2-yolov6-18","term":"yolov6","read_mode":"word","text_tts":"你把 yolov6 的量化脚本给我。","text_label":"你把yolov六的量化脚本给我"}
+{"id":"tech2-yolov6-19","term":"yolov6","read_mode":"word","text_tts":"yolov6 的后处理要自己写。","text_label":"yolov六的后处理要自己写"}
+{"id":"tech2-yolov6-20","term":"yolov6","read_mode":"word","text_tts":"我用 yolov6 做过人脸检测的对比。","text_label":"我用yolov六做过人脸检测的对比"}
+{"id":"tech2-yolov6-21","term":"yolov6","read_mode":"word","text_tts":"yolov6 的推理速度比上代快。","text_label":"yolov六的推理速度比上代快"}
+{"id":"tech2-yolov6-22","term":"yolov6","read_mode":"word","text_tts":"客户现场用 yolov6 做识别。","text_label":"客户现场用yolov六做识别"}
+{"id":"tech2-yolov6-23","term":"yolov6","read_mode":"word","text_tts":"这条延迟是 yolov6 的。","text_label":"这条延迟是yolov六的"}
+{"id":"tech2-yolov6-24","term":"yolov6","read_mode":"word","text_tts":"yolov6 的模型要按类别数改。","text_label":"yolov六的模型要按类别数改"}
+{"id":"tech2-yolov6-25","term":"yolov6","read_mode":"word","text_tts":"我先跑 yolov6 的基线。","text_label":"我先跑yolov六的基线"}
+{"id":"tech2-yolov6-26","term":"yolov6","read_mode":"word","text_tts":"yolov6 的结论写进评测报告。","text_label":"yolov六的结论写进评测报告"}
+{"id":"tech2-yolov6-27","term":"yolov6","read_mode":"word","text_tts":"yolov6 的 nms 参数要调。","text_label":"yolov六的nms参数要调"}
+{"id":"tech2-yolov6-28","term":"yolov6","read_mode":"word","text_tts":"你先确认 yolov6 的版本。","text_label":"你先确认yolov六的版本"}
+{"id":"tech2-yolov6-29","term":"yolov6","read_mode":"word","text_tts":"yolov6 和 yolov5 的结构不一样。","text_label":"yolov六和yolov五的结构不一样"}
+{"id":"tech2-yolov6-30","term":"yolov6","read_mode":"word","text_tts":"yolov6 的部署文档我写了。","text_label":"yolov六的部署文档我写了"}
+{"id":"tech2-ijb-c-01","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 是人脸识别的评测集。","text_label":"ijb-c是人脸识别的评测集"}
+{"id":"tech2-ijb-c-02","term":"ijb-c","read_mode":"letters","text_tts":"我们的模型在 ijb-c 上准确率九十五以上。","text_label":"我们的模型在ijb-c上准确率九十五以上"}
+{"id":"tech2-ijb-c-03","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的评测标准是固定阈值。","text_label":"ijb-c的评测标准是固定阈值"}
+{"id":"tech2-ijb-c-04","term":"ijb-c","read_mode":"letters","text_tts":"你把 ijb-c 的测试脚本跑一下。","text_label":"你把ijb-c的测试脚本跑一下"}
+{"id":"tech2-ijb-c-05","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的数据集很大。","text_label":"ijb-c的数据集很大"}
+{"id":"tech2-ijb-c-06","term":"ijb-c","read_mode":"letters","text_tts":"这条结果是 ijb-c 上的。","text_label":"这条结果是ijb-c上的"}
+{"id":"tech2-ijb-c-07","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的指标是 tar 和 far。","text_label":"ijb-c的指标是tar和far"}
+{"id":"tech2-ijb-c-08","term":"ijb-c","read_mode":"letters","text_tts":"我用 ijb-c 验证过模型。","text_label":"我用ijb-c验证过模型"}
+{"id":"tech2-ijb-c-09","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的评测要按官方流程。","text_label":"ijb-c的评测要按官方流程"}
+{"id":"tech2-ijb-c-10","term":"ijb-c","read_mode":"letters","text_tts":"客户要求提供 ijb-c 的结果。","text_label":"客户要求提供ijb-c的结果"}
+{"id":"tech2-ijb-c-11","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的阈值要固定。","text_label":"ijb-c的阈值要固定"}
+{"id":"tech2-ijb-c-12","term":"ijb-c","read_mode":"letters","text_tts":"你把 ijb-c 的数据准备一下。","text_label":"你把ijb-c的数据准备一下"}
+{"id":"tech2-ijb-c-13","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的评测很耗时。","text_label":"ijb-c的评测很耗时"}
+{"id":"tech2-ijb-c-14","term":"ijb-c","read_mode":"letters","text_tts":"我对比过两个模型在 ijb-c 上的差距。","text_label":"我对比过两个模型在ijb-c上的差距"}
+{"id":"tech2-ijb-c-15","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的口罩场景要单独测。","text_label":"ijb-c的口罩场景要单独测"}
+{"id":"tech2-ijb-c-16","term":"ijb-c","read_mode":"letters","text_tts":"这条报错是 ijb-c 的数据路径不对。","text_label":"这条报错是ijb-c的数据路径不对"}
+{"id":"tech2-ijb-c-17","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的官方代码要改配置。","text_label":"ijb-c的官方代码要改配置"}
+{"id":"tech2-ijb-c-18","term":"ijb-c","read_mode":"letters","text_tts":"我用 ijb-c 做过基线复现。","text_label":"我用ijb-c做过基线复现"}
+{"id":"tech2-ijb-c-19","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的准确率不能只看一个阈值。","text_label":"ijb-c的准确率不能只看一个阈值"}
+{"id":"tech2-ijb-c-20","term":"ijb-c","read_mode":"letters","text_tts":"客户问 ijb-c 的成绩怎么来的。","text_label":"客户问ijb-c的成绩怎么来的"}
+{"id":"tech2-ijb-c-21","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的评测集不能用于训练。","text_label":"ijb-c的评测集不能用于训练"}
+{"id":"tech2-ijb-c-22","term":"ijb-c","read_mode":"letters","text_tts":"你把 ijb-c 的日志整理一下。","text_label":"你把ijb-c的日志整理一下"}
+{"id":"tech2-ijb-c-23","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的指标要和论文对齐。","text_label":"ijb-c的指标要和论文对齐"}
+{"id":"tech2-ijb-c-24","term":"ijb-c","read_mode":"letters","text_tts":"这条结果是 ijb-c 口罩子集的。","text_label":"这条结果是ijb-c口罩子集的"}
+{"id":"tech2-ijb-c-25","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的评测要固定随机种子。","text_label":"ijb-c的评测要固定随机种子"}
+{"id":"tech2-ijb-c-26","term":"ijb-c","read_mode":"letters","text_tts":"我用 ijb-c 做过对比实验。","text_label":"我用ijb-c做过对比实验"}
+{"id":"tech2-ijb-c-27","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的结论写进简历材料。","text_label":"ijb-c的结论写进简历材料"}
+{"id":"tech2-ijb-c-28","term":"ijb-c","read_mode":"letters","text_tts":"你先确认 ijb-c 的协议。","text_label":"你先确认ijb-c的协议"}
+{"id":"tech2-ijb-c-29","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的评测脚本在仓库里。","text_label":"ijb-c的评测脚本在仓库里"}
+{"id":"tech2-ijb-c-30","term":"ijb-c","read_mode":"letters","text_tts":"ijb-c 的成绩要能复现。","text_label":"ijb-c的成绩要能复现"}

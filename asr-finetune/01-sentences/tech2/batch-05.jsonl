@@ -1,0 +1,90 @@
+{"id":"tech2-paddlespeech-01","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 是国内常用的一站式语音工具包。","text_label":"paddlespeech是国内常用的一站式语音工具包"}
+{"id":"tech2-paddlespeech-02","term":"paddlespeech","read_mode":"word","text_tts":"我用 paddlespeech 训过唤醒模型。","text_label":"我用paddlespeech训过唤醒模型"}
+{"id":"tech2-paddlespeech-03","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的文档比 funasr 全。","text_label":"paddlespeech的文档比funasr全"}
+{"id":"tech2-paddlespeech-04","term":"paddlespeech","read_mode":"word","text_tts":"这个 paddlespeech 版本装环境很麻烦。","text_label":"这个paddlespeech版本装环境很麻烦"}
+{"id":"tech2-paddlespeech-05","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 里有现成的 kws 例子。","text_label":"paddlespeech里有现成的kws例子"}
+{"id":"tech2-paddlespeech-06","term":"paddlespeech","read_mode":"word","text_tts":"我用 paddlespeech 的 mdtc 结构做了双卡训练。","text_label":"我用paddlespeech的mdtc结构做了双卡训练"}
+{"id":"tech2-paddlespeech-07","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的安装依赖太多。","text_label":"paddlespeech的安装依赖太多"}
+{"id":"tech2-paddlespeech-08","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 支持 asr 和 tts 两条线。","text_label":"paddlespeech支持asr和tts两条线"}
+{"id":"tech2-paddlespeech-09","term":"paddlespeech","read_mode":"word","text_tts":"你对比过 paddlespeech 和 funasr 吗。","text_label":"你对比过paddlespeech和funasr吗"}
+{"id":"tech2-paddlespeech-10","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的预训练模型不大。","text_label":"paddlespeech的预训练模型不大"}
+{"id":"tech2-paddlespeech-11","term":"paddlespeech","read_mode":"word","text_tts":"我按 paddlespeech 的教程跑通了训练。","text_label":"我按paddlespeech的教程跑通了训练"}
+{"id":"tech2-paddlespeech-12","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 在 windows 上不好装。","text_label":"paddlespeech在windows上不好装"}
+{"id":"tech2-paddlespeech-13","term":"paddlespeech","read_mode":"word","text_tts":"这条结果是用 paddlespeech 复现的。","text_label":"这条结果是用paddlespeech复现的"}
+{"id":"tech2-paddlespeech-14","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的配置文件格式比较旧。","text_label":"paddlespeech的配置文件格式比较旧"}
+{"id":"tech2-paddlespeech-15","term":"paddlespeech","read_mode":"word","text_tts":"我拿 paddlespeech 做了唤醒词基线。","text_label":"我拿paddlespeech做了唤醒词基线"}
+{"id":"tech2-paddlespeech-16","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的中文模型效果一般。","text_label":"paddlespeech的中文模型效果一般"}
+{"id":"tech2-paddlespeech-17","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的训练脚本要改路径。","text_label":"paddlespeech的训练脚本要改路径"}
+{"id":"tech2-paddlespeech-18","term":"paddlespeech","read_mode":"word","text_tts":"你先看看 paddlespeech 的官方仓库。","text_label":"你先看看paddlespeech的官方仓库"}
+{"id":"tech2-paddlespeech-19","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的推理速度不算快。","text_label":"paddlespeech的推理速度不算快"}
+{"id":"tech2-paddlespeech-20","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 和 wenetspeech 的接口能对上。","text_label":"paddlespeech和wenetspeech的接口能对上"}
+{"id":"tech2-paddlespeech-21","term":"paddlespeech","read_mode":"word","text_tts":"我把 paddlespeech 的模型转成了 onnx。","text_label":"我把paddlespeech的模型转成了onnx"}
+{"id":"tech2-paddlespeech-22","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的版本更新挺慢。","text_label":"paddlespeech的版本更新挺慢"}
+{"id":"tech2-paddlespeech-23","term":"paddlespeech","read_mode":"word","text_tts":"这个报错是 paddlespeech 的依赖冲突。","text_label":"这个报错是paddlespeech的依赖冲突"}
+{"id":"tech2-paddlespeech-24","term":"paddlespeech","read_mode":"word","text_tts":"我用 paddlespeech 跑了方言数据。","text_label":"我用paddlespeech跑了方言数据"}
+{"id":"tech2-paddlespeech-25","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的日志输出太啰嗦。","text_label":"paddlespeech的日志输出太啰嗦"}
+{"id":"tech2-paddlespeech-26","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 的 tts 部分用过一次。","text_label":"paddlespeech的tts部分用过一次"}
+{"id":"tech2-paddlespeech-27","term":"paddlespeech","read_mode":"word","text_tts":"你确认一下 paddlespeech 的采样率设置。","text_label":"你确认一下paddlespeech的采样率设置"}
+{"id":"tech2-paddlespeech-28","term":"paddlespeech","read_mode":"word","text_tts":"paddlespeech 支持的模型类型挺多。","text_label":"paddlespeech支持的模型类型挺多"}
+{"id":"tech2-paddlespeech-29","term":"paddlespeech","read_mode":"word","text_tts":"这轮对比里 paddlespeech 排第二。","text_label":"这轮对比里paddlespeech排第二"}
+{"id":"tech2-paddlespeech-30","term":"paddlespeech","read_mode":"word","text_tts":"我把 paddlespeech 的结论写进报告了。","text_label":"我把paddlespeech的结论写进报告了"}
+{"id":"tech2-paddleocr-01","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 是我在端侧部署过的工具。","text_label":"paddleocr是我在端侧部署过的工具"}
+{"id":"tech2-paddleocr-02","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的识别速度在 cpu 上还行。","text_label":"paddleocr的识别速度在cpu上还行"}
+{"id":"tech2-paddleocr-03","term":"paddleocr","read_mode":"word","text_tts":"我用 paddleocr 做了票据识别。","text_label":"我用paddleocr做了票据识别"}
+{"id":"tech2-paddleocr-04","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的模型可以转 onnx。","text_label":"paddleocr的模型可以转onnx"}
+{"id":"tech2-paddleocr-05","term":"paddleocr","read_mode":"word","text_tts":"这个 paddleocr 版本对中文支持好。","text_label":"这个paddleocr版本对中文支持好"}
+{"id":"tech2-paddleocr-06","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的安装比想象简单。","text_label":"paddleocr的安装比想象简单"}
+{"id":"tech2-paddleocr-07","term":"paddleocr","read_mode":"word","text_tts":"我把 paddleocr 接到拍照识别流程里。","text_label":"我把paddleocr接到拍照识别流程里"}
+{"id":"tech2-paddleocr-08","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的检测和识别是分开的。","text_label":"paddleocr的检测和识别是分开的"}
+{"id":"tech2-paddleocr-09","term":"paddleocr","read_mode":"word","text_tts":"你对比过 paddleocr 和 tesseract 吗。","text_label":"你对比过paddleocr和tesseract吗"}
+{"id":"tech2-paddleocr-10","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 在 jetson 上跑得动。","text_label":"paddleocr在jetson上跑得动"}
+{"id":"tech2-paddleocr-11","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的识别率在模糊图上会掉。","text_label":"paddleocr的识别率在模糊图上会掉"}
+{"id":"tech2-paddleocr-12","term":"paddleocr","read_mode":"word","text_tts":"我用 paddleocr 的轻量模型做端侧。","text_label":"我用paddleocr的轻量模型做端侧"}
+{"id":"tech2-paddleocr-13","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的输出格式是框加文本。","text_label":"paddleocr的输出格式是框加文本"}
+{"id":"tech2-paddleocr-14","term":"paddleocr","read_mode":"word","text_tts":"这个报错是 paddleocr 的模型路径不对。","text_label":"这个报错是paddleocr的模型路径不对"}
+{"id":"tech2-paddleocr-15","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 需要固定的输入尺寸。","text_label":"paddleocr需要固定的输入尺寸"}
+{"id":"tech2-paddleocr-16","term":"paddleocr","read_mode":"word","text_tts":"我把 paddleocr 和语音链路拼在一起。","text_label":"我把paddleocr和语音链路拼在一起"}
+{"id":"tech2-paddleocr-17","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的官方文档有中文版。","text_label":"paddleocr的官方文档有中文版"}
+{"id":"tech2-paddleocr-18","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 对倾斜文本不太行。","text_label":"paddleocr对倾斜文本不太行"}
+{"id":"tech2-paddleocr-19","term":"paddleocr","read_mode":"word","text_tts":"你先用 paddleocr 跑一张图看看。","text_label":"你先用paddleocr跑一张图看看"}
+{"id":"tech2-paddleocr-20","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的 gpu 版本要配 cuda。","text_label":"paddleocr的gpu版本要配cuda"}
+{"id":"tech2-paddleocr-21","term":"paddleocr","read_mode":"word","text_tts":"我用 paddleocr 识别过身份证。","text_label":"我用paddleocr识别过身份证"}
+{"id":"tech2-paddleocr-22","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的耗时主要是检测那步。","text_label":"paddleocr的耗时主要是检测那步"}
+{"id":"tech2-paddleocr-23","term":"paddleocr","read_mode":"word","text_tts":"这版 paddleocr 的精度比上版高。","text_label":"这版paddleocr的精度比上版高"}
+{"id":"tech2-paddleocr-24","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的模型文件挺大的。","text_label":"paddleocr的模型文件挺大的"}
+{"id":"tech2-paddleocr-25","term":"paddleocr","read_mode":"word","text_tts":"你帮我把 paddleocr 的输出整理成 json。","text_label":"你帮我把paddleocr的输出整理成json"}
+{"id":"tech2-paddleocr-26","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 在低端设备上会卡。","text_label":"paddleocr在低端设备上会卡"}
+{"id":"tech2-paddleocr-27","term":"paddleocr","read_mode":"word","text_tts":"我用 paddleocr 做过表格识别。","text_label":"我用paddleocr做过表格识别"}
+{"id":"tech2-paddleocr-28","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的阈值参数要调。","text_label":"paddleocr的阈值参数要调"}
+{"id":"tech2-paddleocr-29","term":"paddleocr","read_mode":"word","text_tts":"端侧方案里 paddleocr 是备选。","text_label":"端侧方案里paddleocr是备选"}
+{"id":"tech2-paddleocr-30","term":"paddleocr","read_mode":"word","text_tts":"paddleocr 的适配结论写进报告了。","text_label":"paddleocr的适配结论写进报告了"}
+{"id":"tech2-piper-tts-01","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 是纯 cpu 的语音合成。","text_label":"piper-tts是纯cpu的语音合成"}
+{"id":"tech2-piper-tts-02","term":"piper-tts","read_mode":"special","text_tts":"我用 piper-tts 做端侧合成。","text_label":"我用piper-tts做端侧合成"}
+{"id":"tech2-piper-tts-03","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的每句耗时大约零点二二秒。","text_label":"piper-tts的每句耗时大约零点二二秒"}
+{"id":"tech2-piper-tts-04","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的音质一般，但够用。","text_label":"piper-tts的音质一般但够用"}
+{"id":"tech2-piper-tts-05","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的模型很小，显存只占一点二 g。","text_label":"piper-tts的模型很小显存只占一点二g"}
+{"id":"tech2-piper-tts-06","term":"piper-tts","read_mode":"special","text_tts":"这个 piper-tts 声音有点机械。","text_label":"这个piper-tts声音有点机械"}
+{"id":"tech2-piper-tts-07","term":"piper-tts","read_mode":"special","text_tts":"我在 jetson 上部署过 piper-tts。","text_label":"我在jetson上部署过piper-tts"}
+{"id":"tech2-piper-tts-08","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 支持中文吗。","text_label":"piper-tts支持中文吗"}
+{"id":"tech2-piper-tts-09","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的输入是音素序列。","text_label":"piper-tts的输入是音素序列"}
+{"id":"tech2-piper-tts-10","term":"piper-tts","read_mode":"special","text_tts":"你对比过 piper-tts 和 edge-tts 吗。","text_label":"你对比过piper-tts和edge-tts吗"}
+{"id":"tech2-piper-tts-11","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 不需要 gpu 就能跑。","text_label":"piper-tts不需要gpu就能跑"}
+{"id":"tech2-piper-tts-12","term":"piper-tts","read_mode":"special","text_tts":"我把 piper-tts 接到数字员工里。","text_label":"我把piper-tts接到数字员工里"}
+{"id":"tech2-piper-tts-13","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的语速要按场景调。","text_label":"piper-tts的语速要按场景调"}
+{"id":"tech2-piper-tts-14","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的模型文件几百兆。","text_label":"piper-tts的模型文件几百兆"}
+{"id":"tech2-piper-tts-15","term":"piper-tts","read_mode":"special","text_tts":"这个 piper-tts 版本不支持多音字。","text_label":"这个piper-tts版本不支持多音字"}
+{"id":"tech2-piper-tts-16","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的延迟比在线合成低。","text_label":"piper-tts的延迟比在线合成低"}
+{"id":"tech2-piper-tts-17","term":"piper-tts","read_mode":"special","text_tts":"我用 piper-tts 做过离线播报。","text_label":"我用piper-tts做过离线播报"}
+{"id":"tech2-piper-tts-18","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的输出是 wav 格式。","text_label":"piper-tts的输出是wav格式"}
+{"id":"tech2-piper-tts-19","term":"piper-tts","read_mode":"special","text_tts":"你先用 piper-tts 合成一句听听。","text_label":"你先用piper-tts合成一句听听"}
+{"id":"tech2-piper-tts-20","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的发音错误要找词典修。","text_label":"piper-tts的发音错误要找词典修"}
+{"id":"tech2-piper-tts-21","term":"piper-tts","read_mode":"special","text_tts":"端侧方案里 piper-tts 最省资源。","text_label":"端侧方案里piper-tts最省资源"}
+{"id":"tech2-piper-tts-22","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的训练流程和推理是分开的。","text_label":"piper-tts的训练流程和推理是分开的"}
+{"id":"tech2-piper-tts-23","term":"piper-tts","read_mode":"special","text_tts":"我把 piper-tts 的采样率统一成十六 k。","text_label":"我把piper-tts的采样率统一成十六k"}
+{"id":"tech2-piper-tts-24","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的合成速度比实时快很多。","text_label":"piper-tts的合成速度比实时快很多"}
+{"id":"tech2-piper-tts-25","term":"piper-tts","read_mode":"special","text_tts":"这个 piper-tts 模型是英文的。","text_label":"这个piper-tts模型是英文的"}
+{"id":"tech2-piper-tts-26","term":"piper-tts","read_mode":"special","text_tts":"你帮我换一个 piper-tts 的中文音色。","text_label":"你帮我换一个piper-tts的中文音色"}
+{"id":"tech2-piper-tts-27","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 在算能设备上也能跑。","text_label":"piper-tts在算能设备上也能跑"}
+{"id":"tech2-piper-tts-28","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的部署包很小。","text_label":"piper-tts的部署包很小"}
+{"id":"tech2-piper-tts-29","term":"piper-tts","read_mode":"special","text_tts":"客户那边用 piper-tts 就够了。","text_label":"客户那边用piper-tts就够了"}
+{"id":"tech2-piper-tts-30","term":"piper-tts","read_mode":"special","text_tts":"piper-tts 的结论写进适配报告了。","text_label":"piper-tts的结论写进适配报告了"}

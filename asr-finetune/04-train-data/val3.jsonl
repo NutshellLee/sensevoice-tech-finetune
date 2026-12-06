@@ -1,0 +1,600 @@
+{"id": "train-1414", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1414.wav", "text": "三个工具为什么没有再运行了丢失的数据必须还给我", "src": "synth"}
+{"id": "train-0613", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0613.wav", "text": "重启它就是这样的每次把它关闭再打开它也是这个样子的", "src": "synth"}
+{"id": "tech2-docker-19", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-docker-19.wav", "text": "客户要求离线 docker 镜像", "src": "synth"}
+{"id": "tech3x-cer-20", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-cer-20.wav", "text": "cer 只是模型侧指标", "src": "synth"}
+{"id": "tech3g-679", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-679.wav", "text": "记录要归档", "src": "synth"}
+{"id": "tech3g-536", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-536.wav", "text": "数据版本要记录", "src": "synth"}
+{"id": "train-2035", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-2035.wav", "text": "不要念呀我操你妈的", "src": "synth"}
+{"id": "train-0990", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-0990.wav", "text": "好几遍了打不开了", "src": "synth"}
+{"id": "tech3x-websocket-20", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-websocket-20.wav", "text": "websocket 的测试要覆盖弱网", "src": "synth"}
+{"id": "tech3-qlora-12", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-qlora-12.wav", "text": "qlora 的显存占用低很多", "src": "synth"}
+{"id": "tech-0162", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech\\index-tts\\tech-0162.wav", "text": "sherpa onnx 的测试集要固定", "src": "synth"}
+{"id": "tech3-torchaudio-25", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-torchaudio-25.wav", "text": "torchaudio 的批处理要开多进程", "src": "synth"}
+{"id": "tech3x-openai-07", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-openai-07.wav", "text": "openai 的模型名要核对", "src": "synth"}
+{"id": "train-0694", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-0694.wav", "text": "我最讨厌别人说不要跟别人比", "src": "synth"}
+{"id": "tech3-retinaface-09", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-retinaface-09.wav", "text": "retinaface 对小脸效果好", "src": "synth"}
+{"id": "train-3027", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-3027.wav", "text": "名校硕士的人都不给别人点赞吗比如岗前三", "src": "synth"}
+{"id": "tech3-bash-20", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-bash-20.wav", "text": "bash 的生态好", "src": "synth"}
+{"id": "train-1542", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1542.wav", "text": "perch 是干啥的", "src": "synth"}
+{"id": "tech3g-806", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-806.wav", "text": "测试要跑", "src": "synth"}
+{"id": "tech3x-redis-18", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-redis-18.wav", "text": "redis 的集群模式要测", "src": "synth"}
+{"id": "tech3-hive-22", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-hive-22.wav", "text": "客户现场用 hive", "src": "synth"}
+{"id": "tech3-tflite-25", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-tflite-25.wav", "text": "你先确认 tflite 的版本", "src": "synth"}
+{"id": "train-1744", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1744.wav", "text": "我看不到代码这样展示出来不行的你每一个但凡涉及到代码必须要展示出来", "src": "synth"}
+{"id": "tech2-yolov6-27", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-yolov6-27.wav", "text": "yolov六的 nms 参数要调", "src": "synth"}
+{"id": "tech3-sentry-29", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-sentry-29.wav", "text": "sentry 的扩展性好", "src": "synth"}
+{"id": "tech-0067", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\tech-0067.wav", "text": "aishell 门槛定在百分之三点二五", "src": "synth"}
+{"id": "tech2-ijb-c-05", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-ijb-c-05.wav", "text": "ijb c 的数据集很大", "src": "synth"}
+{"id": "tech-0466", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech\\index-tts\\tech-0466.wav", "text": "cuda 的显卡驱动要更新到最新", "src": "synth"}
+{"id": "tech2-ctc-fsmn-10", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-ctc-fsmn-10.wav", "text": "ctc fsmn 的输入也是 fbank", "src": "synth"}
+{"id": "train-2323", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-2323.wav", "text": "那既然是别人搭好的平台那我实现的任何功能是不是都是白费就是说我做的东西也不是我自己的产品", "src": "synth"}
+{"id": "tech-0301", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\tech-0301.wav", "text": "int8 的精度损失大不大", "src": "synth"}
+{"id": "tech3x-jetpack-09", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-jetpack-09.wav", "text": "jetpack 的文档要按版本看", "src": "synth"}
+{"id": "tech3g-469", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-469.wav", "text": "降级要演练", "src": "synth"}
+{"id": "tech3-prometheus-14", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-prometheus-14.wav", "text": "prometheus 的告警要分级", "src": "synth"}
+{"id": "tech3-rtsp-04", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-rtsp-04.wav", "text": "rtsp 的延迟比 webrtc 高", "src": "synth"}
+{"id": "tech2-transformers-11", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-transformers-11.wav", "text": "transformers 的文档里有示例", "src": "synth"}
+{"id": "tech2-paddleocr-22", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-paddleocr-22.wav", "text": "paddleocr 的耗时主要是检测那步", "src": "synth"}
+{"id": "train-0021", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0021.wav", "text": "硬错误四条每条原文片段原样复制十六字错在哪十五字改成什么二十字", "src": "synth"}
+{"id": "tech3-locust-19", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-locust-19.wav", "text": "locust 的结论写进报告", "src": "synth"}
+{"id": "tech3-nacos-11", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-nacos-11.wav", "text": "这条服务注册在 nacos 上", "src": "synth"}
+{"id": "tech2-pytorch-19", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-pytorch-19.wav", "text": "这条延迟是在 pytorch 上测的", "src": "synth"}
+{"id": "tech-0197", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\tech-0197.wav", "text": "funasr 的版本升级以后接口会变", "src": "synth"}
+{"id": "train-0629", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0629.wav", "text": "那我们还需不需要把 votage 再往下挪", "src": "synth"}
+{"id": "tech3x-vllm-13", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-vllm-13.wav", "text": "这条延迟是 vllm 的", "src": "synth"}
+{"id": "train-3216", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-3216.wav", "text": "为什么你找不到啊文本文本你最终文本拿不到手的吗", "src": "synth"}
+{"id": "tech2-ubuntu-10", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-ubuntu-10.wav", "text": "客户现场是 ubuntu 二十", "src": "synth"}
+{"id": "tech3x-sft-14", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-sft-14.wav", "text": "sft 适合做能力注入", "src": "synth"}
+{"id": "tech3x-rtf-20", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-rtf-20.wav", "text": "rtf 是验收的硬指标", "src": "synth"}
+{"id": "tech3-ray-20", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-ray-20.wav", "text": "ray 的启动很慢", "src": "synth"}
+{"id": "tech3x-openai-08", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-openai-08.wav", "text": "openai 的接口变更要跟", "src": "synth"}
+{"id": "train-0431", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0431.wav", "text": "表达习惯四条我又不记得是什么了重启七条我觉得也略多协作十二条也略多这些东西有必要放系统提示词吗", "src": "synth"}
+{"id": "tech3-dbt-08", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-dbt-08.wav", "text": "dbt 的版本要固定", "src": "synth"}
+{"id": "tech2-paddleocr-17", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-paddleocr-17.wav", "text": "paddleocr 的官方文档有中文版", "src": "synth"}
+{"id": "train-3669", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-3669.wav", "text": "进度口径更正我这边最后一批完整写入到一千二百一十五之前所说的二千一百一十二张全库清空以你的校验为准", "src": "synth"}
+{"id": "tech2-kws-21", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-kws-21.wav", "text": "这轮 kws 的误拒率降了一半", "src": "synth"}
+{"id": "tech2-rtf-29", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-rtf-29.wav", "text": "rtf 的结论要和压测结果对齐", "src": "synth"}
+{"id": "train-0512", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-0512.wav", "text": "出现在中间的静音是不是我们已经做过做过处理所以是修复掉的", "src": "synth"}
+{"id": "tech3-accelerate-10", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-accelerate-10.wav", "text": "我用 accelerate 跑过微调", "src": "synth"}
+{"id": "tech-0047", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\tech-0047.wav", "text": "sensevoice 的模型导出过好几次", "src": "synth"}
+{"id": "tech3-swagger-01", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-swagger-01.wav", "text": "swagger 能自动生成接口文档", "src": "synth"}
+{"id": "tech3x-torch-mlu-20", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-torch-mlu-20.wav", "text": "torch mlu 的适配要留时间", "src": "synth"}
+{"id": "tech3g-14199", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-14199.wav", "text": "散会", "src": "synth"}
+{"id": "train-1748", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1748.wav", "text": "我想用一些快捷命令但是又不想全局就是说我先贴到这个项目路径下然后我就可以执行一个快捷命令就这样的话呢不污染我的系统的全局环境你觉得可行吗这个设计怎么样", "src": "synth"}
+{"id": "tech2-ijb-c-26", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-ijb-c-26.wav", "text": "我用 ijb c 做过对比实验", "src": "synth"}
+{"id": "tech3-yapi-20", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-yapi-20.wav", "text": "yapi 的文档中文全", "src": "synth"}
+{"id": "tech3-tensorboard-04", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-tensorboard-04.wav", "text": "tensorboard 的端口要开放", "src": "synth"}
+{"id": "tech3g-620", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-620.wav", "text": "这个模型的效果怎么评", "src": "synth"}
+{"id": "train-2916", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-2916.wav", "text": "你觉得这事重要吗为什么还有这种他妈的句号差异", "src": "synth"}
+{"id": "train-1848", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1848.wav", "text": "好吧好吧好", "src": "synth"}
+{"id": "tech3-triton-09", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-triton-09.wav", "text": "triton 的延迟很稳", "src": "synth"}
+{"id": "tech3-canal-26", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-canal-26.wav", "text": "canal 的版本升级要测", "src": "synth"}
+{"id": "tech3x-redis-03", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-redis-03.wav", "text": "redis 的持久化要选", "src": "synth"}
+{"id": "tech2-openai-14", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-openai-14.wav", "text": "openai 的响应延迟受网络影响", "src": "synth"}
+{"id": "train-2260", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-2260.wav", "text": "你的意思是说在这个本地的窗口界面不会显示那个一千零一十七 p 的标志标识是吗", "src": "synth"}
+{"id": "tech3-sglang-04", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-sglang-04.wav", "text": "sglang 的版本要和模型匹配", "src": "synth"}
+{"id": "tech3-opentelemetry-27", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-opentelemetry-27.wav", "text": "opentelemetry 的文档在官网", "src": "synth"}
+{"id": "tech2-docker-30", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-docker-30.wav", "text": "docker 和虚拟机不是一回事", "src": "synth"}
+{"id": "tech2-fastapi-20", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-fastapi-20.wav", "text": "fastapi 的静态文件要挂载", "src": "synth"}
+{"id": "tech3-mediapipe-16", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-mediapipe-16.wav", "text": "mediapipe 换成自己的模型要改配置", "src": "synth"}
+{"id": "tech3-zookeeper-09", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-zookeeper-09.wav", "text": "zookeeper 的延迟不高", "src": "synth"}
+{"id": "train-1771", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-1771.wav", "text": "ai 评测是什么你在补采什么呢", "src": "synth"}
+{"id": "train-2552", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-2552.wav", "text": "还有一个东西就是 wite 我不知道 wite 在前端是干什么的", "src": "synth"}
+{"id": "train-2939", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-2939.wav", "text": "什么情况下会用到 ultimate me", "src": "synth"}
+{"id": "tech3x-nginx-13", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-nginx-13.wav", "text": "这条延迟是 nginx 层的", "src": "synth"}
+{"id": "tech3-shardingsphere-13", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-shardingsphere-13.wav", "text": "shardingsphere 的坑在分片键", "src": "synth"}
+{"id": "tech3-openvino-09", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-openvino-09.wav", "text": "openvino 的延迟比原生低", "src": "synth"}
+{"id": "tech3-sglang-11", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-sglang-11.wav", "text": "sglang 的文档更新很快", "src": "synth"}
+{"id": "train-1552", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1552.wav", "text": "我想问你岗位数量预计就会对再招聘的就是二百多家在深圳了对吗", "src": "synth"}
+{"id": "tech2-ollama-11", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-ollama-11.wav", "text": "这条是 ollama 跑出来的", "src": "synth"}
+{"id": "tech3-retinaface-05", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-retinaface-05.wav", "text": "这条结果是 retinaface 跑的", "src": "synth"}
+{"id": "tech3-cann-22", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-cann-22.wav", "text": "客户现场用 cann", "src": "synth"}
+{"id": "tech3g-222", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-222.wav", "text": "样本不平衡要处理", "src": "synth"}
+{"id": "tech2-kv-17", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-kv-17.wav", "text": "kv 缓存要按层分配", "src": "synth"}
+{"id": "tech3-deepspeed-22", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-deepspeed-22.wav", "text": "客户不用 deepspeed", "src": "synth"}
+{"id": "tech3-springboot-13", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-springboot-13.wav", "text": "springboot 的坑在依赖", "src": "synth"}
+{"id": "tech3x-gguf-13", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-gguf-13.wav", "text": "gguf 的坑在版本", "src": "synth"}
+{"id": "tech2-lora-21", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-lora-21.wav", "text": "我把两个 lora 合并成一个了", "src": "synth"}
+{"id": "tech3x-piper-tts-18", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-piper-tts-18.wav", "text": "piper tts 的输入要清洗", "src": "synth"}
+{"id": "train-1756", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1756.wav", "text": "你找一下桌面是视频记录工具里面的历史记录有大于 ai 的一条铁率", "src": "synth"}
+{"id": "train-1634", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1634.wav", "text": "teaspoon 英文怎么说阿巴中文怎么说", "src": "synth"}
+{"id": "train-0843", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0843.wav", "text": "二没有不知道你要干什么", "src": "synth"}
+{"id": "tech3-celery-19", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-celery-19.wav", "text": "我把 celery 写进方案", "src": "synth"}
+{"id": "tech3-crewai-09", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-crewai-09.wav", "text": "crewai 的调试一般", "src": "synth"}
+{"id": "train-0147", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0147.wav", "text": "关于联网搜索这些事情他都是有写清楚的对吧", "src": "synth"}
+{"id": "tech2-docker-26", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-docker-26.wav", "text": "docker 的多阶段构建能减体积", "src": "synth"}
+{"id": "tech3-airflow-22", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-airflow-22.wav", "text": "客户现场用 airflow", "src": "synth"}
+{"id": "train-3712", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-3712.wav", "text": "为什么 system drive 还在为什么 piper 也在", "src": "synth"}
+{"id": "tech3g-547", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-547.wav", "text": "压测要提前做", "src": "synth"}
+{"id": "tech3-qlora-13", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-qlora-13.wav", "text": "这条结果是 qlora 训的", "src": "synth"}
+{"id": "tech3-spark-24", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-spark-24.wav", "text": "spark 的容错要测", "src": "synth"}
+{"id": "train-3512", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-3512.wav", "text": "你排查好了再给我呀我操你妈的什么都不做我老当你的测试员动点脑我操你妈而且打开的是卡片点 h d m l 我不开你的那个本 dts 什么狗屁", "src": "synth"}
+{"id": "tech3-json-27", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-json-27.wav", "text": "json 的字段要加版本号", "src": "synth"}
+{"id": "train-2655", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-2655.wav", "text": "不是时间代价是解决问题的难度代价你妈的", "src": "synth"}
+{"id": "train-0130", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-0130.wav", "text": "语音朗读怎么没有朗读啊", "src": "synth"}
+{"id": "tech3-wheel-20", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-wheel-20.wav", "text": "wheel 的构建要可复现", "src": "synth"}
+{"id": "tech3-kubernetes-16", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-kubernetes-16.wav", "text": "kubernetes 的存储要规划", "src": "synth"}
+{"id": "tech3-airflow-27", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-airflow-27.wav", "text": "airflow 的文档很全", "src": "synth"}
+{"id": "tech3-rtp-22", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-rtp-22.wav", "text": "客户现场用 rtp", "src": "synth"}
+{"id": "train-3407", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-3407.wav", "text": "没有你说的这个选项", "src": "synth"}
+{"id": "train-2561", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-2561.wav", "text": "他一上市价格会拉到很高吗", "src": "synth"}
+{"id": "tech3g-0817", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-0817.wav", "text": "依赖升级了吗", "src": "synth"}
+{"id": "tech3-retinaface-18", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-retinaface-18.wav", "text": "retinaface 对遮挡一般", "src": "synth"}
+{"id": "train-3385", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-3385.wav", "text": "转机页面点不动啊", "src": "synth"}
+{"id": "tech3-spark-12", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-spark-12.wav", "text": "spark 的 checkpoint 要配", "src": "synth"}
+{"id": "tech2-rerank-27", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-rerank-27.wav", "text": "rerank 在冷启动时很慢", "src": "synth"}
+{"id": "tech-0223", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\tech-0223.wav", "text": "funasr 的模型可以导出成 onnx", "src": "synth"}
+{"id": "tech3-mongodb-13", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-mongodb-13.wav", "text": "这条数据在 mongodb 里", "src": "synth"}
+{"id": "tech2-fp16-06", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-fp16-06.wav", "text": "fp一六在端侧不一定支持", "src": "synth"}
+{"id": "tech3x-cer-04", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-cer-04.wav", "text": "cer 的统计脚本要固定", "src": "synth"}
+{"id": "tech2-piper-tts-17", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-piper-tts-17.wav", "text": "我用 piper tts 做过离线播报", "src": "synth"}
+{"id": "tech2-lora-11", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-lora-11.wav", "text": "用 lora 的话显存能省一半多", "src": "synth"}
+{"id": "tech2-mlu-16", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-mlu-16.wav", "text": "我把 mlu 的性能数据写进报告", "src": "synth"}
+{"id": "tech3x-kv-02", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-kv-02.wav", "text": "kv 缓存的量化能省显存", "src": "synth"}
+{"id": "tech3-qlora-22", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-qlora-22.wav", "text": "客户要求用 qlora", "src": "synth"}
+{"id": "tech-0420", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech\\index-tts\\tech-0420.wav", "text": "训练时要看 cuda 的显存占用", "src": "synth"}
+{"id": "train-2108", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-2108.wav", "text": "我空窗本来是为了去正经的好工作才选的要不然就是随便选", "src": "synth"}
+{"id": "tech3-rockchip-09", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-rockchip-09.wav", "text": "rockchip 的算力有限", "src": "synth"}
+{"id": "train-3312", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-3312.wav", "text": "包括图标也挺好看的这些也放上去告诉大家", "src": "synth"}
+{"id": "tech3-dify-01", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-dify-01.wav", "text": "dify 是低代码的 agent 平台", "src": "synth"}
+{"id": "tech2-sqlite-08", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-sqlite-08.wav", "text": "我用 sqlite 存过配置和日志", "src": "synth"}
+{"id": "tech3-kafka-23", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-kafka-23.wav", "text": "kafka 的结论写进方案", "src": "synth"}
+{"id": "tech3-jenkins-25", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-jenkins-25.wav", "text": "你先确认 jenkins 的版本", "src": "synth"}
+{"id": "tech-0110", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech\\index-tts\\tech-0110.wav", "text": "aishell 的子集和全量结论要分开说", "src": "synth"}
+{"id": "tech3g-472", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-472.wav", "text": "有问题随时发我", "src": "synth"}
+{"id": "tech3-excel-09", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-excel-09.wav", "text": "excel 的版本兼容要测", "src": "synth"}
+{"id": "train-2544", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-2544.wav", "text": "但问题是这个高位到明年一整年会下降这种情况正常吗它是受 ai 的影想以前不会是这种原因", "src": "synth"}
+{"id": "tech3-llamaindex-30", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-llamaindex-30.wav", "text": "llamaindex 的教程不少", "src": "synth"}
+{"id": "tech2-lora-38", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-lora-38.wav", "text": "lora 的合并脚本要用对参数", "src": "synth"}
+{"id": "tech3-rtp-03", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-rtp-03.wav", "text": "rtp 的包序要处理", "src": "synth"}
+{"id": "tech2-gpt-sovits-13", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-gpt-sovits-13.wav", "text": "gpt sovits 的语速控制一般", "src": "synth"}
+{"id": "tech3g-448", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-448.wav", "text": "防火墙拦了吗", "src": "synth"}
+{"id": "tech3g-638", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3g-638.wav", "text": "安全怎么保证", "src": "synth"}
+{"id": "train-2884", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-2884.wav", "text": "要点开头有一句重复处境是假设的面试场景无具体公司人名仅此四步动机结构和样例答法可直接照用且每条建议都给了理由如你今天说前东家明天他就担心你说他们不是堆提纲念流程 notes 已写入卡点", "src": "synth"}
+{"id": "tech3-mindspore-14", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-mindspore-14.wav", "text": "mindspore 的调试工具有限", "src": "synth"}
+{"id": "tech3-deepspeed-17", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-deepspeed-17.wav", "text": "deepspeed 的 batch 要调", "src": "synth"}
+{"id": "tech3x-cer-08", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-cer-08.wav", "text": "cer 的噪声有多大要估", "src": "synth"}
+{"id": "train-0255", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0255.wav", "text": "同预算下参数和数据应当等比例扩预算说的是钱吗", "src": "synth"}
+{"id": "tech3x-llama-cpp-17", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-llama-cpp-17.wav", "text": "llama cpp 的模型要转 gguf", "src": "synth"}
+{"id": "train-3349", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-3349.wav", "text": "我现在关机然后下次学习再开机就自然带上了对吧", "src": "synth"}
+{"id": "tech3-deepspeed-29", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-deepspeed-29.wav", "text": "deepspeed 的坑在依赖", "src": "synth"}
+{"id": "tech2-wer-30", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-wer-30.wav", "text": "wer 的结论已经写进评测报告", "src": "synth"}
+{"id": "train-2405", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-2405.wav", "text": "是做这个重要还是看视频重要看视频你看看我的 youtube 的记录我的桌面工具有这些记录记录这些东但视频好像能学很多东西啊", "src": "synth"}
+{"id": "train-0571", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0571.wav", "text": "但是单个任务的最大上限是二百五十六轮现在已经一百多轮了他到不了多久了", "src": "synth"}
+{"id": "train-0849", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0849.wav", "text": "我重启了但没有多出来任何新按钮", "src": "synth"}
+{"id": "tech3-excel-25", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-excel-25.wav", "text": "excel 的打印区域要设", "src": "synth"}
+{"id": "train-3774", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-3774.wav", "text": "你是否有我过去看过的所有 youtube 视频的清单", "src": "synth"}
+{"id": "tech-0003", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\tech-0003.wav", "text": "这版 sensevoice 模型有没有开 itn", "src": "synth"}
+{"id": "train-2244", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-2244.wav", "text": "判过三问齐数字有分母来源卡点落到环节第一步可执行", "src": "synth"}
+{"id": "tech2-sft-14", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-sft-14.wav", "text": "sft 只学格式学不了推理", "src": "synth"}
+{"id": "tech-0002", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech\\index-tts\\tech-0002.wav", "text": "sensevoice 的识别速度还行准确率一般", "src": "synth"}
+{"id": "tech3-rtp-01", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-rtp-01.wav", "text": "rtp 是实时传输协议", "src": "synth"}
+{"id": "tech2-deepseek-05", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-deepseek-05.wav", "text": "这个项目用的是 deepseek", "src": "synth"}
+{"id": "tech2-llama-cpp-21", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-llama-cpp-21.wav", "text": "llama cpp 在 arm 上也能编", "src": "synth"}
+{"id": "train-0049", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0049.wav", "text": "四段复述约二百五十字没懂五处像不像在教三条判据逐条判讲原理讲处境能上手判定过或退回写主因特别检查结尾三个口径差多少算差换几条算多留多少流量是否可执行苛刻一点", "src": "synth"}
+{"id": "tech3x-vad-06", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-vad-06.wav", "text": "vad 的参数按场景配置", "src": "synth"}
+{"id": "tech-0075", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\tech-0075.wav", "text": "这次 aishell 的结果比基线还低", "src": "synth"}
+{"id": "tech3-ssh-12", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-ssh-12.wav", "text": "ssh 的多跳要配跳板", "src": "synth"}
+{"id": "tech3x-postgresql-10", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3x-postgresql-10.wav", "text": "postgresql 的权限要分", "src": "synth"}
+{"id": "train-1240", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1240.wav", "text": "因为就类似的喊了一个二或者 a 的音刚才也有念过", "src": "synth"}
+{"id": "train-1266", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-1266.wav", "text": "而且是去年的事儿而且谁会给一个小孩儿这样解释很多遍我吵过几次因为他发的东西有各种各样内容但是他也解释了你接受不了吗", "src": "synth"}
+{"id": "tech3-yapi-19", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-yapi-19.wav", "text": "yapi 的成本看部署", "src": "synth"}
+{"id": "tech3-wheel-30", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-wheel-30.wav", "text": "wheel 的替代是 conda 包", "src": "synth"}
+{"id": "tech3-soundfile-21", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-soundfile-21.wav", "text": "soundfile 的吞吐看磁盘", "src": "synth"}
+{"id": "tech2-gpt-sovits-25", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-gpt-sovits-25.wav", "text": "gpt sovits 的静音问题要处理", "src": "synth"}
+{"id": "tech2-yolov6-22", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-yolov6-22.wav", "text": "客户现场用 yolov六做识别", "src": "synth"}
+{"id": "train-3853", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-3853.wav", "text": "如果不开语音模式你的输出会更加的富有知识吗", "src": "synth"}
+{"id": "tech3-rocketmq-04", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-rocketmq-04.wav", "text": "rocketmq 的顺序消息要配", "src": "synth"}
+{"id": "tech3-retinaface-26", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-retinaface-26.wav", "text": "retinaface 的坑在小脸", "src": "synth"}
+{"id": "train-0534", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-train2\\index-tts\\train-0534.wav", "text": "查如果发现没有任何办法我们再想六办法", "src": "synth"}
+{"id": "tech3-mindspore-12", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-mindspore-12.wav", "text": "mindspore 的社区小", "src": "synth"}
+{"id": "tech-0357", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\tech-0357.wav", "text": "int8 的开销主要在解码", "src": "synth"}
+{"id": "tech3-rknn-04", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-rknn-04.wav", "text": "rknn 的量化要校准", "src": "synth"}
+{"id": "tech3-fsdp-27", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-fsdp-27.wav", "text": "fsdp 的结论写进训练方案", "src": "synth"}
+{"id": "tech-0078", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech\\index-tts\\tech-0078.wav", "text": "我把 aishell 放进了训练集的朗读部分", "src": "synth"}
+{"id": "tech2-websocket-19", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-websocket-19.wav", "text": "websocket 的消息顺序要保证", "src": "synth"}
+{"id": "tech3-fbank-11", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-fbank-11.wav", "text": "fbank 的提取要用 kaldi 风格", "src": "synth"}
+{"id": "tech2-langgraph-25", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech2-trim\\tech2-langgraph-25.wav", "text": "langgraph 的图太复杂会难维护", "src": "synth"}
+{"id": "tech3-hive-19", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-tech3-trim\\tech3-hive-19.wav", "text": "我把 hive 写进方案", "src": "synth"}
+{"id": "train-0123", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0123.wav", "text": "零背景听众按三条判一讲原理能否自己推因果链哪步只能背哪里有前后矛盾二讲处境谁手上有什么卡在哪试过什么为什么不行代价多大六项是否具体三能上手第一步怎么判定当天怎么验证", "src": "synth"}
+{"id": "train-0453", "wav": "D:\\Study\\asr-finetune\\02-tts\\wav-index-fill-trim\\train-0453.wav", "text": "用 wmi 单独拉起后还能最小化窗口吗", "src": "synth"}
+{"id": "read-BAC009S0012W0342", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0012\\BAC009S0012W0342.wav", "text": "美国选手克莱门特因为自身失误", "src": "read"}
+{"id": "read-BAC009S0010W0191", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0010\\BAC009S0010W0191.wav", "text": "为当地的劳动者提供必要的培训", "src": "read"}
+{"id": "read-BAC009S0003W0465", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0003\\BAC009S0003W0465.wav", "text": "侵占集体资金七万馀元", "src": "read"}
+{"id": "read-BAC009S0023W0194", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0194.wav", "text": "在目前国际原油需求较为疲软的大背景下", "src": "read"}
+{"id": "read-BAC009S0010W0398", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0010\\BAC009S0010W0398.wav", "text": "对于世锦赛金牌的卫冕", "src": "read"}
+{"id": "read-BAC009S0011W0330", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0330.wav", "text": "如果他人整容成自己的样子后刷脸", "src": "read"}
+{"id": "read-BAC009S0012W0424", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0012\\BAC009S0012W0424.wav", "text": "名副其实是影后", "src": "read"}
+{"id": "read-BAC009S0015W0430", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0015\\BAC009S0015W0430.wav", "text": "搜狐娱乐讯八月一日晚", "src": "read"}
+{"id": "read-BAC009S0008W0256", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0256.wav", "text": "福特光是汽车就已经升级到双层展台", "src": "read"}
+{"id": "read-BAC009S0022W0336", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0336.wav", "text": "是个可以预见有高回报的新兴领域", "src": "read"}
+{"id": "read-BAC009S0015W0335", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0015\\BAC009S0015W0335.wav", "text": "随着经济的高速发展", "src": "read"}
+{"id": "read-BAC009S0014W0131", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0014\\BAC009S0014W0131.wav", "text": "一线城市还是有很大的需求量", "src": "read"}
+{"id": "read-BAC009S0004W0382", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0382.wav", "text": "围绕实施意见全面推进顶层设计", "src": "read"}
+{"id": "read-BAC009S0016W0121", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0016\\BAC009S0016W0121.wav", "text": "而在经营上采取轻资产重运营的策略", "src": "read"}
+{"id": "read-BAC009S0008W0192", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0192.wav", "text": "下称偿二代正按照拟定时间表不断推进中", "src": "read"}
+{"id": "read-BAC009S0015W0393", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0015\\BAC009S0015W0393.wav", "text": "随后又把成绩提高零点零四秒夺得全国奖牌", "src": "read"}
+{"id": "read-BAC009S0023W0491", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0491.wav", "text": "在刘某怀孕时曾整夜睡不着觉", "src": "read"}
+{"id": "read-BAC009S0005W0181", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0181.wav", "text": "新疆增加便民服务直直销点两百家", "src": "read"}
+{"id": "read-BAC009S0011W0205", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0205.wav", "text": "或者建议他人买卖该证券", "src": "read"}
+{"id": "read-BAC009S0019W0402", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0019\\BAC009S0019W0402.wav", "text": "这一成绩是历史上一千五百米的第三好成绩", "src": "read"}
+{"id": "read-BAC009S0018W0462", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0462.wav", "text": "已八十七岁高龄的奶奶田华因为家庭的重担", "src": "read"}
+{"id": "read-BAC009S0011W0373", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0373.wav", "text": "但这个季度他迟迟没能突破一分四十三秒", "src": "read"}
+{"id": "read-BAC009S0023W0143", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0143.wav", "text": "寻找新的投资合作机会", "src": "read"}
+{"id": "read-BAC009S0011W0341", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0341.wav", "text": "还在系列赛中跳出了八米五二的世界领先成绩", "src": "read"}
+{"id": "read-BAC009S0012W0489", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0012\\BAC009S0012W0489.wav", "text": "十八岁的刘磊鑫上班才一个月", "src": "read"}
+{"id": "read-BAC009S0009W0153", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0153.wav", "text": "自二零零四年以来开展中国房地产百强企业研究", "src": "read"}
+{"id": "read-BAC009S0004W0262", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0262.wav", "text": "汇聚部分全球领先品牌的下一代技术创新", "src": "read"}
+{"id": "read-BAC009S0023W0492", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0492.wav", "text": "其家人也带着其到医院进行过检查", "src": "read"}
+{"id": "read-BAC009S0017W0334", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0334.wav", "text": "在与经销商的合作中", "src": "read"}
+{"id": "read-BAC009S0019W0427", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0019\\BAC009S0019W0427.wav", "text": "整个工地显得空旷而寂静", "src": "read"}
+{"id": "read-BAC009S0021W0336", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0021\\BAC009S0021W0336.wav", "text": "从二零一五年到二零二零年", "src": "read"}
+{"id": "read-BAC009S0010W0396", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0010\\BAC009S0010W0396.wav", "text": "已经成为了女子铁饼领域里的不二王者", "src": "read"}
+{"id": "read-BAC009S0003W0217", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0003\\BAC009S0003W0217.wav", "text": "距今尚未公布的部门", "src": "read"}
+{"id": "read-BAC009S0018W0365", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0365.wav", "text": "宁泽涛一百米自由泳夺冠创造历史泳池霸气庆祝", "src": "read"}
+{"id": "read-BAC009S0019W0218", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0019\\BAC009S0019W0218.wav", "text": "对所产生的危险废物分析不清", "src": "read"}
+{"id": "read-BAC009S0011W0272", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0272.wav", "text": "未来有望能够装备在任何矫正眼镜上", "src": "read"}
+{"id": "read-BAC009S0004W0129", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0129.wav", "text": "这是经济新常态下房企做出的选择", "src": "read"}
+{"id": "read-BAC009S0018W0481", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0481.wav", "text": "这条微博赢得了众多网友点赞祝福", "src": "read"}
+{"id": "read-BAC009S0022W0186", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0186.wav", "text": "三家企业品牌总值首次超过千亿", "src": "read"}
+{"id": "read-BAC009S0003W0270", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0003\\BAC009S0003W0270.wav", "text": "目前这些参展商来自十五个国家", "src": "read"}
+{"id": "read-BAC009S0002W0176", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0002\\BAC009S0002W0176.wav", "text": "也进一步支持了房企到海外的投资", "src": "read"}
+{"id": "read-BAC009S0015W0375", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0015\\BAC009S0015W0375.wav", "text": "她将会是继德国选手海克德雷克斯勒之后", "src": "read"}
+{"id": "read-BAC009S0006W0480", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0480.wav", "text": "我一个老农民还能出书了", "src": "read"}
+{"id": "read-BAC009S0022W0200", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0200.wav", "text": "包括氯碱电石农药等", "src": "read"}
+{"id": "read-BAC009S0011W0195", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0195.wav", "text": "法院或将可实行举证责任倒倒置", "src": "read"}
+{"id": "read-BAC009S0012W0128", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0012\\BAC009S0012W0128.wav", "text": "各地区要管好用好城市棚户区改造专项资金", "src": "read"}
+{"id": "read-BAC009S0015W0483", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0015\\BAC009S0015W0483.wav", "text": "向八零后医生陆辉志了解事情经过时", "src": "read"}
+{"id": "read-BAC009S0023W0291", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0291.wav", "text": "开发商一直在努力研发与该平台适配的应用", "src": "read"}
+{"id": "read-BAC009S0015W0178", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0015\\BAC009S0015W0178.wav", "text": "装修过程的标准化提高", "src": "read"}
+{"id": "read-BAC009S0017W0233", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0233.wav", "text": "日前发布的国家环境保护十二五规划提出", "src": "read"}
+{"id": "read-BAC009S0009W0202", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0202.wav", "text": "全球企业公民是一项长期投资", "src": "read"}
+{"id": "read-BAC009S0015W0462", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0015\\BAC009S0015W0462.wav", "text": "夫妻俩急得两晚没合眼", "src": "read"}
+{"id": "read-BAC009S0008W0379", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0379.wav", "text": "在男子铅球项目上再次从欧洲人手中夺回金牌", "src": "read"}
+{"id": "read-BAC009S0003W0405", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0003\\BAC009S0003W0405.wav", "text": "暗示了影片中动作场面的激烈程度", "src": "read"}
+{"id": "read-BAC009S0021W0404", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0021\\BAC009S0021W0404.wav", "text": "这俨然就是一部零零七电影", "src": "read"}
+{"id": "read-BAC009S0017W0412", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0412.wav", "text": "只有共同成长的夫妻", "src": "read"}
+{"id": "read-BAC009S0023W0346", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0346.wav", "text": "昨日下午六时三十分", "src": "read"}
+{"id": "read-BAC009S0011W0144", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0144.wav", "text": "房地产被认为是传统行业", "src": "read"}
+{"id": "read-BAC009S0012W0495", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0012\\BAC009S0012W0495.wav", "text": "七十八岁老大爷因外遇离婚结婚五十一年发现合不来", "src": "read"}
+{"id": "read-BAC009S0021W0322", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0021\\BAC009S0021W0322.wav", "text": "虚拟现实并不是一个新兴的技术", "src": "read"}
+{"id": "read-BAC009S0023W0207", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0207.wav", "text": "年化收益中石油将增多", "src": "read"}
+{"id": "read-BAC009S0020W0124", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0020\\BAC009S0020W0124.wav", "text": "中原地产监测的四十个重点城市数据显示", "src": "read"}
+{"id": "read-BAC009S0017W0456", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0456.wav", "text": "两家电商积极选择线上和线下融合", "src": "read"}
+{"id": "read-BAC009S0017W0327", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0327.wav", "text": "董明珠把获得个人荣誉都归功于格力", "src": "read"}
+{"id": "read-BAC009S0019W0195", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0019\\BAC009S0019W0195.wav", "text": "会促进服务业专业化细分", "src": "read"}
+{"id": "read-BAC009S0013W0418", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0418.wav", "text": "她分享冻龄秘诀", "src": "read"}
+{"id": "read-BAC009S0022W0214", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0214.wav", "text": "力争在境外建成二百万吨氯化钾生产基地", "src": "read"}
+{"id": "read-BAC009S0013W0130", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0130.wav", "text": "十一个设区市价格全部下降", "src": "read"}
+{"id": "read-BAC009S0006W0465", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0465.wav", "text": "南国都市报记者王忠新王渝文图", "src": "read"}
+{"id": "read-BAC009S0010W0350", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0010\\BAC009S0010W0350.wav", "text": "继博尔特称霸男子百米飞人大战后", "src": "read"}
+{"id": "read-BAC009S0002W0444", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0002\\BAC009S0002W0444.wav", "text": "孩子患白血病三年多来", "src": "read"}
+{"id": "read-BAC009S0011W0266", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0266.wav", "text": "除此之外性能也得到进一步加强", "src": "read"}
+{"id": "read-BAC009S0002W0410", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0002\\BAC009S0002W0410.wav", "text": "搜狐娱乐讯据香港媒体报道", "src": "read"}
+{"id": "read-BAC009S0016W0395", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0016\\BAC009S0016W0395.wav", "text": "七年前的北京奥运会", "src": "read"}
+{"id": "read-BAC009S0013W0344", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0344.wav", "text": "至此他在世锦赛上已经收集了三枚不同成色的奖牌", "src": "read"}
+{"id": "read-BAC009S0021W0341", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0021\\BAC009S0021W0341.wav", "text": "选择二十八岁骑摩托环游中国", "src": "read"}
+{"id": "read-BAC009S0010W0344", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0010\\BAC009S0010W0344.wav", "text": "美国的贾格尔未能冲破肯尼亚军团的围堵", "src": "read"}
+{"id": "read-BAC009S0013W0401", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0401.wav", "text": "腰部系着黑色的小腰包", "src": "read"}
+{"id": "read-BAC009S0005W0460", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0460.wav", "text": "大兴区警方正对此案进行调查", "src": "read"}
+{"id": "read-BAC009S0011W0449", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0449.wav", "text": "陈锦祥在自己承包的四亩稻田里", "src": "read"}
+{"id": "read-BAC009S0013W0463", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0463.wav", "text": "凉山州冕宁县消防大队接到报警称", "src": "read"}
+{"id": "read-BAC009S0020W0293", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0020\\BAC009S0020W0293.wav", "text": "其中大多数还是促销性内容", "src": "read"}
+{"id": "read-BAC009S0018W0455", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0455.wav", "text": "他曾将自己关在房间里整整一个星期", "src": "read"}
+{"id": "read-BAC009S0022W0194", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0194.wav", "text": "十二五规划助力化工行业提升竞争力", "src": "read"}
+{"id": "read-BAC009S0017W0135", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0135.wav", "text": "借此提高其服务质量", "src": "read"}
+{"id": "read-BAC009S0020W0191", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0020\\BAC009S0020W0191.wav", "text": "加大药品生产流通领域的改革力度", "src": "read"}
+{"id": "read-BAC009S0023W0244", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0244.wav", "text": "将涉及构建宏观审慎管理政策框架等问题", "src": "read"}
+{"id": "read-BAC009S0018W0145", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0145.wav", "text": "面对房地产行业日益激增的竞争压力", "src": "read"}
+{"id": "read-BAC009S0023W0142", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0142.wav", "text": "俨然已悄悄成了中国天使投资领域的盛会", "src": "read"}
+{"id": "read-BAC009S0018W0195", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0195.wav", "text": "在召开的第七次全国环保大会上", "src": "read"}
+{"id": "read-BAC009S0004W0360", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0360.wav", "text": "给两市一省一个平台和共同的时间点", "src": "read"}
+{"id": "read-BAC009S0002W0353", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0002\\BAC009S0002W0353.wav", "text": "八月三十日发布的一份券商研报指出", "src": "read"}
+{"id": "read-BAC009S0011W0345", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0345.wav", "text": "上届冠军亚历山大门科夫将谋求卫冕", "src": "read"}
+{"id": "read-BAC009S0022W0404", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0404.wav", "text": "西蒙佩吉被撕脸皮则更是整个系列的御用元素", "src": "read"}
+{"id": "read-BAC009S0016W0212", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0016\\BAC009S0016W0212.wav", "text": "光热发电装机要达到一百万千瓦", "src": "read"}
+{"id": "read-BAC009S0011W0321", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0321.wav", "text": "乌云网上述安全专家表示", "src": "read"}
+{"id": "read-BAC009S0005W0241", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0241.wav", "text": "提出宏观审慎监管之时", "src": "read"}
+{"id": "read-BAC009S0010W0386", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0010\\BAC009S0010W0386.wav", "text": "从世豪广场绿洲足球公园出发", "src": "read"}
+{"id": "read-BAC009S0022W0337", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0337.wav", "text": "王聪佶对二十一世纪经济报道记者说", "src": "read"}
+{"id": "read-BAC009S0005W0186", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0186.wav", "text": "房地产开发贷款馀额五点六三万亿元", "src": "read"}
+{"id": "read-BAC009S0010W0172", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0010\\BAC009S0010W0172.wav", "text": "抽离房地产销售环节", "src": "read"}
+{"id": "read-BAC009S0004W0356", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0356.wav", "text": "北京两千三百多万人口", "src": "read"}
+{"id": "read-BAC009S0004W0247", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0247.wav", "text": "美国和欧洲等国际资本市场则更为机构型基金所主导", "src": "read"}
+{"id": "read-BAC009S0004W0471", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0471.wav", "text": "肇事面包车驾驶员驶离现场", "src": "read"}
+{"id": "read-BAC009S0007W0374", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0007\\BAC009S0007W0374.wav", "text": "这不仅是二零一五年迄今为止男子铅球项目的最好成绩", "src": "read"}
+{"id": "read-BAC009S0003W0276", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0003\\BAC009S0003W0276.wav", "text": "以及促进业务和战略关系", "src": "read"}
+{"id": "read-BAC009S0009W0483", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0483.wav", "text": "最后大鱼没有钓上岸", "src": "read"}
+{"id": "read-BAC009S0018W0289", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0289.wav", "text": "其中中国市场约一亿台", "src": "read"}
+{"id": "read-BAC009S0002W0356", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0002\\BAC009S0002W0356.wav", "text": "围绕亚运会进行的城市改造的资金投入", "src": "read"}
+{"id": "read-BAC009S0008W0319", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0319.wav", "text": "有了在安防领域内的技术积累", "src": "read"}
+{"id": "read-BAC009S0007W0282", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0007\\BAC009S0007W0282.wav", "text": "提供全手动设置控制", "src": "read"}
+{"id": "read-BAC009S0008W0221", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0221.wav", "text": "中国风险导向的偿付能力体系", "src": "read"}
+{"id": "read-BAC009S0018W0193", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0193.wav", "text": "城市污水处理率", "src": "read"}
+{"id": "read-BAC009S0018W0448", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0448.wav", "text": "社区工作人员再次来敲张大爷的门", "src": "read"}
+{"id": "read-BAC009S0021W0345", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0021\\BAC009S0021W0345.wav", "text": "蒋灵川骑摩托车载着女友燕子", "src": "read"}
+{"id": "read-BAC009S0023W0485", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0485.wav", "text": "判处有期徒刑三年二个月", "src": "read"}
+{"id": "read-BAC009S0007W0279", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0007\\BAC009S0007W0279.wav", "text": "机身采用金属和皮皮质材质", "src": "read"}
+{"id": "read-BAC009S0009W0391", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0391.wav", "text": "加拿大哥伦比亚和牙买加瓜分剩余三金", "src": "read"}
+{"id": "read-BAC009S0023W0273", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0273.wav", "text": "无人机计划在二零一六年上半年发布", "src": "read"}
+{"id": "read-BAC009S0008W0325", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0325.wav", "text": "其动机在建于模拟人脑进行分析学习的神经网络", "src": "read"}
+{"id": "read-BAC009S0006W0289", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0289.wav", "text": "海尔海信这两家也参展", "src": "read"}
+{"id": "read-BAC009S0004W0392", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0392.wav", "text": "对于句容男子王治国来说", "src": "read"}
+{"id": "read-BAC009S0002W0468", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0002\\BAC009S0002W0468.wav", "text": "我宁可把孩子留在身边照顾", "src": "read"}
+{"id": "read-BAC009S0016W0310", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0016\\BAC009S0016W0310.wav", "text": "就成为新常态下中国经济必将面对的一个问题", "src": "read"}
+{"id": "read-BAC009S0005W0372", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0372.wav", "text": "对我来讲是很好的运动", "src": "read"}
+{"id": "read-BAC009S0011W0362", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0362.wav", "text": "刷新女子一千五百米世界纪录当属她本赛季的最佳表现", "src": "read"}
+{"id": "read-BAC009S0020W0358", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0020\\BAC009S0020W0358.wav", "text": "牙买加队和俄罗斯队在两年前的世锦赛站上了领奖台", "src": "read"}
+{"id": "read-BAC009S0023W0158", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0158.wav", "text": "在进入二零一五年以后的二十多天内", "src": "read"}
+{"id": "read-BAC009S0009W0403", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0403.wav", "text": "哈萨克斯坦的莱帕科娃十四米七七摘铜", "src": "read"}
+{"id": "read-BAC009S0004W0291", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0291.wav", "text": "引领计算机数字产品和移动手机领域的消费时尚", "src": "read"}
+{"id": "read-BAC009S0013W0208", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0208.wav", "text": "在其他社会保障不健全的情况", "src": "read"}
+{"id": "read-BAC009S0014W0321", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0014\\BAC009S0014W0321.wav", "text": "百分之八十八点九一的预设应用软件不可卸载", "src": "read"}
+{"id": "read-BAC009S0008W0149", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0149.wav", "text": "多次认为理应逐步放松", "src": "read"}
+{"id": "read-BAC009S0023W0421", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0421.wav", "text": "刘德华给予否认", "src": "read"}
+{"id": "read-BAC009S0005W0301", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0301.wav", "text": "共有二十九家厂商的产品与汽车相关", "src": "read"}
+{"id": "read-BAC009S0004W0467", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0467.wav", "text": "杜虹被媒体称为中国首例冰冻自己等待复生的逝者", "src": "read"}
+{"id": "read-BAC009S0022W0203", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0203.wav", "text": "主要包括盐湖股份冠农股份", "src": "read"}
+{"id": "read-BAC009S0004W0436", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0436.wav", "text": "六十万医生实名声援广东被砍女医生", "src": "read"}
+{"id": "read-BAC009S0013W0484", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0484.wav", "text": "送医前她随姑父一家生活在隆安县那桐镇", "src": "read"}
+{"id": "read-BAC009S0014W0223", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0014\\BAC009S0014W0223.wav", "text": "与去年相比", "src": "read"}
+{"id": "read-BAC009S0009W0281", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0281.wav", "text": "但是它们的身影几乎无处不在", "src": "read"}
+{"id": "read-BAC009S0018W0316", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0316.wav", "text": "诚信已经成为格力电器和格力人的灵魂", "src": "read"}
+{"id": "read-BAC009S0018W0168", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0018\\BAC009S0018W0168.wav", "text": "随着房地产市场调整的", "src": "read"}
+{"id": "read-BAC009S0016W0275", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0016\\BAC009S0016W0275.wav", "text": "从二百美元急降到九十九美分合约机", "src": "read"}
+{"id": "read-BAC009S0007W0162", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0007\\BAC009S0007W0162.wav", "text": "北京副市长陈刚称暂不考虑放开限购", "src": "read"}
+{"id": "read-BAC009S0005W0399", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0399.wav", "text": "但是自己没有感觉到", "src": "read"}
+{"id": "read-BAC009S0022W0473", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0473.wav", "text": "自称食言了拿出一亿元给员工分红的承诺", "src": "read"}
+{"id": "read-BAC009S0002W0294", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0002\\BAC009S0002W0294.wav", "text": "五月二十六日周二", "src": "read"}
+{"id": "read-BAC009S0002W0277", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0002\\BAC009S0002W0277.wav", "text": "科技在电影电视和数字制作领域的影响力", "src": "read"}
+{"id": "read-BAC009S0009W0238", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0238.wav", "text": "中国企业需要用正确的心态来面对这些担心和质疑", "src": "read"}
+{"id": "read-BAC009S0019W0158", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0019\\BAC009S0019W0158.wav", "text": "会对一些腐败之人起到一定威慑作用", "src": "read"}
+{"id": "read-BAC009S0022W0342", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0022\\BAC009S0022W0342.wav", "text": "车和车上的装备加在一起有四五百斤重", "src": "read"}
+{"id": "read-BAC009S0010W0365", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0010\\BAC009S0010W0365.wav", "text": "女子三千米障碍预赛", "src": "read"}
+{"id": "read-BAC009S0006W0435", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0435.wav", "text": "最终在岸上其他热心市民的帮助下", "src": "read"}
+{"id": "read-BAC009S0014W0171", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0014\\BAC009S0014W0171.wav", "text": "其母公司深业集团公开表示", "src": "read"}
+{"id": "read-BAC009S0006W0252", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0252.wav", "text": "应做到信息公开透明", "src": "read"}
+{"id": "read-BAC009S0013W0370", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0370.wav", "text": "曹硕跳出十六米六六排名第十五位", "src": "read"}
+{"id": "read-BAC009S0003W0378", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0003\\BAC009S0003W0378.wav", "text": "一个城市举办双奥尚属首次", "src": "read"}
+{"id": "read-BAC009S0021W0353", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0021\\BAC009S0021W0353.wav", "text": "逆时针围绕中国地图边沿环游旅行", "src": "read"}
+{"id": "read-BAC009S0017W0282", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0282.wav", "text": "作为曾经支撑起三星近百分之七十五运营利润的业务领域", "src": "read"}
+{"id": "read-BAC009S0005W0359", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0359.wav", "text": "现代快报记者了解到", "src": "read"}
+{"id": "read-BAC009S0008W0231", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0231.wav", "text": "针对第一支柱即定量资本要求", "src": "read"}
+{"id": "read-BAC009S0017W0366", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0366.wav", "text": "但牙买加队是卫冕冠军", "src": "read"}
+{"id": "read-BAC009S0004W0387", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0004\\BAC009S0004W0387.wav", "text": "建立上海体育产业发展咨询平台", "src": "read"}
+{"id": "read-BAC009S0011W0420", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0011\\BAC009S0011W0420.wav", "text": "与传奇女星伊莉莎白泰勒一样", "src": "read"}
+{"id": "read-BAC009S0023W0136", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0023\\BAC009S0023W0136.wav", "text": "新媒体应用重构品牌生态园等新特点", "src": "read"}
+{"id": "read-BAC009S0007W0146", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0007\\BAC009S0007W0146.wav", "text": "北京上海两会透露不考虑开放", "src": "read"}
+{"id": "read-BAC009S0006W0360", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0360.wav", "text": "运动首要要在软一些的场所进行", "src": "read"}
+{"id": "read-BAC009S0008W0396", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0396.wav", "text": "总排名第三十一位无缘半决赛", "src": "read"}
+{"id": "read-BAC009S0005W0158", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0158.wav", "text": "涨幅比上年回落一点八个百分点", "src": "read"}
+{"id": "read-BAC009S0014W0211", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0014\\BAC009S0014W0211.wav", "text": "仍有个别企业在污染减排工作中存在突出问题", "src": "read"}
+{"id": "read-BAC009S0005W0449", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0005\\BAC009S0005W0449.wav", "text": "刚出狱不久的李某老毛病又犯了十四日", "src": "read"}
+{"id": "read-BAC009S0017W0432", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0432.wav", "text": "二零一五求是颁奖典礼在中科大先进技术研究院举行", "src": "read"}
+{"id": "read-BAC009S0017W0450", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0017\\BAC009S0017W0450.wav", "text": "也会从软件商那里获得可观的利润", "src": "read"}
+{"id": "read-BAC009S0007W0455", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0007\\BAC009S0007W0455.wav", "text": "参考消息网七月三十日报道", "src": "read"}
+{"id": "read-BAC009S0006W0209", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0209.wav", "text": "银监会主席尚福林在一次讲话中提到", "src": "read"}
+{"id": "read-BAC009S0006W0147", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0147.wav", "text": "各行业上市公司纷纷涉足该领域", "src": "read"}
+{"id": "read-BAC009S0009W0228", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0228.wav", "text": "即肩负和履行责任与义务的具体成果", "src": "read"}
+{"id": "read-BAC009S0014W0493", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0014\\BAC009S0014W0493.wav", "text": "曾玉蓉和丈夫张文财就会一起去疏通河道", "src": "read"}
+{"id": "read-BAC009S0002W0184", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0002\\BAC009S0002W0184.wav", "text": "百分之十四已经移民或者正在申请移民", "src": "read"}
+{"id": "read-BAC009S0012W0328", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0012\\BAC009S0012W0328.wav", "text": "第三步利用验证码进行网络交易", "src": "read"}
+{"id": "read-BAC009S0013W0377", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0377.wav", "text": "八月二十六日奖牌一览", "src": "read"}
+{"id": "read-BAC009S0003W0199", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0003\\BAC009S0003W0199.wav", "text": "拓宽公众参与食品安全标准起草的渠道", "src": "read"}
+{"id": "read-BAC009S0009W0346", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0346.wav", "text": "所以在几个越野跑项目", "src": "read"}
+{"id": "read-BAC009S0008W0435", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0008\\BAC009S0008W0435.wav", "text": "湖南高速警察常德支队接到报警", "src": "read"}
+{"id": "read-BAC009S0020W0411", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0020\\BAC009S0020W0411.wav", "text": "刘德华表示", "src": "read"}
+{"id": "read-BAC009S0009W0456", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0456.wav", "text": "依法判处被告吴梅化名管制一年", "src": "read"}
+{"id": "read-BAC009S0019W0450", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0019\\BAC009S0019W0450.wav", "text": "八人为松滋三中高二学生", "src": "read"}
+{"id": "read-BAC009S0006W0421", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0421.wav", "text": "或许是想让郭妈妈尽快抱孙", "src": "read"}
+{"id": "read-BAC009S0009W0211", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0009\\BAC009S0009W0211.wav", "text": "并且逐渐开始自觉肩负起全球化的责任", "src": "read"}
+{"id": "read-BAC009S0021W0394", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0021\\BAC009S0021W0394.wav", "text": "这次环游花费了两人十四万馀元", "src": "read"}
+{"id": "read-BAC009S0021W0212", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0021\\BAC009S0021W0212.wav", "text": "为三十亿吨标准煤", "src": "read"}
+{"id": "read-BAC009S0007W0417", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0007\\BAC009S0007W0417.wav", "text": "搜狐娱乐讯据港媒消息", "src": "read"}
+{"id": "read-BAC009S0016W0271", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0016\\BAC009S0016W0271.wav", "text": "亚马逊股价曾一度下跌百分之二十", "src": "read"}
+{"id": "read-BAC009S0020W0402", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0020\\BAC009S0020W0402.wav", "text": "特立尼达和多巴哥二分五十八秒二零创造国家纪录摘银", "src": "read"}
+{"id": "read-BAC009S0006W0271", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0271.wav", "text": "客户端计算事业部总经理施浩德", "src": "read"}
+{"id": "read-BAC009S0021W0171", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0021\\BAC009S0021W0171.wav", "text": "三线城市房价继续下降", "src": "read"}
+{"id": "read-BAC009S0012W0312", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0012\\BAC009S0012W0312.wav", "text": "三步拆解钓鱼木马骗术", "src": "read"}
+{"id": "read-BAC009S0013W0417", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0013\\BAC009S0013W0417.wav", "text": "是演艺圈中的美魔女", "src": "read"}
+{"id": "read-BAC009S0006W0285", "wav": "D:\\Study\\datasets\\aishell\\wav\\train\\S0006\\BAC009S0006W0285.wav", "text": "京东也将与长虹发布另一款产品", "src": "read"}
+{"id": "cs-ZH-CN_U1099_S0_12", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1099_S0\\ZH-CN_U1099_S0_12.wav", "text": "i m fine and you", "src": "cs"}
+{"id": "cs-ZH-CN_U0003_S0_703", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0003_S0\\ZH-CN_U0003_S0_703.wav", "text": "嗯是肯定也是要 have a try 吧但是反正呃我感觉他俩主要是想让我升前两个就是 hong kong university 或者是", "src": "cs"}
+{"id": "cs-ZH-CN_U0005_S0_314", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0005_S0\\ZH-CN_U0005_S0_314.wav", "text": "yeah yeah i i watched it every week just to catch up the yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U0041_S0_651", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0041_S0\\ZH-CN_U0041_S0_651.wav", "text": "嗯那哦 you use this kind linguistic 是需要一些 computational 基础吗", "src": "cs"}
+{"id": "cs-ZH-CN_U0069_S0_282", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0069_S0\\ZH-CN_U0069_S0_282.wav", "text": "maybe it s better than beijing or the other cities you know that s my only yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U1067_S0_271", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1067_S0\\ZH-CN_U1067_S0_271.wav", "text": "这不这不关不光是 mental health and an also physics health is very important", "src": "cs"}
+{"id": "cs-ZH-CN_U0054_S0_174", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0054_S0\\ZH-CN_U0054_S0_174.wav", "text": "对就是你要是现在找个找个那种年轻人问他们来他们的 hobby 他们 most will say listen to music 或者什么什么", "src": "cs"}
+{"id": "cs-ZH-CN_U1068_S0_259", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1068_S0\\ZH-CN_U1068_S0_259.wav", "text": "maybe you are think about something like what", "src": "cs"}
+{"id": "cs-ZH-CN_U0041_S0_1058", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0041_S0\\ZH-CN_U0041_S0_1058.wav", "text": "yeah totally yes get the injured is very bad so i will feel disappointed with this sports i just think it s no future for me it s difficult to learn i just quit it quit it uh so i just sleep for a long time and to get my get my legs well and when it come better i will go to the skate club again to continue what i learned before", "src": "cs"}
+{"id": "cs-ZH-CN_U1056_S0_153", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1056_S0\\ZH-CN_U1056_S0_153.wav", "text": "i think maybe it s god helps those who help themselves the weather favored us i finally saw such a grand scene yes this is my experience of mountain climbing", "src": "cs"}
+{"id": "cs-ZH-CN_U1040_S0_55", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1040_S0\\ZH-CN_U1040_S0_55.wav", "text": "yes", "src": "cs"}
+{"id": "cs-ZH-CN_U0053_S0_1043", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0053_S0\\ZH-CN_U0053_S0_1043.wav", "text": "yeah maybe there s there s some kind of ratio they needs to balance like a input output ratio how much you put it to manufacture and how much the result comes so", "src": "cs"}
+{"id": "cs-ZH-CN_U0037_S0_379", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0037_S0\\ZH-CN_U0037_S0_379.wav", "text": "哦 okay 我明白了", "src": "cs"}
+{"id": "cs-ZH-CN_U0022_S0_193", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0022_S0\\ZH-CN_U0022_S0_193.wav", "text": "yeah that that woman i reader uh i ve reader book up from him uh it s uh let me see the", "src": "cs"}
+{"id": "cs-ZH-CN_U0055_S0_112", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0055_S0\\ZH-CN_U0055_S0_112.wav", "text": "对 so let s talk about some other topic what do you like to do for fun at your free time", "src": "cs"}
+{"id": "cs-ZH-CN_U1066_S0_187", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1066_S0\\ZH-CN_U1066_S0_187.wav", "text": "yes yes do you know", "src": "cs"}
+{"id": "cs-ZH-CN_U1029_S0_256", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1029_S0\\ZH-CN_U1029_S0_256.wav", "text": "哦你喜欢 talk show can i see that 我记得 talk 脱口秀是不是还有另外一个词叫做什么什么 comedy", "src": "cs"}
+{"id": "cs-ZH-CN_U1072_S0_41", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1072_S0\\ZH-CN_U1072_S0_41.wav", "text": "sorry i i don t know", "src": "cs"}
+{"id": "cs-ZH-CN_U0087_S0_109", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0087_S0\\ZH-CN_U0087_S0_109.wav", "text": "okay", "src": "cs"}
+{"id": "cs-ZH-CN_U1030_S0_22", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1030_S0\\ZH-CN_U1030_S0_22.wav", "text": "yeah of course but i ve never been there before", "src": "cs"}
+{"id": "cs-ZH-CN_U1002_S0_272", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1002_S0\\ZH-CN_U1002_S0_272.wav", "text": "我也是你知道小红书吗我觉得小红书也是非常好的 app", "src": "cs"}
+{"id": "cs-ZH-CN_U1040_S0_23", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1040_S0\\ZH-CN_U1040_S0_23.wav", "text": "i usually watch t v and movies in in video", "src": "cs"}
+{"id": "cs-ZH-CN_U0039_S0_209", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0039_S0\\ZH-CN_U0039_S0_209.wav", "text": "well well i think it s really cool because i ve always wanted to to just go go to north europe one one day and i think iceland is really a like a dream destination for me to go to and i think like i want i just want to ask you like have you ever saw did did you saw like the aurora or other like the the the the the polar night or the polar day in the iceland", "src": "cs"}
+{"id": "cs-ZH-CN_U0041_S0_833", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0041_S0\\ZH-CN_U0041_S0_833.wav", "text": "嗯", "src": "cs"}
+{"id": "cs-ZH-CN_U0075_S0_92", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0075_S0\\ZH-CN_U0075_S0_92.wav", "text": "oh yeah i as we all say i was a born in a city in in the north of china uh baoding which is before is a province of hebei province so so i m now i m twenty four years old and i talk more like last year i got my master s degree in the university of uh optic", "src": "cs"}
+{"id": "cs-ZH-CN_U0011_S0_440", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0011_S0\\ZH-CN_U0011_S0_440.wav", "text": "well anyway so it s good to know you can work yourself out to catch yourself things", "src": "cs"}
+{"id": "cs-ZH-CN_U0028_S0_200", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0028_S0\\ZH-CN_U0028_S0_200.wav", "text": "啊那我们公司前啊有过这种活动那 i i joined a yoga class uh which is for free uh yeah our company uh paid those classes already so what what we need to do just to attend the class the yoga class on time each week but after i i joined the class for one or two weeks i i found i found it s difficult for me to", "src": "cs"}
+{"id": "cs-ZH-CN_U1043_S0_34", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1043_S0\\ZH-CN_U1043_S0_34.wav", "text": "i moved here like five days then we broke up", "src": "cs"}
+{"id": "cs-ZH-CN_U0053_S0_1045", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0053_S0\\ZH-CN_U0053_S0_1045.wav", "text": "and try try to recycle something", "src": "cs"}
+{"id": "cs-ZH-CN_U1009_S0_154", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1009_S0\\ZH-CN_U1009_S0_154.wav", "text": "然后 the big fan after the concert when the concert finished the big fans took took the 立牌 away and went went to the subway went to subway it s very funny and it s also 他会那天晚上那个他的事情被拍照然后被发到了", "src": "cs"}
+{"id": "cs-ZH-CN_U0020_S0_434", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0020_S0\\ZH-CN_U0020_S0_434.wav", "text": "嗯嗯我倒是没有嗯没有嗯轮滑的经历我是之前会去学习 skateboarding 嗯但是就是在我滑滑板的过程中我就经常受伤尤其是我的手臂那块嗯 you know sk skateboardingmaybe some extreme skaters they perform jumps spins flips 但是这些我一个都不能做就是哪怕是我在尝试去做一些比较简单的 flips 的时候我都很容易摔倒我就是手臂啊小臂那块儿就经常会有淤青这样", "src": "cs"}
+{"id": "cs-ZH-CN_U0080_S0_111", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0080_S0\\ZH-CN_U0080_S0_111.wav", "text": "你们的团队有 leader 吗就是会带大家一起 finish tasks 的人一般他们都很有领导力", "src": "cs"}
+{"id": "cs-ZH-CN_U0075_S0_48", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0075_S0\\ZH-CN_U0075_S0_48.wav", "text": "yeah i m truly 我当然 no 因为我在平常的 daily life 中会有关注他的一些生活的动态像是 like at the the weibo or the red book tiktok he often 他发送一些我们可以看到去关注到他的一些 story", "src": "cs"}
+{"id": "cs-ZH-CN_U1042_S0_11", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1042_S0\\ZH-CN_U1042_S0_11.wav", "text": "okay so which which university you re studying in", "src": "cs"}
+{"id": "cs-ZH-CN_U1078_S0_55", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1078_S0\\ZH-CN_U1078_S0_55.wav", "text": "所以你经常玩这些游戏 after class 或者说只是", "src": "cs"}
+{"id": "cs-ZH-CN_U1081_S0_25", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1081_S0\\ZH-CN_U1081_S0_25.wav", "text": "it s", "src": "cs"}
+{"id": "cs-ZH-CN_U1099_S0_14", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1099_S0\\ZH-CN_U1099_S0_14.wav", "text": "well i really enjoy reading i can get lost in the watch of books i enjoy reading different kinds of books but harry potter is my favorite one the story is long but i am interested in it harry was such a brave and clever boy that he dared to find against powerful enemies his z shipped scar and magical stick brought me into a magical world", "src": "cs"}
+{"id": "cs-ZH-CN_U2012_S0_124", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U2012_S0\\ZH-CN_U2012_S0_124.wav", "text": "i have listen so much about the k pop music and especially b t s their music and their dancing are so good they re so wonderful every time i listen then listen to them and every time i watch them it just made me full of energy", "src": "cs"}
+{"id": "cs-ZH-CN_U0101_S0_220", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0101_S0\\ZH-CN_U0101_S0_220.wav", "text": "yes and also i also do you heard about these sayings just like this maybe the young the child don t want their older parents know what happened maybe especially the sad or the maybe some bad things in their workplace so they don t want anything to tell them they", "src": "cs"}
+{"id": "cs-ZH-CN_U0002_S0_138", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0002_S0\\ZH-CN_U0002_S0_138.wav", "text": "wow p h d in germany i would say you could be pretty hard and i think yes i think it doesn t have a certain period of time that you have to learn have to actually graduate but", "src": "cs"}
+{"id": "cs-ZH-CN_U2013_S0_261", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U2013_S0\\ZH-CN_U2013_S0_261.wav", "text": "why i ve made a lots of friends in the club what about you", "src": "cs"}
+{"id": "cs-ZH-CN_U0040_S0_138", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0040_S0\\ZH-CN_U0040_S0_138.wav", "text": "i think people either chinese or english or american they are all the same but they just have different", "src": "cs"}
+{"id": "cs-ZH-CN_U0085_S0_66", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0085_S0\\ZH-CN_U0085_S0_66.wav", "text": "对对对 yes", "src": "cs"}
+{"id": "cs-ZH-CN_U1100_S0_93", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1100_S0\\ZH-CN_U1100_S0_93.wav", "text": "yeah that it s pretty good but sometimes it can be a little challenging with all the assignments and ex exams because i i really not interested in the learning because in in all in my class i often think anything anything anything wrong to", "src": "cs"}
+{"id": "cs-ZH-CN_U0011_S0_789", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0011_S0\\ZH-CN_U0011_S0_789.wav", "text": "also you can walk around the macau tower with your safety hardness you know where else also wanna try to", "src": "cs"}
+{"id": "cs-ZH-CN_U1029_S0_11", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1029_S0\\ZH-CN_U1029_S0_11.wav", "text": "yep", "src": "cs"}
+{"id": "cs-ZH-CN_U1089_S0_49", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1089_S0\\ZH-CN_U1089_S0_49.wav", "text": "polish by", "src": "cs"}
+{"id": "cs-ZH-CN_U1002_S0_384", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1002_S0\\ZH-CN_U1002_S0_384.wav", "text": "哦那你是在什么 school 呢", "src": "cs"}
+{"id": "cs-ZH-CN_U0037_S0_1013", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0037_S0\\ZH-CN_U0037_S0_1013.wav", "text": "but you know small sparkles of like you know clashes will randomly appear in the middle of a game which would probably happen like you know three or four times per forty minutes or so", "src": "cs"}
+{"id": "cs-ZH-CN_U0070_S0_487", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0070_S0\\ZH-CN_U0070_S0_487.wav", "text": "可能 change so quickly change so rapidly 可能说我们也不过就是隔了个二三十年", "src": "cs"}
+{"id": "cs-ZH-CN_U0002_S0_252", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0002_S0\\ZH-CN_U0002_S0_252.wav", "text": "有我很喜欢呃上海的 disneyland 他们最近开了一个新的 zootopia 的区域呃感觉建的特别地好", "src": "cs"}
+{"id": "cs-ZH-CN_U0095_S0_142", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0095_S0\\ZH-CN_U0095_S0_142.wav", "text": "对它是有原版的叫做 superwoman", "src": "cs"}
+{"id": "cs-ZH-CN_U0099_S0_87", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0099_S0\\ZH-CN_U0099_S0_87.wav", "text": "大四 and 考研 absolutely yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U1079_S0_8", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1079_S0\\ZH-CN_U1079_S0_8.wav", "text": "okay chilli what do you think about artificial intelligence", "src": "cs"}
+{"id": "cs-ZH-CN_U0040_S0_665", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0040_S0\\ZH-CN_U0040_S0_665.wav", "text": "yes", "src": "cs"}
+{"id": "cs-ZH-CN_U1072_S0_110", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1072_S0\\ZH-CN_U1072_S0_110.wav", "text": "你和你的 family 相处怎么样", "src": "cs"}
+{"id": "cs-ZH-CN_U0006_S0_853", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0006_S0\\ZH-CN_U0006_S0_853.wav", "text": "对对对对对对对对它已经就当时它的那种 saliva 就一直 dropping down 就是然后也像你说那种 foaming 就是吐白沫妈呀我觉得我下一秒可能就要失去它了我就就也没来得及做什么 x ray 医生说你这个赶紧打针吧它能不能活得过呃看就看今天晚上了所以第二天我跟我妈呃去去看它的时候去看它 if she 呃它是不是还 alive 的时候就非常紧张幸好幸好俺家小狗儿挺过来了", "src": "cs"}
+{"id": "cs-ZH-CN_U1010_S0_270", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1010_S0\\ZH-CN_U1010_S0_270.wav", "text": "have you ever used it", "src": "cs"}
+{"id": "cs-ZH-CN_U1063_S0_9", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1063_S0\\ZH-CN_U1063_S0_9.wav", "text": "oh maybe i would meal have some internship or maybe i will to participate some voluntary job for me to do this kind of job maybe okay i thinks we should know what we i want to do maybe you know as a master or translation or interpretation we may have to stay in the places or maybe to do other kind of things", "src": "cs"}
+{"id": "cs-ZH-CN_U0037_S0_430", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0037_S0\\ZH-CN_U0037_S0_430.wav", "text": "whatever just like college of art in general but and also i don t know any students who was was interested in debating so it s like impossible for me to set up a debate club but back in high school i did like almost like three years of debating because our school did have a debate club", "src": "cs"}
+{"id": "cs-ZH-CN_U0069_S0_255", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0069_S0\\ZH-CN_U0069_S0_255.wav", "text": "对我觉得你这个想法还是挺成熟的就是这样的因为我们就是所有这个我们叫叫 maintain our relationship with our contractor 这个就是得日复一日的去做就不可能是说等到了这个这个 project 要 start 了", "src": "cs"}
+{"id": "cs-ZH-CN_U0005_S0_739", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0005_S0\\ZH-CN_U0005_S0_739.wav", "text": "especially skiing", "src": "cs"}
+{"id": "cs-ZH-CN_U1035_S0_31", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1035_S0\\ZH-CN_U1035_S0_31.wav", "text": "grad", "src": "cs"}
+{"id": "cs-ZH-CN_U1061_S0_148", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1061_S0\\ZH-CN_U1061_S0_148.wav", "text": "我们学校之间学生之间都流传着一句话 a world a word i painful i gained 我付了学费我应该得的", "src": "cs"}
+{"id": "cs-ZH-CN_U0058_S0_403", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0058_S0\\ZH-CN_U0058_S0_403.wav", "text": "oh yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U0015_S0_553", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0015_S0\\ZH-CN_U0015_S0_553.wav", "text": "yes", "src": "cs"}
+{"id": "cs-ZH-CN_U1090_S0_189", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1090_S0\\ZH-CN_U1090_S0_189.wav", "text": "for giving me so much in inspiration i will continue think about it", "src": "cs"}
+{"id": "cs-ZH-CN_U0042_S0_767", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0042_S0\\ZH-CN_U0042_S0_767.wav", "text": "在工作的时候我的 supervisors", "src": "cs"}
+{"id": "cs-ZH-CN_U0041_S0_360", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0041_S0\\ZH-CN_U0041_S0_360.wav", "text": "i just i don t know the french so i don t know they are so so familiar it s so similar sorry", "src": "cs"}
+{"id": "cs-ZH-CN_U1062_S0_44", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1062_S0\\ZH-CN_U1062_S0_44.wav", "text": "对对对它好像以前是一个漫画然后后面是被改编成了一个 movie 然后它最后你你知道这个漫画的 writer 是谁吗", "src": "cs"}
+{"id": "cs-ZH-CN_U0069_S0_158", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0069_S0\\ZH-CN_U0069_S0_158.wav", "text": "对就是这样的就是一届比一届的这个 pressure 大我感觉现在的小朋友虽然比你低不了几届吧但是已经就是就是这个这个 pressure 已经在他们的这个 daily life 里时时刻刻的出现了还是不容易", "src": "cs"}
+{"id": "cs-ZH-CN_U0012_S0_951", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0012_S0\\ZH-CN_U0012_S0_951.wav", "text": "嗯对 high risky 我也不会比如说像那个蹦极我觉得我应该不会去尝试", "src": "cs"}
+{"id": "cs-ZH-CN_U0030_S0_347", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0030_S0\\ZH-CN_U0030_S0_347.wav", "text": "哦我是 e 人但是我的 e 的程度不高", "src": "cs"}
+{"id": "cs-ZH-CN_U2013_S0_118", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U2013_S0\\ZH-CN_U2013_S0_118.wav", "text": "once she tried to imitate a famous singer and made us all laugh", "src": "cs"}
+{"id": "cs-ZH-CN_U1061_S0_81", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1061_S0\\ZH-CN_U1061_S0_81.wav", "text": "他是用那个时间宝石然后进行倒流他当时拯救了这个世界", "src": "cs"}
+{"id": "cs-ZH-CN_U1062_S0_63", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1062_S0\\ZH-CN_U1062_S0_63.wav", "text": "yeah yeah yeah i know humor", "src": "cs"}
+{"id": "cs-ZH-CN_U0005_S0_928", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0005_S0\\ZH-CN_U0005_S0_928.wav", "text": "yeah but i i think uh cause i i have the time that uh in in in in my like uh", "src": "cs"}
+{"id": "cs-ZH-CN_U1076_S0_20", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1076_S0\\ZH-CN_U1076_S0_20.wav", "text": "english", "src": "cs"}
+{"id": "cs-ZH-CN_U0039_S0_273", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0039_S0\\ZH-CN_U0039_S0_273.wav", "text": "那姐就是你我我可能就之前我妈妈就是带过我去欧洲的一些国家就是可能我出国就去过欧洲的一些国家但是我感觉就是可能文化还是需要就是你自己真的去静下心来去体会但是我可能我们就是只报的这个旅行团就每个地方可能都走马观花的去看了一点就可能没有来得及就是我们就包括就是最好体会到这个饮食文化我们可能都没有很好的体会就我们可能到中午到晚上就拉到了一个中餐馆然后做中餐也很难吃然后就是一点都没有体会到饮食的文化就可能但是我感觉可能体呀体会的比较多的可能是就不同的这种建筑的建筑文化方面可能会体会的比较的多因为就毕竟就中中国和西方的建筑风格我感觉就是差异还是蛮大的", "src": "cs"}
+{"id": "cs-ZH-CN_U0095_S0_101", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0095_S0\\ZH-CN_U0095_S0_101.wav", "text": "so i would go to like ask my friends about their suggestions or advice so basically you know it s kind of hard for me to choose which is the best place to visit so", "src": "cs"}
+{"id": "cs-ZH-CN_U0020_S0_135", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0020_S0\\ZH-CN_U0020_S0_135.wav", "text": "so i will find them details in the story like the timeline and i will choose maybe this one has the 嗯", "src": "cs"}
+{"id": "cs-ZH-CN_U1015_S0_304", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1015_S0\\ZH-CN_U1015_S0_304.wav", "text": "对", "src": "cs"}
+{"id": "cs-ZH-CN_U0048_S0_393", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0048_S0\\ZH-CN_U0048_S0_393.wav", "text": "对真的超累而且我感觉我不是很会 deal with the relationship with a 部长啊还有学姐学学长那种", "src": "cs"}
+{"id": "cs-ZH-CN_U1041_S0_114", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1041_S0\\ZH-CN_U1041_S0_114.wav", "text": "yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U0037_S0_798", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0037_S0\\ZH-CN_U0037_S0_798.wav", "text": "but the the the easiest accessible i mean sport a k a workout that i can do is staircase climbing", "src": "cs"}
+{"id": "cs-ZH-CN_U2006_S0_136", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U2006_S0\\ZH-CN_U2006_S0_136.wav", "text": "be a teacher that can teach the students very good we should improve our knowledge and", "src": "cs"}
+{"id": "cs-ZH-CN_U0080_S0_51", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0080_S0\\ZH-CN_U0080_S0_51.wav", "text": "或者大概就是这些吧 what about you", "src": "cs"}
+{"id": "cs-ZH-CN_U1059_S0_127", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1059_S0\\ZH-CN_U1059_S0_127.wav", "text": "哦啊哈 okay 那我们", "src": "cs"}
+{"id": "cs-ZH-CN_U0056_S0_286", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0056_S0\\ZH-CN_U0056_S0_286.wav", "text": "yeah do you have any favorite movies favorite movies", "src": "cs"}
+{"id": "cs-ZH-CN_U1055_S0_11", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1055_S0\\ZH-CN_U1055_S0_11.wav", "text": "me too", "src": "cs"}
+{"id": "cs-ZH-CN_U0069_S0_162", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0069_S0\\ZH-CN_U0069_S0_162.wav", "text": "哦对那要看他们这个 major 是什么吧你有些 major 比如说就像像你学的这个汉语言文学不过你只是一个这个 post graduated 可能还不是很够吧感觉上我不太了解哈你是怎么看呢", "src": "cs"}
+{"id": "cs-ZH-CN_U1042_S0_129", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1042_S0\\ZH-CN_U1042_S0_129.wav", "text": "i see and think do you like watch some soccer game you mean i mean", "src": "cs"}
+{"id": "cs-ZH-CN_U1080_S0_47", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1080_S0\\ZH-CN_U1080_S0_47.wav", "text": "就是那个哆啦 a 梦它它这个系列就是让我感觉就是大雄他有一点点的懦弱但是呢就是我又能够理解他然后因为成年人他总是被要求非常多 be brave be decision", "src": "cs"}
+{"id": "cs-ZH-CN_U1027_S0_37", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1027_S0\\ZH-CN_U1027_S0_37.wav", "text": "其实我很喜欢你然后就是因为因为喜欢你所以我现在课上也很努力的去听然后她的这个话就让我非常的 happy maybe 对是的", "src": "cs"}
+{"id": "cs-ZH-CN_U1028_S0_141", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1028_S0\\ZH-CN_U1028_S0_141.wav", "text": "and i think in my wardrobe i need every style every style i want to have a try how about you", "src": "cs"}
+{"id": "cs-ZH-CN_U0003_S0_470", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0003_S0\\ZH-CN_U0003_S0_470.wav", "text": "no what what is this", "src": "cs"}
+{"id": "cs-ZH-CN_U0053_S0_576", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0053_S0\\ZH-CN_U0053_S0_576.wav", "text": "u b c u u b c 是不是 top 里面对 top 一百 top 几的里头", "src": "cs"}
+{"id": "cs-ZH-CN_U0038_S0_113", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0038_S0\\ZH-CN_U0038_S0_113.wav", "text": "so so can you speak some mongolia language", "src": "cs"}
+{"id": "cs-ZH-CN_U1062_S0_40", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1062_S0\\ZH-CN_U1062_S0_40.wav", "text": "yeah i like his seat too it is my dream in my childhood i always dream to be a superhero or be to help people and to have a superpower to do something different and other people can very or my father my mother can be proud of me to help people", "src": "cs"}
+{"id": "cs-ZH-CN_U0054_S0_802", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0054_S0\\ZH-CN_U0054_S0_802.wav", "text": "oh okay yeah i got it okay i got it", "src": "cs"}
+{"id": "cs-ZH-CN_U0040_S0_430", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0040_S0\\ZH-CN_U0040_S0_430.wav", "text": "i m bit afraid of cold so i went there in summer but if you don t mind you can go there in winter", "src": "cs"}
+{"id": "cs-ZH-CN_U2014_S0_247", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U2014_S0\\ZH-CN_U2014_S0_247.wav", "text": "maybe it is 不过我觉得 exam homework 还是太多了有时候真觉得 pressure 山大", "src": "cs"}
+{"id": "cs-ZH-CN_U1064_S0_26", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1064_S0\\ZH-CN_U1064_S0_26.wav", "text": "是的包括我总发现我们就是在一个状态处于久了之后我们就会对这个环境产生依赖感因为你在一个 environment 的待久了之后你就会发现你会跟这个环境同化掉了那举个例子我们就经常说近朱者赤近墨者黑嘛那所以如果你跟一群勤奋的人站在一起你也会变得非常 hard working", "src": "cs"}
+{"id": "cs-ZH-CN_U0029_S0_167", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0029_S0\\ZH-CN_U0029_S0_167.wav", "text": "okay uh so ah will you graduate this year", "src": "cs"}
+{"id": "cs-ZH-CN_U0080_S0_132", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0080_S0\\ZH-CN_U0080_S0_132.wav", "text": "因为非常因为这个 project 听起来就 difficult 所以 i think it s a long way to study in the work", "src": "cs"}
+{"id": "cs-ZH-CN_U0083_S0_178", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0083_S0\\ZH-CN_U0083_S0_178.wav", "text": "so you will have more energy to improve yourself", "src": "cs"}
+{"id": "cs-ZH-CN_U0020_S0_281", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0020_S0\\ZH-CN_U0020_S0_281.wav", "text": "well for me an important exam maybe there have many there have a bunch of important exams in my university like i want to have my", "src": "cs"}
+{"id": "cs-ZH-CN_U0047_S0_56", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0047_S0\\ZH-CN_U0047_S0_56.wav", "text": "所以老师他离开这个 meeting room 的时候没有去 dismiss the meeting room 吗", "src": "cs"}
+{"id": "cs-ZH-CN_U1049_S0_52", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1049_S0\\ZH-CN_U1049_S0_52.wav", "text": "what s your what s your favorite singer or music", "src": "cs"}
+{"id": "cs-ZH-CN_U0003_S0_341", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0003_S0\\ZH-CN_U0003_S0_341.wav", "text": "oh oh err that that yeah that is pretty good i i m not very good at err short distant running but err a fairly long distance running is um more suitable for me such as four hundred meters and or two hundred meters", "src": "cs"}
+{"id": "cs-ZH-CN_U1040_S0_266", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1040_S0\\ZH-CN_U1040_S0_266.wav", "text": "对趁早考不然再过几年就 forget 了", "src": "cs"}
+{"id": "cs-ZH-CN_U0052_S0_201", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0052_S0\\ZH-CN_U0052_S0_201.wav", "text": "交流 communication", "src": "cs"}
+{"id": "cs-ZH-CN_U1099_S0_15", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1099_S0\\ZH-CN_U1099_S0_15.wav", "text": "in fact defection story is so meaningful that i can learn a lot from it i think it s the best book i ve ever read", "src": "cs"}
+{"id": "cs-ZH-CN_U1013_S0_394", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1013_S0\\ZH-CN_U1013_S0_394.wav", "text": "然后你登录了之后呢就是你的照照片会自动的上传会自动的 update 然后 yeah yeah yeah 然后然后就上传到一个云端 like a cloud 就是你的你的照片都在那里然后就不会占用你本来 iphone 的内存了 content", "src": "cs"}
+{"id": "cs-ZH-CN_U1065_S0_54", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1065_S0\\ZH-CN_U1065_S0_54.wav", "text": "i think 成一个 qualified surgeon 也是非常难的你 first 你必须先取得一个非常高的学历", "src": "cs"}
+{"id": "cs-ZH-CN_U0097_S0_23", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0097_S0\\ZH-CN_U0097_S0_23.wav", "text": "yes it is one of the five mountains", "src": "cs"}
+{"id": "cs-ZH-CN_U0054_S0_930", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0054_S0\\ZH-CN_U0054_S0_930.wav", "text": "对尤其是 industry 方面的可能", "src": "cs"}
+{"id": "cs-ZH-CN_U0030_S0_665", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0030_S0\\ZH-CN_U0030_S0_665.wav", "text": "no my leg is good but i i don t want that s feeling of hard to breathe so i s ah seldom running at my at at at s um exercise", "src": "cs"}
+{"id": "cs-ZH-CN_U0011_S0_784", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0011_S0\\ZH-CN_U0011_S0_784.wav", "text": "the cause for me for me i would like to try different things you different time period cause", "src": "cs"}
+{"id": "cs-ZH-CN_U0070_S0_158", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0070_S0\\ZH-CN_U0070_S0_158.wav", "text": "yes", "src": "cs"}
+{"id": "cs-ZH-CN_U0004_S0_474", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0004_S0\\ZH-CN_U0004_S0_474.wav", "text": "反正我在我觉得在那个国内上那个 master 写这个 dissertation 就是很那个 miserable", "src": "cs"}
+{"id": "cs-ZH-CN_U1002_S0_470", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1002_S0\\ZH-CN_U1002_S0_470.wav", "text": "so have you heard about the disney breath weight in the country", "src": "cs"}
+{"id": "cs-ZH-CN_U1024_S0_169", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1024_S0\\ZH-CN_U1024_S0_169.wav", "text": "he is a singer", "src": "cs"}
+{"id": "cs-ZH-CN_U1081_S0_184", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1081_S0\\ZH-CN_U1081_S0_184.wav", "text": "毕业以后毕业以后肯定 teacher 是不会再管你了因为已经毕业但是在毕业之前会给到我们一些指导对在我们 graduate 之前会给我们一些指导就是讲我们要怎么样去 make 我们这个简历啊怎么样去找找对", "src": "cs"}
+{"id": "cs-ZH-CN_U0011_S0_770", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0011_S0\\ZH-CN_U0011_S0_770.wav", "text": "那那你不会觉得它非常的那个 danger 吗", "src": "cs"}
+{"id": "cs-ZH-CN_U0087_S0_172", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0087_S0\\ZH-CN_U0087_S0_172.wav", "text": "from the diet coke diet coke is the one without sugar", "src": "cs"}
+{"id": "cs-ZH-CN_U1089_S0_13", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1089_S0\\ZH-CN_U1089_S0_13.wav", "text": "university is cook", "src": "cs"}
+{"id": "cs-ZH-CN_U0095_S0_6", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0095_S0\\ZH-CN_U0095_S0_6.wav", "text": "行三土哥三土哥好行你你可以叫我乐天因为我就要你可以叫我天或者是英文名 valent 都行对", "src": "cs"}
+{"id": "cs-ZH-CN_U0001_S0_518", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0001_S0\\ZH-CN_U0001_S0_518.wav", "text": "but it seems like it s also hard to get an inter internship now because i especially you are in beijing and it s really competitive there are so many students want like seeking for job even they are in a different city", "src": "cs"}
+{"id": "cs-ZH-CN_U1051_S0_58", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1051_S0\\ZH-CN_U1051_S0_58.wav", "text": "对 in chengdu yeah there are not not so many inter international companies but in 在上海有很多这种 international 的 company", "src": "cs"}
+{"id": "cs-ZH-CN_U1013_S0_353", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1013_S0\\ZH-CN_U1013_S0_353.wav", "text": "yeah and i also think for these years the technology is really advanced right and actually we use mobile and we use electric cars more and more than ever before and so do you like to use social media like wechat like instagram like facebook so do you like like them", "src": "cs"}
+{"id": "cs-ZH-CN_U0041_S0_718", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0041_S0\\ZH-CN_U0041_S0_718.wav", "text": "yeah i i think so", "src": "cs"}
+{"id": "cs-ZH-CN_U1079_S0_48", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1079_S0\\ZH-CN_U1079_S0_48.wav", "text": "i like i like spicing", "src": "cs"}
+{"id": "cs-ZH-CN_U0051_S0_101", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0051_S0\\ZH-CN_U0051_S0_101.wav", "text": "you will have a try", "src": "cs"}
+{"id": "cs-ZH-CN_U0039_S0_322", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0039_S0\\ZH-CN_U0039_S0_322.wav", "text": "but 就是 but you need to like clime down with your like back down 就是你可就是你需要先倒下去然后用就是用后背就是后背着地的姿势一点点往下放 but i really scared of height 然后就是老师就是说你们肯定就 the the rope is really safe 他说什么这个绳子可以来支撑 for 一 a ton of weight 可能它支撑它可以支撑一吨的这个重量其实我这个体重肯定是绰绰有余的他说你就放心往下走 but i just can t i i i i i just couldn t let let go 我就我就死都不放手就就就肯定不放手那个栏杆然后老师你就是说 you just let go 然后我就不听不听我就还是扒着那个栏杆死不松手我就一直在扒在那然后最后 i find it got down 然然后老师让我再来一遍然后我说老师不了然后跑了就觉得非常害怕", "src": "cs"}
+{"id": "cs-ZH-CN_U1051_S0_14", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1051_S0\\ZH-CN_U1051_S0_14.wav", "text": "yes i like travel but i ve never been to jiangxi from now on", "src": "cs"}
+{"id": "cs-ZH-CN_U0101_S0_212", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0101_S0\\ZH-CN_U0101_S0_212.wav", "text": "yes maybe so i have observe so many people and families and in their families chinese especially the chinese children i think and maybe some adults is is the same they they want they don t want to tell the things happen what happened in the whole day", "src": "cs"}
+{"id": "cs-ZH-CN_U0028_S0_161", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0028_S0\\ZH-CN_U0028_S0_161.wav", "text": "i i i need to keep keep working hard because i want to get higher salary and keep this stable job yeah because", "src": "cs"}
+{"id": "cs-ZH-CN_U0047_S0_305", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0047_S0\\ZH-CN_U0047_S0_305.wav", "text": "yeah sometimes it will give you the sense of boredom so what s your second foreign language i think every english major ought to learn a second foreign language", "src": "cs"}
+{"id": "cs-ZH-CN_U0005_S0_897", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0005_S0\\ZH-CN_U0005_S0_897.wav", "text": "yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U0021_S0_507", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0021_S0\\ZH-CN_U0021_S0_507.wav", "text": "well in", "src": "cs"}
+{"id": "cs-ZH-CN_U0053_S0_643", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0053_S0\\ZH-CN_U0053_S0_643.wav", "text": "就比如说某个什么文学作某个某个什么中文思想家或者说什么作者他的其他作品或者是什么 history events that", "src": "cs"}
+{"id": "cs-ZH-CN_U1066_S0_19", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1066_S0\\ZH-CN_U1066_S0_19.wav", "text": "surely i must earn", "src": "cs"}
+{"id": "cs-ZH-CN_U0071_S0_76", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0071_S0\\ZH-CN_U0071_S0_76.wav", "text": "从儿童六一儿童节去表演到老年人六七十岁的大妈也在那里表演所以然后那个 art school 前面就是一个非常大的像雕塑一样的大鼓然后每次我有时候散步走到前面我都在那里敲会觉得挺有意思的", "src": "cs"}
+{"id": "cs-ZH-CN_U0003_S0_126", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0003_S0\\ZH-CN_U0003_S0_126.wav", "text": "确确实是这样感觉最好的 friend 还是初中小学的那一批感觉上大学大家都是 partner 然后一起做一下 teamwork 一起做个 presentation 这种的感觉其实做完了 presentation 做完 teamwork 大家也就又变成普通的 classmate 你说不上你跟谁是 friend 吧我觉得", "src": "cs"}
+{"id": "cs-ZH-CN_U1023_S0_39", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1023_S0\\ZH-CN_U1023_S0_39.wav", "text": "所以你喜欢 take pictures", "src": "cs"}
+{"id": "cs-ZH-CN_U0041_S0_1006", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0041_S0\\ZH-CN_U0041_S0_1006.wav", "text": "skateboard 我学了大概 one month to 去可以正常的滑行和 turn left or turn right 然后做技巧的话我大概 learned two months maybe 去做一些技巧叫 flip and ollie 这是一些基本的滑板 skill", "src": "cs"}
+{"id": "cs-ZH-CN_U0037_S0_458", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0037_S0\\ZH-CN_U0037_S0_458.wav", "text": "like i started up my own business after i graduate what my work didn t evolve in debating as well so yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U1029_S0_83", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1029_S0\\ZH-CN_U1029_S0_83.wav", "text": "that s it", "src": "cs"}
+{"id": "cs-ZH-CN_U1040_S0_274", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1040_S0\\ZH-CN_U1040_S0_274.wav", "text": "他是一个 little hobby", "src": "cs"}
+{"id": "cs-ZH-CN_U1056_S0_28", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1056_S0\\ZH-CN_U1056_S0_28.wav", "text": "sometimes i want to have some chance to yes to fill my time", "src": "cs"}
+{"id": "cs-ZH-CN_U0099_S0_216", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0099_S0\\ZH-CN_U0099_S0_216.wav", "text": "yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U1102_S0_196", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1102_S0\\ZH-CN_U1102_S0_196.wav", "text": "to recited to her", "src": "cs"}
+{"id": "cs-ZH-CN_U1040_S0_47", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1040_S0\\ZH-CN_U1040_S0_47.wav", "text": "sichuan s and hunan s food is very spicy i think", "src": "cs"}
+{"id": "cs-ZH-CN_U1045_S0_116", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1045_S0\\ZH-CN_U1045_S0_116.wav", "text": "we married with each other 去年的时候对嗯", "src": "cs"}
+{"id": "cs-ZH-CN_U0011_S0_539", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0011_S0\\ZH-CN_U0011_S0_539.wav", "text": "that s that s pretty much my opinion", "src": "cs"}
+{"id": "cs-ZH-CN_U1047_S0_111", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1047_S0\\ZH-CN_U1047_S0_111.wav", "text": "好我们现在聊聊一下这个职业规划 so hi let s talk about the job and career anything you like talk about", "src": "cs"}
+{"id": "cs-ZH-CN_U0019_S0_67", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0019_S0\\ZH-CN_U0019_S0_67.wav", "text": "hmm but i think it s hmm no there s no need to worry too much uh hmm because uh nowadays and we often say it s hard to find a job but but i i i think it s not to find a it s not difficult to find a job it s a difficult to find a suitable job um", "src": "cs"}
+{"id": "cs-ZH-CN_U0012_S0_277", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0012_S0\\ZH-CN_U0012_S0_277.wav", "text": "嗯嗯嗯是", "src": "cs"}
+{"id": "cs-ZH-CN_U0051_S0_435", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0051_S0\\ZH-CN_U0051_S0_435.wav", "text": "是的那你刚才提到你很喜欢 swimming 你会拿哪些就是姿势呢", "src": "cs"}
+{"id": "cs-ZH-CN_U1043_S0_91", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1043_S0\\ZH-CN_U1043_S0_91.wav", "text": "然后我们就是分手那天他跟我说 there s old saying in china", "src": "cs"}
+{"id": "cs-ZH-CN_U1040_S0_206", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1040_S0\\ZH-CN_U1040_S0_206.wav", "text": "yes he s he has the she she 哦不 he has a good in imagination", "src": "cs"}
+{"id": "cs-ZH-CN_U1010_S0_48", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1010_S0\\ZH-CN_U1010_S0_48.wav", "text": "好的好的 my my roommates went to 青城山这个五一然后 she told me there 人挤人前脚跟跟着后脚跟都是 so maybe so i will find a weekdays to go to 青城山去避开人流", "src": "cs"}
+{"id": "cs-ZH-CN_U0040_S0_155", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0040_S0\\ZH-CN_U0040_S0_155.wav", "text": "我一般就跟大概大部分其实还是跟中国人在一起除了就是 study 啊 presentation 啊这些偶尔就是在课上会接触其实私下里还是中国人跟中国人玩儿外国人跟外国人玩儿 very little people 就是就可以打入到他们本国人的内部尤其是 i study my i get my master screen 因为国外的这个英国的这硕士时间比较短平均是一年半 so you don t have so much enough time to to to me new a native speakers 有一些是会在寄宿寄宿的话会认识一些当地的人然后我们都是 writer house 或者是 apartment", "src": "cs"}
+{"id": "cs-ZH-CN_U0054_S0_182", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0054_S0\\ZH-CN_U0054_S0_182.wav", "text": "对 but 就是只是那样就没有后续了", "src": "cs"}
+{"id": "cs-ZH-CN_U0041_S0_689", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0041_S0\\ZH-CN_U0041_S0_689.wav", "text": "yes we have the the similar err certificate set with same with you like the would how to say that is c e not c e t for is the pro professional four level and the six level eight level you know that the english", "src": "cs"}
+{"id": "cs-ZH-CN_U0038_S0_284", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0038_S0\\ZH-CN_U0038_S0_284.wav", "text": "i thought it would be much more expensive i thought it would be like a thousand yuan or something", "src": "cs"}
+{"id": "cs-ZH-CN_U0053_S0_709", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0053_S0\\ZH-CN_U0053_S0_709.wav", "text": "chemical it s a challenge one for me it s it s challenge able for me and also i m not that good at biology but not too bad neither neither too good", "src": "cs"}
+{"id": "cs-ZH-CN_U1040_S0_28", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1040_S0\\ZH-CN_U1040_S0_28.wav", "text": "yes and how how how s you what s your favourite singer", "src": "cs"}
+{"id": "cs-ZH-CN_U0053_S0_221", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0053_S0\\ZH-CN_U0053_S0_221.wav", "text": "对这个就有点像怎么说一个 basic hobby 一样好像每个人都会一点不是这个就是那个", "src": "cs"}
+{"id": "cs-ZH-CN_U1048_S0_86", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1048_S0\\ZH-CN_U1048_S0_86.wav", "text": "我的在我的生活中还是有很多 interests 我想去 talked 比如说去听 life 我喜欢很多很多的 band 然后喜欢 rock r m b 还有其他很多很多的音乐的 style", "src": "cs"}
+{"id": "cs-ZH-CN_U1068_S0_263", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1068_S0\\ZH-CN_U1068_S0_263.wav", "text": "oh i got it i got you that s means you just walk with your friend and you can just chat with them and even if you didn t say something you can enjoy the sceneries about about you so you ll never feel bored around along the way right", "src": "cs"}
+{"id": "cs-ZH-CN_U0052_S0_78", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0052_S0\\ZH-CN_U0052_S0_78.wav", "text": "啊 you you will 为所有的过程都是你一个人自己完成包括像因为 i i don t know 具体的过程就是冲咖啡的具体过程", "src": "cs"}
+{"id": "cs-ZH-CN_U1030_S0_176", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1030_S0\\ZH-CN_U1030_S0_176.wav", "text": "yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U0011_S0_85", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0011_S0\\ZH-CN_U0011_S0_85.wav", "text": "uh six grade perfect", "src": "cs"}
+{"id": "cs-ZH-CN_U0037_S0_287", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0037_S0\\ZH-CN_U0037_S0_287.wav", "text": "software for a mac the right slides i can t remember what s called", "src": "cs"}
+{"id": "cs-ZH-CN_U1063_S0_54", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1063_S0\\ZH-CN_U1063_S0_54.wav", "text": "有有有我有一个老师啊他是我的 neighbor 然后他带我做了很多那种 project 因为他是湖南 university 的嘛然后他有一些那种 resource 或者一些就是 miss some have some relationship 嘛所以我们去了那个长沙海关啊还有去了一些很多各种各样 different kind of places 然后我们做那种 survey 然后我们就了解他们需要什么样的 language program", "src": "cs"}
+{"id": "cs-ZH-CN_U0045_S0_149", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0045_S0\\ZH-CN_U0045_S0_149.wav", "text": "所以可能我们要肯定教育对于普及科技对于普及普及教育的作用但同时也没法否认它是无可替代人类教师的也是无可替代人与人的面对面交流和各种语言和身体互动的我觉得这个是也是一个很重要的点然后我我其实刚刚还想到就是这个我想起来当时疫情的时候当时有很大很很大一部分城市吧我觉得在都是在在那个 online classes 和 offline classes 不断的切换的就是在在这个 situation 下面我觉得其实我们还是可以 discover 那个 technology 对于这种 enhance access to education fraud 的强大用的", "src": "cs"}
+{"id": "cs-ZH-CN_U1082_S0_34", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1082_S0\\ZH-CN_U1082_S0_34.wav", "text": "对所以他希望我们多吃 vegetables 你有什么很喜欢吃的蔬菜吗", "src": "cs"}
+{"id": "cs-ZH-CN_U1068_S0_99", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1068_S0\\ZH-CN_U1068_S0_99.wav", "text": "so our first topic is the entertainment and culture yeah i just want to ask you what s your favorite movie yeah", "src": "cs"}
+{"id": "cs-ZH-CN_U0079_S0_140", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0079_S0\\ZH-CN_U0079_S0_140.wav", "text": "audience you know it the activity usually have a large scale so do you get to lost", "src": "cs"}
+{"id": "cs-ZH-CN_U1071_S0_347", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1071_S0\\ZH-CN_U1071_S0_347.wav", "text": "就装修比较比较 old 还是", "src": "cs"}
+{"id": "cs-ZH-CN_U1033_S0_20", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1033_S0\\ZH-CN_U1033_S0_20.wav", "text": "i like loving stories which is moving which is touching and i always be touched because i am i m", "src": "cs"}
+{"id": "cs-ZH-CN_U1066_S0_47", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1066_S0\\ZH-CN_U1066_S0_47.wav", "text": "i will graduate from my college in the summer", "src": "cs"}
+{"id": "cs-ZH-CN_U0046_S0_97", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0046_S0\\ZH-CN_U0046_S0_97.wav", "text": "to play a ball game err together with my team and maybe i can become um a friend with those people in the later life so those opportunities like maybe playing sports and maybe participate in different activities you can get along with so many strangers and i ll got more closer err friendship or relationship yeah so yeah i think that is a very useful way to socialize with other stranger or unfamiliar people in nowadays our social life lifestyles", "src": "cs"}
+{"id": "cs-ZH-CN_U0002_S0_468", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0002_S0\\ZH-CN_U0002_S0_468.wav", "text": "oh really so though have professor give you the topic", "src": "cs"}
+{"id": "cs-ZH-CN_U0004_S0_717", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0004_S0\\ZH-CN_U0004_S0_717.wav", "text": "然后我最喜欢的 sport 是呃 running", "src": "cs"}
+{"id": "cs-ZH-CN_U1072_S0_277", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1072_S0\\ZH-CN_U1072_S0_277.wav", "text": "so so so what s the final was the final and you final pass this this this class", "src": "cs"}
+{"id": "cs-ZH-CN_U0053_S0_483", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0053_S0\\ZH-CN_U0053_S0_483.wav", "text": "yeah yeah you need have a", "src": "cs"}
+{"id": "cs-ZH-CN_U1047_S0_132", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1047_S0\\ZH-CN_U1047_S0_132.wav", "text": "you know you you sell things to people i open the online store", "src": "cs"}
+{"id": "cs-ZH-CN_U0052_S0_398", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0052_S0\\ZH-CN_U0052_S0_398.wav", "text": "对而且我真的觉得这项运动是非常的非常非常的苦它这跟其他那种比起来比如说 run 啊或者说 swimming 啊或者说各种的 boss 那真的是而且它它不需要借助几乎是没有什么需要什么 towards 不想求啊需要 bias 或者说别的就可以直接直接授给其他人", "src": "cs"}
+{"id": "cs-ZH-CN_U0011_S0_164", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0011_S0\\ZH-CN_U0011_S0_164.wav", "text": "okay 这个所以说你现在就平时还经经常会去跳吧就是", "src": "cs"}
+{"id": "cs-ZH-CN_U1077_S0_196", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1077_S0\\ZH-CN_U1077_S0_196.wav", "text": "i i can", "src": "cs"}
+{"id": "cs-ZH-CN_U0016_S0_297", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0016_S0\\ZH-CN_U0016_S0_297.wav", "text": "哦我觉得其实是有的比如说像以前 high school 的时候我们都是不能用 smartphone 嘛但当时主要就是 paper 用 paper 来记录一些东西然后我在上大学的嗯一开始也是更习惯于用 paper 去 mark 一些东西的但是嗯后来就发现其实用 computer 会更加的 convenient", "src": "cs"}
+{"id": "cs-ZH-CN_U0054_S0_935", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0054_S0\\ZH-CN_U0054_S0_935.wav", "text": "yeah they made a lot of pollution they release the gases were waste like to the to the ocean to the river lakes and", "src": "cs"}
+{"id": "cs-ZH-CN_U0016_S0_508", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0016_S0\\ZH-CN_U0016_S0_508.wav", "text": "um so even after work i will i will read the the news ah um the news in the group chats so i can get um the include exclusive news you know so in my spare time i won t just like mute the um the news", "src": "cs"}
+{"id": "cs-ZH-CN_U1015_S0_372", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1015_S0\\ZH-CN_U1015_S0_372.wav", "text": "okay watermelon in summer is the best choice i like it too and i also like strawberries about for fruit", "src": "cs"}
+{"id": "cs-ZH-CN_U1050_S0_71", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U1050_S0\\ZH-CN_U1050_S0_71.wav", "text": "然后这就是然后就是关于她们长达 four forty years 的一个友情的一个故事", "src": "cs"}
+{"id": "cs-ZH-CN_U0030_S0_268", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0030_S0\\ZH-CN_U0030_S0_268.wav", "text": "teams 不是 q q 的一个产物吗", "src": "cs"}
+{"id": "cs-ZH-CN_U0055_S0_523", "wav": "D:\\Study\\asr-test\\cs-dialogue\\short_wav\\short_wav\\WAVE\\C0\\ZH-CN_U0055_S0\\ZH-CN_U0055_S0_523.wav", "text": "嗯对是我当时在家的时候她也就每天她要运动的时候然后她就会叫上我然后我俩就 together anyway exercise together 我就觉得还挺好的", "src": "cs"}

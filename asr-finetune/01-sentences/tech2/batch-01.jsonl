@@ -1,0 +1,120 @@
+{"id":"tech2-lora-01","term":"lora","read_mode":"word","text_tts":"我用 lora 微调过一版语音模型。","text_label":"我用lora微调过一版语音模型"}
+{"id":"tech2-lora-02","term":"lora","read_mode":"word","text_tts":"lora 的秩设成八还是十六，得试。","text_label":"lora的秩设成八还是十六得试"}
+{"id":"tech2-lora-03","term":"lora","read_mode":"word","text_tts":"这次 lora 只训了注意力层。","text_label":"这次lora只训了注意力层"}
+{"id":"tech2-lora-04","term":"lora","read_mode":"word","text_tts":"你看这个 lora 的 loss 降得挺稳。","text_label":"你看这个lora的loss降得挺稳"}
+{"id":"tech2-lora-05","term":"lora","read_mode":"word","text_tts":"全量微调太贵，先上 lora。","text_label":"全量微调太贵先上lora"}
+{"id":"tech2-lora-06","term":"lora","read_mode":"word","text_tts":"lora 合并回主模型以后还能用。","text_label":"lora合并回主模型以后还能用"}
+{"id":"tech2-lora-07","term":"lora","read_mode":"word","text_tts":"我问你 lora 和 qlora 差在哪。","text_label":"我问你lora和qlora差在哪"}
+{"id":"tech2-lora-08","term":"lora","read_mode":"word","text_tts":"lora 的权重文件才几十兆。","text_label":"lora的权重文件才几十兆"}
+{"id":"tech2-lora-09","term":"lora","read_mode":"word","text_tts":"上次 lora 训完反而把普通话忘了。","text_label":"上次lora训完反而把普通话忘了"}
+{"id":"tech2-lora-10","term":"lora","read_mode":"word","text_tts":"这个 lora 的 rank 是不是调小了。","text_label":"这个lora的rank是不是调小了"}
+{"id":"tech2-lora-11","term":"lora","read_mode":"word","text_tts":"用 lora 的话显存能省一半多。","text_label":"用lora的话显存能省一半多"}
+{"id":"tech2-lora-12","term":"lora","read_mode":"word","text_tts":"lora 的 target modules 要选对。","text_label":"lora的targetmodules要选对"}
+{"id":"tech2-lora-13","term":"lora","read_mode":"word","text_tts":"我准备把 lora 挂到 whisper 上试。","text_label":"我准备把lora挂到whisper上试"}
+{"id":"tech2-lora-14","term":"lora","read_mode":"word","text_tts":"lora 训了三个 epoch 就过拟合了。","text_label":"lora训了三个epoch就过拟合了"}
+{"id":"tech2-lora-15","term":"lora","read_mode":"word","text_tts":"lora 的 alpha 和 rank 得一起看。","text_label":"lora的alpha和rank得一起看"}
+{"id":"tech2-lora-16","term":"lora","read_mode":"word","text_tts":"你把 lora 的配置贴出来我看看。","text_label":"你把lora的配置贴出来我看看"}
+{"id":"tech2-lora-17","term":"lora","read_mode":"word","text_tts":"这次 lora 用的学习率是二乘以十的负四。","text_label":"这次lora用的学习率是二乘以十的负四"}
+{"id":"tech2-lora-18","term":"lora","read_mode":"word","text_tts":"lora 微调以后快词识别准了一些。","text_label":"lora微调以后快词识别准了一些"}
+{"id":"tech2-lora-19","term":"lora","read_mode":"word","text_tts":"听说 lora 在小数据上容易崩。","text_label":"听说lora在小数据上容易崩"}
+{"id":"tech2-lora-20","term":"lora","read_mode":"word","text_tts":"lora 的 adapter 能不能同时挂多个。","text_label":"lora的adapter能不能同时挂多个"}
+{"id":"tech2-lora-21","term":"lora","read_mode":"word","text_tts":"我把两个 lora 合并成一个了。","text_label":"我把两个lora合并成一个了"}
+{"id":"tech2-lora-22","term":"lora","read_mode":"word","text_tts":"lora 的训练速度比全参快很多。","text_label":"lora的训练速度比全参快很多"}
+{"id":"tech2-lora-23","term":"lora","read_mode":"word","text_tts":"这个 lora 是在中文数据上训的。","text_label":"这个lora是在中文数据上训的"}
+{"id":"tech2-lora-24","term":"lora","read_mode":"word","text_tts":"lora 只改低秩矩阵，不动原权重。","text_label":"lora只改低秩矩阵不动原权重"}
+{"id":"tech2-lora-25","term":"lora","read_mode":"word","text_tts":"用 lora 做领域适配挺划算。","text_label":"用lora做领域适配挺划算"}
+{"id":"tech2-lora-26","term":"lora","read_mode":"word","text_tts":"lora 的 dropout 设成零点零五。","text_label":"lora的dropout设成零点零五"}
+{"id":"tech2-lora-27","term":"lora","read_mode":"word","text_tts":"你帮我看看 lora 的初始化对不对。","text_label":"你帮我看看lora的初始化对不对"}
+{"id":"tech2-lora-28","term":"lora","read_mode":"word","text_tts":"lora 训完要评测三套才知道行不行。","text_label":"lora训完要评测三套才知道行不行"}
+{"id":"tech2-lora-29","term":"lora","read_mode":"word","text_tts":"我想比较 lora 和全量微调的效果。","text_label":"我想比较lora和全量微调的效果"}
+{"id":"tech2-lora-30","term":"lora","read_mode":"word","text_tts":"lora 的保存间隔设多少合适。","text_label":"lora的保存间隔设多少合适"}
+{"id":"tech2-lora-31","term":"lora","read_mode":"word","text_tts":"这个项目里 lora 用在语音识别上。","text_label":"这个项目里lora用在语音识别上"}
+{"id":"tech2-lora-32","term":"lora","read_mode":"word","text_tts":"先做个 lora 基线，再谈别的。","text_label":"先做个lora基线再谈别的"}
+{"id":"tech2-lora-33","term":"lora","read_mode":"word","text_tts":"lora 用几百条数据也能训。","text_label":"lora用几百条数据也能训"}
+{"id":"tech2-lora-34","term":"lora","read_mode":"word","text_tts":"我的 lora 是不是没加载上。","text_label":"我的lora是不是没加载上"}
+{"id":"tech2-lora-35","term":"lora","read_mode":"word","text_tts":"lora 的推理速度基本不受影响。","text_label":"lora的推理速度基本不受影响"}
+{"id":"tech2-lora-36","term":"lora","read_mode":"word","text_tts":"把 lora 和主模型分开存更好管。","text_label":"把lora和主模型分开存更好管"}
+{"id":"tech2-lora-37","term":"lora","read_mode":"word","text_tts":"上次那个 lora 训到一半显卡爆了。","text_label":"上次那个lora训到一半显卡爆了"}
+{"id":"tech2-lora-38","term":"lora","read_mode":"word","text_tts":"lora 的合并脚本要用对参数。","text_label":"lora的合并脚本要用对参数"}
+{"id":"tech2-lora-39","term":"lora","read_mode":"word","text_tts":"我在 lora 里加了个新的 token。","text_label":"我在lora里加了个新的token"}
+{"id":"tech2-lora-40","term":"lora","read_mode":"word","text_tts":"这个 lora 是不是训偏了。","text_label":"这个lora是不是训偏了"}
+{"id":"tech2-sft-01","term":"sft","read_mode":"letters","text_tts":"sft 就是用标注好的对话做监督微调。","text_label":"sft就是用标注好的对话做监督微调"}
+{"id":"tech2-sft-02","term":"sft","read_mode":"letters","text_tts":"这轮 sft 的数据我挑了两千条。","text_label":"这轮sft的数据我挑了两千条"}
+{"id":"tech2-sft-03","term":"sft","read_mode":"letters","text_tts":"训练日志里 sft 的 loss 一直卡在零点八。","text_label":"训练日志里sft的loss一直卡在零点八"}
+{"id":"tech2-sft-04","term":"sft","read_mode":"letters","text_tts":"先做 sft 再做 rlhf 是常见顺序。","text_label":"先做sft再做rlhf是常见顺序"}
+{"id":"tech2-sft-05","term":"sft","read_mode":"letters","text_tts":"你这个 sft 数据质量太差了。","text_label":"你这个sft数据质量太差了"}
+{"id":"tech2-sft-06","term":"sft","read_mode":"letters","text_tts":"这一步 sft 阶段不用强化学习那套。","text_label":"这一步sft阶段不用强化学习那套"}
+{"id":"tech2-sft-07","term":"sft","read_mode":"letters","text_tts":"我把 sft 的轮数从三改到五。","text_label":"我把sft的轮数从三改到五"}
+{"id":"tech2-sft-08","term":"sft","read_mode":"letters","text_tts":"sft 以后模型的回答更听话了。","text_label":"sft以后模型的回答更听话了"}
+{"id":"tech2-sft-09","term":"sft","read_mode":"letters","text_tts":"这条 sft 样本的标签写错了。","text_label":"这条sft样本的标签写错了"}
+{"id":"tech2-sft-10","term":"sft","read_mode":"letters","text_tts":"另外 sft 的数据格式要跟模板对齐。","text_label":"另外sft的数据格式要跟模板对齐"}
+{"id":"tech2-sft-11","term":"sft","read_mode":"letters","text_tts":"为啥 sft 完还老说不知道。","text_label":"为啥sft完还老说不知道"}
+{"id":"tech2-sft-12","term":"sft","read_mode":"letters","text_tts":"昨天 sft 的 batch size 开到了十六。","text_label":"昨天sft的batchsize开到了十六"}
+{"id":"tech2-sft-13","term":"sft","read_mode":"letters","text_tts":"我们组的 sft 数据是自己标的。","text_label":"我们组的sft数据是自己标的"}
+{"id":"tech2-sft-14","term":"sft","read_mode":"letters","text_tts":"sft 只学格式，学不了推理。","text_label":"sft只学格式学不了推理"}
+{"id":"tech2-sft-15","term":"sft","read_mode":"letters","text_tts":"你这个 sft 数据集有没有去重。","text_label":"你这个sft数据集有没有去重"}
+{"id":"tech2-sft-16","term":"sft","read_mode":"letters","text_tts":"sft 的样本里混进了测试集。","text_label":"sft的样本里混进了测试集"}
+{"id":"tech2-sft-17","term":"sft","read_mode":"letters","text_tts":"本质上 sft 和预训练的目标函数不一样。","text_label":"本质上sft和预训练的目标函数不一样"}
+{"id":"tech2-sft-18","term":"sft","read_mode":"letters","text_tts":"sft 用的学习率要比预训练小。","text_label":"sft用的学习率要比预训练小"}
+{"id":"tech2-sft-19","term":"sft","read_mode":"letters","text_tts":"我跑完 sft 就开始评测。","text_label":"我跑完sft就开始评测"}
+{"id":"tech2-sft-20","term":"sft","read_mode":"letters","text_tts":"sft 的对话长度要截断到两千 token。","text_label":"sft的对话长度要截断到两千token"}
+{"id":"tech2-sft-21","term":"sft","read_mode":"letters","text_tts":"这个 sft 模型在长问题上容易崩。","text_label":"这个sft模型在长问题上容易崩"}
+{"id":"tech2-sft-22","term":"sft","read_mode":"letters","text_tts":"sft 的数据要覆盖各种问法。","text_label":"sft的数据要覆盖各种问法"}
+{"id":"tech2-sft-23","term":"sft","read_mode":"letters","text_tts":"你上次说的 sft 我记下了。","text_label":"你上次说的sft我记下了"}
+{"id":"tech2-sft-24","term":"sft","read_mode":"letters","text_tts":"sft 以后语气变得太正式了。","text_label":"sft以后语气变得太正式了"}
+{"id":"tech2-sft-25","term":"sft","read_mode":"letters","text_tts":"sft 的数据里不能有重复答案。","text_label":"sft的数据里不能有重复答案"}
+{"id":"tech2-sft-26","term":"sft","read_mode":"letters","text_tts":"先拿小模型验证 sft 流程。","text_label":"先拿小模型验证sft流程"}
+{"id":"tech2-sft-27","term":"sft","read_mode":"letters","text_tts":"sft 完的模型再上 dpo 试试。","text_label":"sft完的模型再上dpo试试"}
+{"id":"tech2-sft-28","term":"sft","read_mode":"letters","text_tts":"你这版 sft 是不是训过头了。","text_label":"你这版sft是不是训过头了"}
+{"id":"tech2-sft-29","term":"sft","read_mode":"letters","text_tts":"sft 的验证集要单独留出来。","text_label":"sft的验证集要单独留出来"}
+{"id":"tech2-sft-30","term":"sft","read_mode":"letters","text_tts":"sft 样本里的 system 提示要统一。","text_label":"sft样本里的system提示要统一"}
+{"id":"tech2-sft-31","term":"sft","read_mode":"letters","text_tts":"我把 sft 的 lora 挂上去试了。","text_label":"我把sft的lora挂上去试了"}
+{"id":"tech2-sft-32","term":"sft","read_mode":"letters","text_tts":"sft 数据不够就先合成一批。","text_label":"sft数据不够就先合成一批"}
+{"id":"tech2-sft-33","term":"sft","read_mode":"letters","text_tts":"sft 的回复长度分布要统计。","text_label":"sft的回复长度分布要统计"}
+{"id":"tech2-sft-34","term":"sft","read_mode":"letters","text_tts":"sft 完还能不能保留原来的能力。","text_label":"sft完还能不能保留原来的能力"}
+{"id":"tech2-sft-35","term":"sft","read_mode":"letters","text_tts":"这个 sft 数据里中英文混着。","text_label":"这个sft数据里中英文混着"}
+{"id":"tech2-sft-36","term":"sft","read_mode":"letters","text_tts":"sft 的损失曲线看着不太对。","text_label":"sft的损失曲线看着不太对"}
+{"id":"tech2-sft-37","term":"sft","read_mode":"letters","text_tts":"我们用 sft 做了一版客服模型。","text_label":"我们用sft做了一版客服模型"}
+{"id":"tech2-sft-38","term":"sft","read_mode":"letters","text_tts":"sft 只用了单卡跑了一晚上。","text_label":"sft只用了单卡跑了一晚上"}
+{"id":"tech2-sft-39","term":"sft","read_mode":"letters","text_tts":"sft 的数据要按任务分桶。","text_label":"sft的数据要按任务分桶"}
+{"id":"tech2-sft-40","term":"sft","read_mode":"letters","text_tts":"这版 sft 比上一版差在哪。","text_label":"这版sft比上一版差在哪"}
+{"id":"tech2-rlhf-01","term":"rlhf","read_mode":"letters","text_tts":"rlhf 要人来标偏好数据。","text_label":"rlhf要人来标偏好数据"}
+{"id":"tech2-rlhf-02","term":"rlhf","read_mode":"letters","text_tts":"这个 rlhf 的奖励模型训崩了。","text_label":"这个rlhf的奖励模型训崩了"}
+{"id":"tech2-rlhf-03","term":"rlhf","read_mode":"letters","text_tts":"rlhf 分三步，先训奖励模型。","text_label":"rlhf分三步先训奖励模型"}
+{"id":"tech2-rlhf-04","term":"rlhf","read_mode":"letters","text_tts":"我们没钱做完整的 rlhf。","text_label":"我们没钱做完整的rlhf"}
+{"id":"tech2-rlhf-05","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的标注成本太高了。","text_label":"rlhf的标注成本太高了"}
+{"id":"tech2-rlhf-06","term":"rlhf","read_mode":"letters","text_tts":"听说 rlhf 之后模型会讨好用户。","text_label":"听说rlhf之后模型会讨好用户"}
+{"id":"tech2-rlhf-07","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的数据要成对比较。","text_label":"rlhf的数据要成对比较"}
+{"id":"tech2-rlhf-08","term":"rlhf","read_mode":"letters","text_tts":"dpo 比 rlhf 省事不少。","text_label":"dpo比rlhf省事不少"}
+{"id":"tech2-rlhf-09","term":"rlhf","read_mode":"letters","text_tts":"这个 rlhf 流程跑了两周。","text_label":"这个rlhf流程跑了两周"}
+{"id":"tech2-rlhf-10","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的 kl 惩罚别设太大。","text_label":"rlhf的kl惩罚别设太大"}
+{"id":"tech2-rlhf-11","term":"rlhf","read_mode":"letters","text_tts":"你要做 rlhf 得先有 sft 基线。","text_label":"你要做rlhf得先有sft基线"}
+{"id":"tech2-rlhf-12","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的奖励模型容易过拟合。","text_label":"rlhf的奖励模型容易过拟合"}
+{"id":"tech2-rlhf-13","term":"rlhf","read_mode":"letters","text_tts":"现在的 rlhf 主要用 ppo 实现。","text_label":"现在的rlhf主要用ppo实现"}
+{"id":"tech2-rlhf-14","term":"rlhf","read_mode":"letters","text_tts":"我们跳过 rlhf 直接上 dpo。","text_label":"我们跳过rlhf直接上dpo"}
+{"id":"tech2-rlhf-15","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的偏好数据要人工复核。","text_label":"rlhf的偏好数据要人工复核"}
+{"id":"tech2-rlhf-16","term":"rlhf","read_mode":"letters","text_tts":"这个 rlhf 结果比 sft 好一点。","text_label":"这个rlhf结果比sft好一点"}
+{"id":"tech2-rlhf-17","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的采样温度影响很大。","text_label":"rlhf的采样温度影响很大"}
+{"id":"tech2-rlhf-18","term":"rlhf","read_mode":"letters","text_tts":"你能不能讲讲 rlhf 的原理。","text_label":"你能不能讲讲rlhf的原理"}
+{"id":"tech2-rlhf-19","term":"rlhf","read_mode":"letters","text_tts":"rlhf 训出来的模型更符合预期。","text_label":"rlhf训出来的模型更符合预期"}
+{"id":"tech2-rlhf-20","term":"rlhf","read_mode":"letters","text_tts":"别拿 rlhf 当万能药。","text_label":"别拿rlhf当万能药"}
+{"id":"tech2-rlhf-21","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的数据里长回答更受欢迎。","text_label":"rlhf的数据里长回答更受欢迎"}
+{"id":"tech2-rlhf-22","term":"rlhf","read_mode":"letters","text_tts":"我们这个小团队做不了 rlhf。","text_label":"我们这个小团队做不了rlhf"}
+{"id":"tech2-rlhf-23","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的 ppo 阶段要四个模型。","text_label":"rlhf的ppo阶段要四个模型"}
+{"id":"tech2-rlhf-24","term":"rlhf","read_mode":"letters","text_tts":"这轮 rlhf 的 kl 散度涨太快。","text_label":"这轮rlhf的kl散度涨太快"}
+{"id":"tech2-rlhf-25","term":"rlhf","read_mode":"letters","text_tts":"rlhf 之后模型开始说漂亮话。","text_label":"rlhf之后模型开始说漂亮话"}
+{"id":"tech2-rlhf-26","term":"rlhf","read_mode":"letters","text_tts":"你先解释一下 rlhf 和 ppo 的关系。","text_label":"你先解释一下rlhf和ppo的关系"}
+{"id":"tech2-rlhf-27","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的奖励打了半天分。","text_label":"rlhf的奖励打了半天分"}
+{"id":"tech2-rlhf-28","term":"rlhf","read_mode":"letters","text_tts":"这条 rlhf 数据标注有争议。","text_label":"这条rlhf数据标注有争议"}
+{"id":"tech2-rlhf-29","term":"rlhf","read_mode":"letters","text_tts":"rlhf 需要稳定的推理环境。","text_label":"rlhf需要稳定的推理环境"}
+{"id":"tech2-rlhf-30","term":"rlhf","read_mode":"letters","text_tts":"我把 rlhf 的脚本看了一遍。","text_label":"我把rlhf的脚本看了一遍"}
+{"id":"tech2-rlhf-31","term":"rlhf","read_mode":"letters","text_tts":"rlhf 训练时显存根本不够。","text_label":"rlhf训练时显存根本不够"}
+{"id":"tech2-rlhf-32","term":"rlhf","read_mode":"letters","text_tts":"现在的 rlhf 都往简化方向走。","text_label":"现在的rlhf都往简化方向走"}
+{"id":"tech2-rlhf-33","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的第一个阶段最烧钱。","text_label":"rlhf的第一个阶段最烧钱"}
+{"id":"tech2-rlhf-34","term":"rlhf","read_mode":"letters","text_tts":"这个 rlhf 实验跑了三组对比。","text_label":"这个rlhf实验跑了三组对比"}
+{"id":"tech2-rlhf-35","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的偏好对要打乱顺序。","text_label":"rlhf的偏好对要打乱顺序"}
+{"id":"tech2-rlhf-36","term":"rlhf","read_mode":"letters","text_tts":"你的 rlhf 数据从哪来的。","text_label":"你的rlhf数据从哪来的"}
+{"id":"tech2-rlhf-37","term":"rlhf","read_mode":"letters","text_tts":"rlhf 完还要做安全对齐。","text_label":"rlhf完还要做安全对齐"}
+{"id":"tech2-rlhf-38","term":"rlhf","read_mode":"letters","text_tts":"小模型做 rlhf 收益不明显。","text_label":"小模型做rlhf收益不明显"}
+{"id":"tech2-rlhf-39","term":"rlhf","read_mode":"letters","text_tts":"rlhf 的奖励模型和策略模型要分开。","text_label":"rlhf的奖励模型和策略模型要分开"}
+{"id":"tech2-rlhf-40","term":"rlhf","read_mode":"letters","text_tts":"这版 rlhf 的评测还没做完。","text_label":"这版rlhf的评测还没做完"}

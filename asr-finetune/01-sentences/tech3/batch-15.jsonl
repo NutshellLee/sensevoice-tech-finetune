@@ -1,0 +1,200 @@
+{"id": "tech3x-edge-tts-01", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的接口偶尔超时。", "text_label": "edge tts 的接口偶尔超时"}
+{"id": "tech3x-edge-tts-02", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的中文音色要挑。", "text_label": "edge tts 的中文音色要挑"}
+{"id": "tech3x-edge-tts-03", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 适合做播报。", "text_label": "edge tts 适合做播报"}
+{"id": "tech3x-edge-tts-04", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 在离线环境用不了。", "text_label": "edge tts 在离线环境用不了"}
+{"id": "tech3x-edge-tts-05", "term": "edge-tts", "read_mode": "special", "text_tts": "这条语音是 edge-tts 出的。", "text_label": "这条语音是 edge tts 出的"}
+{"id": "tech3x-edge-tts-06", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的并发有限制。", "text_label": "edge tts 的并发有限制"}
+{"id": "tech3x-edge-tts-07", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的返回是流式的吗。", "text_label": "edge tts 的返回是流式的吗"}
+{"id": "tech3x-edge-tts-08", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的输出要转码。", "text_label": "edge tts 的输出要转码"}
+{"id": "tech3x-edge-tts-09", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的密钥要轮换。", "text_label": "edge tts 的密钥要轮换"}
+{"id": "tech3x-edge-tts-10", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的稳定性看网络。", "text_label": "edge tts 的稳定性看网络"}
+{"id": "tech3x-edge-tts-11", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 对长文本要分段。", "text_label": "edge tts 对长文本要分段"}
+{"id": "tech3x-edge-tts-12", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的语速参数有限。", "text_label": "edge tts 的语速参数有限"}
+{"id": "tech3x-edge-tts-13", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的结论是先做原型。", "text_label": "edge tts 的结论是先做原型"}
+{"id": "tech3x-edge-tts-14", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的坑在鉴权。", "text_label": "edge tts 的坑在鉴权"}
+{"id": "tech3x-edge-tts-15", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 适合临时方案。", "text_label": "edge tts 适合临时方案"}
+{"id": "tech3x-edge-tts-16", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的音质够用。", "text_label": "edge tts 的音质够用"}
+{"id": "tech3x-edge-tts-17", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的多语言方便。", "text_label": "edge tts 的多语言方便"}
+{"id": "tech3x-edge-tts-18", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的成本几乎为零。", "text_label": "edge tts 的成本几乎为零"}
+{"id": "tech3x-edge-tts-19", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 的延迟看机房。", "text_label": "edge tts 的延迟看机房"}
+{"id": "tech3x-edge-tts-20", "term": "edge-tts", "read_mode": "special", "text_tts": "edge-tts 别放进生产依赖。", "text_label": "edge tts 别放进生产依赖"}
+{"id": "tech3x-rag-01", "term": "rag", "read_mode": "letters", "text_tts": "rag 的召回要单独评。", "text_label": "rag 的召回要单独评"}
+{"id": "tech3x-rag-02", "term": "rag", "read_mode": "letters", "text_tts": "rag 的切片按语义切更好。", "text_label": "rag 的切片按语义切更好"}
+{"id": "tech3x-rag-03", "term": "rag", "read_mode": "letters", "text_tts": "rag 的提示词要防注入。", "text_label": "rag 的提示词要防注入"}
+{"id": "tech3x-rag-04", "term": "rag", "read_mode": "letters", "text_tts": "rag 的答案要带引用。", "text_label": "rag 的答案要带引用"}
+{"id": "tech3x-rag-05", "term": "rag", "read_mode": "letters", "text_tts": "这条回答 rag 没召回到。", "text_label": "这条回答 rag 没召回到"}
+{"id": "tech3x-rag-06", "term": "rag", "read_mode": "letters", "text_tts": "rag 的知识库要版本化。", "text_label": "rag 的知识库要版本化"}
+{"id": "tech3x-rag-07", "term": "rag", "read_mode": "letters", "text_tts": "rag 的检索要加过滤。", "text_label": "rag 的检索要加过滤"}
+{"id": "tech3x-rag-08", "term": "rag", "read_mode": "letters", "text_tts": "rag 的 rerank 能救召回。", "text_label": "rag 的 rerank 能救召回"}
+{"id": "tech3x-rag-09", "term": "rag", "read_mode": "letters", "text_tts": "rag 的评测集要自己造。", "text_label": "rag 的评测集要自己造"}
+{"id": "tech3x-rag-10", "term": "rag", "read_mode": "letters", "text_tts": "rag 对数字类问题弱。", "text_label": "rag 对数字类问题弱"}
+{"id": "tech3x-rag-11", "term": "rag", "read_mode": "letters", "text_tts": "rag 的更新比微调快。", "text_label": "rag 的更新比微调快"}
+{"id": "tech3x-rag-12", "term": "rag", "read_mode": "letters", "text_tts": "rag 的成本在向量库。", "text_label": "rag 的成本在向量库"}
+{"id": "tech3x-rag-13", "term": "rag", "read_mode": "letters", "text_tts": "这条链路里 rag 最慢。", "text_label": "这条链路里 rag 最慢"}
+{"id": "tech3x-rag-14", "term": "rag", "read_mode": "letters", "text_tts": "rag 的幻觉要靠引用压。", "text_label": "rag 的幻觉要靠引用压"}
+{"id": "tech3x-rag-15", "term": "rag", "read_mode": "letters", "text_tts": "rag 的结论写进方案。", "text_label": "rag 的结论写进方案"}
+{"id": "tech3x-rag-16", "term": "rag", "read_mode": "letters", "text_tts": "rag 的坑在切片。", "text_label": "rag 的坑在切片"}
+{"id": "tech3x-rag-17", "term": "rag", "read_mode": "letters", "text_tts": "rag 适合知识问答。", "text_label": "rag 适合知识问答"}
+{"id": "tech3x-rag-18", "term": "rag", "read_mode": "letters", "text_tts": "rag 的表格处理要单独做。", "text_label": "rag 的表格处理要单独做"}
+{"id": "tech3x-rag-19", "term": "rag", "read_mode": "letters", "text_tts": "rag 的权限要按库分。", "text_label": "rag 的权限要按库分"}
+{"id": "tech3x-rag-20", "term": "rag", "read_mode": "letters", "text_tts": "rag 的监控要看召回率。", "text_label": "rag 的监控要看召回率"}
+{"id": "tech3x-langgraph-01", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的节点要拆细。", "text_label": "langgraph 的节点要拆细"}
+{"id": "tech3x-langgraph-02", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的状态要能存。", "text_label": "langgraph 的状态要能存"}
+{"id": "tech3x-langgraph-03", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的循环要设上限。", "text_label": "langgraph 的循环要设上限"}
+{"id": "tech3x-langgraph-04", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的图要画出来评审。", "text_label": "langgraph 的图要画出来评审"}
+{"id": "tech3x-langgraph-05", "term": "langgraph", "read_mode": "word", "text_tts": "这条流程是 langgraph 编排的。", "text_label": "这条流程是 langgraph 编排的"}
+{"id": "tech3x-langgraph-06", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的人类介入节点要留。", "text_label": "langgraph 的人类介入节点要留"}
+{"id": "tech3x-langgraph-07", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的并发分支要小心。", "text_label": "langgraph 的并发分支要小心"}
+{"id": "tech3x-langgraph-08", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的版本要固定。", "text_label": "langgraph 的版本要固定"}
+{"id": "tech3x-langgraph-09", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的调试要开日志。", "text_label": "langgraph 的调试要开日志"}
+{"id": "tech3x-langgraph-10", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 对长流程友好。", "text_label": "langgraph 对长流程友好"}
+{"id": "tech3x-langgraph-11", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的 checkpoint 要清。", "text_label": "langgraph 的 checkpoint 要清"}
+{"id": "tech3x-langgraph-12", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的异常要兜底。", "text_label": "langgraph 的异常要兜底"}
+{"id": "tech3x-langgraph-13", "term": "langgraph", "read_mode": "word", "text_tts": "这条任务是 langgraph 跑的。", "text_label": "这条任务是 langgraph 跑的"}
+{"id": "tech3x-langgraph-14", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的结论写进方案。", "text_label": "langgraph 的结论写进方案"}
+{"id": "tech3x-langgraph-15", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的坑在状态。", "text_label": "langgraph 的坑在状态"}
+{"id": "tech3x-langgraph-16", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 适合多步任务。", "text_label": "langgraph 适合多步任务"}
+{"id": "tech3x-langgraph-17", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的测试要写单步。", "text_label": "langgraph 的测试要写单步"}
+{"id": "tech3x-langgraph-18", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的部署和普通服务一样。", "text_label": "langgraph 的部署和普通服务一样"}
+{"id": "tech3x-langgraph-19", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的文档更新快。", "text_label": "langgraph 的文档更新快"}
+{"id": "tech3x-langgraph-20", "term": "langgraph", "read_mode": "word", "text_tts": "langgraph 的扩展性一般。", "text_label": "langgraph 的扩展性一般"}
+{"id": "tech3x-langchain-01", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的抽象要慎用。", "text_label": "langchain 的抽象要慎用"}
+{"id": "tech3x-langchain-02", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的版本升级会破坏接口。", "text_label": "langchain 的版本升级会破坏接口"}
+{"id": "tech3x-langchain-03", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的链式调用要限步数。", "text_label": "langchain 的链式调用要限步数"}
+{"id": "tech3x-langchain-04", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的日志要关敏感信息。", "text_label": "langchain 的日志要关敏感信息"}
+{"id": "tech3x-langchain-05", "term": "langchain", "read_mode": "word", "text_tts": "这条结果用了 langchain。", "text_label": "这条结果用了 langchain"}
+{"id": "tech3x-langchain-06", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的社区大但质量不一。", "text_label": "langchain 的社区大但质量不一"}
+{"id": "tech3x-langchain-07", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的提示模板要版本化。", "text_label": "langchain 的提示模板要版本化"}
+{"id": "tech3x-langchain-08", "term": "langchain", "read_mode": "word", "text_tts": "langchain 对异步支持一般。", "text_label": "langchain 对异步支持一般"}
+{"id": "tech3x-langchain-09", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的依赖很重。", "text_label": "langchain 的依赖很重"}
+{"id": "tech3x-langchain-10", "term": "langchain", "read_mode": "word", "text_tts": "langchain 适合做原型。", "text_label": "langchain 适合做原型"}
+{"id": "tech3x-langchain-11", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的文档和代码常对不上。", "text_label": "langchain 的文档和代码常对不上"}
+{"id": "tech3x-langchain-12", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的结论是能不用就不用。", "text_label": "langchain 的结论是能不用就不用"}
+{"id": "tech3x-langchain-13", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的坑在版本。", "text_label": "langchain 的坑在版本"}
+{"id": "tech3x-langchain-14", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的回调能做监控。", "text_label": "langchain 的回调能做监控"}
+{"id": "tech3x-langchain-15", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的向量库接口很全。", "text_label": "langchain 的向量库接口很全"}
+{"id": "tech3x-langchain-16", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的测试要 mock。", "text_label": "langchain 的测试要 mock"}
+{"id": "tech3x-langchain-17", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的部署包很大。", "text_label": "langchain 的部署包很大"}
+{"id": "tech3x-langchain-18", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的性能开销要测。", "text_label": "langchain 的性能开销要测"}
+{"id": "tech3x-langchain-19", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的扩展性一般。", "text_label": "langchain 的扩展性一般"}
+{"id": "tech3x-langchain-20", "term": "langchain", "read_mode": "word", "text_tts": "langchain 的学习成本不低。", "text_label": "langchain 的学习成本不低"}
+{"id": "tech3x-qwen3-01", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的几个尺寸差距明显。", "text_label": "qwen三的几个尺寸差距明显"}
+{"id": "tech3x-qwen3-02", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的量化版能上消费卡。", "text_label": "qwen三的量化版能上消费卡"}
+{"id": "tech3x-qwen3-03", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的思考模式要按场景关。", "text_label": "qwen三的思考模式要按场景关"}
+{"id": "tech3x-qwen3-04", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的上下文够长。", "text_label": "qwen三的上下文够长"}
+{"id": "tech3x-qwen3-05", "term": "qwen3", "read_mode": "word", "text_tts": "这条回答是 qwen3 生成的。", "text_label": "这条回答是 qwen三生成的"}
+{"id": "tech3x-qwen3-06", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的中文指令跟随不错。", "text_label": "qwen三的中文指令跟随不错"}
+{"id": "tech3x-qwen3-07", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的推理服务要压测。", "text_label": "qwen三的推理服务要压测"}
+{"id": "tech3x-qwen3-08", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的微调数据要清洗。", "text_label": "qwen三的微调数据要清洗"}
+{"id": "tech3x-qwen3-09", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的版本更新要看公告。", "text_label": "qwen三的版本更新要看公告"}
+{"id": "tech3x-qwen3-10", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 在端侧跑不动。", "text_label": "qwen三在端侧跑不动"}
+{"id": "tech3x-qwen3-11", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的显存占用比预想高。", "text_label": "qwen三的显存占用比预想高"}
+{"id": "tech3x-qwen3-12", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的工具调用要试。", "text_label": "qwen三的工具调用要试"}
+{"id": "tech3x-qwen3-13", "term": "qwen3", "read_mode": "word", "text_tts": "这条 badcase 是 qwen3 的。", "text_label": "这条 badcase 是 qwen三的"}
+{"id": "tech3x-qwen3-14", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的选型要横向比。", "text_label": "qwen三的选型要横向比"}
+{"id": "tech3x-qwen3-15", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的部署成本不高。", "text_label": "qwen三的部署成本不高"}
+{"id": "tech3x-qwen3-16", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的结论写进报告。", "text_label": "qwen三的结论写进报告"}
+{"id": "tech3x-qwen3-17", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的坑在版本。", "text_label": "qwen三的坑在版本"}
+{"id": "tech3x-qwen3-18", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 适合中文场景。", "text_label": "qwen三适合中文场景"}
+{"id": "tech3x-qwen3-19", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的多语言一般。", "text_label": "qwen三的多语言一般"}
+{"id": "tech3x-qwen3-20", "term": "qwen3", "read_mode": "word", "text_tts": "qwen3 的开源协议要看。", "text_label": "qwen三的开源协议要看"}
+{"id": "tech3x-ollama-01", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的模型目录要规划。", "text_label": "ollama 的模型目录要规划"}
+{"id": "tech3x-ollama-02", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的端口要改。", "text_label": "ollama 的端口要改"}
+{"id": "tech3x-ollama-03", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的并发能力弱。", "text_label": "ollama 的并发能力弱"}
+{"id": "tech3x-ollama-04", "term": "ollama", "read_mode": "word", "text_tts": "ollama 拉模型很慢。", "text_label": "ollama 拉模型很慢"}
+{"id": "tech3x-ollama-05", "term": "ollama", "read_mode": "word", "text_tts": "这条测试是 ollama 跑的。", "text_label": "这条测试是 ollama 跑的"}
+{"id": "tech3x-ollama-06", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的量化模型质量还行。", "text_label": "ollama 的量化模型质量还行"}
+{"id": "tech3x-ollama-07", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的服务要开机自启。", "text_label": "ollama 的服务要开机自启"}
+{"id": "tech3x-ollama-08", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的 api 兼容性好。", "text_label": "ollama 的 api 兼容性好"}
+{"id": "tech3x-ollama-09", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的显存不够会掉内存。", "text_label": "ollama 的显存不够会掉内存"}
+{"id": "tech3x-ollama-10", "term": "ollama", "read_mode": "word", "text_tts": "ollama 适合单机实验。", "text_label": "ollama 适合单机实验"}
+{"id": "tech3x-ollama-11", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的日志在系统服务。", "text_label": "ollama 的日志在系统服务"}
+{"id": "tech3x-ollama-12", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的模型要固定版本。", "text_label": "ollama 的模型要固定版本"}
+{"id": "tech3x-ollama-13", "term": "ollama", "read_mode": "word", "text_tts": "这条延迟是 ollama 的。", "text_label": "这条延迟是 ollama 的"}
+{"id": "tech3x-ollama-14", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的结论是只做开发。", "text_label": "ollama 的结论是只做开发"}
+{"id": "tech3x-ollama-15", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的坑在拉取。", "text_label": "ollama 的坑在拉取"}
+{"id": "tech3x-ollama-16", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的配置要写环境变量。", "text_label": "ollama 的配置要写环境变量"}
+{"id": "tech3x-ollama-17", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的多模型切换方便。", "text_label": "ollama 的多模型切换方便"}
+{"id": "tech3x-ollama-18", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的稳定性一般。", "text_label": "ollama 的稳定性一般"}
+{"id": "tech3x-ollama-19", "term": "ollama", "read_mode": "word", "text_tts": "ollama 的成本低。", "text_label": "ollama 的成本低"}
+{"id": "tech3x-ollama-20", "term": "ollama", "read_mode": "word", "text_tts": "ollama 不适合生产。", "text_label": "ollama 不适合生产"}
+{"id": "tech3x-llama-cpp-01", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的编译选项要对。", "text_label": "llama cpp 的编译选项要对"}
+{"id": "tech3x-llama-cpp-02", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的量化等级要试。", "text_label": "llama cpp 的量化等级要试"}
+{"id": "tech3x-llama-cpp-03", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 在 arm 上能跑。", "text_label": "llama cpp 在 arm 上能跑"}
+{"id": "tech3x-llama-cpp-04", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的上下文能设。", "text_label": "llama cpp 的上下文能设"}
+{"id": "tech3x-llama-cpp-05", "term": "llama.cpp", "read_mode": "special", "text_tts": "这条结果是 llama.cpp 出的。", "text_label": "这条结果是 llama cpp 出的"}
+{"id": "tech3x-llama-cpp-06", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的显存占用很小。", "text_label": "llama cpp 的显存占用很小"}
+{"id": "tech3x-llama-cpp-07", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的多卡支持一般。", "text_label": "llama cpp 的多卡支持一般"}
+{"id": "tech3x-llama-cpp-08", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的更新很频繁。", "text_label": "llama cpp 的更新很频繁"}
+{"id": "tech3x-llama-cpp-09", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的接口是 http 的。", "text_label": "llama cpp 的接口是 http 的"}
+{"id": "tech3x-llama-cpp-10", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的采样参数影响大。", "text_label": "llama cpp 的采样参数影响大"}
+{"id": "tech3x-llama-cpp-11", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 适合端侧。", "text_label": "llama cpp 适合端侧"}
+{"id": "tech3x-llama-cpp-12", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的吞吐比 vllm 低。", "text_label": "llama cpp 的吞吐比 vllm 低"}
+{"id": "tech3x-llama-cpp-13", "term": "llama.cpp", "read_mode": "special", "text_tts": "这条延迟是 llama.cpp 测的。", "text_label": "这条延迟是 llama cpp 测的"}
+{"id": "tech3x-llama-cpp-14", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的结论写进方案。", "text_label": "llama cpp 的结论写进方案"}
+{"id": "tech3x-llama-cpp-15", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的坑在编译。", "text_label": "llama cpp 的坑在编译"}
+{"id": "tech3x-llama-cpp-16", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的文档在仓库。", "text_label": "llama cpp 的文档在仓库"}
+{"id": "tech3x-llama-cpp-17", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的模型要转 gguf。", "text_label": "llama cpp 的模型要转 gguf"}
+{"id": "tech3x-llama-cpp-18", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的批处理要开。", "text_label": "llama cpp 的批处理要开"}
+{"id": "tech3x-llama-cpp-19", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的版本要固定。", "text_label": "llama cpp 的版本要固定"}
+{"id": "tech3x-llama-cpp-20", "term": "llama.cpp", "read_mode": "special", "text_tts": "llama.cpp 的成本看机器。", "text_label": "llama cpp 的成本看机器"}
+{"id": "tech3x-vllm-01", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的启动参数要调。", "text_label": "vllm 的启动参数要调"}
+{"id": "tech3x-vllm-02", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的显存要留余量。", "text_label": "vllm 的显存要留余量"}
+{"id": "tech3x-vllm-03", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的并发要压测。", "text_label": "vllm 的并发要压测"}
+{"id": "tech3x-vllm-04", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的版本和模型要对齐。", "text_label": "vllm 的版本和模型要对齐"}
+{"id": "tech3x-vllm-05", "term": "vllm", "read_mode": "letters", "text_tts": "这条吞吐是 vllm 测的。", "text_label": "这条吞吐是 vllm 测的"}
+{"id": "tech3x-vllm-06", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的 paged attention 是核心。", "text_label": "vllm 的 paged attention 是核心"}
+{"id": "tech3x-vllm-07", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的批处理能提利用率。", "text_label": "vllm 的批处理能提利用率"}
+{"id": "tech3x-vllm-08", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的日志要开。", "text_label": "vllm 的日志要开"}
+{"id": "tech3x-vllm-09", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的长上下文很吃显存。", "text_label": "vllm 的长上下文很吃显存"}
+{"id": "tech3x-vllm-10", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的部署要配镜像。", "text_label": "vllm 的部署要配镜像"}
+{"id": "tech3x-vllm-11", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的调度策略能调。", "text_label": "vllm 的调度策略能调"}
+{"id": "tech3x-vllm-12", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 对量化支持有限。", "text_label": "vllm 对量化支持有限"}
+{"id": "tech3x-vllm-13", "term": "vllm", "read_mode": "letters", "text_tts": "这条延迟是 vllm 的。", "text_label": "这条延迟是 vllm 的"}
+{"id": "tech3x-vllm-14", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的结论写进部署方案。", "text_label": "vllm 的结论写进部署方案"}
+{"id": "tech3x-vllm-15", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的坑在显存。", "text_label": "vllm 的坑在显存"}
+{"id": "tech3x-vllm-16", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 适合线上服务。", "text_label": "vllm 适合线上服务"}
+{"id": "tech3x-vllm-17", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的启动时间长。", "text_label": "vllm 的启动时间长"}
+{"id": "tech3x-vllm-18", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的监控要接。", "text_label": "vllm 的监控要接"}
+{"id": "tech3x-vllm-19", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的版本升级要测。", "text_label": "vllm 的版本升级要测"}
+{"id": "tech3x-vllm-20", "term": "vllm", "read_mode": "letters", "text_tts": "vllm 的成本看卡数。", "text_label": "vllm 的成本看卡数"}
+{"id": "tech3x-deepseek-01", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的接口价格低。", "text_label": "deepseek 的接口价格低"}
+{"id": "tech3x-deepseek-02", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的推理模型很强。", "text_label": "deepseek 的推理模型很强"}
+{"id": "tech3x-deepseek-03", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的上下文够用。", "text_label": "deepseek 的上下文够用"}
+{"id": "tech3x-deepseek-04", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的响应速度可以。", "text_label": "deepseek 的响应速度可以"}
+{"id": "tech3x-deepseek-05", "term": "deepseek", "read_mode": "word", "text_tts": "这条回答是 deepseek 出的。", "text_label": "这条回答是 deepseek 出的"}
+{"id": "tech3x-deepseek-06", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的本地部署要显卡。", "text_label": "deepseek 的本地部署要显卡"}
+{"id": "tech3x-deepseek-07", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的 api 有并发限制。", "text_label": "deepseek 的 api 有并发限制"}
+{"id": "tech3x-deepseek-08", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的模型名要确认。", "text_label": "deepseek 的模型名要确认"}
+{"id": "tech3x-deepseek-09", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的价格要看官网。", "text_label": "deepseek 的价格要看官网"}
+{"id": "tech3x-deepseek-10", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的思考模式要测。", "text_label": "deepseek 的思考模式要测"}
+{"id": "tech3x-deepseek-11", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的幻觉还是有。", "text_label": "deepseek 的幻觉还是有"}
+{"id": "tech3x-deepseek-12", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 适合批处理。", "text_label": "deepseek 适合批处理"}
+{"id": "tech3x-deepseek-13", "term": "deepseek", "read_mode": "word", "text_tts": "这条任务是 deepseek 做的。", "text_label": "这条任务是 deepseek 做的"}
+{"id": "tech3x-deepseek-14", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的结论写进选型。", "text_label": "deepseek 的结论写进选型"}
+{"id": "tech3x-deepseek-15", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的坑在限流。", "text_label": "deepseek 的坑在限流"}
+{"id": "tech3x-deepseek-16", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的中文能力好。", "text_label": "deepseek 的中文能力好"}
+{"id": "tech3x-deepseek-17", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的代码能力不错。", "text_label": "deepseek 的代码能力不错"}
+{"id": "tech3x-deepseek-18", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的调用要加重试。", "text_label": "deepseek 的调用要加重试"}
+{"id": "tech3x-deepseek-19", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的成本按 token 算。", "text_label": "deepseek 的成本按 token 算"}
+{"id": "tech3x-deepseek-20", "term": "deepseek", "read_mode": "word", "text_tts": "deepseek 的版本要锁。", "text_label": "deepseek 的版本要锁"}
+{"id": "tech3x-openai-01", "term": "openai", "read_mode": "word", "text_tts": "openai 的接口是事实标准。", "text_label": "openai 的接口是事实标准"}
+{"id": "tech3x-openai-02", "term": "openai", "read_mode": "word", "text_tts": "openai 的兼容层要自己写。", "text_label": "openai 的兼容层要自己写"}
+{"id": "tech3x-openai-03", "term": "openai", "read_mode": "word", "text_tts": "openai 的流式返回要处理。", "text_label": "openai 的流式返回要处理"}
+{"id": "tech3x-openai-04", "term": "openai", "read_mode": "word", "text_tts": "openai 的限流要重试。", "text_label": "openai 的限流要重试"}
+{"id": "tech3x-openai-05", "term": "openai", "read_mode": "word", "text_tts": "这条结果是 openai 的。", "text_label": "这条结果是 openai 的"}
+{"id": "tech3x-openai-06", "term": "openai", "read_mode": "word", "text_tts": "openai 的计费按 token。", "text_label": "openai 的计费按 token"}
+{"id": "tech3x-openai-07", "term": "openai", "read_mode": "word", "text_tts": "openai 的模型名要核对。", "text_label": "openai 的模型名要核对"}
+{"id": "tech3x-openai-08", "term": "openai", "read_mode": "word", "text_tts": "openai 的接口变更要跟。", "text_label": "openai 的接口变更要跟"}
+{"id": "tech3x-openai-09", "term": "openai", "read_mode": "word", "text_tts": "openai 的 key 要放环境变量。", "text_label": "openai 的 key 要放环境变量"}
+{"id": "tech3x-openai-10", "term": "openai", "read_mode": "word", "text_tts": "openai 的响应延迟受网络影响。", "text_label": "openai 的响应延迟受网络影响"}
+{"id": "tech3x-openai-11", "term": "openai", "read_mode": "word", "text_tts": "openai 的 embedding 很常用。", "text_label": "openai 的 embedding 很常用"}
+{"id": "tech3x-openai-12", "term": "openai", "read_mode": "word", "text_tts": "openai 的音频接口也能用。", "text_label": "openai 的音频接口也能用"}
+{"id": "tech3x-openai-13", "term": "openai", "read_mode": "word", "text_tts": "这条对接是 openai 格式。", "text_label": "这条对接是 openai 格式"}
+{"id": "tech3x-openai-14", "term": "openai", "read_mode": "word", "text_tts": "openai 的结论写进文档。", "text_label": "openai 的结论写进文档"}
+{"id": "tech3x-openai-15", "term": "openai", "read_mode": "word", "text_tts": "openai 的坑在限流。", "text_label": "openai 的坑在限流"}
+{"id": "tech3x-openai-16", "term": "openai", "read_mode": "word", "text_tts": "openai 适合做基线。", "text_label": "openai 适合做基线"}
+{"id": "tech3x-openai-17", "term": "openai", "read_mode": "word", "text_tts": "openai 的成本要算。", "text_label": "openai 的成本要算"}
+{"id": "tech3x-openai-18", "term": "openai", "read_mode": "word", "text_tts": "openai 的私有化没有。", "text_label": "openai 的私有化没有"}
+{"id": "tech3x-openai-19", "term": "openai", "read_mode": "word", "text_tts": "openai 的兼容成本不高。", "text_label": "openai 的兼容成本不高"}
+{"id": "tech3x-openai-20", "term": "openai", "read_mode": "word", "text_tts": "openai 的版本要固定。", "text_label": "openai 的版本要固定"}

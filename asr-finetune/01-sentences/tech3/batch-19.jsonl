@@ -1,0 +1,210 @@
+{"id": "tech3-nacos-01", "term": "nacos", "read_mode": "word", "text_tts": "nacos 是配置和注册中心。", "text_label": "nacos 是配置和注册中心"}
+{"id": "tech3-nacos-02", "term": "nacos", "read_mode": "word", "text_tts": "我们用 nacos 管服务发现。", "text_label": "我们用 nacos 管服务发现"}
+{"id": "tech3-nacos-03", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的命名空间要规划。", "text_label": "nacos 的命名空间要规划"}
+{"id": "tech3-nacos-04", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的配置要版本化。", "text_label": "nacos 的配置要版本化"}
+{"id": "tech3-nacos-05", "term": "nacos", "read_mode": "word", "text_tts": "这条报错是 nacos 连不上。", "text_label": "这条报错是 nacos 连不上"}
+{"id": "tech3-nacos-06", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的集群要三个节点。", "text_label": "nacos 的集群要三个节点"}
+{"id": "tech3-nacos-07", "term": "nacos", "read_mode": "word", "text_tts": "你把 nacos 的地址发我。", "text_label": "你把 nacos 的地址发我"}
+{"id": "tech3-nacos-08", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的版本要固定。", "text_label": "nacos 的版本要固定"}
+{"id": "tech3-nacos-09", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的权限要配。", "text_label": "nacos 的权限要配"}
+{"id": "tech3-nacos-10", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的配置变了要推送。", "text_label": "nacos 的配置变了要推送"}
+{"id": "tech3-nacos-11", "term": "nacos", "read_mode": "word", "text_tts": "这条服务注册在 nacos 上。", "text_label": "这条服务注册在 nacos 上"}
+{"id": "tech3-nacos-12", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的日志要看。", "text_label": "nacos 的日志要看"}
+{"id": "tech3-nacos-13", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的监控要接。", "text_label": "nacos 的监控要接"}
+{"id": "tech3-nacos-14", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的结论写进架构。", "text_label": "nacos 的结论写进架构"}
+{"id": "tech3-nacos-15", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的坑在集群。", "text_label": "nacos 的坑在集群"}
+{"id": "tech3-nacos-16", "term": "nacos", "read_mode": "word", "text_tts": "nacos 适合微服务。", "text_label": "nacos 适合微服务"}
+{"id": "tech3-nacos-17", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的启动有点慢。", "text_label": "nacos 的启动有点慢"}
+{"id": "tech3-nacos-18", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的配置要脱敏。", "text_label": "nacos 的配置要脱敏"}
+{"id": "tech3-nacos-19", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的成本看部署。", "text_label": "nacos 的成本看部署"}
+{"id": "tech3-nacos-20", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的文档中文全。", "text_label": "nacos 的文档中文全"}
+{"id": "tech3-springboot-01", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的项目要分层。", "text_label": "springboot 的项目要分层"}
+{"id": "tech3-springboot-02", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的启动类要扫描对。", "text_label": "springboot 的启动类要扫描对"}
+{"id": "tech3-springboot-03", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的配置要分环境。", "text_label": "springboot 的配置要分环境"}
+{"id": "tech3-springboot-04", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的依赖冲突要解决。", "text_label": "springboot 的依赖冲突要解决"}
+{"id": "tech3-springboot-05", "term": "springboot", "read_mode": "word", "text_tts": "这条服务是 springboot 写的。", "text_label": "这条服务是 springboot 写的"}
+{"id": "tech3-springboot-06", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的接口要限流。", "text_label": "springboot 的接口要限流"}
+{"id": "tech3-springboot-07", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的部署要打 jar。", "text_label": "springboot 的部署要打 jar"}
+{"id": "tech3-springboot-08", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的版本要固定。", "text_label": "springboot 的版本要固定"}
+{"id": "tech3-springboot-09", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的日志要配。", "text_label": "springboot 的日志要配"}
+{"id": "tech3-springboot-10", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的健康检查要开。", "text_label": "springboot 的健康检查要开"}
+{"id": "tech3-springboot-11", "term": "springboot", "read_mode": "word", "text_tts": "这条报错是 springboot 的配置。", "text_label": "这条报错是 springboot 的配置"}
+{"id": "tech3-springboot-12", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的结论写进文档。", "text_label": "springboot 的结论写进文档"}
+{"id": "tech3-springboot-13", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的坑在依赖。", "text_label": "springboot 的坑在依赖"}
+{"id": "tech3-springboot-14", "term": "springboot", "read_mode": "word", "text_tts": "springboot 适合业务服务。", "text_label": "springboot 适合业务服务"}
+{"id": "tech3-springboot-15", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的启动慢。", "text_label": "springboot 的启动慢"}
+{"id": "tech3-springboot-16", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的监控要接。", "text_label": "springboot 的监控要接"}
+{"id": "tech3-springboot-17", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的成本看机器。", "text_label": "springboot 的成本看机器"}
+{"id": "tech3-springboot-18", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的文档很全。", "text_label": "springboot 的文档很全"}
+{"id": "tech3-springboot-19", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的生态大。", "text_label": "springboot 的生态大"}
+{"id": "tech3-springboot-20", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的升级要测。", "text_label": "springboot 的升级要测"}
+{"id": "tech3-rocketmq-01", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 是阿里的消息队列。", "text_label": "rocketmq 是阿里的消息队列"}
+{"id": "tech3-rocketmq-02", "term": "rocketmq", "read_mode": "word", "text_tts": "我们用 rocketmq 做异步。", "text_label": "我们用 rocketmq 做异步"}
+{"id": "tech3-rocketmq-03", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的 topic 要规划。", "text_label": "rocketmq 的 topic 要规划"}
+{"id": "tech3-rocketmq-04", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的顺序消息要配。", "text_label": "rocketmq 的顺序消息要配"}
+{"id": "tech3-rocketmq-05", "term": "rocketmq", "read_mode": "word", "text_tts": "这条报错是 rocketmq 的积压。", "text_label": "这条报错是 rocketmq 的积压"}
+{"id": "tech3-rocketmq-06", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的延迟很低。", "text_label": "rocketmq 的延迟很低"}
+{"id": "tech3-rocketmq-07", "term": "rocketmq", "read_mode": "word", "text_tts": "你把 rocketmq 的地址发我。", "text_label": "你把 rocketmq 的地址发我"}
+{"id": "tech3-rocketmq-08", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的版本要固定。", "text_label": "rocketmq 的版本要固定"}
+{"id": "tech3-rocketmq-09", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的权限要配。", "text_label": "rocketmq 的权限要配"}
+{"id": "tech3-rocketmq-10", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的集群要部署。", "text_label": "rocketmq 的集群要部署"}
+{"id": "tech3-rocketmq-11", "term": "rocketmq", "read_mode": "word", "text_tts": "这条数据从 rocketmq 来。", "text_label": "这条数据从 rocketmq 来"}
+{"id": "tech3-rocketmq-12", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的日志要看。", "text_label": "rocketmq 的日志要看"}
+{"id": "tech3-rocketmq-13", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的监控要接。", "text_label": "rocketmq 的监控要接"}
+{"id": "tech3-rocketmq-14", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的结论写进架构。", "text_label": "rocketmq 的结论写进架构"}
+{"id": "tech3-rocketmq-15", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的坑在积压。", "text_label": "rocketmq 的坑在积压"}
+{"id": "tech3-rocketmq-16", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 适合交易场景。", "text_label": "rocketmq 适合交易场景"}
+{"id": "tech3-rocketmq-17", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的吞吐高。", "text_label": "rocketmq 的吞吐高"}
+{"id": "tech3-rocketmq-18", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的运维成本不低。", "text_label": "rocketmq 的运维成本不低"}
+{"id": "tech3-rocketmq-19", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的成本看集群。", "text_label": "rocketmq 的成本看集群"}
+{"id": "tech3-rocketmq-20", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的文档中文全。", "text_label": "rocketmq 的文档中文全"}
+{"id": "tech3-mybatis-01", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的 sql 要写在配置里。", "text_label": "mybatis 的 sql 要写在配置里"}
+{"id": "tech3-mybatis-02", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的映射要核对。", "text_label": "mybatis 的映射要核对"}
+{"id": "tech3-mybatis-03", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的分页插件要配。", "text_label": "mybatis 的分页插件要配"}
+{"id": "tech3-mybatis-04", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的缓存要小心。", "text_label": "mybatis 的缓存要小心"}
+{"id": "tech3-mybatis-05", "term": "mybatis", "read_mode": "word", "text_tts": "这条查询是 mybatis 的。", "text_label": "这条查询是 mybatis 的"}
+{"id": "tech3-mybatis-06", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的动态 sql 很好用。", "text_label": "mybatis 的动态 sql 很好用"}
+{"id": "tech3-mybatis-07", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的版本要固定。", "text_label": "mybatis 的版本要固定"}
+{"id": "tech3-mybatis-08", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的日志要开。", "text_label": "mybatis 的日志要开"}
+{"id": "tech3-mybatis-09", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的结论写进文档。", "text_label": "mybatis 的结论写进文档"}
+{"id": "tech3-mybatis-10", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的坑在缓存。", "text_label": "mybatis 的坑在缓存"}
+{"id": "tech3-mybatis-11", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 适合业务查询。", "text_label": "mybatis 适合业务查询"}
+{"id": "tech3-mybatis-12", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的 sql 注入要防。", "text_label": "mybatis 的 sql 注入要防"}
+{"id": "tech3-mybatis-13", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的批量要配。", "text_label": "mybatis 的批量要配"}
+{"id": "tech3-mybatis-14", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的性能看 sql。", "text_label": "mybatis 的性能看 sql"}
+{"id": "tech3-mybatis-15", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的文档很全。", "text_label": "mybatis 的文档很全"}
+{"id": "tech3-mybatis-16", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的扩展性一般。", "text_label": "mybatis 的扩展性一般"}
+{"id": "tech3-mybatis-17", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的成本低。", "text_label": "mybatis 的成本低"}
+{"id": "tech3-mybatis-18", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 和 jpa 要对比。", "text_label": "mybatis 和 jpa 要对比"}
+{"id": "tech3-mybatis-19", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的映射文件要版本化。", "text_label": "mybatis 的映射文件要版本化"}
+{"id": "tech3-mybatis-20", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的调优看日志。", "text_label": "mybatis 的调优看日志"}
+{"id": "tech3-dubbo-01", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 是常用的服务框架。", "text_label": "dubbo 是常用的服务框架"}
+{"id": "tech3-dubbo-02", "term": "dubbo", "read_mode": "word", "text_tts": "我们用 dubbo 做 rpc。", "text_label": "我们用 dubbo 做 rpc"}
+{"id": "tech3-dubbo-03", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的注册中心要配。", "text_label": "dubbo 的注册中心要配"}
+{"id": "tech3-dubbo-04", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的超时要设。", "text_label": "dubbo 的超时要设"}
+{"id": "tech3-dubbo-05", "term": "dubbo", "read_mode": "word", "text_tts": "这条报错是 dubbo 的序列化问题。", "text_label": "这条报错是 dubbo 的序列化问题"}
+{"id": "tech3-dubbo-06", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的版本要固定。", "text_label": "dubbo 的版本要固定"}
+{"id": "tech3-dubbo-07", "term": "dubbo", "read_mode": "word", "text_tts": "你把 dubbo 的配置发我。", "text_label": "你把 dubbo 的配置发我"}
+{"id": "tech3-dubbo-08", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的负载均衡要选。", "text_label": "dubbo 的负载均衡要选"}
+{"id": "tech3-dubbo-09", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的重试要小心。", "text_label": "dubbo 的重试要小心"}
+{"id": "tech3-dubbo-10", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的日志要看。", "text_label": "dubbo 的日志要看"}
+{"id": "tech3-dubbo-11", "term": "dubbo", "read_mode": "word", "text_tts": "这条调用是 dubbo 的。", "text_label": "这条调用是 dubbo 的"}
+{"id": "tech3-dubbo-12", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的监控要接。", "text_label": "dubbo 的监控要接"}
+{"id": "tech3-dubbo-13", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的结论写进架构。", "text_label": "dubbo 的结论写进架构"}
+{"id": "tech3-dubbo-14", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的坑在版本。", "text_label": "dubbo 的坑在版本"}
+{"id": "tech3-dubbo-15", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 适合微服务。", "text_label": "dubbo 适合微服务"}
+{"id": "tech3-dubbo-16", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的延迟低。", "text_label": "dubbo 的延迟低"}
+{"id": "tech3-dubbo-17", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的运维要经验。", "text_label": "dubbo 的运维要经验"}
+{"id": "tech3-dubbo-18", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的成本看部署。", "text_label": "dubbo 的成本看部署"}
+{"id": "tech3-dubbo-19", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的文档中文全。", "text_label": "dubbo 的文档中文全"}
+{"id": "tech3-dubbo-20", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的扩展性好。", "text_label": "dubbo 的扩展性好"}
+{"id": "tech3-canal-01", "term": "canal", "read_mode": "word", "text_tts": "canal 用来订阅数据库变更。", "text_label": "canal 用来订阅数据库变更"}
+{"id": "tech3-canal-02", "term": "canal", "read_mode": "word", "text_tts": "我们用 canal 同步数据。", "text_label": "我们用 canal 同步数据"}
+{"id": "tech3-canal-03", "term": "canal", "read_mode": "word", "text_tts": "canal 的位点要存。", "text_label": "canal 的位点要存"}
+{"id": "tech3-canal-04", "term": "canal", "read_mode": "word", "text_tts": "canal 的延迟要看。", "text_label": "canal 的延迟要看"}
+{"id": "tech3-canal-05", "term": "canal", "read_mode": "word", "text_tts": "这条报错是 canal 连不上库。", "text_label": "这条报错是 canal 连不上库"}
+{"id": "tech3-canal-06", "term": "canal", "read_mode": "word", "text_tts": "canal 的版本要和库对齐。", "text_label": "canal 的版本要和库对齐"}
+{"id": "tech3-canal-07", "term": "canal", "read_mode": "word", "text_tts": "你把 canal 的配置发我。", "text_label": "你把 canal 的配置发我"}
+{"id": "tech3-canal-08", "term": "canal", "read_mode": "word", "text_tts": "canal 的过滤规则要写。", "text_label": "canal 的过滤规则要写"}
+{"id": "tech3-canal-09", "term": "canal", "read_mode": "word", "text_tts": "canal 的日志要看。", "text_label": "canal 的日志要看"}
+{"id": "tech3-canal-10", "term": "canal", "read_mode": "word", "text_tts": "这条数据是 canal 同步的。", "text_label": "这条数据是 canal 同步的"}
+{"id": "tech3-canal-11", "term": "canal", "read_mode": "word", "text_tts": "canal 的监控要接。", "text_label": "canal 的监控要接"}
+{"id": "tech3-canal-12", "term": "canal", "read_mode": "word", "text_tts": "canal 的结论写进方案。", "text_label": "canal 的结论写进方案"}
+{"id": "tech3-canal-13", "term": "canal", "read_mode": "word", "text_tts": "canal 的坑在位点。", "text_label": "canal 的坑在位点"}
+{"id": "tech3-canal-14", "term": "canal", "read_mode": "word", "text_tts": "canal 适合增量同步。", "text_label": "canal 适合增量同步"}
+{"id": "tech3-canal-15", "term": "canal", "read_mode": "word", "text_tts": "canal 的吞吐看库。", "text_label": "canal 的吞吐看库"}
+{"id": "tech3-canal-16", "term": "canal", "read_mode": "word", "text_tts": "canal 的部署不难。", "text_label": "canal 的部署不难"}
+{"id": "tech3-canal-17", "term": "canal", "read_mode": "word", "text_tts": "canal 的成本低。", "text_label": "canal 的成本低"}
+{"id": "tech3-canal-18", "term": "canal", "read_mode": "word", "text_tts": "canal 的文档中文全。", "text_label": "canal 的文档中文全"}
+{"id": "tech3-canal-19", "term": "canal", "read_mode": "word", "text_tts": "canal 的扩展性一般。", "text_label": "canal 的扩展性一般"}
+{"id": "tech3-canal-20", "term": "canal", "read_mode": "word", "text_tts": "canal 的稳定性一般。", "text_label": "canal 的稳定性一般"}
+{"id": "tech3-shardingsphere-01", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 是做分库分表的。", "text_label": "shardingsphere 是做分库分表的"}
+{"id": "tech3-shardingsphere-02", "term": "shardingsphere", "read_mode": "word", "text_tts": "我们用 shardingsphere 分表。", "text_label": "我们用 shardingsphere 分表"}
+{"id": "tech3-shardingsphere-03", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的分片键要选好。", "text_label": "shardingsphere 的分片键要选好"}
+{"id": "tech3-shardingsphere-04", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的配置要写清。", "text_label": "shardingsphere 的配置要写清"}
+{"id": "tech3-shardingsphere-05", "term": "shardingsphere", "read_mode": "word", "text_tts": "这条查询被 shardingsphere 改写。", "text_label": "这条查询被 shardingsphere 改写"}
+{"id": "tech3-shardingsphere-06", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的版本要固定。", "text_label": "shardingsphere 的版本要固定"}
+{"id": "tech3-shardingsphere-07", "term": "shardingsphere", "read_mode": "word", "text_tts": "你把 shardingsphere 的配置发我。", "text_label": "你把 shardingsphere 的配置发我"}
+{"id": "tech3-shardingsphere-08", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的路由要测。", "text_label": "shardingsphere 的路由要测"}
+{"id": "tech3-shardingsphere-09", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的日志要开。", "text_label": "shardingsphere 的日志要开"}
+{"id": "tech3-shardingsphere-10", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的延迟有开销。", "text_label": "shardingsphere 的延迟有开销"}
+{"id": "tech3-shardingsphere-11", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的监控要接。", "text_label": "shardingsphere 的监控要接"}
+{"id": "tech3-shardingsphere-12", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的结论写进方案。", "text_label": "shardingsphere 的结论写进方案"}
+{"id": "tech3-shardingsphere-13", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的坑在分片键。", "text_label": "shardingsphere 的坑在分片键"}
+{"id": "tech3-shardingsphere-14", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 适合大表。", "text_label": "shardingsphere 适合大表"}
+{"id": "tech3-shardingsphere-15", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的运维要经验。", "text_label": "shardingsphere 的运维要经验"}
+{"id": "tech3-shardingsphere-16", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的成本看库。", "text_label": "shardingsphere 的成本看库"}
+{"id": "tech3-shardingsphere-17", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的文档中文全。", "text_label": "shardingsphere 的文档中文全"}
+{"id": "tech3-shardingsphere-18", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的扩展性一般。", "text_label": "shardingsphere 的扩展性一般"}
+{"id": "tech3-shardingsphere-19", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的迁移要停机。", "text_label": "shardingsphere 的迁移要停机"}
+{"id": "tech3-shardingsphere-20", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的评估要压测。", "text_label": "shardingsphere 的评估要压测"}
+{"id": "tech3-nacos-21", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的配置要按环境分。", "text_label": "nacos 的配置要按环境分"}
+{"id": "tech3-nacos-22", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的心跳要调。", "text_label": "nacos 的心跳要调"}
+{"id": "tech3-nacos-23", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的临时实例要看。", "text_label": "nacos 的临时实例要看"}
+{"id": "tech3-nacos-24", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的鉴权要开。", "text_label": "nacos 的鉴权要开"}
+{"id": "tech3-nacos-25", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的版本升级要备份。", "text_label": "nacos 的版本升级要备份"}
+{"id": "tech3-nacos-26", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的接口能脚本化吗。", "text_label": "nacos 的接口能脚本化吗"}
+{"id": "tech3-nacos-27", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的容量要评估。", "text_label": "nacos 的容量要评估"}
+{"id": "tech3-nacos-28", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的故障影响面大。", "text_label": "nacos 的故障影响面大"}
+{"id": "tech3-nacos-29", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的测试要独立环境。", "text_label": "nacos 的测试要独立环境"}
+{"id": "tech3-nacos-30", "term": "nacos", "read_mode": "word", "text_tts": "nacos 的运维要专人。", "text_label": "nacos 的运维要专人"}
+{"id": "tech3-springboot-21", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的事务要配。", "text_label": "springboot 的事务要配"}
+{"id": "tech3-springboot-22", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的异常要统一处理。", "text_label": "springboot 的异常要统一处理"}
+{"id": "tech3-springboot-23", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的缓存要接。", "text_label": "springboot 的缓存要接"}
+{"id": "tech3-springboot-24", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的定时任务要写。", "text_label": "springboot 的定时任务要写"}
+{"id": "tech3-springboot-25", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的多环境要切。", "text_label": "springboot 的多环境要切"}
+{"id": "tech3-springboot-26", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的接口文档要生成。", "text_label": "springboot 的接口文档要生成"}
+{"id": "tech3-springboot-27", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的安全要配。", "text_label": "springboot 的安全要配"}
+{"id": "tech3-springboot-28", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的测试要写。", "text_label": "springboot 的测试要写"}
+{"id": "tech3-springboot-29", "term": "springboot", "read_mode": "word", "text_tts": "springboot 的打包要分层。", "text_label": "springboot 的打包要分层"}
+{"id": "tech3-springboot-30", "term": "springboot", "read_mode": "word", "text_tts": "springboot 打印的日志别带密码。", "text_label": "springboot 打印的日志别带密码"}
+{"id": "tech3-rocketmq-21", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的消费要幂等。", "text_label": "rocketmq 的消费要幂等"}
+{"id": "tech3-rocketmq-22", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的重试要配。", "text_label": "rocketmq 的重试要配"}
+{"id": "tech3-rocketmq-23", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的死信要处理。", "text_label": "rocketmq 的死信要处理"}
+{"id": "tech3-rocketmq-24", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的批量要调。", "text_label": "rocketmq 的批量要调"}
+{"id": "tech3-rocketmq-25", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的广播模式要分清。", "text_label": "rocketmq 的广播模式要分清"}
+{"id": "tech3-rocketmq-26", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的存储要规划。", "text_label": "rocketmq 的存储要规划"}
+{"id": "tech3-rocketmq-27", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的版本升级要测。", "text_label": "rocketmq 的版本升级要测"}
+{"id": "tech3-rocketmq-28", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的故障要演练。", "text_label": "rocketmq 的故障要演练"}
+{"id": "tech3-rocketmq-29", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的积压要设阈值告警。", "text_label": "rocketmq 的积压要设阈值告警"}
+{"id": "tech3-rocketmq-30", "term": "rocketmq", "read_mode": "word", "text_tts": "rocketmq 的成本要算。", "text_label": "rocketmq 的成本要算"}
+{"id": "tech3-mybatis-21", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的二级缓存要慎用。", "text_label": "mybatis 的二级缓存要慎用"}
+{"id": "tech3-mybatis-22", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的拦截器能扩展。", "text_label": "mybatis 的拦截器能扩展"}
+{"id": "tech3-mybatis-23", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的多数据源要配。", "text_label": "mybatis 的多数据源要配"}
+{"id": "tech3-mybatis-24", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的批量插入要调。", "text_label": "mybatis 的批量插入要调"}
+{"id": "tech3-mybatis-25", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的 sql 日志要关。", "text_label": "mybatis 的 sql 日志要关"}
+{"id": "tech3-mybatis-26", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的每条 sql 都要有测试。", "text_label": "mybatis 的每条 sql 都要有测试"}
+{"id": "tech3-mybatis-27", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的枚举要处理。", "text_label": "mybatis 的枚举要处理"}
+{"id": "tech3-mybatis-28", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的时间类型要统一。", "text_label": "mybatis 的时间类型要统一"}
+{"id": "tech3-mybatis-29", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的分页要核对。", "text_label": "mybatis 的分页要核对"}
+{"id": "tech3-mybatis-30", "term": "mybatis", "read_mode": "word", "text_tts": "mybatis 的性能要压测。", "text_label": "mybatis 的性能要压测"}
+{"id": "tech3-dubbo-21", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的序列化要选。", "text_label": "dubbo 的序列化要选"}
+{"id": "tech3-dubbo-22", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的线程池要调。", "text_label": "dubbo 的线程池要调"}
+{"id": "tech3-dubbo-23", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的服务治理要配。", "text_label": "dubbo 的服务治理要配"}
+{"id": "tech3-dubbo-24", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的多版本要规划。", "text_label": "dubbo 的多版本要规划"}
+{"id": "tech3-dubbo-25", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的直连要慎用。", "text_label": "dubbo 的直连要慎用"}
+{"id": "tech3-dubbo-26", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的泛化调用要试。", "text_label": "dubbo 的泛化调用要试"}
+{"id": "tech3-dubbo-27", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的链路要追踪。", "text_label": "dubbo 的链路要追踪"}
+{"id": "tech3-dubbo-28", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的熔断要配。", "text_label": "dubbo 的熔断要配"}
+{"id": "tech3-dubbo-29", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的测试要 mock。", "text_label": "dubbo 的测试要 mock"}
+{"id": "tech3-dubbo-30", "term": "dubbo", "read_mode": "word", "text_tts": "dubbo 的迁移要灰度。", "text_label": "dubbo 的迁移要灰度"}
+{"id": "tech3-canal-21", "term": "canal", "read_mode": "word", "text_tts": "canal 的过滤要按库表写。", "text_label": "canal 的过滤要按库表写"}
+{"id": "tech3-canal-22", "term": "canal", "read_mode": "word", "text_tts": "canal 的并发要调。", "text_label": "canal 的并发要调"}
+{"id": "tech3-canal-23", "term": "canal", "read_mode": "word", "text_tts": "canal 的位点要定期清。", "text_label": "canal 的位点要定期清"}
+{"id": "tech3-canal-24", "term": "canal", "read_mode": "word", "text_tts": "canal 的故障要能重放。", "text_label": "canal 的故障要能重放"}
+{"id": "tech3-canal-25", "term": "canal", "read_mode": "word", "text_tts": "canal 的同步延迟要盯。", "text_label": "canal 的同步延迟要盯"}
+{"id": "tech3-canal-26", "term": "canal", "read_mode": "word", "text_tts": "canal 的版本升级要测。", "text_label": "canal 的版本升级要测"}
+{"id": "tech3-canal-27", "term": "canal", "read_mode": "word", "text_tts": "canal 的测试要造数据。", "text_label": "canal 的测试要造数据"}
+{"id": "tech3-canal-28", "term": "canal", "read_mode": "word", "text_tts": "canal 的吞吐要评估。", "text_label": "canal 的吞吐要评估"}
+{"id": "tech3-canal-29", "term": "canal", "read_mode": "word", "text_tts": "canal 的成本看库。", "text_label": "canal 的成本看库"}
+{"id": "tech3-canal-30", "term": "canal", "read_mode": "word", "text_tts": "canal 的文档有示例。", "text_label": "canal 的文档有示例"}
+{"id": "tech3-shardingsphere-21", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的分页要核对。", "text_label": "shardingsphere 的分页要核对"}
+{"id": "tech3-shardingsphere-22", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的聚合要测。", "text_label": "shardingsphere 的聚合要测"}
+{"id": "tech3-shardingsphere-23", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的分片算法要定。", "text_label": "shardingsphere 的分片算法要定"}
+{"id": "tech3-shardingsphere-24", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的读写分离要配。", "text_label": "shardingsphere 的读写分离要配"}
+{"id": "tech3-shardingsphere-25", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的加密要开。", "text_label": "shardingsphere 的加密要开"}
+{"id": "tech3-shardingsphere-26", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的版本升级要测。", "text_label": "shardingsphere 的版本升级要测"}
+{"id": "tech3-shardingsphere-27", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的故障要演练。", "text_label": "shardingsphere 的故障要演练"}
+{"id": "tech3-shardingsphere-28", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的慢 sql 要看。", "text_label": "shardingsphere 的慢 sql 要看"}
+{"id": "tech3-shardingsphere-29", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的扩容要评估。", "text_label": "shardingsphere 的扩容要评估"}
+{"id": "tech3-shardingsphere-30", "term": "shardingsphere", "read_mode": "word", "text_tts": "shardingsphere 的社区挺活跃。", "text_label": "shardingsphere 的社区挺活跃"}

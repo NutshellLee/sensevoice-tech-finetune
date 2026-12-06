@@ -1,0 +1,100 @@
+{"id":"t3test-001","term":"ffmpeg","read_mode":"word","text_tts":"ffmpeg 的重采样参数怎么写。","text_label":null}
+{"id":"t3test-002","term":"ffmpeg","read_mode":"word","text_tts":"ffmpeg 切一段音频要多久。","text_label":null}
+{"id":"t3test-003","term":"ffprobe","read_mode":"word","text_tts":"ffprobe 能看采样率吗。","text_label":null}
+{"id":"t3test-004","term":"ffprobe","read_mode":"word","text_tts":"这条时长用 ffprobe 查的。","text_label":null}
+{"id":"t3test-005","term":"librosa","read_mode":"word","text_tts":"librosa 读音频比 soundfile 慢吗。","text_label":null}
+{"id":"t3test-006","term":"librosa","read_mode":"word","text_tts":"librosa 的梅尔谱怎么算。","text_label":null}
+{"id":"t3test-007","term":"sox","read_mode":"word","text_tts":"sox 能做降噪吗。","text_label":null}
+{"id":"t3test-008","term":"sox","read_mode":"word","text_tts":"sox 的批量脚本怎么写。","text_label":null}
+{"id":"t3test-009","term":"hotword","read_mode":"word","text_tts":"hotword 列表要放哪。","text_label":null}
+{"id":"t3test-010","term":"hotword","read_mode":"word","text_tts":"hotword 加多了会误触发吗。","text_label":null}
+{"id":"t3test-011","term":"fbank","read_mode":"word","text_tts":"fbank 的维度是多少。","text_label":null}
+{"id":"t3test-012","term":"fbank","read_mode":"word","text_tts":"fbank 和梅尔谱差在哪。","text_label":null}
+{"id":"t3test-013","term":"sglang","read_mode":"word","text_tts":"sglang 和 vllm 比怎么样。","text_label":null}
+{"id":"t3test-014","term":"sglang","read_mode":"word","text_tts":"sglang 部署要改模型吗。","text_label":null}
+{"id":"t3test-015","term":"triton","read_mode":"word","text_tts":"triton 的模型仓库怎么建。","text_label":null}
+{"id":"t3test-016","term":"triton","read_mode":"word","text_tts":"triton 支持动态批处理吗。","text_label":null}
+{"id":"t3test-017","term":"ray","read_mode":"word","text_tts":"ray 的集群怎么起。","text_label":null}
+{"id":"t3test-018","term":"ray","read_mode":"word","text_tts":"ray 在 windows 上能用吗。","text_label":null}
+{"id":"t3test-019","term":"deepspeed","read_mode":"word","text_tts":"deepspeed 的 zero 几怎么选。","text_label":null}
+{"id":"t3test-020","term":"deepspeed","read_mode":"word","text_tts":"deepspeed 的配置文件在哪。","text_label":null}
+{"id":"t3test-021","term":"fsdp","read_mode":"letters","text_tts":"fsdp 和 deepspeed 哪个好。","text_label":null}
+{"id":"t3test-022","term":"fsdp","read_mode":"letters","text_tts":"fsdp 要改多少代码。","text_label":null}
+{"id":"t3test-023","term":"peft","read_mode":"word","text_tts":"peft 支持哪些微调方式。","text_label":null}
+{"id":"t3test-024","term":"peft","read_mode":"word","text_tts":"peft 的适配器怎么保存。","text_label":null}
+{"id":"t3test-025","term":"qlora","read_mode":"word","text_tts":"qlora 的显存要求多少。","text_label":null}
+{"id":"t3test-026","term":"qlora","read_mode":"word","text_tts":"qlora 训出来的精度怎么样。","text_label":null}
+{"id":"t3test-027","term":"langsmith","read_mode":"word","text_tts":"langsmith 是收费的吗。","text_label":null}
+{"id":"t3test-028","term":"langsmith","read_mode":"word","text_tts":"langsmith 能看每次调用吗。","text_label":null}
+{"id":"t3test-029","term":"llamaindex","read_mode":"word","text_tts":"llamaindex 的切片怎么配。","text_label":null}
+{"id":"t3test-030","term":"llamaindex","read_mode":"word","text_tts":"llamaindex 支持哪些向量库。","text_label":null}
+{"id":"t3test-031","term":"dify","read_mode":"word","text_tts":"dify 能私有化部署吗。","text_label":null}
+{"id":"t3test-032","term":"dify","read_mode":"word","text_tts":"dify 的工作流好用吗。","text_label":null}
+{"id":"t3test-033","term":"coze","read_mode":"word","text_tts":"coze 的插件生态怎么样。","text_label":null}
+{"id":"t3test-034","term":"coze","read_mode":"word","text_tts":"coze 能导出流程吗。","text_label":null}
+{"id":"t3test-035","term":"n8n","read_mode":"word","text_tts":"n8n 的节点够用吗。","text_label":null}
+{"id":"t3test-036","term":"n8n","read_mode":"word","text_tts":"n8n 部署要多大内存。","text_label":null}
+{"id":"t3test-037","term":"autogen","read_mode":"word","text_tts":"autogen 的多智能体怎么编排。","text_label":null}
+{"id":"t3test-038","term":"autogen","read_mode":"word","text_tts":"autogen 的代码执行安全吗。","text_label":null}
+{"id":"t3test-039","term":"crewai","read_mode":"word","text_tts":"crewai 适合做什么任务。","text_label":null}
+{"id":"t3test-040","term":"crewai","read_mode":"word","text_tts":"crewai 和 autogen 怎么选。","text_label":null}
+{"id":"t3test-041","term":"kubernetes","read_mode":"word","text_tts":"kubernetes 的部署要写什么。","text_label":null}
+{"id":"t3test-042","term":"kubernetes","read_mode":"word","text_tts":"kubernetes 的 pod 一直重启怎么办。","text_label":null}
+{"id":"t3test-043","term":"helm","read_mode":"word","text_tts":"helm 的 chart 怎么改。","text_label":null}
+{"id":"t3test-044","term":"helm","read_mode":"word","text_tts":"helm 升级会中断吗。","text_label":null}
+{"id":"t3test-045","term":"kafka","read_mode":"word","text_tts":"kafka 的分区怎么设。","text_label":null}
+{"id":"t3test-046","term":"kafka","read_mode":"word","text_tts":"kafka 的消息积压怎么查。","text_label":null}
+{"id":"t3test-047","term":"rabbitmq","read_mode":"word","text_tts":"rabbitmq 的队列怎么规划。","text_label":null}
+{"id":"t3test-048","term":"rabbitmq","read_mode":"word","text_tts":"rabbitmq 的消息丢了怎么查。","text_label":null}
+{"id":"t3test-049","term":"zookeeper","read_mode":"word","text_tts":"zookeeper 的选举要多久。","text_label":null}
+{"id":"t3test-050","term":"zookeeper","read_mode":"word","text_tts":"zookeeper 的日志很大要清吗。","text_label":null}
+{"id":"t3test-051","term":"mysql","read_mode":"word","text_tts":"mysql 的索引怎么建。","text_label":null}
+{"id":"t3test-052","term":"mysql","read_mode":"word","text_tts":"mysql 的慢查询怎么开。","text_label":null}
+{"id":"t3test-053","term":"mongodb","read_mode":"word","text_tts":"mongodb 的文档模型怎么设计。","text_label":null}
+{"id":"t3test-054","term":"mongodb","read_mode":"word","text_tts":"mongodb 的副本集怎么配。","text_label":null}
+{"id":"t3test-055","term":"elasticsearch","read_mode":"word","text_tts":"elasticsearch 改字段类型要重建索引吗。","text_label":null}
+{"id":"t3test-056","term":"elasticsearch","read_mode":"word","text_tts":"elasticsearch 的数据怎么备份。","text_label":null}
+{"id":"t3test-057","term":"clickhouse","read_mode":"word","text_tts":"clickhouse 的物化视图怎么用。","text_label":null}
+{"id":"t3test-058","term":"clickhouse","read_mode":"word","text_tts":"clickhouse 的写入要攒批吗。","text_label":null}
+{"id":"t3test-059","term":"minio","read_mode":"word","text_tts":"minio 的桶策略怎么写。","text_label":null}
+{"id":"t3test-060","term":"minio","read_mode":"word","text_tts":"minio 的纠删码要几个盘。","text_label":null}
+{"id":"t3test-061","term":"celery","read_mode":"word","text_tts":"celery 的任务怎么重试。","text_label":null}
+{"id":"t3test-062","term":"celery","read_mode":"word","text_tts":"celery 的 broker 挂了怎么办。","text_label":null}
+{"id":"t3test-063","term":"uvicorn","read_mode":"word","text_tts":"uvicorn 的 worker 怎么配。","text_label":null}
+{"id":"t3test-064","term":"uvicorn","read_mode":"word","text_tts":"uvicorn 支持 http2 吗。","text_label":null}
+{"id":"t3test-065","term":"gunicorn","read_mode":"word","text_tts":"gunicorn 的 worker 数怎么算。","text_label":null}
+{"id":"t3test-066","term":"gunicorn","read_mode":"word","text_tts":"gunicorn 的超时怎么设。","text_label":null}
+{"id":"t3test-067","term":"supervisor","read_mode":"word","text_tts":"supervisor 的日志怎么分。","text_label":null}
+{"id":"t3test-068","term":"supervisor","read_mode":"word","text_tts":"supervisor 能给进程发信号吗。","text_label":null}
+{"id":"t3test-069","term":"prometheus","read_mode":"word","text_tts":"prometheus 的抓取超时怎么设。","text_label":null}
+{"id":"t3test-070","term":"prometheus","read_mode":"word","text_tts":"prometheus 的告警怎么静默。","text_label":null}
+{"id":"t3test-071","term":"grafana","read_mode":"word","text_tts":"grafana 的数据源怎么加。","text_label":null}
+{"id":"t3test-072","term":"grafana","read_mode":"word","text_tts":"grafana 的看板能导入吗。","text_label":null}
+{"id":"t3test-073","term":"opentelemetry","read_mode":"word","text_tts":"opentelemetry 采样率调低会影响排错吗。","text_label":null}
+{"id":"t3test-074","term":"opentelemetry","read_mode":"word","text_tts":"opentelemetry 支持 java 吗。","text_label":null}
+{"id":"t3test-075","term":"sentry","read_mode":"word","text_tts":"sentry 的采样怎么设。","text_label":null}
+{"id":"t3test-076","term":"sentry","read_mode":"word","text_tts":"sentry 的告警怎么接企业微信。","text_label":null}
+{"id":"t3test-077","term":"gitlab","read_mode":"word","text_tts":"gitlab 的 runner 怎么注册。","text_label":null}
+{"id":"t3test-078","term":"gitlab","read_mode":"word","text_tts":"gitlab 的流水线怎么缓存。","text_label":null}
+{"id":"t3test-079","term":"jenkins","read_mode":"word","text_tts":"jenkins 的凭据怎么管。","text_label":null}
+{"id":"t3test-080","term":"jenkins","read_mode":"word","text_tts":"jenkins 的构建怎么并行。","text_label":null}
+{"id":"t3test-081","term":"ansible","read_mode":"word","text_tts":"ansible 的剧本怎么调。","text_label":null}
+{"id":"t3test-082","term":"ansible","read_mode":"word","text_tts":"ansible 的 vault 怎么用。","text_label":null}
+{"id":"t3test-083","term":"terraform","read_mode":"word","text_tts":"terraform 的状态怎么迁移。","text_label":null}
+{"id":"t3test-084","term":"terraform","read_mode":"word","text_tts":"terraform 的模块怎么引用。","text_label":null}
+{"id":"t3test-085","term":"ssh","read_mode":"letters","text_tts":"ssh 的密钥怎么生成。","text_label":null}
+{"id":"t3test-086","term":"ssh","read_mode":"letters","text_tts":"ssh 的端口转发怎么写。","text_label":null}
+{"id":"t3test-087","term":"wsl","read_mode":"letters","text_tts":"wsl 的内存怎么限。","text_label":null}
+{"id":"t3test-088","term":"wsl","read_mode":"letters","text_tts":"wsl 的文件怎么拷出来。","text_label":null}
+{"id":"t3test-089","term":"rsync","read_mode":"word","text_tts":"rsync 的排除怎么写。","text_label":null}
+{"id":"t3test-090","term":"rsync","read_mode":"word","text_tts":"rsync 的带宽怎么限。","text_label":null}
+{"id":"t3test-091","term":"cron","read_mode":"word","text_tts":"cron 的日志去哪看。","text_label":null}
+{"id":"t3test-092","term":"cron","read_mode":"word","text_tts":"cron 的任务为什么没跑。","text_label":null}
+{"id":"t3test-093","term":"tmux","read_mode":"word","text_tts":"tmux 的会话怎么恢复。","text_label":null}
+{"id":"t3test-094","term":"tmux","read_mode":"word","text_tts":"tmux 的面板怎么切。","text_label":null}
+{"id":"t3test-095","term":"yaml","read_mode":"word","text_tts":"yaml 的锚点怎么用。","text_label":null}
+{"id":"t3test-096","term":"yaml","read_mode":"word","text_tts":"yaml 的缩进错了会怎样。","text_label":null}
+{"id":"t3test-097","term":"pm2","read_mode":"special","text_tts":"pm2 的日志在哪。","text_label":null}
+{"id":"t3test-098","term":"pm2","read_mode":"special","text_tts":"pm2 怎么开机自启。","text_label":null}
+{"id":"t3test-099","term":"nacos","read_mode":"word","text_tts":"nacos 的配置怎么灰度。","text_label":null}
+{"id":"t3test-100","term":"nacos","read_mode":"word","text_tts":"nacos 的服务列表在哪看。","text_label":null}

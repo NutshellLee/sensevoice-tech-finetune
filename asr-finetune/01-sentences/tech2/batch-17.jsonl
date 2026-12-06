@@ -1,0 +1,120 @@
+{"id":"tech2-pytorch-01","term":"pytorch","read_mode":"word","text_tts":"pytorch 是我们训练用的框架。","text_label":"pytorch是我们训练用的框架"}
+{"id":"tech2-pytorch-02","term":"pytorch","read_mode":"word","text_tts":"pytorch 的版本要和 cuda 对齐。","text_label":"pytorch的版本要和cuda对齐"}
+{"id":"tech2-pytorch-03","term":"pytorch","read_mode":"word","text_tts":"你把 pytorch 的安装命令给我。","text_label":"你把pytorch的安装命令给我"}
+{"id":"tech2-pytorch-04","term":"pytorch","read_mode":"word","text_tts":"pytorch 的动态图很方便调试。","text_label":"pytorch的动态图很方便调试"}
+{"id":"tech2-pytorch-05","term":"pytorch","read_mode":"word","text_tts":"pytorch 的 dataloader 要注意多进程。","text_label":"pytorch的dataloader要注意多进程"}
+{"id":"tech2-pytorch-06","term":"pytorch","read_mode":"word","text_tts":"这个模型是用 pytorch 写的。","text_label":"这个模型是用pytorch写的"}
+{"id":"tech2-pytorch-07","term":"pytorch","read_mode":"word","text_tts":"pytorch 的显存回收不太及时。","text_label":"pytorch的显存回收不太及时"}
+{"id":"tech2-pytorch-08","term":"pytorch","read_mode":"word","text_tts":"pytorch 的分布式训练要配环境。","text_label":"pytorch的分布式训练要配环境"}
+{"id":"tech2-pytorch-09","term":"pytorch","read_mode":"word","text_tts":"我用 pytorch 复现过论文。","text_label":"我用pytorch复现过论文"}
+{"id":"tech2-pytorch-10","term":"pytorch","read_mode":"word","text_tts":"pytorch 的算子性能不如 tensorrt。","text_label":"pytorch的算子性能不如tensorrt"}
+{"id":"tech2-pytorch-11","term":"pytorch","read_mode":"word","text_tts":"pytorch 的 checkpoint 要存优化器状态。","text_label":"pytorch的checkpoint要存优化器状态"}
+{"id":"tech2-pytorch-12","term":"pytorch","read_mode":"word","text_tts":"这条报错是 pytorch 的版本不兼容。","text_label":"这条报错是pytorch的版本不兼容"}
+{"id":"tech2-pytorch-13","term":"pytorch","read_mode":"word","text_tts":"pytorch 的 cuda 版本要对应。","text_label":"pytorch的cuda版本要对应"}
+{"id":"tech2-pytorch-14","term":"pytorch","read_mode":"word","text_tts":"客户那边只有 pytorch 环境。","text_label":"客户那边只有pytorch环境"}
+{"id":"tech2-pytorch-15","term":"pytorch","read_mode":"word","text_tts":"pytorch 的推理要用 no grad。","text_label":"pytorch的推理要用nograd"}
+{"id":"tech2-pytorch-16","term":"pytorch","read_mode":"word","text_tts":"我把 pytorch 的模型转成了 onnx。","text_label":"我把pytorch的模型转成了onnx"}
+{"id":"tech2-pytorch-17","term":"pytorch","read_mode":"word","text_tts":"pytorch 的编译安装很慢。","text_label":"pytorch的编译安装很慢"}
+{"id":"tech2-pytorch-18","term":"pytorch","read_mode":"word","text_tts":"pytorch 的混合精度训练要开。","text_label":"pytorch的混合精度训练要开"}
+{"id":"tech2-pytorch-19","term":"pytorch","read_mode":"word","text_tts":"这条延迟是在 pytorch 上测的。","text_label":"这条延迟是在pytorch上测的"}
+{"id":"tech2-pytorch-20","term":"pytorch","read_mode":"word","text_tts":"你先确认 pytorch 的版本。","text_label":"你先确认pytorch的版本"}
+{"id":"tech2-pytorch-21","term":"pytorch","read_mode":"word","text_tts":"pytorch 的 autograd 要理解。","text_label":"pytorch的autograd要理解"}
+{"id":"tech2-pytorch-22","term":"pytorch","read_mode":"word","text_tts":"pytorch 的内存碎片要处理。","text_label":"pytorch的内存碎片要处理"}
+{"id":"tech2-pytorch-23","term":"pytorch","read_mode":"word","text_tts":"我用 pytorch 做过微调。","text_label":"我用pytorch做过微调"}
+{"id":"tech2-pytorch-24","term":"pytorch","read_mode":"word","text_tts":"pytorch 的模型导出要固定输入。","text_label":"pytorch的模型导出要固定输入"}
+{"id":"tech2-pytorch-25","term":"pytorch","read_mode":"word","text_tts":"客户要求交付 pytorch 权重。","text_label":"客户要求交付pytorch权重"}
+{"id":"tech2-pytorch-26","term":"pytorch","read_mode":"word","text_tts":"pytorch 的多卡通信用 nccl。","text_label":"pytorch的多卡通信用nccl"}
+{"id":"tech2-pytorch-27","term":"pytorch","read_mode":"word","text_tts":"我把 pytorch 的依赖锁死了。","text_label":"我把pytorch的依赖锁死了"}
+{"id":"tech2-pytorch-28","term":"pytorch","read_mode":"word","text_tts":"你跑一下 pytorch 的基准测试。","text_label":"你跑一下pytorch的基准测试"}
+{"id":"tech2-pytorch-29","term":"pytorch","read_mode":"word","text_tts":"pytorch 的结论写进技术选型。","text_label":"pytorch的结论写进技术选型"}
+{"id":"tech2-pytorch-30","term":"pytorch","read_mode":"word","text_tts":"pytorch 和 tensorflow 要分清。","text_label":"pytorch和tensorflow要分清"}
+{"id":"tech2-transformers-01","term":"transformers","read_mode":"word","text_tts":"transformers 是 hugging face 的模型库。","text_label":"transformers是huggingface的模型库"}
+{"id":"tech2-transformers-02","term":"transformers","read_mode":"word","text_tts":"transformers 的版本更新会破坏兼容。","text_label":"transformers的版本更新会破坏兼容"}
+{"id":"tech2-transformers-03","term":"transformers","read_mode":"word","text_tts":"你把 transformers 的版本锁一下。","text_label":"你把transformers的版本锁一下"}
+{"id":"tech2-transformers-04","term":"transformers","read_mode":"word","text_tts":"transformers 的 pipeline 很好用。","text_label":"transformers的pipeline很好用"}
+{"id":"tech2-transformers-05","term":"transformers","read_mode":"word","text_tts":"这个模型加载用的是 transformers。","text_label":"这个模型加载用的是transformers"}
+{"id":"tech2-transformers-06","term":"transformers","read_mode":"word","text_tts":"transformers 的自动类会下载配置。","text_label":"transformers的自动类会下载配置"}
+{"id":"tech2-transformers-07","term":"transformers","read_mode":"word","text_tts":"transformers 的显存占用可以优化。","text_label":"transformers的显存占用可以优化"}
+{"id":"tech2-transformers-08","term":"transformers","read_mode":"word","text_tts":"我用 transformers 跑过推理。","text_label":"我用transformers跑过推理"}
+{"id":"tech2-transformers-09","term":"transformers","read_mode":"word","text_tts":"transformers 的 tokenizer 要匹配模型。","text_label":"transformers的tokenizer要匹配模型"}
+{"id":"tech2-transformers-10","term":"transformers","read_mode":"word","text_tts":"这条报错是 transformers 的版本问题。","text_label":"这条报错是transformers的版本问题"}
+{"id":"tech2-transformers-11","term":"transformers","read_mode":"word","text_tts":"transformers 的文档里有示例。","text_label":"transformers的文档里有示例"}
+{"id":"tech2-transformers-12","term":"transformers","read_mode":"word","text_tts":"客户环境里 transformers 装不上。","text_label":"客户环境里transformers装不上"}
+{"id":"tech2-transformers-13","term":"transformers","read_mode":"word","text_tts":"transformers 的分词器和模型要一起下载。","text_label":"transformers的分词器和模型要一起下载"}
+{"id":"tech2-transformers-14","term":"transformers","read_mode":"word","text_tts":"我把 transformers 换成了更旧的版本。","text_label":"我把transformers换成了更旧的版本"}
+{"id":"tech2-transformers-15","term":"transformers","read_mode":"word","text_tts":"transformers 的推理速度一般。","text_label":"transformers的推理速度一般"}
+{"id":"tech2-transformers-16","term":"transformers","read_mode":"word","text_tts":"你先看看 transformers 的模型卡。","text_label":"你先看看transformers的模型卡"}
+{"id":"tech2-transformers-17","term":"transformers","read_mode":"word","text_tts":"transformers 的缓存要清。","text_label":"transformers的缓存要清"}
+{"id":"tech2-transformers-18","term":"transformers","read_mode":"word","text_tts":"transformers 的量化要装额外库。","text_label":"transformers的量化要装额外库"}
+{"id":"tech2-transformers-19","term":"transformers","read_mode":"word","text_tts":"这条结果是 transformers 跑出来的。","text_label":"这条结果是transformers跑出来的"}
+{"id":"tech2-transformers-20","term":"transformers","read_mode":"word","text_tts":"你确认 transformers 的导入路径。","text_label":"你确认transformers的导入路径"}
+{"id":"tech2-transformers-21","term":"transformers","read_mode":"word","text_tts":"transformers 的批量推理要配。","text_label":"transformers的批量推理要配"}
+{"id":"tech2-transformers-22","term":"transformers","read_mode":"word","text_tts":"我用 transformers 做过特征提取。","text_label":"我用transformers做过特征提取"}
+{"id":"tech2-transformers-23","term":"transformers","read_mode":"word","text_tts":"transformers 的长文本要切分。","text_label":"transformers的长文本要切分"}
+{"id":"tech2-transformers-24","term":"transformers","read_mode":"word","text_tts":"客户要求不用 transformers。","text_label":"客户要求不用transformers"}
+{"id":"tech2-transformers-25","term":"transformers","read_mode":"word","text_tts":"我把 transformers 的版本写进依赖。","text_label":"我把transformers的版本写进依赖"}
+{"id":"tech2-transformers-26","term":"transformers","read_mode":"word","text_tts":"你先跑通 transformers 的最小例子。","text_label":"你先跑通transformers的最小例子"}
+{"id":"tech2-transformers-27","term":"transformers","read_mode":"word","text_tts":"transformers 的日志太吵。","text_label":"transformers的日志太吵"}
+{"id":"tech2-transformers-28","term":"transformers","read_mode":"word","text_tts":"这条报错是 transformers 找不到模型。","text_label":"这条报错是transformers找不到模型"}
+{"id":"tech2-transformers-29","term":"transformers","read_mode":"word","text_tts":"transformers 的结论写进环境说明。","text_label":"transformers的结论写进环境说明"}
+{"id":"tech2-transformers-30","term":"transformers","read_mode":"word","text_tts":"transformers 和 vllm 定位不同。","text_label":"transformers和vllm定位不同"}
+{"id":"tech2-fp16-01","term":"fp16","read_mode":"letters","text_tts":"fp16 是半精度浮点。","text_label":"fp一六是半精度浮点"}
+{"id":"tech2-fp16-02","term":"fp16","read_mode":"letters","text_tts":"模型用 fp16 推理能省一半显存。","text_label":"模型用fp一六推理能省一半显存"}
+{"id":"tech2-fp16-03","term":"fp16","read_mode":"letters","text_tts":"fp16 的精度损失一般可以接受。","text_label":"fp一六的精度损失一般可以接受"}
+{"id":"tech2-fp16-04","term":"fp16","read_mode":"letters","text_tts":"你把 fp16 的开关加到配置里。","text_label":"你把fp一六的开关加到配置里"}
+{"id":"tech2-fp16-05","term":"fp16","read_mode":"letters","text_tts":"这版模型是 fp16 导出的。","text_label":"这版模型是fp一六导出的"}
+{"id":"tech2-fp16-06","term":"fp16","read_mode":"letters","text_tts":"fp16 在端侧不一定支持。","text_label":"fp一六在端侧不一定支持"}
+{"id":"tech2-fp16-07","term":"fp16","read_mode":"letters","text_tts":"我用 fp16 跑过推理。","text_label":"我用fp一六跑过推理"}
+{"id":"tech2-fp16-08","term":"fp16","read_mode":"letters","text_tts":"fp16 和 int8 的精度差很多。","text_label":"fp一六和int八的精度差很多"}
+{"id":"tech2-fp16-09","term":"fp16","read_mode":"letters","text_tts":"这条延迟是 fp16 下测的。","text_label":"这条延迟是fp一六下测的"}
+{"id":"tech2-fp16-10","term":"fp16","read_mode":"letters","text_tts":"fp16 的数值范围要注意溢出。","text_label":"fp一六的数值范围要注意溢出"}
+{"id":"tech2-fp16-11","term":"fp16","read_mode":"letters","text_tts":"客户要求用 fp16 部署。","text_label":"客户要求用fp一六部署"}
+{"id":"tech2-fp16-12","term":"fp16","read_mode":"letters","text_tts":"你把 fp16 的模型转一下。","text_label":"你把fp一六的模型转一下"}
+{"id":"tech2-fp16-13","term":"fp16","read_mode":"letters","text_tts":"fp16 的训练要用混合精度。","text_label":"fp一六的训练要用混合精度"}
+{"id":"tech2-fp16-14","term":"fp16","read_mode":"letters","text_tts":"我对比过 fp16 和 fp32 的结果。","text_label":"我对比过fp一六和fp三二的结果"}
+{"id":"tech2-fp16-15","term":"fp16","read_mode":"letters","text_tts":"fp16 的显存占用比 fp32 少。","text_label":"fp一六的显存占用比fp三二少"}
+{"id":"tech2-fp16-16","term":"fp16","read_mode":"letters","text_tts":"这条报错是 fp16 溢出。","text_label":"这条报错是fp一六溢出"}
+{"id":"tech2-fp16-17","term":"fp16","read_mode":"letters","text_tts":"fp16 在旧卡上不支持。","text_label":"fp一六在旧卡上不支持"}
+{"id":"tech2-fp16-18","term":"fp16","read_mode":"letters","text_tts":"我用 fp16 做过压测。","text_label":"我用fp一六做过压测"}
+{"id":"tech2-fp16-19","term":"fp16","read_mode":"letters","text_tts":"fp16 的精度要按任务评估。","text_label":"fp一六的精度要按任务评估"}
+{"id":"tech2-fp16-20","term":"fp16","read_mode":"letters","text_tts":"你先确认设备支持 fp16 吗。","text_label":"你先确认设备支持fp一六吗"}
+{"id":"tech2-fp16-21","term":"fp16","read_mode":"letters","text_tts":"fp16 的推理速度提升有限。","text_label":"fp一六的推理速度提升有限"}
+{"id":"tech2-fp16-22","term":"fp16","read_mode":"letters","text_tts":"fp16 的权重文件小一半。","text_label":"fp一六的权重文件小一半"}
+{"id":"tech2-fp16-23","term":"fp16","read_mode":"letters","text_tts":"这版服务默认用 fp16。","text_label":"这版服务默认用fp一六"}
+{"id":"tech2-fp16-24","term":"fp16","read_mode":"letters","text_tts":"你把 fp16 的兼容性测一下。","text_label":"你把fp一六的兼容性测一下"}
+{"id":"tech2-fp16-25","term":"fp16","read_mode":"letters","text_tts":"fp16 和 bf16 要分清。","text_label":"fp一六和bf一六要分清"}
+{"id":"tech2-fp16-26","term":"fp16","read_mode":"letters","text_tts":"客户现场显卡只支持 fp16。","text_label":"客户现场显卡只支持fp一六"}
+{"id":"tech2-fp16-27","term":"fp16","read_mode":"letters","text_tts":"我把 fp16 的配置写进脚本。","text_label":"我把fp一六的配置写进脚本"}
+{"id":"tech2-fp16-28","term":"fp16","read_mode":"letters","text_tts":"你先跑 fp16 的基准。","text_label":"你先跑fp一六的基准"}
+{"id":"tech2-fp16-29","term":"fp16","read_mode":"letters","text_tts":"fp16 的结论写进部署方案。","text_label":"fp一六的结论写进部署方案"}
+{"id":"tech2-fp16-30","term":"fp16","read_mode":"letters","text_tts":"fp16 的精度回归要单独测。","text_label":"fp一六的精度回归要单独测"}
+{"id":"tech2-kv-01","term":"kv","read_mode":"letters","text_tts":"kv 缓存是推理加速的关键。","text_label":"kv缓存是推理加速的关键"}
+{"id":"tech2-kv-02","term":"kv","read_mode":"letters","text_tts":"长上下文下 kv 缓存很吃显存。","text_label":"长上下文下kv缓存很吃显存"}
+{"id":"tech2-kv-03","term":"kv","read_mode":"letters","text_tts":"你把 kv 缓存的配置调一下。","text_label":"你把kv缓存的配置调一下"}
+{"id":"tech2-kv-04","term":"kv","read_mode":"letters","text_tts":"kv 缓存的量化能省显存。","text_label":"kv缓存的量化能省显存"}
+{"id":"tech2-kv-05","term":"kv","read_mode":"letters","text_tts":"这版推理开了 kv 缓存。","text_label":"这版推理开了kv缓存"}
+{"id":"tech2-kv-06","term":"kv","read_mode":"letters","text_tts":"kv 缓存会随对话变长而增长。","text_label":"kv缓存会随对话变长而增长"}
+{"id":"tech2-kv-07","term":"kv","read_mode":"letters","text_tts":"我用 kv 缓存做过优化。","text_label":"我用kv缓存做过优化"}
+{"id":"tech2-kv-08","term":"kv","read_mode":"letters","text_tts":"kv 缓存的淘汰策略要设计。","text_label":"kv缓存的淘汰策略要设计"}
+{"id":"tech2-kv-09","term":"kv","read_mode":"letters","text_tts":"这条延迟是 kv 缓存没命中。","text_label":"这条延迟是kv缓存没命中"}
+{"id":"tech2-kv-10","term":"kv","read_mode":"letters","text_tts":"kv 缓存的显存占用要监控。","text_label":"kv缓存的显存占用要监控"}
+{"id":"tech2-kv-11","term":"kv","read_mode":"letters","text_tts":"客户要求支持长对话。","text_label":"客户要求支持长对话"}
+{"id":"tech2-kv-12","term":"kv","read_mode":"letters","text_tts":"你把 kv 缓存的长度限制设一下。","text_label":"你把kv缓存的长度限制设一下"}
+{"id":"tech2-kv-13","term":"kv","read_mode":"letters","text_tts":"kv 缓存的复用能提升吞吐。","text_label":"kv缓存的复用能提升吞吐"}
+{"id":"tech2-kv-14","term":"kv","read_mode":"letters","text_tts":"我对比过开和关 kv 缓存的差别。","text_label":"我对比过开和关kv缓存的差别"}
+{"id":"tech2-kv-15","term":"kv","read_mode":"letters","text_tts":"kv 缓存的实现依赖推理框架。","text_label":"kv缓存的实现依赖推理框架"}
+{"id":"tech2-kv-16","term":"kv","read_mode":"letters","text_tts":"这条报错是 kv 缓存越界。","text_label":"这条报错是kv缓存越界"}
+{"id":"tech2-kv-17","term":"kv","read_mode":"letters","text_tts":"kv 缓存要按层分配。","text_label":"kv缓存要按层分配"}
+{"id":"tech2-kv-18","term":"kv","read_mode":"letters","text_tts":"我用 kv 缓存做过前缀复用。","text_label":"我用kv缓存做过前缀复用"}
+{"id":"tech2-kv-19","term":"kv","read_mode":"letters","text_tts":"kv 缓存的压缩有很多方案。","text_label":"kv缓存的压缩有很多方案"}
+{"id":"tech2-kv-20","term":"kv","read_mode":"letters","text_tts":"你先确认 kv 缓存的精度。","text_label":"你先确认kv缓存的精度"}
+{"id":"tech2-kv-21","term":"kv","read_mode":"letters","text_tts":"kv 缓存在多轮对话里收益大。","text_label":"kv缓存在多轮对话里收益大"}
+{"id":"tech2-kv-22","term":"kv","read_mode":"letters","text_tts":"kv 缓存的清理要及时。","text_label":"kv缓存的清理要及时"}
+{"id":"tech2-kv-23","term":"kv","read_mode":"letters","text_tts":"这版服务 kv 缓存占了一半显存。","text_label":"这版服务kv缓存占了一半显存"}
+{"id":"tech2-kv-24","term":"kv","read_mode":"letters","text_tts":"你把 kv 缓存的统计加上。","text_label":"你把kv缓存的统计加上"}
+{"id":"tech2-kv-25","term":"kv","read_mode":"letters","text_tts":"kv 缓存和 paged attention 有关。","text_label":"kv缓存和pagedattention有关"}
+{"id":"tech2-kv-26","term":"kv","read_mode":"letters","text_tts":"客户现场显存不够要关 kv 缓存。","text_label":"客户现场显存不够要关kv缓存"}
+{"id":"tech2-kv-27","term":"kv","read_mode":"letters","text_tts":"我把 kv 缓存的参数记下来了。","text_label":"我把kv缓存的参数记下来了"}
+{"id":"tech2-kv-28","term":"kv","read_mode":"letters","text_tts":"你先测 kv 缓存的命中率。","text_label":"你先测kv缓存的命中率"}
+{"id":"tech2-kv-29","term":"kv","read_mode":"letters","text_tts":"kv 缓存的结论写进优化报告。","text_label":"kv缓存的结论写进优化报告"}
+{"id":"tech2-kv-30","term":"kv","read_mode":"letters","text_tts":"kv 缓存的瓶颈在显存带宽。","text_label":"kv缓存的瓶颈在显存带宽"}

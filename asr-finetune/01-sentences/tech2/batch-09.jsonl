@@ -1,0 +1,90 @@
+{"id":"tech2-jetpack-01","term":"jetpack","read_mode":"word","text_tts":"jetpack 是 jetson 的系统镜像包。","text_label":"jetpack是jetson的系统镜像包"}
+{"id":"tech2-jetpack-02","term":"jetpack","read_mode":"word","text_tts":"这台机器装的是 jetpack 五。","text_label":"这台机器装的是jetpack五"}
+{"id":"tech2-jetpack-03","term":"jetpack","read_mode":"word","text_tts":"jetpack 的版本要和 cuda 对齐。","text_label":"jetpack的版本要和cuda对齐"}
+{"id":"tech2-jetpack-04","term":"jetpack","read_mode":"word","text_tts":"刷 jetpack 要一整个下午。","text_label":"刷jetpack要一整个下午"}
+{"id":"tech2-jetpack-05","term":"jetpack","read_mode":"word","text_tts":"jetpack 六默认是 ubuntu 二十二。","text_label":"jetpack六默认是ubuntu二十二"}
+{"id":"tech2-jetpack-06","term":"jetpack","read_mode":"word","text_tts":"你把 jetpack 的版本号记下来。","text_label":"你把jetpack的版本号记下来"}
+{"id":"tech2-jetpack-07","term":"jetpack","read_mode":"word","text_tts":"jetpack 升级以后驱动全要重装。","text_label":"jetpack升级以后驱动全要重装"}
+{"id":"tech2-jetpack-08","term":"jetpack","read_mode":"word","text_tts":"我卡在 jetpack 的依赖上两天。","text_label":"我卡在jetpack的依赖上两天"}
+{"id":"tech2-jetpack-09","term":"jetpack","read_mode":"word","text_tts":"jetpack 里的 tensorrt 版本是固定的。","text_label":"jetpack里的tensorrt版本是固定的"}
+{"id":"tech2-jetpack-10","term":"jetpack","read_mode":"word","text_tts":"客户那边是 jetpack 五点一的镜像。","text_label":"客户那边是jetpack五点一的镜像"}
+{"id":"tech2-jetpack-11","term":"jetpack","read_mode":"word","text_tts":"jetpack 的镜像有官方的和第三方改的。","text_label":"jetpack的镜像有官方的和第三方改的"}
+{"id":"tech2-jetpack-12","term":"jetpack","read_mode":"word","text_tts":"你这块板子能刷 jetpack 吗。","text_label":"你这块板子能刷jetpack吗"}
+{"id":"tech2-jetpack-13","term":"jetpack","read_mode":"word","text_tts":"jetpack 的源在国内很慢。","text_label":"jetpack的源在国内很慢"}
+{"id":"tech2-jetpack-14","term":"jetpack","read_mode":"word","text_tts":"我先确认 jetpack 和 cuda 的对应关系。","text_label":"我先确认jetpack和cuda的对应关系"}
+{"id":"tech2-jetpack-15","term":"jetpack","read_mode":"word","text_tts":"jetpack 装完还缺 python 依赖。","text_label":"jetpack装完还缺python依赖"}
+{"id":"tech2-jetpack-16","term":"jetpack","read_mode":"word","text_tts":"这个报错是 jetpack 版本不匹配。","text_label":"这个报错是jetpack版本不匹配"}
+{"id":"tech2-jetpack-17","term":"jetpack","read_mode":"word","text_tts":"我在 jetpack 上跑通了推理。","text_label":"我在jetpack上跑通了推理"}
+{"id":"tech2-jetpack-18","term":"jetpack","read_mode":"word","text_tts":"jetpack 的功耗模式要用命令行切。","text_label":"jetpack的功耗模式要用命令行切"}
+{"id":"tech2-jetpack-19","term":"jetpack","read_mode":"word","text_tts":"jetpack 的摄像头库要单独装。","text_label":"jetpack的摄像头库要单独装"}
+{"id":"tech2-jetpack-20","term":"jetpack","read_mode":"word","text_tts":"你查一下 jetpack 的官方文档。","text_label":"你查一下jetpack的官方文档"}
+{"id":"tech2-jetpack-21","term":"jetpack","read_mode":"word","text_tts":"jetpack 五升级到六要重刷。","text_label":"jetpack五升级到六要重刷"}
+{"id":"tech2-jetpack-22","term":"jetpack","read_mode":"word","text_tts":"jetpack 的镜像备份留了一份。","text_label":"jetpack的镜像备份留了一份"}
+{"id":"tech2-jetpack-23","term":"jetpack","read_mode":"word","text_tts":"这套部署依赖 jetpack 五。","text_label":"这套部署依赖jetpack五"}
+{"id":"tech2-jetpack-24","term":"jetpack","read_mode":"word","text_tts":"jetpack 的 gpu 驱动是打包好的。","text_label":"jetpack的gpu驱动是打包好的"}
+{"id":"tech2-jetpack-25","term":"jetpack","read_mode":"word","text_tts":"你先看 jetpack 的版本再装。","text_label":"你先看jetpack的版本再装"}
+{"id":"tech2-jetpack-26","term":"jetpack","read_mode":"word","text_tts":"jetpack 的社区镜像更新快。","text_label":"jetpack的社区镜像更新快"}
+{"id":"tech2-jetpack-27","term":"jetpack","read_mode":"word","text_tts":"我把 jetpack 的适配写进文档。","text_label":"我把jetpack的适配写进文档"}
+{"id":"tech2-jetpack-28","term":"jetpack","read_mode":"word","text_tts":"jetpack 和普通 ubuntu 不一样。","text_label":"jetpack和普通ubuntu不一样"}
+{"id":"tech2-jetpack-29","term":"jetpack","read_mode":"word","text_tts":"jetpack 的容器镜像要用 l4t 的。","text_label":"jetpack的容器镜像要用l四t的"}
+{"id":"tech2-jetpack-30","term":"jetpack","read_mode":"word","text_tts":"jetpack 的坑我踩过一遍了。","text_label":"jetpack的坑我踩过一遍了"}
+{"id":"tech2-orin-01","term":"orin","read_mode":"word","text_tts":"orin 是 jetson 的芯片系列。","text_label":"orin是jetson的芯片系列"}
+{"id":"tech2-orin-02","term":"orin","read_mode":"word","text_tts":"我们用的板子是 orin nx。","text_label":"我们用的板子是orinnx"}
+{"id":"tech2-orin-03","term":"orin","read_mode":"word","text_tts":"orin 的算力比 nano 强很多。","text_label":"orin的算力比nano强很多"}
+{"id":"tech2-orin-04","term":"orin","read_mode":"word","text_tts":"orin 的功耗可以调到十五瓦。","text_label":"orin的功耗可以调到十五瓦"}
+{"id":"tech2-orin-05","term":"orin","read_mode":"word","text_tts":"这个模型在 orin 上延迟还行。","text_label":"这个模型在orin上延迟还行"}
+{"id":"tech2-orin-06","term":"orin","read_mode":"word","text_tts":"你确认 orin 的内存是八 g 还是十六 g。","text_label":"你确认orin的内存是八g还是十六g"}
+{"id":"tech2-orin-07","term":"orin","read_mode":"word","text_tts":"orin 的 cpu 是八核的。","text_label":"orin的cpu是八核的"}
+{"id":"tech2-orin-08","term":"orin","read_mode":"word","text_tts":"我在 orin 上测过 funasr。","text_label":"我在orin上测过funasr"}
+{"id":"tech2-orin-09","term":"orin","read_mode":"word","text_tts":"orin 的算力跑大模型不够。","text_label":"orin的算力跑大模型不够"}
+{"id":"tech2-orin-10","term":"orin","read_mode":"word","text_tts":"orin 的散热片太小会降频。","text_label":"orin的散热片太小会降频"}
+{"id":"tech2-orin-11","term":"orin","read_mode":"word","text_tts":"客户要求用 orin 做一体机。","text_label":"客户要求用orin做一体机"}
+{"id":"tech2-orin-12","term":"orin","read_mode":"word","text_tts":"orin 和 xavier 的差距挺大。","text_label":"orin和xavier的差距挺大"}
+{"id":"tech2-orin-13","term":"orin","read_mode":"word","text_tts":"我把 orin 的功耗模式固定住。","text_label":"我把orin的功耗模式固定住"}
+{"id":"tech2-orin-14","term":"orin","read_mode":"word","text_tts":"orin 的 gpu 支持 fp16。","text_label":"orin的gpu支持fp一六"}
+{"id":"tech2-orin-15","term":"orin","read_mode":"word","text_tts":"这块 orin 的存储只有六十四 g。","text_label":"这块orin的存储只有六十四g"}
+{"id":"tech2-orin-16","term":"orin","read_mode":"word","text_tts":"orin 上要开最大性能模式。","text_label":"orin上要开最大性能模式"}
+{"id":"tech2-orin-17","term":"orin","read_mode":"word","text_tts":"你查一下 orin 的算力参数。","text_label":"你查一下orin的算力参数"}
+{"id":"tech2-orin-18","term":"orin","read_mode":"word","text_tts":"orin 的价格比开发板贵。","text_label":"orin的价格比开发板贵"}
+{"id":"tech2-orin-19","term":"orin","read_mode":"word","text_tts":"我用 orin 做过压测。","text_label":"我用orin做过压测"}
+{"id":"tech2-orin-20","term":"orin","read_mode":"word","text_tts":"orin 的温度到八十度就降频。","text_label":"orin的温度到八十度就降频"}
+{"id":"tech2-orin-21","term":"orin","read_mode":"word","text_tts":"orin 的 jetpack 版本要匹配。","text_label":"orin的jetpack版本要匹配"}
+{"id":"tech2-orin-22","term":"orin","read_mode":"word","text_tts":"orin 支持硬件编解码吗。","text_label":"orin支持硬件编解码吗"}
+{"id":"tech2-orin-23","term":"orin","read_mode":"word","text_tts":"这条延迟是在 orin 上测的。","text_label":"这条延迟是在orin上测的"}
+{"id":"tech2-orin-24","term":"orin","read_mode":"word","text_tts":"orin 的内存带宽是瓶颈。","text_label":"orin的内存带宽是瓶颈"}
+{"id":"tech2-orin-25","term":"orin","read_mode":"word","text_tts":"我对比过 orin 和算能的性能。","text_label":"我对比过orin和算能的性能"}
+{"id":"tech2-orin-26","term":"orin","read_mode":"word","text_tts":"orin 的部署包要针对 aarch64 编译。","text_label":"orin的部署包要针对aarch六四编译"}
+{"id":"tech2-orin-27","term":"orin","read_mode":"word","text_tts":"你先在 orin 上跑个 demo。","text_label":"你先在orin上跑个demo"}
+{"id":"tech2-orin-28","term":"orin","read_mode":"word","text_tts":"orin 的算力够做实时识别。","text_label":"orin的算力够做实时识别"}
+{"id":"tech2-orin-29","term":"orin","read_mode":"word","text_tts":"我把 orin 的选型写进报告。","text_label":"我把orin的选型写进报告"}
+{"id":"tech2-orin-30","term":"orin","read_mode":"word","text_tts":"orin 的功耗和性能要折中。","text_label":"orin的功耗和性能要折中"}
+{"id":"tech2-torch-mlu-01","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 是寒武纪的 pytorch 适配。","text_label":"torch-mlu是寒武纪的pytorch适配"}
+{"id":"tech2-torch-mlu-02","term":"torch-mlu","read_mode":"special","text_tts":"我在寒武纪服务器上装了 torch-mlu。","text_label":"我在寒武纪服务器上装了torch-mlu"}
+{"id":"tech2-torch-mlu-03","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的版本要跟框架对齐。","text_label":"torch-mlu的版本要跟框架对齐"}
+{"id":"tech2-torch-mlu-04","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的算子覆盖不全。","text_label":"torch-mlu的算子覆盖不全"}
+{"id":"tech2-torch-mlu-05","term":"torch-mlu","read_mode":"special","text_tts":"用 torch-mlu 跑模型要先转设备。","text_label":"用torch-mlu跑模型要先转设备"}
+{"id":"tech2-torch-mlu-06","term":"torch-mlu","read_mode":"special","text_tts":"这个报错是 torch-mlu 不支持的操作。","text_label":"这个报错是torch-mlu不支持的操作"}
+{"id":"tech2-torch-mlu-07","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的文档比较少。","text_label":"torch-mlu的文档比较少"}
+{"id":"tech2-torch-mlu-08","term":"torch-mlu","read_mode":"special","text_tts":"我按 torch-mlu 的示例改了代码。","text_label":"我按torch-mlu的示例改了代码"}
+{"id":"tech2-torch-mlu-09","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的推理速度还可以。","text_label":"torch-mlu的推理速度还可以"}
+{"id":"tech2-torch-mlu-10","term":"torch-mlu","read_mode":"special","text_tts":"你把 torch-mlu 的安装命令给我。","text_label":"你把torch-mlu的安装命令给我"}
+{"id":"tech2-torch-mlu-11","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 和 cuda 的接口很像。","text_label":"torch-mlu和cuda的接口很像"}
+{"id":"tech2-torch-mlu-12","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 上跑 asr 模型要改几行。","text_label":"torch-mlu上跑asr模型要改几行"}
+{"id":"tech2-torch-mlu-13","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的算子库要单独装。","text_label":"torch-mlu的算子库要单独装"}
+{"id":"tech2-torch-mlu-14","term":"torch-mlu","read_mode":"special","text_tts":"这版代码依赖 torch-mlu 一点几。","text_label":"这版代码依赖torch-mlu一点几"}
+{"id":"tech2-torch-mlu-15","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的精度和 cpu 对齐了吗。","text_label":"torch-mlu的精度和cpu对齐了吗"}
+{"id":"tech2-torch-mlu-16","term":"torch-mlu","read_mode":"special","text_tts":"寒武纪那边推荐用 torch-mlu。","text_label":"寒武纪那边推荐用torch-mlu"}
+{"id":"tech2-torch-mlu-17","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的编译要花很久。","text_label":"torch-mlu的编译要花很久"}
+{"id":"tech2-torch-mlu-18","term":"torch-mlu","read_mode":"special","text_tts":"我在 torch-mlu 上遇到内存泄漏。","text_label":"我在torch-mlu上遇到内存泄漏"}
+{"id":"tech2-torch-mlu-19","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的 profiling 工具不好用。","text_label":"torch-mlu的profiling工具不好用"}
+{"id":"tech2-torch-mlu-20","term":"torch-mlu","read_mode":"special","text_tts":"你对比一下 torch-mlu 和 cuda 的耗时。","text_label":"你对比一下torch-mlu和cuda的耗时"}
+{"id":"tech2-torch-mlu-21","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 只支持特定的卡。","text_label":"torch-mlu只支持特定的卡"}
+{"id":"tech2-torch-mlu-22","term":"torch-mlu","read_mode":"special","text_tts":"我把 torch-mlu 的适配写进方案。","text_label":"我把torch-mlu的适配写进方案"}
+{"id":"tech2-torch-mlu-23","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的模型要重新导出。","text_label":"torch-mlu的模型要重新导出"}
+{"id":"tech2-torch-mlu-24","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 在多卡上要配置环境。","text_label":"torch-mlu在多卡上要配置环境"}
+{"id":"tech2-torch-mlu-25","term":"torch-mlu","read_mode":"special","text_tts":"这个项目要交付 torch-mlu 版本。","text_label":"这个项目要交付torch-mlu版本"}
+{"id":"tech2-torch-mlu-26","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的报错信息不够清楚。","text_label":"torch-mlu的报错信息不够清楚"}
+{"id":"tech2-torch-mlu-27","term":"torch-mlu","read_mode":"special","text_tts":"我先在 torch-mlu 上跑通再说。","text_label":"我先在torch-mlu上跑通再说"}
+{"id":"tech2-torch-mlu-28","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的推理结果和 gpu 差一点。","text_label":"torch-mlu的推理结果和gpu差一点"}
+{"id":"tech2-torch-mlu-29","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的坑主要在算子。","text_label":"torch-mlu的坑主要在算子"}
+{"id":"tech2-torch-mlu-30","term":"torch-mlu","read_mode":"special","text_tts":"torch-mlu 的结论已经反馈给厂商。","text_label":"torch-mlu的结论已经反馈给厂商"}

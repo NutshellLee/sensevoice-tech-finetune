@@ -1,0 +1,200 @@
+{"id": "ttest-001", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-001.wav", "sr": 22050, "seconds": 4.667, "text": "你把 sensevoice 换成小模型再测一遍。", "infer_sec": 5.32}
+{"id": "ttest-002", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-002.wav", "sr": 22050, "seconds": 4.389, "text": "sensevoice 这版对数字的读法变了吗。", "infer_sec": 3.87}
+{"id": "ttest-003", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-003.wav", "sr": 22050, "seconds": 3.785, "text": "客户现场反馈 sensevoice 反应慢。", "infer_sec": 4.53}
+{"id": "ttest-004", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-004.wav", "sr": 22050, "seconds": 4.389, "text": "我想用 sensevoice 做基线和微调对比。", "infer_sec": 4.11}
+{"id": "ttest-005", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-005.wav", "sr": 22050, "seconds": 3.831, "text": "sensevoice 的输出里标点能关掉吗。", "infer_sec": 3.76}
+{"id": "ttest-006", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-006.wav", "sr": 22050, "seconds": 4.47, "text": "这轮评测先跑 sensevoice int8。", "infer_sec": 4.26}
+{"id": "ttest-007", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-007.wav", "sr": 22050, "seconds": 4.551, "text": "paraformer 的流式版本和离线差多少。", "infer_sec": 4.9}
+{"id": "ttest-008", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-008.wav", "sr": 22050, "seconds": 4.063, "text": "我们把 paraformer 换成了别的解码器。", "infer_sec": 3.8}
+{"id": "ttest-009", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-009.wav", "sr": 22050, "seconds": 4.272, "text": "paraformer 在方言数据上还得再调。", "infer_sec": 3.9}
+{"id": "ttest-010", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-010.wav", "sr": 22050, "seconds": 4.505, "text": "这条是 paraformer 离线模式的结果。", "infer_sec": 4.17}
+{"id": "ttest-011", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-011.wav", "sr": 22050, "seconds": 4.191, "text": "paraformer 的热词是怎么加的。", "infer_sec": 4.38}
+{"id": "ttest-012", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-012.wav", "sr": 22050, "seconds": 4.551, "text": "sherpa-onnx 的 c++ 接口好接吗。", "infer_sec": 4.43}
+{"id": "ttest-013", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-013.wav", "sr": 22050, "seconds": 3.913, "text": "我用 sherpa-onnx 做了端侧验证。", "infer_sec": 3.77}
+{"id": "ttest-014", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-014.wav", "sr": 22050, "seconds": 4.83, "text": "换了 sherpa-onnx 以后模型转换要不要重做。", "infer_sec": 4.41}
+{"id": "ttest-015", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-015.wav", "sr": 22050, "seconds": 5.108, "text": "客户那边要求交付 sherpa-onnx 版本。", "infer_sec": 4.7}
+{"id": "ttest-016", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-016.wav", "sr": 22050, "seconds": 4.029, "text": "sherpa-onnx 在 arm 上编译要注意什么。", "infer_sec": 4.19}
+{"id": "ttest-017", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-017.wav", "sr": 22050, "seconds": 4.632, "text": "fun A S R 的版本升级后接口变了吗。", "infer_sec": 4.31}
+{"id": "ttest-018", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-018.wav", "sr": 22050, "seconds": 4.11, "text": "我们用 fun A S R 搭的服务跑了一年。", "infer_sec": 4.2}
+{"id": "ttest-019", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-019.wav", "sr": 22050, "seconds": 4.551, "text": "fun A S R 的标点模型是单独的吗。", "infer_sec": 4.51}
+{"id": "ttest-020", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-020.wav", "sr": 22050, "seconds": 4.307, "text": "fun A S R 支持说话人分离吗。", "infer_sec": 4.08}
+{"id": "ttest-021", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-021.wav", "sr": 22050, "seconds": 5.387, "text": "onnx 的模型要在目标机器上重新转吗。", "infer_sec": 5.84}
+{"id": "ttest-022", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-022.wav", "sr": 22050, "seconds": 4.226, "text": "这个 onnx 文件的输入名是什么。", "infer_sec": 3.73}
+{"id": "ttest-023", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-023.wav", "sr": 22050, "seconds": 3.913, "text": "onnx 推理比 pytorch 快多少。", "infer_sec": 3.51}
+{"id": "ttest-024", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-024.wav", "sr": 22050, "seconds": 3.866, "text": "我把 onnx 的图精简了一遍。", "infer_sec": 3.92}
+{"id": "ttest-025", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-025.wav", "sr": 22050, "seconds": 3.785, "text": "int8 量化之后精度掉了多少。", "infer_sec": 3.62}
+{"id": "ttest-026", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-026.wav", "sr": 22050, "seconds": 4.145, "text": "int8 的模型在旧 cpu 上更稳。", "infer_sec": 3.95}
+{"id": "ttest-027", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-027.wav", "sr": 22050, "seconds": 3.669, "text": "这版只出了 int8 的权重。", "infer_sec": 3.33}
+{"id": "ttest-028", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-028.wav", "sr": 22050, "seconds": 4.272, "text": "int8 和 fp16 在端侧怎么选。", "infer_sec": 3.91}
+{"id": "ttest-029", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-029.wav", "sr": 22050, "seconds": 3.553, "text": "cuda 版本和驱动对不上。", "infer_sec": 3.42}
+{"id": "ttest-030", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-030.wav", "sr": 22050, "seconds": 4.145, "text": "这台机器的 cuda 是十一还是十二。", "infer_sec": 3.72}
+{"id": "ttest-031", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-031.wav", "sr": 22050, "seconds": 4.063, "text": "cuda 的显存不够要先清缓存。", "infer_sec": 3.74}
+{"id": "ttest-032", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-032.wav", "sr": 22050, "seconds": 3.634, "text": "cuda 编译的模型换卡要重编。", "infer_sec": 3.29}
+{"id": "ttest-033", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-033.wav", "sr": 22050, "seconds": 3.947, "text": "eye shell 的测试集我们只用了一次。", "infer_sec": 3.7}
+{"id": "ttest-034", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-034.wav", "sr": 22050, "seconds": 3.274, "text": "eye shell 的中文底噪很小。", "infer_sec": 2.96}
+{"id": "ttest-035", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-035.wav", "sr": 22050, "seconds": 4.191, "text": "用 eye shell 训的模型在电话上不行。", "infer_sec": 3.31}
+{"id": "ttest-036", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-036.wav", "sr": 22050, "seconds": 3.471, "text": "eye shell 划分方法要说清楚。", "infer_sec": 2.9}
+{"id": "ttest-037", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-037.wav", "sr": 22050, "seconds": 3.506, "text": "whisper 我们只用来做交叉检查。", "infer_sec": 2.93}
+{"id": "ttest-038", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-038.wav", "sr": 22050, "seconds": 4.191, "text": "whisper 的中文专有名词经常写错。", "infer_sec": 3.6}
+{"id": "ttest-039", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-039.wav", "sr": 22050, "seconds": 2.949, "text": "whisper 跑一遍要多久。", "infer_sec": 2.46}
+{"id": "ttest-040", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-040.wav", "sr": 22050, "seconds": 4.586, "text": "W E K W S 的推理代码在哪个目录。", "infer_sec": 3.59}
+{"id": "ttest-041", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-041.wav", "sr": 22050, "seconds": 4.992, "text": "W E K W S 训出来的模型怎么导出。", "infer_sec": 3.85}
+{"id": "ttest-042", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-042.wav", "sr": 22050, "seconds": 5.422, "text": "W E K W S 的阈值在配置文件哪一行。", "infer_sec": 4.1}
+{"id": "ttest-043", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-043.wav", "sr": 22050, "seconds": 5.224, "text": "C T C F S M N 的论文你找到了吗。", "infer_sec": 3.95}
+{"id": "ttest-044", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-044.wav", "sr": 22050, "seconds": 5.782, "text": "C T C F S M N 和 transformer 比差在哪。", "infer_sec": 4.55}
+{"id": "ttest-045", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-045.wav", "sr": 22050, "seconds": 4.783, "text": "C T C F S M N 的输入要不要做归一化。", "infer_sec": 3.88}
+{"id": "ttest-046", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-046.wav", "sr": 22050, "seconds": 3.75, "text": "paddlespeech 的镜像有多大。", "infer_sec": 3.11}
+{"id": "ttest-047", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-047.wav", "sr": 22050, "seconds": 4.47, "text": "paddlespeech 训完的模型能直接用吗。", "infer_sec": 3.48}
+{"id": "ttest-048", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-048.wav", "sr": 22050, "seconds": 3.425, "text": "paddlespeech 的版本停在几了。", "infer_sec": 2.87}
+{"id": "ttest-049", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-049.wav", "sr": 22050, "seconds": 3.994, "text": "paddleocr 在手机上能跑吗。", "infer_sec": 3.21}
+{"id": "ttest-050", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-050.wav", "sr": 22050, "seconds": 4.307, "text": "paddleocr 的识别结果要后处理吗。", "infer_sec": 3.45}
+{"id": "ttest-051", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-051.wav", "sr": 22050, "seconds": 3.994, "text": "paddleocr 的模型能裁剪吗。", "infer_sec": 3.17}
+{"id": "ttest-052", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-052.wav", "sr": 22050, "seconds": 3.506, "text": "piper TTS 用哪个音色更自然。", "infer_sec": 2.85}
+{"id": "ttest-053", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-053.wav", "sr": 22050, "seconds": 4.342, "text": "piper TTS 的 license 能商用吗。", "infer_sec": 3.25}
+{"id": "ttest-054", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-054.wav", "sr": 22050, "seconds": 3.553, "text": "piper TTS 合成一句要多久。", "infer_sec": 2.93}
+{"id": "ttest-055", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-055.wav", "sr": 22050, "seconds": 4.667, "text": "wenetspeech 的划分和测试集有重叠吗。", "infer_sec": 3.69}
+{"id": "ttest-056", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-056.wav", "sr": 22050, "seconds": 3.228, "text": "wenetspeech 的全量有多大。", "infer_sec": 2.97}
+{"id": "ttest-057", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-057.wav", "sr": 22050, "seconds": 3.785, "text": "wenetspeech 里的方言标注可靠吗。", "infer_sec": 3.08}
+{"id": "ttest-058", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-058.wav", "sr": 22050, "seconds": 3.587, "text": "musan 加噪用多少比例合适。", "infer_sec": 2.89}
+{"id": "ttest-059", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-059.wav", "sr": 22050, "seconds": 3.994, "text": "musan 里的噪声都是什么场景。", "infer_sec": 3.0}
+{"id": "ttest-060", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-060.wav", "sr": 22050, "seconds": 3.75, "text": "musan 的采样率要重采样吗。", "infer_sec": 2.87}
+{"id": "ttest-061", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-061.wav", "sr": 22050, "seconds": 4.307, "text": "K W S 的唤醒词能自己配吗。", "infer_sec": 3.33}
+{"id": "ttest-062", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-062.wav", "sr": 22050, "seconds": 3.471, "text": "K W S 的模型多大。", "infer_sec": 2.96}
+{"id": "ttest-063", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-063.wav", "sr": 22050, "seconds": 3.913, "text": "K W S 的误唤醒怎么统计。", "infer_sec": 3.18}
+{"id": "ttest-064", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-064.wav", "sr": 22050, "seconds": 3.111, "text": "V A D 的阈值在哪调。", "infer_sec": 2.49}
+{"id": "ttest-065", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-065.wav", "sr": 22050, "seconds": 3.913, "text": "V A D 切分出来的片段要合并吗。", "infer_sec": 3.18}
+{"id": "ttest-066", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-066.wav", "sr": 22050, "seconds": 3.831, "text": "V A D 对音乐声会误触发吗。", "infer_sec": 2.91}
+{"id": "ttest-067", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-067.wav", "sr": 22050, "seconds": 3.344, "text": "I T N 的规则能自己加吗。", "infer_sec": 2.69}
+{"id": "ttest-068", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-068.wav", "sr": 22050, "seconds": 3.553, "text": "I T N 处理金额会出错吗。", "infer_sec": 2.9}
+{"id": "ttest-069", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-069.wav", "sr": 22050, "seconds": 3.471, "text": "I T N 是模型还是规则。", "infer_sec": 2.77}
+{"id": "ttest-070", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-070.wav", "sr": 22050, "seconds": 2.949, "text": "C E R 是怎么算出来的。", "infer_sec": 2.57}
+{"id": "ttest-071", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-071.wav", "sr": 22050, "seconds": 3.309, "text": "C E R 的分子分母怎么定义。", "infer_sec": 2.77}
+{"id": "ttest-072", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-072.wav", "sr": 22050, "seconds": 3.866, "text": "C E R 低但体验差是什么原因。", "infer_sec": 3.08}
+{"id": "ttest-073", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-073.wav", "sr": 22050, "seconds": 3.75, "text": "W E R 在英文场景更常用。", "infer_sec": 2.99}
+{"id": "ttest-074", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-074.wav", "sr": 22050, "seconds": 3.669, "text": "算 W E R 之前要不要先分词。", "infer_sec": 2.91}
+{"id": "ttest-075", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-075.wav", "sr": 22050, "seconds": 4.783, "text": "W E R 和 cer 哪个更适合这份报告。", "infer_sec": 3.81}
+{"id": "ttest-076", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-076.wav", "sr": 22050, "seconds": 3.03, "text": "R T F 的测试脚本在哪。", "infer_sec": 2.49}
+{"id": "ttest-077", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-077.wav", "sr": 22050, "seconds": 3.39, "text": "R T F 超过一还能优化吗。", "infer_sec": 2.85}
+{"id": "ttest-078", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-078.wav", "sr": 22050, "seconds": 3.39, "text": "R T F 和并发的关系是什么。", "infer_sec": 2.72}
+{"id": "ttest-079", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-079.wav", "sr": 22050, "seconds": 3.587, "text": "jetson 的镜像要定制吗。", "infer_sec": 2.82}
+{"id": "ttest-080", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-080.wav", "sr": 22050, "seconds": 4.191, "text": "jetson 上跑 gpu 推理稳不稳。", "infer_sec": 3.21}
+{"id": "ttest-081", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-081.wav", "sr": 22050, "seconds": 3.704, "text": "jetson 的功耗模式怎么切。", "infer_sec": 3.44}
+{"id": "ttest-082", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-082.wav", "sr": 22050, "seconds": 3.553, "text": "jetpack 的版本写在哪个文件里。", "infer_sec": 4.22}
+{"id": "ttest-083", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-083.wav", "sr": 22050, "seconds": 3.587, "text": "jetpack 重刷会丢数据吗。", "infer_sec": 4.2}
+{"id": "ttest-084", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-084.wav", "sr": 22050, "seconds": 3.785, "text": "jetpack 的 cuda 是自带的吗。", "infer_sec": 4.49}
+{"id": "ttest-085", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-085.wav", "sr": 22050, "seconds": 4.389, "text": "orin 的性能和价格怎么权衡。", "infer_sec": 5.09}
+{"id": "ttest-086", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-086.wav", "sr": 22050, "seconds": 3.065, "text": "orin 跑大模型是不是不够。", "infer_sec": 3.8}
+{"id": "ttest-087", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-087.wav", "sr": 22050, "seconds": 3.39, "text": "orin 的散热要额外加吗。", "infer_sec": 4.21}
+{"id": "ttest-088", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-088.wav", "sr": 22050, "seconds": 4.029, "text": "torch M L U 的算子列表在哪看。", "infer_sec": 4.73}
+{"id": "ttest-089", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-089.wav", "sr": 22050, "seconds": 3.831, "text": "torch M L U 跑通要改多少代码。", "infer_sec": 4.65}
+{"id": "ttest-090", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-090.wav", "sr": 22050, "seconds": 3.39, "text": "torch M L U 支持分布式吗。", "infer_sec": 3.98}
+{"id": "ttest-091", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-091.wav", "sr": 22050, "seconds": 3.506, "text": "M L U 的驱动怎么升级。", "infer_sec": 4.75}
+{"id": "ttest-092", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-092.wav", "sr": 22050, "seconds": 3.947, "text": "M L U 的算力和同级 gpu 差多少。", "infer_sec": 4.87}
+{"id": "ttest-093", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-093.wav", "sr": 22050, "seconds": 3.309, "text": "M L U 的显存怎么监控。", "infer_sec": 4.06}
+{"id": "ttest-094", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-094.wav", "sr": 22050, "seconds": 4.063, "text": "two pass 的延迟主要由哪一段占。", "infer_sec": 5.31}
+{"id": "ttest-095", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-095.wav", "sr": 22050, "seconds": 3.471, "text": "two pass 的第二遍能关掉吗。", "infer_sec": 4.09}
+{"id": "ttest-096", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-096.wav", "sr": 22050, "seconds": 3.704, "text": "two pass 在长音频上效果如何。", "infer_sec": 4.3}
+{"id": "ttest-097", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-097.wav", "sr": 22050, "seconds": 3.587, "text": "edge TTS 的 key 要申请吗。", "infer_sec": 4.25}
+{"id": "ttest-098", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-098.wav", "sr": 22050, "seconds": 3.587, "text": "edge TTS 断网了还能用吗。", "infer_sec": 4.35}
+{"id": "ttest-099", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-099.wav", "sr": 22050, "seconds": 3.994, "text": "edge TTS 和本地引擎怎么切。", "infer_sec": 4.69}
+{"id": "ttest-100", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-100.wav", "sr": 22050, "seconds": 3.506, "text": "R A G 的知识库怎么更新。", "infer_sec": 4.17}
+{"id": "ttest-101", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-101.wav", "sr": 22050, "seconds": 3.344, "text": "R A G 的切分策略有几种。", "infer_sec": 4.06}
+{"id": "ttest-102", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-102.wav", "sr": 22050, "seconds": 3.669, "text": "R A G 的检索结果怎么评估。", "infer_sec": 4.29}
+{"id": "ttest-103", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-103.wav", "sr": 22050, "seconds": 3.193, "text": "langgraph 的图能热更新吗。", "infer_sec": 4.04}
+{"id": "ttest-104", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-104.wav", "sr": 22050, "seconds": 3.553, "text": "langgraph 的状态保存在哪。", "infer_sec": 4.16}
+{"id": "ttest-105", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-105.wav", "sr": 22050, "seconds": 3.309, "text": "langgraph 适合做长流程吗。", "infer_sec": 4.03}
+{"id": "ttest-106", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-106.wav", "sr": 22050, "seconds": 3.146, "text": "langchain 的版本锁在几。", "infer_sec": 3.8}
+{"id": "ttest-107", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-107.wav", "sr": 22050, "seconds": 3.866, "text": "langchain 的链式调用好维护吗。", "infer_sec": 4.59}
+{"id": "ttest-108", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-108.wav", "sr": 22050, "seconds": 3.587, "text": "langchain 的插件生态靠谱吗。", "infer_sec": 4.39}
+{"id": "ttest-109", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-109.wav", "sr": 22050, "seconds": 3.587, "text": "qwen3 的几个尺寸怎么选。", "infer_sec": 4.39}
+{"id": "ttest-110", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-110.wav", "sr": 22050, "seconds": 3.425, "text": "qwen3 的微调要几张卡。", "infer_sec": 4.01}
+{"id": "ttest-111", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-111.wav", "sr": 22050, "seconds": 3.553, "text": "qwen3 的推理服务怎么部署。", "infer_sec": 4.3}
+{"id": "ttest-112", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-112.wav", "sr": 22050, "seconds": 3.704, "text": "ollama 的内存占用怎么控制。", "infer_sec": 4.6}
+{"id": "ttest-113", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-113.wav", "sr": 22050, "seconds": 3.704, "text": "ollama 的模型能改参数吗。", "infer_sec": 4.34}
+{"id": "ttest-114", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-114.wav", "sr": 22050, "seconds": 2.914, "text": "ollama 适合生产吗。", "infer_sec": 3.77}
+{"id": "ttest-115", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-115.wav", "sr": 22050, "seconds": 3.947, "text": "llama cpp 的量化怎么做。", "infer_sec": 4.71}
+{"id": "ttest-116", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-116.wav", "sr": 22050, "seconds": 3.669, "text": "llama cpp 在手机上能跑吗。", "infer_sec": 3.17}
+{"id": "ttest-117", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-117.wav", "sr": 22050, "seconds": 3.785, "text": "llama cpp 的上下文怎么设。", "infer_sec": 4.34}
+{"id": "ttest-118", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-118.wav", "sr": 22050, "seconds": 4.191, "text": "V L L M 的显存利用率怎么调。", "infer_sec": 5.18}
+{"id": "ttest-119", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-119.wav", "sr": 22050, "seconds": 3.785, "text": "V L L M 支持流式输出吗。", "infer_sec": 4.81}
+{"id": "ttest-120", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-120.wav", "sr": 22050, "seconds": 4.029, "text": "V L L M 的部署模板有吗。", "infer_sec": 4.81}
+{"id": "ttest-121", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-121.wav", "sr": 22050, "seconds": 3.193, "text": "deepseek 的接口稳定吗。", "infer_sec": 3.99}
+{"id": "ttest-122", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-122.wav", "sr": 22050, "seconds": 3.704, "text": "deepseek 的模型能私有化吗。", "infer_sec": 4.47}
+{"id": "ttest-123", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-123.wav", "sr": 22050, "seconds": 3.587, "text": "deepseek 的上下文有多长。", "infer_sec": 4.33}
+{"id": "ttest-124", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-124.wav", "sr": 22050, "seconds": 3.344, "text": "openai 的接口怎么计费。", "infer_sec": 4.25}
+{"id": "ttest-125", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-125.wav", "sr": 22050, "seconds": 3.831, "text": "openai 的返回格式变过吗。", "infer_sec": 4.59}
+{"id": "ttest-126", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-126.wav", "sr": 22050, "seconds": 3.913, "text": "openai 的兼容层怎么测。", "infer_sec": 4.62}
+{"id": "ttest-127", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-127.wav", "sr": 22050, "seconds": 3.228, "text": "hugging face 的镜像怎么配。", "infer_sec": 3.95}
+{"id": "ttest-128", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-128.wav", "sr": 22050, "seconds": 4.029, "text": "hugging face 的模型权限怎么申请。", "infer_sec": 4.74}
+{"id": "ttest-129", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-129.wav", "sr": 22050, "seconds": 4.063, "text": "hugging face 的下载能断点续传吗。", "infer_sec": 4.72}
+{"id": "ttest-130", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-130.wav", "sr": 22050, "seconds": 3.553, "text": "agent 的工具调用怎么防错。", "infer_sec": 4.28}
+{"id": "ttest-131", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-131.wav", "sr": 22050, "seconds": 2.995, "text": "agent 的记忆存哪里。", "infer_sec": 3.74}
+{"id": "ttest-132", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-132.wav", "sr": 22050, "seconds": 3.425, "text": "agent 的评测集怎么建。", "infer_sec": 4.17}
+{"id": "ttest-133", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-133.wav", "sr": 22050, "seconds": 3.111, "text": "embedding 的模型怎么换。", "infer_sec": 4.02}
+{"id": "ttest-134", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-134.wav", "sr": 22050, "seconds": 3.228, "text": "embedding 的维度能降吗。", "infer_sec": 3.94}
+{"id": "ttest-135", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-135.wav", "sr": 22050, "seconds": 2.995, "text": "embedding 的批量怎么调。", "infer_sec": 3.7}
+{"id": "ttest-136", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-136.wav", "sr": 22050, "seconds": 2.833, "text": "rerank 的模型多大。", "infer_sec": 3.63}
+{"id": "ttest-137", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-137.wav", "sr": 22050, "seconds": 3.146, "text": "rerank 的分数怎么解释。", "infer_sec": 3.94}
+{"id": "ttest-138", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-138.wav", "sr": 22050, "seconds": 2.752, "text": "rerank 一定要加吗。", "infer_sec": 3.63}
+{"id": "ttest-139", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-139.wav", "sr": 22050, "seconds": 4.389, "text": "GPT sovits 的参考音频要多长。", "infer_sec": 5.57}
+{"id": "ttest-140", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-140.wav", "sr": 22050, "seconds": 4.389, "text": "GPT sovits 的训练数据怎么准备。", "infer_sec": 5.55}
+{"id": "ttest-141", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-141.wav", "sr": 22050, "seconds": 3.785, "text": "GPT sovits 的显存要多少。", "infer_sec": 4.67}
+{"id": "ttest-142", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-142.wav", "sr": 22050, "seconds": 3.994, "text": "index TTS 的参考音频怎么选。", "infer_sec": 4.74}
+{"id": "ttest-143", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-143.wav", "sr": 22050, "seconds": 3.553, "text": "index TTS 能批量合成吗。", "infer_sec": 4.27}
+{"id": "ttest-144", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-144.wav", "sr": 22050, "seconds": 3.553, "text": "index TTS 的模型多大。", "infer_sec": 4.19}
+{"id": "ttest-145", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-145.wav", "sr": 22050, "seconds": 3.553, "text": "fastapi 的接口怎么限流。", "infer_sec": 4.55}
+{"id": "ttest-146", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-146.wav", "sr": 22050, "seconds": 3.425, "text": "fastapi 的热更新怎么开。", "infer_sec": 4.32}
+{"id": "ttest-147", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-147.wav", "sr": 22050, "seconds": 3.669, "text": "fastapi 的部署用几个 worker。", "infer_sec": 4.37}
+{"id": "ttest-148", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-148.wav", "sr": 22050, "seconds": 3.274, "text": "websocket 怎么处理断线。", "infer_sec": 4.2}
+{"id": "ttest-149", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-149.wav", "sr": 22050, "seconds": 3.831, "text": "websocket 的消息能压缩吗。", "infer_sec": 4.73}
+{"id": "ttest-150", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-150.wav", "sr": 22050, "seconds": 3.587, "text": "websocket 的服务怎么压测。", "infer_sec": 4.6}
+{"id": "ttest-151", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-151.wav", "sr": 22050, "seconds": 3.913, "text": "nginx 的转发规则在哪改。", "infer_sec": 3.78}
+{"id": "ttest-152", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-152.wav", "sr": 22050, "seconds": 3.425, "text": "nginx 的证书怎么续。", "infer_sec": 3.05}
+{"id": "ttest-153", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-153.wav", "sr": 22050, "seconds": 3.193, "text": "nginx 的日志怎么切。", "infer_sec": 3.67}
+{"id": "ttest-154", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-154.wav", "sr": 22050, "seconds": 3.03, "text": "postgresql 的备份怎么做。", "infer_sec": 3.99}
+{"id": "ttest-155", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-155.wav", "sr": 22050, "seconds": 3.913, "text": "postgresql 的慢查询怎么查。", "infer_sec": 4.71}
+{"id": "ttest-156", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-156.wav", "sr": 22050, "seconds": 3.344, "text": "postgresql 的权限怎么分。", "infer_sec": 4.22}
+{"id": "ttest-157", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-157.wav", "sr": 22050, "seconds": 3.75, "text": "sqlite 的写入会锁库吗。", "infer_sec": 4.39}
+{"id": "ttest-158", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-158.wav", "sr": 22050, "seconds": 4.063, "text": "sqlite 的文件怎么迁移。", "infer_sec": 4.84}
+{"id": "ttest-159", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-159.wav", "sr": 22050, "seconds": 3.39, "text": "sqlite 适合多进程吗。", "infer_sec": 4.13}
+{"id": "ttest-160", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-160.wav", "sr": 22050, "seconds": 3.065, "text": "docker 的镜像怎么瘦身。", "infer_sec": 3.98}
+{"id": "ttest-161", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-161.wav", "sr": 22050, "seconds": 3.831, "text": "docker 的容器怎么进调试。", "infer_sec": 4.52}
+{"id": "ttest-162", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-162.wav", "sr": 22050, "seconds": 3.065, "text": "docker 的编排怎么写。", "infer_sec": 3.82}
+{"id": "ttest-163", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-163.wav", "sr": 22050, "seconds": 3.425, "text": "redis 的过期策略怎么配。", "infer_sec": 4.13}
+{"id": "ttest-164", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-164.wav", "sr": 22050, "seconds": 3.506, "text": "redis 的内存怎么监控。", "infer_sec": 4.38}
+{"id": "ttest-165", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-165.wav", "sr": 22050, "seconds": 2.949, "text": "redis 适合做队列吗。", "infer_sec": 4.12}
+{"id": "ttest-166", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-166.wav", "sr": 22050, "seconds": 3.228, "text": "ubuntu 的驱动怎么装。", "infer_sec": 2.95}
+{"id": "ttest-167", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-167.wav", "sr": 22050, "seconds": 3.913, "text": "ubuntu 的防火墙怎么开端口。", "infer_sec": 3.23}
+{"id": "ttest-168", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-168.wav", "sr": 22050, "seconds": 3.274, "text": "ubuntu 的内核能降级吗。", "infer_sec": 2.88}
+{"id": "ttest-169", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-169.wav", "sr": 22050, "seconds": 3.193, "text": "centos 的源怎么换。", "infer_sec": 2.82}
+{"id": "ttest-170", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-170.wav", "sr": 22050, "seconds": 4.145, "text": "centos 的软件包怎么离线装。", "infer_sec": 3.44}
+{"id": "ttest-171", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-171.wav", "sr": 22050, "seconds": 3.03, "text": "centos 还能继续用吗。", "infer_sec": 2.61}
+{"id": "ttest-172", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-172.wav", "sr": 22050, "seconds": 3.065, "text": "pytorch 的版本怎么选。", "infer_sec": 2.67}
+{"id": "ttest-173", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-173.wav", "sr": 22050, "seconds": 3.506, "text": "pytorch 的显存怎么省。", "infer_sec": 2.99}
+{"id": "ttest-174", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-174.wav", "sr": 22050, "seconds": 3.111, "text": "pytorch 的模型怎么导出。", "infer_sec": 2.74}
+{"id": "ttest-175", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-175.wav", "sr": 22050, "seconds": 3.065, "text": "transformers 的版本怎么锁。", "infer_sec": 2.69}
+{"id": "ttest-176", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-176.wav", "sr": 22050, "seconds": 4.505, "text": "transformers 的缓存目录能直接删吗。", "infer_sec": 3.87}
+{"id": "ttest-177", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-177.wav", "sr": 22050, "seconds": 4.029, "text": "transformers 支持自定义模型吗。", "infer_sec": 3.47}
+{"id": "ttest-178", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-178.wav", "sr": 22050, "seconds": 2.949, "text": "lora 的秩怎么选。", "infer_sec": 2.62}
+{"id": "ttest-179", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-179.wav", "sr": 22050, "seconds": 3.309, "text": "lora 能合并回主模型吗。", "infer_sec": 3.03}
+{"id": "ttest-180", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-180.wav", "sr": 22050, "seconds": 3.274, "text": "lora 适合小数据吗。", "infer_sec": 2.81}
+{"id": "ttest-181", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-181.wav", "sr": 22050, "seconds": 3.669, "text": "S F T 的数据要多少条。", "infer_sec": 3.09}
+{"id": "ttest-182", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-182.wav", "sr": 22050, "seconds": 3.947, "text": "S F T 之后还要做对齐吗。", "infer_sec": 3.33}
+{"id": "ttest-183", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-183.wav", "sr": 22050, "seconds": 4.145, "text": "S F T 的损失怎么判断正常。", "infer_sec": 3.31}
+{"id": "ttest-184", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-184.wav", "sr": 22050, "seconds": 3.866, "text": "F P 十六 在旧卡上能跑吗。", "infer_sec": 3.18}
+{"id": "ttest-185", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-185.wav", "sr": 22050, "seconds": 3.994, "text": "F P 十六 和 bf16 怎么选。", "infer_sec": 4.56}
+{"id": "ttest-186", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-186.wav", "sr": 22050, "seconds": 3.634, "text": "F P 十六 的精度损失大吗。", "infer_sec": 3.46}
+{"id": "ttest-187", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-187.wav", "sr": 22050, "seconds": 3.309, "text": "K V 缓存怎么省显存。", "infer_sec": 3.07}
+{"id": "ttest-188", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-188.wav", "sr": 22050, "seconds": 3.471, "text": "K V 缓存的长度怎么设。", "infer_sec": 3.8}
+{"id": "ttest-189", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-189.wav", "sr": 22050, "seconds": 3.03, "text": "K V 缓存影响并发吗。", "infer_sec": 2.48}
+{"id": "ttest-190", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-190.wav", "sr": 22050, "seconds": 3.344, "text": "tensorrt 的引擎怎么编译。", "infer_sec": 2.94}
+{"id": "ttest-191", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-191.wav", "sr": 22050, "seconds": 3.309, "text": "tensorrt 的精度怎么选。", "infer_sec": 2.75}
+{"id": "ttest-192", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-192.wav", "sr": 22050, "seconds": 4.029, "text": "tensorrt 的版本要和什么对齐。", "infer_sec": 3.26}
+{"id": "ttest-193", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-193.wav", "sr": 22050, "seconds": 3.587, "text": "gguf 的量化等级怎么选。", "infer_sec": 2.91}
+{"id": "ttest-194", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-194.wav", "sr": 22050, "seconds": 3.274, "text": "gguf 的模型怎么转。", "infer_sec": 2.89}
+{"id": "ttest-195", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-195.wav", "sr": 22050, "seconds": 3.785, "text": "gguf 能在手机上跑吗。", "infer_sec": 3.1}
+{"id": "ttest-196", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-196.wav", "sr": 22050, "seconds": 3.193, "text": "yolov6 的量化怎么做。", "infer_sec": 2.62}
+{"id": "ttest-197", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-197.wav", "sr": 22050, "seconds": 3.634, "text": "yolov6 的输入尺寸怎么定。", "infer_sec": 3.11}
+{"id": "ttest-198", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-198.wav", "sr": 22050, "seconds": 3.506, "text": "yolov6 的后处理怎么写。", "infer_sec": 3.06}
+{"id": "ttest-199", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-199.wav", "sr": 22050, "seconds": 3.506, "text": "I J B C 的评测流程是什么。", "infer_sec": 2.78}
+{"id": "ttest-200", "file": "D:\\Study\\asr-finetune\\05-test\\tech-terms\\wav\\ttest-200.wav", "sr": 22050, "seconds": 3.274, "text": "I J B C 的指标怎么读。", "infer_sec": 2.63}

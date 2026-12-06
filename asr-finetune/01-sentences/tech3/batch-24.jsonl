@@ -1,0 +1,210 @@
+{"id": "tech3-jupyter-01", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的笔记本要重启内核。", "text_label": "jupyter 的笔记本要重启内核"}
+{"id": "tech3-jupyter-02", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的输出别存太多。", "text_label": "jupyter 的输出别存太多"}
+{"id": "tech3-jupyter-03", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的服务要设密码。", "text_label": "jupyter 的服务要设密码"}
+{"id": "tech3-jupyter-04", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的端口要开放。", "text_label": "jupyter 的端口要开放"}
+{"id": "tech3-jupyter-05", "term": "jupyter", "read_mode": "word", "text_tts": "这个实验在 jupyter 里跑的。", "text_label": "这个实验在 jupyter 里跑的"}
+{"id": "tech3-jupyter-06", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的版本要固定。", "text_label": "jupyter 的版本要固定"}
+{"id": "tech3-jupyter-07", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的插件要少装。", "text_label": "jupyter 的插件要少装"}
+{"id": "tech3-jupyter-08", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的 notebook 要清理。", "text_label": "jupyter 的 notebook 要清理"}
+{"id": "tech3-jupyter-09", "term": "jupyter", "read_mode": "word", "text_tts": "这条结果是 jupyter 出的。", "text_label": "这条结果是 jupyter 出的"}
+{"id": "tech3-jupyter-10", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的结论写进报告。", "text_label": "jupyter 的结论写进报告"}
+{"id": "tech3-jupyter-11", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的坑在内核。", "text_label": "jupyter 的坑在内核"}
+{"id": "tech3-jupyter-12", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 适合做实验。", "text_label": "jupyter 适合做实验"}
+{"id": "tech3-jupyter-13", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的协作很麻烦。", "text_label": "jupyter 的协作很麻烦"}
+{"id": "tech3-jupyter-14", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的内存要够。", "text_label": "jupyter 的内存要够"}
+{"id": "tech3-jupyter-15", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的导出要检查。", "text_label": "jupyter 的导出要检查"}
+{"id": "tech3-jupyter-16", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的依赖和环境要隔离。", "text_label": "jupyter 的依赖和环境要隔离"}
+{"id": "tech3-jupyter-17", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的日志要看终端。", "text_label": "jupyter 的日志要看终端"}
+{"id": "tech3-jupyter-18", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的成本看机器。", "text_label": "jupyter 的成本看机器"}
+{"id": "tech3-jupyter-19", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的文档清楚。", "text_label": "jupyter 的文档清楚"}
+{"id": "tech3-jupyter-20", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的生态大。", "text_label": "jupyter 的生态大"}
+{"id": "tech3-conda-01", "term": "conda", "read_mode": "word", "text_tts": "conda 的环境要隔离。", "text_label": "conda 的环境要隔离"}
+{"id": "tech3-conda-02", "term": "conda", "read_mode": "word", "text_tts": "conda 的源要换镜像。", "text_label": "conda 的源要换镜像"}
+{"id": "tech3-conda-03", "term": "conda", "read_mode": "word", "text_tts": "conda 的包版本会冲突。", "text_label": "conda 的包版本会冲突"}
+{"id": "tech3-conda-04", "term": "conda", "read_mode": "word", "text_tts": "conda 的安装很慢。", "text_label": "conda 的安装很慢"}
+{"id": "tech3-conda-05", "term": "conda", "read_mode": "word", "text_tts": "这个环境是 conda 建的。", "text_label": "这个环境是 conda 建的"}
+{"id": "tech3-conda-06", "term": "conda", "read_mode": "word", "text_tts": "conda 的缓存要清。", "text_label": "conda 的缓存要清"}
+{"id": "tech3-conda-07", "term": "conda", "read_mode": "word", "text_tts": "conda 的导出要写环境文件。", "text_label": "conda 的导出要写环境文件"}
+{"id": "tech3-conda-08", "term": "conda", "read_mode": "word", "text_tts": "conda 的版本要固定。", "text_label": "conda 的版本要固定"}
+{"id": "tech3-conda-09", "term": "conda", "read_mode": "word", "text_tts": "conda 的依赖要锁。", "text_label": "conda 的依赖要锁"}
+{"id": "tech3-conda-10", "term": "conda", "read_mode": "word", "text_tts": "conda 和 pip 混用要小心。", "text_label": "conda 和 pip 混用要小心"}
+{"id": "tech3-conda-11", "term": "conda", "read_mode": "word", "text_tts": "这条报错是 conda 的源问题。", "text_label": "这条报错是 conda 的源问题"}
+{"id": "tech3-conda-12", "term": "conda", "read_mode": "word", "text_tts": "conda 的结论写进环境说明。", "text_label": "conda 的结论写进环境说明"}
+{"id": "tech3-conda-13", "term": "conda", "read_mode": "word", "text_tts": "conda 的坑在依赖。", "text_label": "conda 的坑在依赖"}
+{"id": "tech3-conda-14", "term": "conda", "read_mode": "word", "text_tts": "conda 适合多环境。", "text_label": "conda 适合多环境"}
+{"id": "tech3-conda-15", "term": "conda", "read_mode": "word", "text_tts": "conda 的安装包很大。", "text_label": "conda 的安装包很大"}
+{"id": "tech3-conda-16", "term": "conda", "read_mode": "word", "text_tts": "conda 的解析很慢。", "text_label": "conda 的解析很慢"}
+{"id": "tech3-conda-17", "term": "conda", "read_mode": "word", "text_tts": "conda 的权限要配。", "text_label": "conda 的权限要配"}
+{"id": "tech3-conda-18", "term": "conda", "read_mode": "word", "text_tts": "conda 的成本低。", "text_label": "conda 的成本低"}
+{"id": "tech3-conda-19", "term": "conda", "read_mode": "word", "text_tts": "conda 的文档清楚。", "text_label": "conda 的文档清楚"}
+{"id": "tech3-conda-20", "term": "conda", "read_mode": "word", "text_tts": "conda 的生态好。", "text_label": "conda 的生态好"}
+{"id": "tech3-pip-01", "term": "pip", "read_mode": "word", "text_tts": "pip 的源要换国内镜像。", "text_label": "pip 的源要换国内镜像"}
+{"id": "tech3-pip-02", "term": "pip", "read_mode": "word", "text_tts": "pip 的版本要固定。", "text_label": "pip 的版本要固定"}
+{"id": "tech3-pip-03", "term": "pip", "read_mode": "word", "text_tts": "pip 的依赖要导出。", "text_label": "pip 的依赖要导出"}
+{"id": "tech3-pip-04", "term": "pip", "read_mode": "word", "text_tts": "pip 的安装要加超时。", "text_label": "pip 的安装要加超时"}
+{"id": "tech3-pip-05", "term": "pip", "read_mode": "word", "text_tts": "这个包装了 pip 的版本。", "text_label": "这个包装了 pip 的版本"}
+{"id": "tech3-pip-06", "term": "pip", "read_mode": "word", "text_tts": "pip 的缓存能省时间。", "text_label": "pip 的缓存能省时间"}
+{"id": "tech3-pip-07", "term": "pip", "read_mode": "word", "text_tts": "pip 的冲突要查。", "text_label": "pip 的冲突要查"}
+{"id": "tech3-pip-08", "term": "pip", "read_mode": "word", "text_tts": "pip 的编译要装工具。", "text_label": "pip 的编译要装工具"}
+{"id": "tech3-pip-09", "term": "pip", "read_mode": "word", "text_tts": "pip 的权限要小心。", "text_label": "pip 的权限要小心"}
+{"id": "tech3-pip-10", "term": "pip", "read_mode": "word", "text_tts": "pip 的安装很慢。", "text_label": "pip 的安装很慢"}
+{"id": "tech3-pip-11", "term": "pip", "read_mode": "word", "text_tts": "这条报错是 pip 的依赖。", "text_label": "这条报错是 pip 的依赖"}
+{"id": "tech3-pip-12", "term": "pip", "read_mode": "word", "text_tts": "pip 的结论写进文档。", "text_label": "pip 的结论写进文档"}
+{"id": "tech3-pip-13", "term": "pip", "read_mode": "word", "text_tts": "pip 的坑在版本。", "text_label": "pip 的坑在版本"}
+{"id": "tech3-pip-14", "term": "pip", "read_mode": "word", "text_tts": "pip 适合装包。", "text_label": "pip 适合装包"}
+{"id": "tech3-pip-15", "term": "pip", "read_mode": "word", "text_tts": "pip 的源要可信。", "text_label": "pip 的源要可信"}
+{"id": "tech3-pip-16", "term": "pip", "read_mode": "word", "text_tts": "pip 的离线包要准备。", "text_label": "pip 的离线包要准备"}
+{"id": "tech3-pip-17", "term": "pip", "read_mode": "word", "text_tts": "pip 的检查要跑。", "text_label": "pip 的检查要跑"}
+{"id": "tech3-pip-18", "term": "pip", "read_mode": "word", "text_tts": "pip 的成本低。", "text_label": "pip 的成本低"}
+{"id": "tech3-pip-19", "term": "pip", "read_mode": "word", "text_tts": "pip 的文档清楚。", "text_label": "pip 的文档清楚"}
+{"id": "tech3-pip-20", "term": "pip", "read_mode": "word", "text_tts": "pip 的生态大。", "text_label": "pip 的生态大"}
+{"id": "tech3-nodejs-01", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的版本要用 nvm 管。", "text_label": "nodejs 的版本要用 nvm 管"}
+{"id": "tech3-nodejs-02", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的依赖要锁。", "text_label": "nodejs 的依赖要锁"}
+{"id": "tech3-nodejs-03", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的内存要限。", "text_label": "nodejs 的内存要限"}
+{"id": "tech3-nodejs-04", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的版本升级要测。", "text_label": "nodejs 的版本升级要测"}
+{"id": "tech3-nodejs-05", "term": "nodejs", "read_mode": "word", "text_tts": "这个服务用 nodejs 写的。", "text_label": "这个服务用 nodejs 写的"}
+{"id": "tech3-nodejs-06", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的日志要配。", "text_label": "nodejs 的日志要配"}
+{"id": "tech3-nodejs-07", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的包管理要换源。", "text_label": "nodejs 的包管理要换源"}
+{"id": "tech3-nodejs-08", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的版本要固定。", "text_label": "nodejs 的版本要固定"}
+{"id": "tech3-nodejs-09", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的调试要开。", "text_label": "nodejs 的调试要开"}
+{"id": "tech3-nodejs-10", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的部署要打包。", "text_label": "nodejs 的部署要打包"}
+{"id": "tech3-nodejs-11", "term": "nodejs", "read_mode": "word", "text_tts": "这条报错是 nodejs 的版本问题。", "text_label": "这条报错是 nodejs 的版本问题"}
+{"id": "tech3-nodejs-12", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的结论写进文档。", "text_label": "nodejs 的结论写进文档"}
+{"id": "tech3-nodejs-13", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的坑在版本。", "text_label": "nodejs 的坑在版本"}
+{"id": "tech3-nodejs-14", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 适合做接口。", "text_label": "nodejs 适合做接口"}
+{"id": "tech3-nodejs-15", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的启动很快。", "text_label": "nodejs 的启动很快"}
+{"id": "tech3-nodejs-16", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的并发看代码。", "text_label": "nodejs 的并发看代码"}
+{"id": "tech3-nodejs-17", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的监控要接。", "text_label": "nodejs 的监控要接"}
+{"id": "tech3-nodejs-18", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的成本低。", "text_label": "nodejs 的成本低"}
+{"id": "tech3-nodejs-19", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的文档清楚。", "text_label": "nodejs 的文档清楚"}
+{"id": "tech3-nodejs-20", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的生态大。", "text_label": "nodejs 的生态大"}
+{"id": "tech3-npm-01", "term": "npm", "read_mode": "letters", "text_tts": "npm 的源要换。", "text_label": "npm 的源要换"}
+{"id": "tech3-npm-02", "term": "npm", "read_mode": "letters", "text_tts": "npm 的依赖树要检查。", "text_label": "npm 的依赖树要检查"}
+{"id": "tech3-npm-03", "term": "npm", "read_mode": "letters", "text_tts": "npm 的锁文件要提交。", "text_label": "npm 的锁文件要提交"}
+{"id": "tech3-npm-04", "term": "npm", "read_mode": "letters", "text_tts": "npm 的安装很慢。", "text_label": "npm 的安装很慢"}
+{"id": "tech3-npm-05", "term": "npm", "read_mode": "letters", "text_tts": "这个项目用 npm 管。", "text_label": "这个项目用 npm 管"}
+{"id": "tech3-npm-06", "term": "npm", "read_mode": "letters", "text_tts": "npm 的版本要固定。", "text_label": "npm 的版本要固定"}
+{"id": "tech3-npm-07", "term": "npm", "read_mode": "letters", "text_tts": "npm 的审计要跑。", "text_label": "npm 的审计要跑"}
+{"id": "tech3-npm-08", "term": "npm", "read_mode": "letters", "text_tts": "npm 的缓存要清。", "text_label": "npm 的缓存要清"}
+{"id": "tech3-npm-09", "term": "npm", "read_mode": "letters", "text_tts": "npm 的脚本要写清。", "text_label": "npm 的脚本要写清"}
+{"id": "tech3-npm-10", "term": "npm", "read_mode": "letters", "text_tts": "npm 的私有包要配源。", "text_label": "npm 的私有包要配源"}
+{"id": "tech3-npm-11", "term": "npm", "read_mode": "letters", "text_tts": "这条报错是 npm 的依赖。", "text_label": "这条报错是 npm 的依赖"}
+{"id": "tech3-npm-12", "term": "npm", "read_mode": "letters", "text_tts": "npm 的结论写进文档。", "text_label": "npm 的结论写进文档"}
+{"id": "tech3-npm-13", "term": "npm", "read_mode": "letters", "text_tts": "npm 的坑在版本。", "text_label": "npm 的坑在版本"}
+{"id": "tech3-npm-14", "term": "npm", "read_mode": "letters", "text_tts": "npm 适合前端工程。", "text_label": "npm 适合前端工程"}
+{"id": "tech3-npm-15", "term": "npm", "read_mode": "letters", "text_tts": "npm 的包质量不一。", "text_label": "npm 的包质量不一"}
+{"id": "tech3-npm-16", "term": "npm", "read_mode": "letters", "text_tts": "npm 的安装要看网络。", "text_label": "npm 的安装要看网络"}
+{"id": "tech3-npm-17", "term": "npm", "read_mode": "letters", "text_tts": "npm 的成本低。", "text_label": "npm 的成本低"}
+{"id": "tech3-npm-18", "term": "npm", "read_mode": "letters", "text_tts": "npm 的文档清楚。", "text_label": "npm 的文档清楚"}
+{"id": "tech3-npm-19", "term": "npm", "read_mode": "letters", "text_tts": "npm 的生态大。", "text_label": "npm 的生态大"}
+{"id": "tech3-npm-20", "term": "npm", "read_mode": "letters", "text_tts": "npm 的替代是 pnpm。", "text_label": "npm 的替代是 pnpm"}
+{"id": "tech3-bash-01", "term": "bash", "read_mode": "word", "text_tts": "bash 的脚本要加 shebang。", "text_label": "bash 的脚本要加 shebang"}
+{"id": "tech3-bash-02", "term": "bash", "read_mode": "word", "text_tts": "bash 的变量要加引号。", "text_label": "bash 的变量要加引号"}
+{"id": "tech3-bash-03", "term": "bash", "read_mode": "word", "text_tts": "bash 的错误要捕获。", "text_label": "bash 的错误要捕获"}
+{"id": "tech3-bash-04", "term": "bash", "read_mode": "word", "text_tts": "bash 的循环要写清。", "text_label": "bash 的循环要写清"}
+{"id": "tech3-bash-05", "term": "bash", "read_mode": "word", "text_tts": "这条命令是 bash 跑的。", "text_label": "这条命令是 bash 跑的"}
+{"id": "tech3-bash-06", "term": "bash", "read_mode": "word", "text_tts": "bash 的版本差异要看。", "text_label": "bash 的版本差异要看"}
+{"id": "tech3-bash-07", "term": "bash", "read_mode": "word", "text_tts": "bash 的路径别写死。", "text_label": "bash 的路径别写死"}
+{"id": "tech3-bash-08", "term": "bash", "read_mode": "word", "text_tts": "bash 的权限要最小。", "text_label": "bash 的权限要最小"}
+{"id": "tech3-bash-09", "term": "bash", "read_mode": "word", "text_tts": "bash 的日志要留。", "text_label": "bash 的日志要留"}
+{"id": "tech3-bash-10", "term": "bash", "read_mode": "word", "text_tts": "bash 的调试用 x 参数。", "text_label": "bash 的调试用 x 参数"}
+{"id": "tech3-bash-11", "term": "bash", "read_mode": "word", "text_tts": "这条报错是 bash 的语法。", "text_label": "这条报错是 bash 的语法"}
+{"id": "tech3-bash-12", "term": "bash", "read_mode": "word", "text_tts": "bash 的结论写进脚本。", "text_label": "bash 的结论写进脚本"}
+{"id": "tech3-bash-13", "term": "bash", "read_mode": "word", "text_tts": "bash 的坑在引号。", "text_label": "bash 的坑在引号"}
+{"id": "tech3-bash-14", "term": "bash", "read_mode": "word", "text_tts": "bash 适合运维。", "text_label": "bash 适合运维"}
+{"id": "tech3-bash-15", "term": "bash", "read_mode": "word", "text_tts": "bash 的执行很快。", "text_label": "bash 的执行很快"}
+{"id": "tech3-bash-16", "term": "bash", "read_mode": "word", "text_tts": "bash 的可读性一般。", "text_label": "bash 的可读性一般"}
+{"id": "tech3-bash-17", "term": "bash", "read_mode": "word", "text_tts": "bash 的测试要写。", "text_label": "bash 的测试要写"}
+{"id": "tech3-bash-18", "term": "bash", "read_mode": "word", "text_tts": "bash 的成本低。", "text_label": "bash 的成本低"}
+{"id": "tech3-bash-19", "term": "bash", "read_mode": "word", "text_tts": "bash 的文档很全。", "text_label": "bash 的文档很全"}
+{"id": "tech3-bash-20", "term": "bash", "read_mode": "word", "text_tts": "bash 的生态好。", "text_label": "bash 的生态好"}
+{"id": "tech3-wheel-01", "term": "wheel", "read_mode": "word", "text_tts": "wheel 是 python 的打包格式。", "text_label": "wheel 是 python 的打包格式"}
+{"id": "tech3-wheel-02", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的包要匹配平台。", "text_label": "wheel 的包要匹配平台"}
+{"id": "tech3-wheel-03", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的安装比源码快。", "text_label": "wheel 的安装比源码快"}
+{"id": "tech3-wheel-04", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的版本要固定。", "text_label": "wheel 的版本要固定"}
+{"id": "tech3-wheel-05", "term": "wheel", "read_mode": "word", "text_tts": "这个包装成了 wheel。", "text_label": "这个包装成了 wheel"}
+{"id": "tech3-wheel-06", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的构建要写配置。", "text_label": "wheel 的构建要写配置"}
+{"id": "tech3-wheel-07", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的缓存要留。", "text_label": "wheel 的缓存要留"}
+{"id": "tech3-wheel-08", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的标签要看清。", "text_label": "wheel 的标签要看清"}
+{"id": "tech3-wheel-09", "term": "wheel", "read_mode": "word", "text_tts": "这条报错是 wheel 不兼容。", "text_label": "这条报错是 wheel 不兼容"}
+{"id": "tech3-wheel-10", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的结论写进文档。", "text_label": "wheel 的结论写进文档"}
+{"id": "tech3-wheel-11", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的坑在平台。", "text_label": "wheel 的坑在平台"}
+{"id": "tech3-wheel-12", "term": "wheel", "read_mode": "word", "text_tts": "wheel 适合离线安装。", "text_label": "wheel 适合离线安装"}
+{"id": "tech3-wheel-13", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的文件不大。", "text_label": "wheel 的文件不大"}
+{"id": "tech3-wheel-14", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的依赖要声明。", "text_label": "wheel 的依赖要声明"}
+{"id": "tech3-wheel-15", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的签名要加。", "text_label": "wheel 的签名要加"}
+{"id": "tech3-wheel-16", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的测试要装一遍。", "text_label": "wheel 的测试要装一遍"}
+{"id": "tech3-wheel-17", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的成本低。", "text_label": "wheel 的成本低"}
+{"id": "tech3-wheel-18", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的文档清楚。", "text_label": "wheel 的文档清楚"}
+{"id": "tech3-wheel-19", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的生态好。", "text_label": "wheel 的生态好"}
+{"id": "tech3-wheel-20", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的构建要可复现。", "text_label": "wheel 的构建要可复现"}
+{"id": "tech3-jupyter-21", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的内核要选对。", "text_label": "jupyter 的内核要选对"}
+{"id": "tech3-jupyter-22", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的单元格顺序会乱。", "text_label": "jupyter 的单元格顺序会乱"}
+{"id": "tech3-jupyter-23", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的输出要清。", "text_label": "jupyter 的输出要清"}
+{"id": "tech3-jupyter-24", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的路径要相对。", "text_label": "jupyter 的路径要相对"}
+{"id": "tech3-jupyter-25", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的依赖要装进内核。", "text_label": "jupyter 的依赖要装进内核"}
+{"id": "tech3-jupyter-26", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的密码要换。", "text_label": "jupyter 的密码要换"}
+{"id": "tech3-jupyter-27", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的端口别暴露公网。", "text_label": "jupyter 的端口别暴露公网"}
+{"id": "tech3-jupyter-28", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的备份要留。", "text_label": "jupyter 的备份要留"}
+{"id": "tech3-jupyter-29", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的测试要写脚本。", "text_label": "jupyter 的测试要写脚本"}
+{"id": "tech3-jupyter-30", "term": "jupyter", "read_mode": "word", "text_tts": "jupyter 的协作要换工具。", "text_label": "jupyter 的协作要换工具"}
+{"id": "tech3-conda-21", "term": "conda", "read_mode": "word", "text_tts": "conda 的环境要命名。", "text_label": "conda 的环境要命名"}
+{"id": "tech3-conda-22", "term": "conda", "read_mode": "word", "text_tts": "conda 的包要指定版本。", "text_label": "conda 的包要指定版本"}
+{"id": "tech3-conda-23", "term": "conda", "read_mode": "word", "text_tts": "conda 的清理要定期做。", "text_label": "conda 的清理要定期做"}
+{"id": "tech3-conda-24", "term": "conda", "read_mode": "word", "text_tts": "conda 的安装要离线包。", "text_label": "conda 的安装要离线包"}
+{"id": "tech3-conda-25", "term": "conda", "read_mode": "word", "text_tts": "conda 的环境能克隆。", "text_label": "conda 的环境能克隆"}
+{"id": "tech3-conda-26", "term": "conda", "read_mode": "word", "text_tts": "conda 的冲突要解。", "text_label": "conda 的冲突要解"}
+{"id": "tech3-conda-27", "term": "conda", "read_mode": "word", "text_tts": "conda 的源要测速。", "text_label": "conda 的源要测速"}
+{"id": "tech3-conda-28", "term": "conda", "read_mode": "word", "text_tts": "conda 的环境要导出。", "text_label": "conda 的环境要导出"}
+{"id": "tech3-conda-29", "term": "conda", "read_mode": "word", "text_tts": "conda 的测试要新建环境跑。", "text_label": "conda 的测试要新建环境跑"}
+{"id": "tech3-conda-30", "term": "conda", "read_mode": "word", "text_tts": "conda 装完要做一次自检。", "text_label": "conda 装完要做一次自检"}
+{"id": "tech3-pip-21", "term": "pip", "read_mode": "word", "text_tts": "pip 的依赖要锁版本。", "text_label": "pip 的依赖要锁版本"}
+{"id": "tech3-pip-22", "term": "pip", "read_mode": "word", "text_tts": "pip 的安装要用虚拟环境。", "text_label": "pip 的安装要用虚拟环境"}
+{"id": "tech3-pip-23", "term": "pip", "read_mode": "word", "text_tts": "pip 的源要配全局。", "text_label": "pip 的源要配全局"}
+{"id": "tech3-pip-24", "term": "pip", "read_mode": "word", "text_tts": "pip 装完要 freeze 一份。", "text_label": "pip 装完要 freeze 一份"}
+{"id": "tech3-pip-25", "term": "pip", "read_mode": "word", "text_tts": "pip 的离线要下载 wheel。", "text_label": "pip 的离线要下载 wheel"}
+{"id": "tech3-pip-26", "term": "pip", "read_mode": "word", "text_tts": "pip 的升级要测。", "text_label": "pip 的升级要测"}
+{"id": "tech3-pip-27", "term": "pip", "read_mode": "word", "text_tts": "pip 的检查要看漏洞。", "text_label": "pip 的检查要看漏洞"}
+{"id": "tech3-pip-28", "term": "pip", "read_mode": "word", "text_tts": "pip 的测试要干净环境。", "text_label": "pip 的测试要干净环境"}
+{"id": "tech3-pip-29", "term": "pip", "read_mode": "word", "text_tts": "pip 的报错要先看源。", "text_label": "pip 的报错要先看源"}
+{"id": "tech3-pip-30", "term": "pip", "read_mode": "word", "text_tts": "pip 装多了容易冲突。", "text_label": "pip 装多了容易冲突"}
+{"id": "tech3-nodejs-21", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的版本用 nvm 切。", "text_label": "nodejs 的版本用 nvm 切"}
+{"id": "tech3-nodejs-22", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的进程要守护。", "text_label": "nodejs 的进程要守护"}
+{"id": "tech3-nodejs-23", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 断点调试要配端口。", "text_label": "nodejs 断点调试要配端口"}
+{"id": "tech3-nodejs-24", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的热更新别上生产。", "text_label": "nodejs 的热更新别上生产"}
+{"id": "tech3-nodejs-25", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的依赖要定期升级。", "text_label": "nodejs 的依赖要定期升级"}
+{"id": "tech3-nodejs-26", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的测试要写。", "text_label": "nodejs 的测试要写"}
+{"id": "tech3-nodejs-27", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的打包要分环境。", "text_label": "nodejs 的打包要分环境"}
+{"id": "tech3-nodejs-28", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的进程崩了要自动拉起。", "text_label": "nodejs 的进程崩了要自动拉起"}
+{"id": "tech3-nodejs-29", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的官方文档在官网。", "text_label": "nodejs 的官方文档在官网"}
+{"id": "tech3-nodejs-30", "term": "nodejs", "read_mode": "word", "text_tts": "nodejs 的包数量非常多。", "text_label": "nodejs 的包数量非常多"}
+{"id": "tech3-npm-21", "term": "npm", "read_mode": "word", "text_tts": "npm 的依赖要审计。", "text_label": "npm 的依赖要审计"}
+{"id": "tech3-npm-22", "term": "npm", "read_mode": "word", "text_tts": "npm 的包要锁版本。", "text_label": "npm 的包要锁版本"}
+{"id": "tech3-npm-23", "term": "npm", "read_mode": "word", "text_tts": "npm 的脚本要少写。", "text_label": "npm 的脚本要少写"}
+{"id": "tech3-npm-24", "term": "npm", "read_mode": "word", "text_tts": "npm 装完要生成锁文件。", "text_label": "npm 装完要生成锁文件"}
+{"id": "tech3-npm-25", "term": "npm", "read_mode": "word", "text_tts": "npm 的安装要离线包。", "text_label": "npm 的安装要离线包"}
+{"id": "tech3-npm-26", "term": "npm", "read_mode": "word", "text_tts": "npm 的升级要测。", "text_label": "npm 的升级要测"}
+{"id": "tech3-npm-27", "term": "npm", "read_mode": "word", "text_tts": "npm 的官方仓库要能访问。", "text_label": "npm 的官方仓库要能访问"}
+{"id": "tech3-npm-28", "term": "npm", "read_mode": "word", "text_tts": "npm 的包体积参差不齐。", "text_label": "npm 的包体积参差不齐"}
+{"id": "tech3-npm-29", "term": "npm", "read_mode": "word", "text_tts": "npm 的替代是 yarn。", "text_label": "npm 的替代是 yarn"}
+{"id": "tech3-npm-30", "term": "npm", "read_mode": "word", "text_tts": "npm 的源要可信。", "text_label": "npm 的源要可信"}
+{"id": "tech3-bash-21", "term": "bash", "read_mode": "word", "text_tts": "bash 的脚本要写 set e。", "text_label": "bash 的脚本要写 set e"}
+{"id": "tech3-bash-22", "term": "bash", "read_mode": "word", "text_tts": "bash 的数组要小心。", "text_label": "bash 的数组要小心"}
+{"id": "tech3-bash-23", "term": "bash", "read_mode": "word", "text_tts": "bash 的函数要清晰。", "text_label": "bash 的函数要清晰"}
+{"id": "tech3-bash-24", "term": "bash", "read_mode": "word", "text_tts": "bash 的临时文件要清。", "text_label": "bash 的临时文件要清"}
+{"id": "tech3-bash-25", "term": "bash", "read_mode": "word", "text_tts": "bash 的并发要控。", "text_label": "bash 的并发要控"}
+{"id": "tech3-bash-26", "term": "bash", "read_mode": "word", "text_tts": "bash 脚本可以先 dry run。", "text_label": "bash 脚本可以先 dry run"}
+{"id": "tech3-bash-27", "term": "bash", "read_mode": "word", "text_tts": "bash 的文档清楚。", "text_label": "bash 的文档清楚"}
+{"id": "tech3-bash-28", "term": "bash", "read_mode": "word", "text_tts": "bash 的写法各家有差异。", "text_label": "bash 的写法各家有差异"}
+{"id": "tech3-bash-29", "term": "bash", "read_mode": "word", "text_tts": "bash 的兼容性要测。", "text_label": "bash 的兼容性要测"}
+{"id": "tech3-bash-30", "term": "bash", "read_mode": "word", "text_tts": "bash 的替代是 zsh。", "text_label": "bash 的替代是 zsh"}
+{"id": "tech3-wheel-21", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的构建要配 setup。", "text_label": "wheel 的构建要配 setup"}
+{"id": "tech3-wheel-22", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的平台标签要对。", "text_label": "wheel 的平台标签要对"}
+{"id": "tech3-wheel-23", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的依赖要写全。", "text_label": "wheel 的依赖要写全"}
+{"id": "tech3-wheel-24", "term": "wheel", "read_mode": "word", "text_tts": "wheel 装完要 import 试试。", "text_label": "wheel 装完要 import 试试"}
+{"id": "tech3-wheel-25", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的发布要签名。", "text_label": "wheel 的发布要签名"}
+{"id": "tech3-wheel-26", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的格式有规范文档。", "text_label": "wheel 的格式有规范文档"}
+{"id": "tech3-wheel-27", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的历史包袱少。", "text_label": "wheel 的历史包袱少"}
+{"id": "tech3-wheel-28", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的构建要查日志。", "text_label": "wheel 的构建要查日志"}
+{"id": "tech3-wheel-29", "term": "wheel", "read_mode": "word", "text_tts": "wheel 不用编译所以快。", "text_label": "wheel 不用编译所以快"}
+{"id": "tech3-wheel-30", "term": "wheel", "read_mode": "word", "text_tts": "wheel 的替代是 conda 包。", "text_label": "wheel 的替代是 conda 包"}

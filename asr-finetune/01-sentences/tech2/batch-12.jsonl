@@ -1,0 +1,120 @@
+{"id":"tech2-ollama-01","term":"ollama","read_mode":"word","text_tts":"ollama 是用来跑本地模型的工具。","text_label":"ollama是用来跑本地模型的工具"}
+{"id":"tech2-ollama-02","term":"ollama","read_mode":"word","text_tts":"我用 ollama 拉过 qwen3。","text_label":"我用ollama拉过qwen三"}
+{"id":"tech2-ollama-03","term":"ollama","read_mode":"word","text_tts":"ollama 的安装很简单。","text_label":"ollama的安装很简单"}
+{"id":"tech2-ollama-04","term":"ollama","read_mode":"word","text_tts":"ollama 默认端口是幺幺四三四。","text_label":"ollama默认端口是幺幺四三四"}
+{"id":"tech2-ollama-05","term":"ollama","read_mode":"word","text_tts":"你把 ollama 的模型列表发我。","text_label":"你把ollama的模型列表发我"}
+{"id":"tech2-ollama-06","term":"ollama","read_mode":"word","text_tts":"ollama 的模型存在用户目录。","text_label":"ollama的模型存在用户目录"}
+{"id":"tech2-ollama-07","term":"ollama","read_mode":"word","text_tts":"ollama 跑七 b 模型要十六 g 内存。","text_label":"ollama跑七b模型要十六g内存"}
+{"id":"tech2-ollama-08","term":"ollama","read_mode":"word","text_tts":"ollama 的 api 和 openai 兼容。","text_label":"ollama的api和openai兼容"}
+{"id":"tech2-ollama-09","term":"ollama","read_mode":"word","text_tts":"我在 ollama 里换了模型。","text_label":"我在ollama里换了模型"}
+{"id":"tech2-ollama-10","term":"ollama","read_mode":"word","text_tts":"ollama 的推理速度一般。","text_label":"ollama的推理速度一般"}
+{"id":"tech2-ollama-11","term":"ollama","read_mode":"word","text_tts":"这条是 ollama 跑出来的。","text_label":"这条是ollama跑出来的"}
+{"id":"tech2-ollama-12","term":"ollama","read_mode":"word","text_tts":"ollama 的日志在系统服务里。","text_label":"ollama的日志在系统服务里"}
+{"id":"tech2-ollama-13","term":"ollama","read_mode":"word","text_tts":"客户内网用 ollama 部署。","text_label":"客户内网用ollama部署"}
+{"id":"tech2-ollama-14","term":"ollama","read_mode":"word","text_tts":"ollama 的量化模型质量还行。","text_label":"ollama的量化模型质量还行"}
+{"id":"tech2-ollama-15","term":"ollama","read_mode":"word","text_tts":"你确认 ollama 的版本。","text_label":"你确认ollama的版本"}
+{"id":"tech2-ollama-16","term":"ollama","read_mode":"word","text_tts":"ollama 需要显卡才能快。","text_label":"ollama需要显卡才能快"}
+{"id":"tech2-ollama-17","term":"ollama","read_mode":"word","text_tts":"我用 ollama 做过 demo。","text_label":"我用ollama做过demo"}
+{"id":"tech2-ollama-18","term":"ollama","read_mode":"word","text_tts":"ollama 的模型管理很方便。","text_label":"ollama的模型管理很方便"}
+{"id":"tech2-ollama-19","term":"ollama","read_mode":"word","text_tts":"ollama 的并发能力弱。","text_label":"ollama的并发能力弱"}
+{"id":"tech2-ollama-20","term":"ollama","read_mode":"word","text_tts":"你把 ollama 的开机自启配上。","text_label":"你把ollama的开机自启配上"}
+{"id":"tech2-ollama-21","term":"ollama","read_mode":"word","text_tts":"ollama 和 vllm 定位不一样。","text_label":"ollama和vllm定位不一样"}
+{"id":"tech2-ollama-22","term":"ollama","read_mode":"word","text_tts":"ollama 适合单机实验。","text_label":"ollama适合单机实验"}
+{"id":"tech2-ollama-23","term":"ollama","read_mode":"word","text_tts":"ollama 的显存不够会掉到 cpu。","text_label":"ollama的显存不够会掉到cpu"}
+{"id":"tech2-ollama-24","term":"ollama","read_mode":"word","text_tts":"我先用 ollama 验证想法。","text_label":"我先用ollama验证想法"}
+{"id":"tech2-ollama-25","term":"ollama","read_mode":"word","text_tts":"ollama 的拉取速度很慢。","text_label":"ollama的拉取速度很慢"}
+{"id":"tech2-ollama-26","term":"ollama","read_mode":"word","text_tts":"ollama 支持多模态模型吗。","text_label":"ollama支持多模态模型吗"}
+{"id":"tech2-ollama-27","term":"ollama","read_mode":"word","text_tts":"这条测试是 ollama 跑的。","text_label":"这条测试是ollama跑的"}
+{"id":"tech2-ollama-28","term":"ollama","read_mode":"word","text_tts":"ollama 的配置要改环境变量。","text_label":"ollama的配置要改环境变量"}
+{"id":"tech2-ollama-29","term":"ollama","read_mode":"word","text_tts":"ollama 的结论是只适合小规模。","text_label":"ollama的结论是只适合小规模"}
+{"id":"tech2-ollama-30","term":"ollama","read_mode":"word","text_tts":"ollama 的接口要包一层。","text_label":"ollama的接口要包一层"}
+{"id":"tech2-llama-cpp-01","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 是纯 cpp 的推理实现。","text_label":"llama.cpp是纯cpp的推理实现"}
+{"id":"tech2-llama-cpp-02","term":"llama.cpp","read_mode":"special","text_tts":"我用 llama.cpp 在 cpu 上跑模型。","text_label":"我用llama.cpp在cpu上跑模型"}
+{"id":"tech2-llama-cpp-03","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的量化格式是 gguf。","text_label":"llama.cpp的量化格式是gguf"}
+{"id":"tech2-llama-cpp-04","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的编译参数要调。","text_label":"llama.cpp的编译参数要调"}
+{"id":"tech2-llama-cpp-05","term":"llama.cpp","read_mode":"special","text_tts":"这个模型要转成 gguf 才能给 llama.cpp 用。","text_label":"这个模型要转成gguf才能给llama.cpp用"}
+{"id":"tech2-llama-cpp-06","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的推理速度比预期快。","text_label":"llama.cpp的推理速度比预期快"}
+{"id":"tech2-llama-cpp-07","term":"llama.cpp","read_mode":"special","text_tts":"你把 llama.cpp 的编译命令给我。","text_label":"你把llama.cpp的编译命令给我"}
+{"id":"tech2-llama-cpp-08","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 支持多种量化等级。","text_label":"llama.cpp支持多种量化等级"}
+{"id":"tech2-llama-cpp-09","term":"llama.cpp","read_mode":"special","text_tts":"我在 llama.cpp 上跑过七 b。","text_label":"我在llama.cpp上跑过七b"}
+{"id":"tech2-llama-cpp-10","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的显存占用很小。","text_label":"llama.cpp的显存占用很小"}
+{"id":"tech2-llama-cpp-11","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的上下文长度可以设。","text_label":"llama.cpp的上下文长度可以设"}
+{"id":"tech2-llama-cpp-12","term":"llama.cpp","read_mode":"special","text_tts":"这条是 llama.cpp 输出的。","text_label":"这条是llama.cpp输出的"}
+{"id":"tech2-llama-cpp-13","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的更新很频繁。","text_label":"llama.cpp的更新很频繁"}
+{"id":"tech2-llama-cpp-14","term":"llama.cpp","read_mode":"special","text_tts":"客户那边用 llama.cpp 做端侧。","text_label":"客户那边用llama.cpp做端侧"}
+{"id":"tech2-llama-cpp-15","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的 cuda 版本要重新编。","text_label":"llama.cpp的cuda版本要重新编"}
+{"id":"tech2-llama-cpp-16","term":"llama.cpp","read_mode":"special","text_tts":"我对比过 llama.cpp 和 ollama。","text_label":"我对比过llama.cpp和ollama"}
+{"id":"tech2-llama-cpp-17","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的接口是 http 的。","text_label":"llama.cpp的接口是http的"}
+{"id":"tech2-llama-cpp-18","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的多卡支持一般。","text_label":"llama.cpp的多卡支持一般"}
+{"id":"tech2-llama-cpp-19","term":"llama.cpp","read_mode":"special","text_tts":"你先用 llama.cpp 跑通。","text_label":"你先用llama.cpp跑通"}
+{"id":"tech2-llama-cpp-20","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的量化文件有好几 g。","text_label":"llama.cpp的量化文件有好几g"}
+{"id":"tech2-llama-cpp-21","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 在 arm 上也能编。","text_label":"llama.cpp在arm上也能编"}
+{"id":"tech2-llama-cpp-22","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的采样参数影响很大。","text_label":"llama.cpp的采样参数影响很大"}
+{"id":"tech2-llama-cpp-23","term":"llama.cpp","read_mode":"special","text_tts":"我把 llama.cpp 的部署写进文档。","text_label":"我把llama.cpp的部署写进文档"}
+{"id":"tech2-llama-cpp-24","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的吞吐比 vllm 低。","text_label":"llama.cpp的吞吐比vllm低"}
+{"id":"tech2-llama-cpp-25","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的报错要看编译日志。","text_label":"llama.cpp的报错要看编译日志"}
+{"id":"tech2-llama-cpp-26","term":"llama.cpp","read_mode":"special","text_tts":"这条延迟是在 llama.cpp 上测的。","text_label":"这条延迟是在llama.cpp上测的"}
+{"id":"tech2-llama-cpp-27","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 适合资源受限的场景。","text_label":"llama.cpp适合资源受限的场景"}
+{"id":"tech2-llama-cpp-28","term":"llama.cpp","read_mode":"special","text_tts":"你先确认 llama.cpp 的版本。","text_label":"你先确认llama.cpp的版本"}
+{"id":"tech2-llama-cpp-29","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 的结论已经试过了。","text_label":"llama.cpp的结论已经试过了"}
+{"id":"tech2-llama-cpp-30","term":"llama.cpp","read_mode":"special","text_tts":"llama.cpp 和 transformers 的输出有差异。","text_label":"llama.cpp和transformers的输出有差异"}
+{"id":"tech2-vllm-01","term":"vllm","read_mode":"letters","text_tts":"vllm 是高吞吐的推理框架。","text_label":"vllm是高吞吐的推理框架"}
+{"id":"tech2-vllm-02","term":"vllm","read_mode":"letters","text_tts":"我们用 vllm 部署线上服务。","text_label":"我们用vllm部署线上服务"}
+{"id":"tech2-vllm-03","term":"vllm","read_mode":"letters","text_tts":"vllm 的吞吐比 transformers 高很多。","text_label":"vllm的吞吐比transformers高很多"}
+{"id":"tech2-vllm-04","term":"vllm","read_mode":"letters","text_tts":"vllm 的显存管理做得好。","text_label":"vllm的显存管理做得好"}
+{"id":"tech2-vllm-05","term":"vllm","read_mode":"letters","text_tts":"vllm 支持张量并行。","text_label":"vllm支持张量并行"}
+{"id":"tech2-vllm-06","term":"vllm","read_mode":"letters","text_tts":"你把 vllm 的启动参数调一下。","text_label":"你把vllm的启动参数调一下"}
+{"id":"tech2-vllm-07","term":"vllm","read_mode":"letters","text_tts":"vllm 的 paged attention 是核心。","text_label":"vllm的pagedattention是核心"}
+{"id":"tech2-vllm-08","term":"vllm","read_mode":"letters","text_tts":"vllm 起服务要指定模型路径。","text_label":"vllm起服务要指定模型路径"}
+{"id":"tech2-vllm-09","term":"vllm","read_mode":"letters","text_tts":"这条延迟是 vllm 的。","text_label":"这条延迟是vllm的"}
+{"id":"tech2-vllm-10","term":"vllm","read_mode":"letters","text_tts":"vllm 的批处理能提高利用率。","text_label":"vllm的批处理能提高利用率"}
+{"id":"tech2-vllm-11","term":"vllm","read_mode":"letters","text_tts":"vllm 的版本和模型要匹配。","text_label":"vllm的版本和模型要匹配"}
+{"id":"tech2-vllm-12","term":"vllm","read_mode":"letters","text_tts":"我用 vllm 压测过吞吐。","text_label":"我用vllm压测过吞吐"}
+{"id":"tech2-vllm-13","term":"vllm","read_mode":"letters","text_tts":"vllm 的并发上不去要查显存。","text_label":"vllm的并发上不去要查显存"}
+{"id":"tech2-vllm-14","term":"vllm","read_mode":"letters","text_tts":"vllm 的 api 和 openai 兼容。","text_label":"vllm的api和openai兼容"}
+{"id":"tech2-vllm-15","term":"vllm","read_mode":"letters","text_tts":"客户要求用 vllm 部署。","text_label":"客户要求用vllm部署"}
+{"id":"tech2-vllm-16","term":"vllm","read_mode":"letters","text_tts":"vllm 的量化支持有限。","text_label":"vllm的量化支持有限"}
+{"id":"tech2-vllm-17","term":"vllm","read_mode":"letters","text_tts":"你把 vllm 的日志打开看看。","text_label":"你把vllm的日志打开看看"}
+{"id":"tech2-vllm-18","term":"vllm","read_mode":"letters","text_tts":"vllm 在多卡上要配环境。","text_label":"vllm在多卡上要配环境"}
+{"id":"tech2-vllm-19","term":"vllm","read_mode":"letters","text_tts":"vllm 的启动时间有点长。","text_label":"vllm的启动时间有点长"}
+{"id":"tech2-vllm-20","term":"vllm","read_mode":"letters","text_tts":"我对比过 vllm 和 sglang。","text_label":"我对比过vllm和sglang"}
+{"id":"tech2-vllm-21","term":"vllm","read_mode":"letters","text_tts":"vllm 的显存碎片要处理。","text_label":"vllm的显存碎片要处理"}
+{"id":"tech2-vllm-22","term":"vllm","read_mode":"letters","text_tts":"vllm 的长上下文很吃显存。","text_label":"vllm的长上下文很吃显存"}
+{"id":"tech2-vllm-23","term":"vllm","read_mode":"letters","text_tts":"这条压测是 vllm 跑的。","text_label":"这条压测是vllm跑的"}
+{"id":"tech2-vllm-24","term":"vllm","read_mode":"letters","text_tts":"vllm 的调度策略可以调。","text_label":"vllm的调度策略可以调"}
+{"id":"tech2-vllm-25","term":"vllm","read_mode":"letters","text_tts":"vllm 对小模型收益不明显。","text_label":"vllm对小模型收益不明显"}
+{"id":"tech2-vllm-26","term":"vllm","read_mode":"letters","text_tts":"我先用 vllm 搭个服务。","text_label":"我先用vllm搭个服务"}
+{"id":"tech2-vllm-27","term":"vllm","read_mode":"letters","text_tts":"vllm 的监控要接上去。","text_label":"vllm的监控要接上去"}
+{"id":"tech2-vllm-28","term":"vllm","read_mode":"letters","text_tts":"vllm 的结论写进部署方案。","text_label":"vllm的结论写进部署方案"}
+{"id":"tech2-vllm-29","term":"vllm","read_mode":"letters","text_tts":"vllm 的镜像要固定版本。","text_label":"vllm的镜像要固定版本"}
+{"id":"tech2-vllm-30","term":"vllm","read_mode":"letters","text_tts":"vllm 的报错多半是显存不够。","text_label":"vllm的报错多半是显存不够"}
+{"id":"tech2-deepseek-01","term":"deepseek","read_mode":"word","text_tts":"deepseek 是国内的开源模型。","text_label":"deepseek是国内的开源模型"}
+{"id":"tech2-deepseek-02","term":"deepseek","read_mode":"word","text_tts":"我用 deepseek 写过代码。","text_label":"我用deepseek写过代码"}
+{"id":"tech2-deepseek-03","term":"deepseek","read_mode":"word","text_tts":"deepseek 的 api 价格便宜。","text_label":"deepseek的api价格便宜"}
+{"id":"tech2-deepseek-04","term":"deepseek","read_mode":"word","text_tts":"deepseek 的推理模型很强。","text_label":"deepseek的推理模型很强"}
+{"id":"tech2-deepseek-05","term":"deepseek","read_mode":"word","text_tts":"这个项目用的是 deepseek。","text_label":"这个项目用的是deepseek"}
+{"id":"tech2-deepseek-06","term":"deepseek","read_mode":"word","text_tts":"deepseek 的上下文长度够用。","text_label":"deepseek的上下文长度够用"}
+{"id":"tech2-deepseek-07","term":"deepseek","read_mode":"word","text_tts":"你把 deepseek 的 api key 配一下。","text_label":"你把deepseek的apikey配一下"}
+{"id":"tech2-deepseek-08","term":"deepseek","read_mode":"word","text_tts":"deepseek 的响应速度还可以。","text_label":"deepseek的响应速度还可以"}
+{"id":"tech2-deepseek-09","term":"deepseek","read_mode":"word","text_tts":"deepseek 的思考模式要开吗。","text_label":"deepseek的思考模式要开吗"}
+{"id":"tech2-deepseek-10","term":"deepseek","read_mode":"word","text_tts":"我对比过 deepseek 和 qwen3。","text_label":"我对比过deepseek和qwen三"}
+{"id":"tech2-deepseek-11","term":"deepseek","read_mode":"word","text_tts":"deepseek 的本地部署要显卡。","text_label":"deepseek的本地部署要显卡"}
+{"id":"tech2-deepseek-12","term":"deepseek","read_mode":"word","text_tts":"这条是 deepseek 生成的。","text_label":"这条是deepseek生成的"}
+{"id":"tech2-deepseek-13","term":"deepseek","read_mode":"word","text_tts":"deepseek 的模型版本更新快。","text_label":"deepseek的模型版本更新快"}
+{"id":"tech2-deepseek-14","term":"deepseek","read_mode":"word","text_tts":"客户那边用 deepseek 做问答。","text_label":"客户那边用deepseek做问答"}
+{"id":"tech2-deepseek-15","term":"deepseek","read_mode":"word","text_tts":"deepseek 的幻觉还是有。","text_label":"deepseek的幻觉还是有"}
+{"id":"tech2-deepseek-16","term":"deepseek","read_mode":"word","text_tts":"我用 deepseek 做过数据清洗。","text_label":"我用deepseek做过数据清洗"}
+{"id":"tech2-deepseek-17","term":"deepseek","read_mode":"word","text_tts":"deepseek 的微调成本低。","text_label":"deepseek的微调成本低"}
+{"id":"tech2-deepseek-18","term":"deepseek","read_mode":"word","text_tts":"deepseek 的 api 有并发限制。","text_label":"deepseek的api有并发限制"}
+{"id":"tech2-deepseek-19","term":"deepseek","read_mode":"word","text_tts":"你先用 deepseek 试一下。","text_label":"你先用deepseek试一下"}
+{"id":"tech2-deepseek-20","term":"deepseek","read_mode":"word","text_tts":"deepseek 的提示词要精简。","text_label":"deepseek的提示词要精简"}
+{"id":"tech2-deepseek-21","term":"deepseek","read_mode":"word","text_tts":"deepseek 在长文总结上很稳。","text_label":"deepseek在长文总结上很稳"}
+{"id":"tech2-deepseek-22","term":"deepseek","read_mode":"word","text_tts":"deepseek 的调用要加重试。","text_label":"deepseek的调用要加重试"}
+{"id":"tech2-deepseek-23","term":"deepseek","read_mode":"word","text_tts":"这版方案切到了 deepseek。","text_label":"这版方案切到了deepseek"}
+{"id":"tech2-deepseek-24","term":"deepseek","read_mode":"word","text_tts":"deepseek 的量化模型能本地跑。","text_label":"deepseek的量化模型能本地跑"}
+{"id":"tech2-deepseek-25","term":"deepseek","read_mode":"word","text_tts":"我把 deepseek 的评测结果整理好了。","text_label":"我把deepseek的评测结果整理好了"}
+{"id":"tech2-deepseek-26","term":"deepseek","read_mode":"word","text_tts":"deepseek 的价格变化要看官网。","text_label":"deepseek的价格变化要看官网"}
+{"id":"tech2-deepseek-27","term":"deepseek","read_mode":"word","text_tts":"deepseek 适合做批处理任务。","text_label":"deepseek适合做批处理任务"}
+{"id":"tech2-deepseek-28","term":"deepseek","read_mode":"word","text_tts":"你先确认 deepseek 的模型名。","text_label":"你先确认deepseek的模型名"}
+{"id":"tech2-deepseek-29","term":"deepseek","read_mode":"word","text_tts":"deepseek 的结论写进选型报告。","text_label":"deepseek的结论写进选型报告"}
+{"id":"tech2-deepseek-30","term":"deepseek","read_mode":"word","text_tts":"deepseek 的接口要加超时。","text_label":"deepseek的接口要加超时"}

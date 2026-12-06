@@ -1,0 +1,200 @@
+{"id": "tech3x-whisper-01", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的推理要显存不小。", "text_label": "whisper 的推理要显存不小"}
+{"id": "tech3x-whisper-02", "term": "whisper", "read_mode": "word", "text_tts": "我们把 whisper 当对照。", "text_label": "我们把 whisper 当对照"}
+{"id": "tech3x-whisper-03", "term": "whisper", "read_mode": "word", "text_tts": "whisper 对长音频要切片。", "text_label": "whisper 对长音频要切片"}
+{"id": "tech3x-whisper-04", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的多语言确实强。", "text_label": "whisper 的多语言确实强"}
+{"id": "tech3x-whisper-05", "term": "whisper", "read_mode": "word", "text_tts": "这条转写是 whisper 出的。", "text_label": "这条转写是 whisper 出的"}
+{"id": "tech3x-whisper-06", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的模型分几档。", "text_label": "whisper 的模型分几档"}
+{"id": "tech3x-whisper-07", "term": "whisper", "read_mode": "word", "text_tts": "你先跑 whisper 的中文看看。", "text_label": "你先跑 whisper 的中文看看"}
+{"id": "tech3x-whisper-08", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的幻觉在静音段多。", "text_label": "whisper 的幻觉在静音段多"}
+{"id": "tech3x-whisper-09", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的实时性一般。", "text_label": "whisper 的实时性一般"}
+{"id": "tech3x-whisper-10", "term": "whisper", "read_mode": "word", "text_tts": "我给 whisper 加过热词吗。", "text_label": "我给 whisper 加过热词吗"}
+{"id": "tech3x-whisper-11", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的时间戳挺准。", "text_label": "whisper 的时间戳挺准"}
+{"id": "tech3x-whisper-12", "term": "whisper", "read_mode": "word", "text_tts": "这条对比用了 whisper。", "text_label": "这条对比用了 whisper"}
+{"id": "tech3x-whisper-13", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的开源版能商用吗。", "text_label": "whisper 的开源版能商用吗"}
+{"id": "tech3x-whisper-14", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的显存占用比 sensevoice 高。", "text_label": "whisper 的显存占用比 sensevoice 高"}
+{"id": "tech3x-whisper-15", "term": "whisper", "read_mode": "word", "text_tts": "whisper 对噪声比预期稳。", "text_label": "whisper 对噪声比预期稳"}
+{"id": "tech3x-whisper-16", "term": "whisper", "read_mode": "word", "text_tts": "我先关掉 whisper 的翻译模式。", "text_label": "我先关掉 whisper 的翻译模式"}
+{"id": "tech3x-whisper-17", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的输出带标点。", "text_label": "whisper 的输出带标点"}
+{"id": "tech3x-whisper-18", "term": "whisper", "read_mode": "word", "text_tts": "whisper 在小语种上很强。", "text_label": "whisper 在小语种上很强"}
+{"id": "tech3x-whisper-19", "term": "whisper", "read_mode": "word", "text_tts": "这条错误是 whisper 的截断。", "text_label": "这条错误是 whisper 的截断"}
+{"id": "tech3x-whisper-20", "term": "whisper", "read_mode": "word", "text_tts": "whisper 的推理速度看量化。", "text_label": "whisper 的推理速度看量化"}
+{"id": "tech3x-wekws-01", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的脚本要改路径。", "text_label": "wekws 的脚本要改路径"}
+{"id": "tech3x-wekws-02", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 训出来的模型能压缩吗。", "text_label": "wekws 训出来的模型能压缩吗"}
+{"id": "tech3x-wekws-03", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的配置在哪个文件。", "text_label": "wekws 的配置在哪个文件"}
+{"id": "tech3x-wekws-04", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的唤醒词要录几遍。", "text_label": "wekws 的唤醒词要录几遍"}
+{"id": "tech3x-wekws-05", "term": "wekws", "read_mode": "letters", "text_tts": "这条是 wekws 的唤醒测试。", "text_label": "这条是 wekws 的唤醒测试"}
+{"id": "tech3x-wekws-06", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的准确率看数据。", "text_label": "wekws 的准确率看数据"}
+{"id": "tech3x-wekws-07", "term": "wekws", "read_mode": "letters", "text_tts": "我先跑 wekws 的官方示例。", "text_label": "我先跑 wekws 的官方示例"}
+{"id": "tech3x-wekws-08", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的模型导出要转格式。", "text_label": "wekws 的模型导出要转格式"}
+{"id": "tech3x-wekws-09", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 对噪声很敏感。", "text_label": "wekws 对噪声很敏感"}
+{"id": "tech3x-wekws-10", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的推理在端侧跑。", "text_label": "wekws 的推理在端侧跑"}
+{"id": "tech3x-wekws-11", "term": "wekws", "read_mode": "letters", "text_tts": "这条延迟是 wekws 的。", "text_label": "这条延迟是 wekws 的"}
+{"id": "tech3x-wekws-12", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的阈值要按场景调。", "text_label": "wekws 的阈值要按场景调"}
+{"id": "tech3x-wekws-13", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的训练数据要均衡。", "text_label": "wekws 的训练数据要均衡"}
+{"id": "tech3x-wekws-14", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的误唤醒要压。", "text_label": "wekws 的误唤醒要压"}
+{"id": "tech3x-wekws-15", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的版本停在旧的了。", "text_label": "wekws 的版本停在旧的了"}
+{"id": "tech3x-wekws-16", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的文档在仓库里。", "text_label": "wekws 的文档在仓库里"}
+{"id": "tech3x-wekws-17", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的模型很小。", "text_label": "wekws 的模型很小"}
+{"id": "tech3x-wekws-18", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的唤醒词别太长。", "text_label": "wekws 的唤醒词别太长"}
+{"id": "tech3x-wekws-19", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的评测要构造负样本。", "text_label": "wekws 的评测要构造负样本"}
+{"id": "tech3x-wekws-20", "term": "wekws", "read_mode": "letters", "text_tts": "wekws 的代码结构清晰。", "text_label": "wekws 的代码结构清晰"}
+{"id": "tech3x-ctc-fsmn-01", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的结构很简单。", "text_label": "ctc fsmn 的结构很简单"}
+{"id": "tech3x-ctc-fsmn-02", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 适合做基线。", "text_label": "ctc fsmn 适合做基线"}
+{"id": "tech3x-ctc-fsmn-03", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的参数量小。", "text_label": "ctc fsmn 的参数量小"}
+{"id": "tech3x-ctc-fsmn-04", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的收敛很稳。", "text_label": "ctc fsmn 的收敛很稳"}
+{"id": "tech3x-ctc-fsmn-05", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "这条模型是 ctc-fsmn 改的。", "text_label": "这条模型是 ctc fsmn 改的"}
+{"id": "tech3x-ctc-fsmn-06", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的论文很经典。", "text_label": "ctc fsmn 的论文很经典"}
+{"id": "tech3x-ctc-fsmn-07", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "你先用 ctc-fsmn 跑一版。", "text_label": "你先用 ctc fsmn 跑一版"}
+{"id": "tech3x-ctc-fsmn-08", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的解码要配。", "text_label": "ctc fsmn 的解码要配"}
+{"id": "tech3x-ctc-fsmn-09", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 对长音频一般。", "text_label": "ctc fsmn 对长音频一般"}
+{"id": "tech3x-ctc-fsmn-10", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的训练很快。", "text_label": "ctc fsmn 的训练很快"}
+{"id": "tech3x-ctc-fsmn-11", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的准确率有限。", "text_label": "ctc fsmn 的准确率有限"}
+{"id": "tech3x-ctc-fsmn-12", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "这条结果是 ctc-fsmn 的。", "text_label": "这条结果是 ctc fsmn 的"}
+{"id": "tech3x-ctc-fsmn-13", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的输入要定长吗。", "text_label": "ctc fsmn 的输入要定长吗"}
+{"id": "tech3x-ctc-fsmn-14", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的层数可以调。", "text_label": "ctc fsmn 的层数可以调"}
+{"id": "tech3x-ctc-fsmn-15", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 在端侧很合适。", "text_label": "ctc fsmn 在端侧很合适"}
+{"id": "tech3x-ctc-fsmn-16", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的代码不难改。", "text_label": "ctc fsmn 的代码不难改"}
+{"id": "tech3x-ctc-fsmn-17", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的显存占用低。", "text_label": "ctc fsmn 的显存占用低"}
+{"id": "tech3x-ctc-fsmn-18", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 和 transformer 差多少。", "text_label": "ctc fsmn 和 transformer 差多少"}
+{"id": "tech3x-ctc-fsmn-19", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的结论写进对比。", "text_label": "ctc fsmn 的结论写进对比"}
+{"id": "tech3x-ctc-fsmn-20", "term": "ctc-fsmn", "read_mode": "letters", "text_tts": "ctc-fsmn 的坑在特征。", "text_label": "ctc fsmn 的坑在特征"}
+{"id": "tech3x-paddlespeech-01", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的安装包很大。", "text_label": "paddlespeech 的安装包很大"}
+{"id": "tech3x-paddlespeech-02", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的语音合成能用。", "text_label": "paddlespeech 的语音合成能用"}
+{"id": "tech3x-paddlespeech-03", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的识别模型在哪下。", "text_label": "paddlespeech 的识别模型在哪下"}
+{"id": "tech3x-paddlespeech-04", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的文档有中文。", "text_label": "paddlespeech 的文档有中文"}
+{"id": "tech3x-paddlespeech-05", "term": "paddlespeech", "read_mode": "word", "text_tts": "这条是 paddlespeech 跑的。", "text_label": "这条是 paddlespeech 跑的"}
+{"id": "tech3x-paddlespeech-06", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的版本停在两年前。", "text_label": "paddlespeech 的版本停在两年前"}
+{"id": "tech3x-paddlespeech-07", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的部署要装依赖。", "text_label": "paddlespeech 的部署要装依赖"}
+{"id": "tech3x-paddlespeech-08", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的推理速度一般。", "text_label": "paddlespeech 的推理速度一般"}
+{"id": "tech3x-paddlespeech-09", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的模型能转 onnx 吗。", "text_label": "paddlespeech 的模型能转 onnx 吗"}
+{"id": "tech3x-paddlespeech-10", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 对我们参考价值不大。", "text_label": "paddlespeech 对我们参考价值不大"}
+{"id": "tech3x-paddlespeech-11", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的训练脚本要改。", "text_label": "paddlespeech 的训练脚本要改"}
+{"id": "tech3x-paddlespeech-12", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的环境很难配。", "text_label": "paddlespeech 的环境很难配"}
+{"id": "tech3x-paddlespeech-13", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的合成音色不多。", "text_label": "paddlespeech 的合成音色不多"}
+{"id": "tech3x-paddlespeech-14", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的 api 设计挺统一。", "text_label": "paddlespeech 的 api 设计挺统一"}
+{"id": "tech3x-paddlespeech-15", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 在国产卡上能跑吗。", "text_label": "paddlespeech 在国产卡上能跑吗"}
+{"id": "tech3x-paddlespeech-16", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的社区不活跃了。", "text_label": "paddlespeech 的社区不活跃了"}
+{"id": "tech3x-paddlespeech-17", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的推理要装 cudnn。", "text_label": "paddlespeech 的推理要装 cudnn"}
+{"id": "tech3x-paddlespeech-18", "term": "paddlespeech", "read_mode": "word", "text_tts": "这条对比里有 paddlespeech。", "text_label": "这条对比里有 paddlespeech"}
+{"id": "tech3x-paddlespeech-19", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的模型体积不小。", "text_label": "paddlespeech 的模型体积不小"}
+{"id": "tech3x-paddlespeech-20", "term": "paddlespeech", "read_mode": "word", "text_tts": "paddlespeech 的结论写进选型。", "text_label": "paddlespeech 的结论写进选型"}
+{"id": "tech3x-paddleocr-01", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的识别模型分中英文。", "text_label": "paddleocr 的识别模型分中英文"}
+{"id": "tech3x-paddleocr-02", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的版面分析要单独装。", "text_label": "paddleocr 的版面分析要单独装"}
+{"id": "tech3x-paddleocr-03", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的推理能到端侧吗。", "text_label": "paddleocr 的推理能到端侧吗"}
+{"id": "tech3x-paddleocr-04", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的部署包有点大。", "text_label": "paddleocr 的部署包有点大"}
+{"id": "tech3x-paddleocr-05", "term": "paddleocr", "read_mode": "word", "text_tts": "这条是 paddleocr 的结果。", "text_label": "这条是 paddleocr 的结果"}
+{"id": "tech3x-paddleocr-06", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的表格识别一般。", "text_label": "paddleocr 的表格识别一般"}
+{"id": "tech3x-paddleocr-07", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的模型能裁剪。", "text_label": "paddleocr 的模型能裁剪"}
+{"id": "tech3x-paddleocr-08", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的准确率够用。", "text_label": "paddleocr 的准确率够用"}
+{"id": "tech3x-paddleocr-09", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的文档很全。", "text_label": "paddleocr 的文档很全"}
+{"id": "tech3x-paddleocr-10", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 对倾斜图片要预处理。", "text_label": "paddleocr 对倾斜图片要预处理"}
+{"id": "tech3x-paddleocr-11", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的版本选二点几。", "text_label": "paddleocr 的版本选二点几"}
+{"id": "tech3x-paddleocr-12", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的 gpu 推理更快。", "text_label": "paddleocr 的 gpu 推理更快"}
+{"id": "tech3x-paddleocr-13", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的检测和识别分开。", "text_label": "paddleocr 的检测和识别分开"}
+{"id": "tech3x-paddleocr-14", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的导出要转格式。", "text_label": "paddleocr 的导出要转格式"}
+{"id": "tech3x-paddleocr-15", "term": "paddleocr", "read_mode": "word", "text_tts": "这条截图用 paddleocr 读过。", "text_label": "这条截图用 paddleocr 读过"}
+{"id": "tech3x-paddleocr-16", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 对手写体效果差。", "text_label": "paddleocr 对手写体效果差"}
+{"id": "tech3x-paddleocr-17", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的依赖装起来麻烦。", "text_label": "paddleocr 的依赖装起来麻烦"}
+{"id": "tech3x-paddleocr-18", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的结论写进选型。", "text_label": "paddleocr 的结论写进选型"}
+{"id": "tech3x-paddleocr-19", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的开源协议能商用。", "text_label": "paddleocr 的开源协议能商用"}
+{"id": "tech3x-paddleocr-20", "term": "paddleocr", "read_mode": "word", "text_tts": "paddleocr 的推理延迟可接受。", "text_label": "paddleocr 的推理延迟可接受"}
+{"id": "tech3x-piper-tts-01", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的模型很小。", "text_label": "piper tts 的模型很小"}
+{"id": "tech3x-piper-tts-02", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 能在树莓派上跑。", "text_label": "piper tts 能在树莓派上跑"}
+{"id": "tech3x-piper-tts-03", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的音色偏机械。", "text_label": "piper tts 的音色偏机械"}
+{"id": "tech3x-piper-tts-04", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的合成很快。", "text_label": "piper tts 的合成很快"}
+{"id": "tech3x-piper-tts-05", "term": "piper-tts", "read_mode": "special", "text_tts": "这条是 piper-tts 出的。", "text_label": "这条是 piper tts 出的"}
+{"id": "tech3x-piper-tts-06", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的中文支持一般。", "text_label": "piper tts 的中文支持一般"}
+{"id": "tech3x-piper-tts-07", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的 license 要看清楚。", "text_label": "piper tts 的 license 要看清楚"}
+{"id": "tech3x-piper-tts-08", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的模型要自己下。", "text_label": "piper tts 的模型要自己下"}
+{"id": "tech3x-piper-tts-09", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的发音错误要改。", "text_label": "piper tts 的发音错误要改"}
+{"id": "tech3x-piper-tts-10", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 适合做提示音。", "text_label": "piper tts 适合做提示音"}
+{"id": "tech3x-piper-tts-11", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的部署很简单。", "text_label": "piper tts 的部署很简单"}
+{"id": "tech3x-piper-tts-12", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的采样率是固定的。", "text_label": "piper tts 的采样率是固定的"}
+{"id": "tech3x-piper-tts-13", "term": "piper-tts", "read_mode": "special", "text_tts": "这条延迟是 piper-tts 的。", "text_label": "这条延迟是 piper tts 的"}
+{"id": "tech3x-piper-tts-14", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的语速能调。", "text_label": "piper tts 的语速能调"}
+{"id": "tech3x-piper-tts-15", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 对长句会断。", "text_label": "piper tts 对长句会断"}
+{"id": "tech3x-piper-tts-16", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的结论写进对比。", "text_label": "piper tts 的结论写进对比"}
+{"id": "tech3x-piper-tts-17", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的社区还行。", "text_label": "piper tts 的社区还行"}
+{"id": "tech3x-piper-tts-18", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的输入要清洗。", "text_label": "piper tts 的输入要清洗"}
+{"id": "tech3x-piper-tts-19", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的批量要写脚本。", "text_label": "piper tts 的批量要写脚本"}
+{"id": "tech3x-piper-tts-20", "term": "piper-tts", "read_mode": "special", "text_tts": "piper-tts 的坑在音色。", "text_label": "piper tts 的坑在音色"}
+{"id": "tech3x-wenetspeech-01", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的数据量很大。", "text_label": "wenetspeech 的数据量很大"}
+{"id": "tech3x-wenetspeech-02", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的标注质量不错。", "text_label": "wenetspeech 的标注质量不错"}
+{"id": "tech3x-wenetspeech-03", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的方言子集能用。", "text_label": "wenetspeech 的方言子集能用"}
+{"id": "tech3x-wenetspeech-04", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的测试集要核对。", "text_label": "wenetspeech 的测试集要核对"}
+{"id": "tech3x-wenetspeech-05", "term": "wenetspeech", "read_mode": "word", "text_tts": "这条模型在 wenetspeech 上训的。", "text_label": "这条模型在 wenetspeech 上训的"}
+{"id": "tech3x-wenetspeech-06", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的下载很慢。", "text_label": "wenetspeech 的下载很慢"}
+{"id": "tech3x-wenetspeech-07", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的划分有重叠吗。", "text_label": "wenetspeech 的划分有重叠吗"}
+{"id": "tech3x-wenetspeech-08", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的噪声场景多。", "text_label": "wenetspeech 的噪声场景多"}
+{"id": "tech3x-wenetspeech-09", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 适合做鲁棒性。", "text_label": "wenetspeech 适合做鲁棒性"}
+{"id": "tech3x-wenetspeech-10", "term": "wenetspeech", "read_mode": "word", "text_tts": "我把 wenetspeech 加进对比。", "text_label": "我把 wenetspeech 加进对比"}
+{"id": "tech3x-wenetspeech-11", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的时长统计要算。", "text_label": "wenetspeech 的时长统计要算"}
+{"id": "tech3x-wenetspeech-12", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的清洗要做。", "text_label": "wenetspeech 的清洗要做"}
+{"id": "tech3x-wenetspeech-13", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的结论写进报告。", "text_label": "wenetspeech 的结论写进报告"}
+{"id": "tech3x-wenetspeech-14", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的存储占用大。", "text_label": "wenetspeech 的存储占用大"}
+{"id": "tech3x-wenetspeech-15", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的子集要筛。", "text_label": "wenetspeech 的子集要筛"}
+{"id": "tech3x-wenetspeech-16", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的标签格式要看。", "text_label": "wenetspeech 的标签格式要看"}
+{"id": "tech3x-wenetspeech-17", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 对中文覆盖好。", "text_label": "wenetspeech 对中文覆盖好"}
+{"id": "tech3x-wenetspeech-18", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的方言很难。", "text_label": "wenetspeech 的方言很难"}
+{"id": "tech3x-wenetspeech-19", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的版权要确认。", "text_label": "wenetspeech 的版权要确认"}
+{"id": "tech3x-wenetspeech-20", "term": "wenetspeech", "read_mode": "word", "text_tts": "wenetspeech 的坑在清洗。", "text_label": "wenetspeech 的坑在清洗"}
+{"id": "tech3x-musan-01", "term": "musan", "read_mode": "word", "text_tts": "musan 的噪声类型挺全。", "text_label": "musan 的噪声类型挺全"}
+{"id": "tech3x-musan-02", "term": "musan", "read_mode": "word", "text_tts": "musan 加噪的比例要控。", "text_label": "musan 加噪的比例要控"}
+{"id": "tech3x-musan-03", "term": "musan", "read_mode": "word", "text_tts": "musan 的采样率要重采样。", "text_label": "musan 的采样率要重采样"}
+{"id": "tech3x-musan-04", "term": "musan", "read_mode": "word", "text_tts": "musan 里的音乐段能直接用吗。", "text_label": "musan 里的音乐段能直接用吗"}
+{"id": "tech3x-musan-05", "term": "musan", "read_mode": "word", "text_tts": "这条音频加了 musan 的噪声。", "text_label": "这条音频加了 musan 的噪声"}
+{"id": "tech3x-musan-06", "term": "musan", "read_mode": "word", "text_tts": "musan 的文件命名有规律。", "text_label": "musan 的文件命名有规律"}
+{"id": "tech3x-musan-07", "term": "musan", "read_mode": "word", "text_tts": "musan 的噪声要筛干净。", "text_label": "musan 的噪声要筛干净"}
+{"id": "tech3x-musan-08", "term": "musan", "read_mode": "word", "text_tts": "musan 加噪能提升鲁棒性。", "text_label": "musan 加噪能提升鲁棒性"}
+{"id": "tech3x-musan-09", "term": "musan", "read_mode": "word", "text_tts": "musan 的噪声能量要调。", "text_label": "musan 的噪声能量要调"}
+{"id": "tech3x-musan-10", "term": "musan", "read_mode": "word", "text_tts": "这条对比用了三种 musan 噪声。", "text_label": "这条对比用了三种 musan 噪声"}
+{"id": "tech3x-musan-11", "term": "musan", "read_mode": "word", "text_tts": "musan 的 babble 最难。", "text_label": "musan 的 babble 最难"}
+{"id": "tech3x-musan-12", "term": "musan", "read_mode": "word", "text_tts": "musan 的噪声不能盖过人声。", "text_label": "musan 的噪声不能盖过人声"}
+{"id": "tech3x-musan-13", "term": "musan", "read_mode": "word", "text_tts": "我用 musan 做过增强实验。", "text_label": "我用 musan 做过增强实验"}
+{"id": "tech3x-musan-14", "term": "musan", "read_mode": "word", "text_tts": "musan 的结论写进报告。", "text_label": "musan 的结论写进报告"}
+{"id": "tech3x-musan-15", "term": "musan", "read_mode": "word", "text_tts": "musan 的噪声要按场景选。", "text_label": "musan 的噪声要按场景选"}
+{"id": "tech3x-musan-16", "term": "musan", "read_mode": "word", "text_tts": "musan 的下载不难。", "text_label": "musan 的下载不难"}
+{"id": "tech3x-musan-17", "term": "musan", "read_mode": "word", "text_tts": "musan 的样本要平衡。", "text_label": "musan 的样本要平衡"}
+{"id": "tech3x-musan-18", "term": "musan", "read_mode": "word", "text_tts": "musan 加噪后的标签不变。", "text_label": "musan 加噪后的标签不变"}
+{"id": "tech3x-musan-19", "term": "musan", "read_mode": "word", "text_tts": "musan 的坑在音量。", "text_label": "musan 的坑在音量"}
+{"id": "tech3x-musan-20", "term": "musan", "read_mode": "word", "text_tts": "musan 适合做数据增强。", "text_label": "musan 适合做数据增强"}
+{"id": "tech3x-kws-01", "term": "kws", "read_mode": "letters", "text_tts": "kws 的模型要针对唤醒词训。", "text_label": "kws 的模型要针对唤醒词训"}
+{"id": "tech3x-kws-02", "term": "kws", "read_mode": "letters", "text_tts": "kws 的误唤醒率要统计。", "text_label": "kws 的误唤醒率要统计"}
+{"id": "tech3x-kws-03", "term": "kws", "read_mode": "letters", "text_tts": "kws 的阈值在配置文件里。", "text_label": "kws 的阈值在配置文件里"}
+{"id": "tech3x-kws-04", "term": "kws", "read_mode": "letters", "text_tts": "kws 的推理链路要串起来。", "text_label": "kws 的推理链路要串起来"}
+{"id": "tech3x-kws-05", "term": "kws", "read_mode": "letters", "text_tts": "这条测试是 kws 的。", "text_label": "这条测试是 kws 的"}
+{"id": "tech3x-kws-06", "term": "kws", "read_mode": "letters", "text_tts": "kws 的唤醒词要短。", "text_label": "kws 的唤醒词要短"}
+{"id": "tech3x-kws-07", "term": "kws", "read_mode": "letters", "text_tts": "kws 对背景音乐容易误触发。", "text_label": "kws 对背景音乐容易误触发"}
+{"id": "tech3x-kws-08", "term": "kws", "read_mode": "letters", "text_tts": "kws 的模型可以量化。", "text_label": "kws 的模型可以量化"}
+{"id": "tech3x-kws-09", "term": "kws", "read_mode": "letters", "text_tts": "kws 的准确率和延迟要平衡。", "text_label": "kws 的准确率和延迟要平衡"}
+{"id": "tech3x-kws-10", "term": "kws", "read_mode": "letters", "text_tts": "kws 的评测集要自己造。", "text_label": "kws 的评测集要自己造"}
+{"id": "tech3x-kws-11", "term": "kws", "read_mode": "letters", "text_tts": "kws 的唤醒词能动态换吗。", "text_label": "kws 的唤醒词能动态换吗"}
+{"id": "tech3x-kws-12", "term": "kws", "read_mode": "letters", "text_tts": "kws 的端侧部署很成熟。", "text_label": "kws 的端侧部署很成熟"}
+{"id": "tech3x-kws-13", "term": "kws", "read_mode": "letters", "text_tts": "kws 的结论写进方案。", "text_label": "kws 的结论写进方案"}
+{"id": "tech3x-kws-14", "term": "kws", "read_mode": "letters", "text_tts": "kws 的坑在误唤醒。", "text_label": "kws 的坑在误唤醒"}
+{"id": "tech3x-kws-15", "term": "kws", "read_mode": "letters", "text_tts": "kws 的样本要覆盖口音。", "text_label": "kws 的样本要覆盖口音"}
+{"id": "tech3x-kws-16", "term": "kws", "read_mode": "letters", "text_tts": "kws 的训练数据要标注。", "text_label": "kws 的训练数据要标注"}
+{"id": "tech3x-kws-17", "term": "kws", "read_mode": "letters", "text_tts": "kws 的推理很快。", "text_label": "kws 的推理很快"}
+{"id": "tech3x-kws-18", "term": "kws", "read_mode": "letters", "text_tts": "kws 和 vad 要配合。", "text_label": "kws 和 vad 要配合"}
+{"id": "tech3x-kws-19", "term": "kws", "read_mode": "letters", "text_tts": "kws 的模型大小几十兆。", "text_label": "kws 的模型大小几十兆"}
+{"id": "tech3x-kws-20", "term": "kws", "read_mode": "letters", "text_tts": "kws 的唤醒效果要人耳验。", "text_label": "kws 的唤醒效果要人耳验"}
+{"id": "tech3x-vad-01", "term": "vad", "read_mode": "letters", "text_tts": "vad 的灵敏度要调低一点。", "text_label": "vad 的灵敏度要调低一点"}
+{"id": "tech3x-vad-02", "term": "vad", "read_mode": "letters", "text_tts": "vad 把句子切成两段了。", "text_label": "vad 把句子切成两段了"}
+{"id": "tech3x-vad-03", "term": "vad", "read_mode": "letters", "text_tts": "vad 的尾点判定要延迟。", "text_label": "vad 的尾点判定要延迟"}
+{"id": "tech3x-vad-04", "term": "vad", "read_mode": "letters", "text_tts": "vad 在安静环境下很准。", "text_label": "vad 在安静环境下很准"}
+{"id": "tech3x-vad-05", "term": "vad", "read_mode": "letters", "text_tts": "这条音频 vad 没切出来。", "text_label": "这条音频 vad 没切出来"}
+{"id": "tech3x-vad-06", "term": "vad", "read_mode": "letters", "text_tts": "vad 的参数按场景配置。", "text_label": "vad 的参数按场景配置"}
+{"id": "tech3x-vad-07", "term": "vad", "read_mode": "letters", "text_tts": "vad 的模型能复用吗。", "text_label": "vad 的模型能复用吗"}
+{"id": "tech3x-vad-08", "term": "vad", "read_mode": "letters", "text_tts": "vad 的阈值要在线调。", "text_label": "vad 的阈值要在线调"}
+{"id": "tech3x-vad-09", "term": "vad", "read_mode": "letters", "text_tts": "vad 对人的呼吸声不敏感。", "text_label": "vad 对人的呼吸声不敏感"}
+{"id": "tech3x-vad-10", "term": "vad", "read_mode": "letters", "text_tts": "这条结果是 vad 后的。", "text_label": "这条结果是 vad 后的"}
+{"id": "tech3x-vad-11", "term": "vad", "read_mode": "letters", "text_tts": "vad 的断句影响识别效果。", "text_label": "vad 的断句影响识别效果"}
+{"id": "tech3x-vad-12", "term": "vad", "read_mode": "letters", "text_tts": "vad 的开销很小。", "text_label": "vad 的开销很小"}
+{"id": "tech3x-vad-13", "term": "vad", "read_mode": "letters", "text_tts": "vad 在电话录音上要重训。", "text_label": "vad 在电话录音上要重训"}
+{"id": "tech3x-vad-14", "term": "vad", "read_mode": "letters", "text_tts": "我用 vad 做过长音频切分。", "text_label": "我用 vad 做过长音频切分"}
+{"id": "tech3x-vad-15", "term": "vad", "read_mode": "letters", "text_tts": "vad 的结论写进方案。", "text_label": "vad 的结论写进方案"}
+{"id": "tech3x-vad-16", "term": "vad", "read_mode": "letters", "text_tts": "vad 的坑在尾点。", "text_label": "vad 的坑在尾点"}
+{"id": "tech3x-vad-17", "term": "vad", "read_mode": "letters", "text_tts": "vad 的评测要人工标。", "text_label": "vad 的评测要人工标"}
+{"id": "tech3x-vad-18", "term": "vad", "read_mode": "letters", "text_tts": "vad 对音乐段会误判。", "text_label": "vad 对音乐段会误判"}
+{"id": "tech3x-vad-19", "term": "vad", "read_mode": "letters", "text_tts": "vad 的延迟要控制在百毫秒内。", "text_label": "vad 的延迟要控制在百毫秒内"}
+{"id": "tech3x-vad-20", "term": "vad", "read_mode": "letters", "text_tts": "vad 和 kws 的顺序要对。", "text_label": "vad 和 kws 的顺序要对"}

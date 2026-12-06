@@ -1,0 +1,200 @@
+{"id": "tech3x-agent-01", "term": "agent", "read_mode": "word", "text_tts": "agent 的工具要给明确描述。", "text_label": "agent 的工具要给明确描述"}
+{"id": "tech3x-agent-02", "term": "agent", "read_mode": "word", "text_tts": "agent 的重试要加上限。", "text_label": "agent 的重试要加上限"}
+{"id": "tech3x-agent-03", "term": "agent", "read_mode": "word", "text_tts": "agent 的记忆要定期清。", "text_label": "agent 的记忆要定期清"}
+{"id": "tech3x-agent-04", "term": "agent", "read_mode": "word", "text_tts": "agent 的评测要分任务类型。", "text_label": "agent 的评测要分任务类型"}
+{"id": "tech3x-agent-05", "term": "agent", "read_mode": "word", "text_tts": "这条任务是 agent 自动做的。", "text_label": "这条任务是 agent 自动做的"}
+{"id": "tech3x-agent-06", "term": "agent", "read_mode": "word", "text_tts": "agent 的权限要按最小给。", "text_label": "agent 的权限要按最小给"}
+{"id": "tech3x-agent-07", "term": "agent", "read_mode": "word", "text_tts": "agent 的输出要校验格式。", "text_label": "agent 的输出要校验格式"}
+{"id": "tech3x-agent-08", "term": "agent", "read_mode": "word", "text_tts": "agent 的成本要按会话算。", "text_label": "agent 的成本要按会话算"}
+{"id": "tech3x-agent-09", "term": "agent", "read_mode": "word", "text_tts": "agent 的规划能力看模型。", "text_label": "agent 的规划能力看模型"}
+{"id": "tech3x-agent-10", "term": "agent", "read_mode": "word", "text_tts": "agent 的失败要能回滚。", "text_label": "agent 的失败要能回滚"}
+{"id": "tech3x-agent-11", "term": "agent", "read_mode": "word", "text_tts": "agent 的工具调用要留痕。", "text_label": "agent 的工具调用要留痕"}
+{"id": "tech3x-agent-12", "term": "agent", "read_mode": "word", "text_tts": "agent 的提示词要分角色。", "text_label": "agent 的提示词要分角色"}
+{"id": "tech3x-agent-13", "term": "agent", "read_mode": "word", "text_tts": "这条回答是 agent 汇总的。", "text_label": "这条回答是 agent 汇总的"}
+{"id": "tech3x-agent-14", "term": "agent", "read_mode": "word", "text_tts": "agent 适合多步检索。", "text_label": "agent 适合多步检索"}
+{"id": "tech3x-agent-15", "term": "agent", "read_mode": "word", "text_tts": "agent 的结论写进方案。", "text_label": "agent 的结论写进方案"}
+{"id": "tech3x-agent-16", "term": "agent", "read_mode": "word", "text_tts": "agent 的坑在循环。", "text_label": "agent 的坑在循环"}
+{"id": "tech3x-agent-17", "term": "agent", "read_mode": "word", "text_tts": "agent 的并发要限流。", "text_label": "agent 的并发要限流"}
+{"id": "tech3x-agent-18", "term": "agent", "read_mode": "word", "text_tts": "agent 的可观测性要补。", "text_label": "agent 的可观测性要补"}
+{"id": "tech3x-agent-19", "term": "agent", "read_mode": "word", "text_tts": "agent 的评估要人工抽检。", "text_label": "agent 的评估要人工抽检"}
+{"id": "tech3x-agent-20", "term": "agent", "read_mode": "word", "text_tts": "agent 的成本比单轮高。", "text_label": "agent 的成本比单轮高"}
+{"id": "tech3x-embedding-01", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的维度要按模型定。", "text_label": "embedding 的维度要按模型定"}
+{"id": "tech3x-embedding-02", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的批量要调大。", "text_label": "embedding 的批量要调大"}
+{"id": "tech3x-embedding-03", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的缓存能省算力。", "text_label": "embedding 的缓存能省算力"}
+{"id": "tech3x-embedding-04", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的模型要固定版本。", "text_label": "embedding 的模型要固定版本"}
+{"id": "tech3x-embedding-05", "term": "embedding", "read_mode": "word", "text_tts": "这条向量是 embedding 算的。", "text_label": "这条向量是 embedding 算的"}
+{"id": "tech3x-embedding-06", "term": "embedding", "read_mode": "word", "text_tts": "embedding 对长文本要截断。", "text_label": "embedding 对长文本要截断"}
+{"id": "tech3x-embedding-07", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的相似度用余弦。", "text_label": "embedding 的相似度用余弦"}
+{"id": "tech3x-embedding-08", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的更新要重建索引。", "text_label": "embedding 的更新要重建索引"}
+{"id": "tech3x-embedding-09", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的服务要单独部署。", "text_label": "embedding 的服务要单独部署"}
+{"id": "tech3x-embedding-10", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的显存占用不高。", "text_label": "embedding 的显存占用不高"}
+{"id": "tech3x-embedding-11", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的中文效果要看模型。", "text_label": "embedding 的中文效果要看模型"}
+{"id": "tech3x-embedding-12", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的维度越高越慢。", "text_label": "embedding 的维度越高越慢"}
+{"id": "tech3x-embedding-13", "term": "embedding", "read_mode": "word", "text_tts": "这条召回靠 embedding。", "text_label": "这条召回靠 embedding"}
+{"id": "tech3x-embedding-14", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的结论写进方案。", "text_label": "embedding 的结论写进方案"}
+{"id": "tech3x-embedding-15", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的坑在输入长度。", "text_label": "embedding 的坑在输入长度"}
+{"id": "tech3x-embedding-16", "term": "embedding", "read_mode": "word", "text_tts": "embedding 适合做检索。", "text_label": "embedding 适合做检索"}
+{"id": "tech3x-embedding-17", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的批量看显卡。", "text_label": "embedding 的批量看显卡"}
+{"id": "tech3x-embedding-18", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的成本低。", "text_label": "embedding 的成本低"}
+{"id": "tech3x-embedding-19", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的私有化要部署。", "text_label": "embedding 的私有化要部署"}
+{"id": "tech3x-embedding-20", "term": "embedding", "read_mode": "word", "text_tts": "embedding 的评测看召回。", "text_label": "embedding 的评测看召回"}
+{"id": "tech3x-rerank-01", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的输入要控长度。", "text_label": "rerank 的输入要控长度"}
+{"id": "tech3x-rerank-02", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的批量要调。", "text_label": "rerank 的批量要调"}
+{"id": "tech3x-rerank-03", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的分数不可跨查询。", "text_label": "rerank 的分数不可跨查询"}
+{"id": "tech3x-rerank-04", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的模型要按领域选。", "text_label": "rerank 的模型要按领域选"}
+{"id": "tech3x-rerank-05", "term": "rerank", "read_mode": "word", "text_tts": "这条排序是 rerank 的。", "text_label": "这条排序是 rerank 的"}
+{"id": "tech3x-rerank-06", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的延迟要算进总时长。", "text_label": "rerank 的延迟要算进总时长"}
+{"id": "tech3x-rerank-07", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的显存占用不大。", "text_label": "rerank 的显存占用不大"}
+{"id": "tech3x-rerank-08", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的阈值要按场景调。", "text_label": "rerank 的阈值要按场景调"}
+{"id": "tech3x-rerank-09", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的 topk 要一起调。", "text_label": "rerank 的 topk 要一起调"}
+{"id": "tech3x-rerank-10", "term": "rerank", "read_mode": "word", "text_tts": "rerank 对长文档敏感。", "text_label": "rerank 对长文档敏感"}
+{"id": "tech3x-rerank-11", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的结论写进方案。", "text_label": "rerank 的结论写进方案"}
+{"id": "tech3x-rerank-12", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的坑在分数。", "text_label": "rerank 的坑在分数"}
+{"id": "tech3x-rerank-13", "term": "rerank", "read_mode": "word", "text_tts": "rerank 适合精排。", "text_label": "rerank 适合精排"}
+{"id": "tech3x-rerank-14", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的部署要单独服务。", "text_label": "rerank 的部署要单独服务"}
+{"id": "tech3x-rerank-15", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的成本看调用量。", "text_label": "rerank 的成本看调用量"}
+{"id": "tech3x-rerank-16", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的评测用 ndcg。", "text_label": "rerank 的评测用 ndcg"}
+{"id": "tech3x-rerank-17", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的版本要固定。", "text_label": "rerank 的版本要固定"}
+{"id": "tech3x-rerank-18", "term": "rerank", "read_mode": "word", "text_tts": "rerank 能救一部分召回。", "text_label": "rerank 能救一部分召回"}
+{"id": "tech3x-rerank-19", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的冷启动慢。", "text_label": "rerank 的冷启动慢"}
+{"id": "tech3x-rerank-20", "term": "rerank", "read_mode": "word", "text_tts": "rerank 的门槛要实验。", "text_label": "rerank 的门槛要实验"}
+{"id": "tech3x-gpt-sovits-01", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的参考音频要三十秒。", "text_label": "gpt sovits 的参考音频要三十秒"}
+{"id": "tech3x-gpt-sovits-02", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的训练要几小时。", "text_label": "gpt sovits 的训练要几小时"}
+{"id": "tech3x-gpt-sovits-03", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的中英混合会乱。", "text_label": "gpt sovits 的中英混合会乱"}
+{"id": "tech3x-gpt-sovits-04", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的长句容易崩。", "text_label": "gpt sovits 的长句容易崩"}
+{"id": "tech3x-gpt-sovits-05", "term": "gpt-sovits", "read_mode": "special", "text_tts": "这条语音是 gpt-sovits 出的。", "text_label": "这条语音是 gpt sovits 出的"}
+{"id": "tech3x-gpt-sovits-06", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的推理速度一般。", "text_label": "gpt sovits 的推理速度一般"}
+{"id": "tech3x-gpt-sovits-07", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的显存占用不高。", "text_label": "gpt sovits 的显存占用不高"}
+{"id": "tech3x-gpt-sovits-08", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的模型文件很大。", "text_label": "gpt sovits 的模型文件很大"}
+{"id": "tech3x-gpt-sovits-09", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的质检很难过。", "text_label": "gpt sovits 的质检很难过"}
+{"id": "tech3x-gpt-sovits-10", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的提示文本要对齐。", "text_label": "gpt sovits 的提示文本要对齐"}
+{"id": "tech3x-gpt-sovits-11", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的版本要固定。", "text_label": "gpt sovits 的版本要固定"}
+{"id": "tech3x-gpt-sovits-12", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 适合小批量。", "text_label": "gpt sovits 适合小批量"}
+{"id": "tech3x-gpt-sovits-13", "term": "gpt-sovits", "read_mode": "special", "text_tts": "这条对比里有 gpt-sovits。", "text_label": "这条对比里有 gpt sovits"}
+{"id": "tech3x-gpt-sovits-14", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的结论是音质不稳。", "text_label": "gpt sovits 的结论是音质不稳"}
+{"id": "tech3x-gpt-sovits-15", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的坑在参考音频。", "text_label": "gpt sovits 的坑在参考音频"}
+{"id": "tech3x-gpt-sovits-16", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的并发会崩。", "text_label": "gpt sovits 的并发会崩"}
+{"id": "tech3x-gpt-sovits-17", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的静音要处理。", "text_label": "gpt sovits 的静音要处理"}
+{"id": "tech3x-gpt-sovits-18", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的成本看显卡。", "text_label": "gpt sovits 的成本看显卡"}
+{"id": "tech3x-gpt-sovits-19", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的社区还行。", "text_label": "gpt sovits 的社区还行"}
+{"id": "tech3x-gpt-sovits-20", "term": "gpt-sovits", "read_mode": "special", "text_tts": "gpt-sovits 的训练数据要干净。", "text_label": "gpt sovits 的训练数据要干净"}
+{"id": "tech3x-index-tts-01", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的参考音频要干净。", "text_label": "index tts 的参考音频要干净"}
+{"id": "tech3x-index-tts-02", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的推理每条约八秒。", "text_label": "index tts 的推理每条约八秒"}
+{"id": "tech3x-index-tts-03", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的并发会崩显存。", "text_label": "index tts 的并发会崩显存"}
+{"id": "tech3x-index-tts-04", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的长句会截断。", "text_label": "index tts 的长句会截断"}
+{"id": "tech3x-index-tts-05", "term": "index-tts", "read_mode": "special", "text_tts": "这条语音是 index-tts 出的。", "text_label": "这条语音是 index tts 出的"}
+{"id": "tech3x-index-tts-06", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的音质比较稳。", "text_label": "index tts 的音质比较稳"}
+{"id": "tech3x-index-tts-07", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的采样率要统一。", "text_label": "index tts 的采样率要统一"}
+{"id": "tech3x-index-tts-08", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的模型加载慢。", "text_label": "index tts 的模型加载慢"}
+{"id": "tech3x-index-tts-09", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的批量要写脚本。", "text_label": "index tts 的批量要写脚本"}
+{"id": "tech3x-index-tts-10", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的停顿要处理。", "text_label": "index tts 的停顿要处理"}
+{"id": "tech3x-index-tts-11", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的版本要固定。", "text_label": "index tts 的版本要固定"}
+{"id": "tech3x-index-tts-12", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 适合做训练数据。", "text_label": "index tts 适合做训练数据"}
+{"id": "tech3x-index-tts-13", "term": "index-tts", "read_mode": "special", "text_tts": "这条对比里有 index-tts。", "text_label": "这条对比里有 index tts"}
+{"id": "tech3x-index-tts-14", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的结论写进方案。", "text_label": "index tts 的结论写进方案"}
+{"id": "tech3x-index-tts-15", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的坑在并发。", "text_label": "index tts 的坑在并发"}
+{"id": "tech3x-index-tts-16", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的发音要抽听。", "text_label": "index tts 的发音要抽听"}
+{"id": "tech3x-index-tts-17", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的显存要十 g。", "text_label": "index tts 的显存要十 g"}
+{"id": "tech3x-index-tts-18", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的成本看显卡。", "text_label": "index tts 的成本看显卡"}
+{"id": "tech3x-index-tts-19", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的中英混合一般。", "text_label": "index tts 的中英混合一般"}
+{"id": "tech3x-index-tts-20", "term": "index-tts", "read_mode": "special", "text_tts": "index-tts 的推理要单进程。", "text_label": "index tts 的推理要单进程"}
+{"id": "tech3x-fastapi-01", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的路由要分层。", "text_label": "fastapi 的路由要分层"}
+{"id": "tech3x-fastapi-02", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的依赖注入要会用。", "text_label": "fastapi 的依赖注入要会用"}
+{"id": "tech3x-fastapi-03", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的响应模型要定义。", "text_label": "fastapi 的响应模型要定义"}
+{"id": "tech3x-fastapi-04", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的中间件要加日志。", "text_label": "fastapi 的中间件要加日志"}
+{"id": "tech3x-fastapi-05", "term": "fastapi", "read_mode": "word", "text_tts": "这条接口是 fastapi 写的。", "text_label": "这条接口是 fastapi 写的"}
+{"id": "tech3x-fastapi-06", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的文档自动生成。", "text_label": "fastapi 的文档自动生成"}
+{"id": "tech3x-fastapi-07", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的并发要压测。", "text_label": "fastapi 的并发要压测"}
+{"id": "tech3x-fastapi-08", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的超时要配。", "text_label": "fastapi 的超时要配"}
+{"id": "tech3x-fastapi-09", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的部署用 uvicorn。", "text_label": "fastapi 的部署用 uvicorn"}
+{"id": "tech3x-fastapi-10", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的版本要固定。", "text_label": "fastapi 的版本要固定"}
+{"id": "tech3x-fastapi-11", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的请求校验很方便。", "text_label": "fastapi 的请求校验很方便"}
+{"id": "tech3x-fastapi-12", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的 websocket 能用。", "text_label": "fastapi 的 websocket 能用"}
+{"id": "tech3x-fastapi-13", "term": "fastapi", "read_mode": "word", "text_tts": "这条报错是 fastapi 的校验失败。", "text_label": "这条报错是 fastapi 的校验失败"}
+{"id": "tech3x-fastapi-14", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的结论写进文档。", "text_label": "fastapi 的结论写进文档"}
+{"id": "tech3x-fastapi-15", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的坑在异步。", "text_label": "fastapi 的坑在异步"}
+{"id": "tech3x-fastapi-16", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 适合做推理接口。", "text_label": "fastapi 适合做推理接口"}
+{"id": "tech3x-fastapi-17", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的启动很快。", "text_label": "fastapi 的启动很快"}
+{"id": "tech3x-fastapi-18", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的生态不如 flask 大。", "text_label": "fastapi 的生态不如 flask 大"}
+{"id": "tech3x-fastapi-19", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的成本低。", "text_label": "fastapi 的成本低"}
+{"id": "tech3x-fastapi-20", "term": "fastapi", "read_mode": "word", "text_tts": "fastapi 的测试要写。", "text_label": "fastapi 的测试要写"}
+{"id": "tech3x-websocket-01", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的鉴权放握手。", "text_label": "websocket 的鉴权放握手"}
+{"id": "tech3x-websocket-02", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的心跳要配。", "text_label": "websocket 的心跳要配"}
+{"id": "tech3x-websocket-03", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的断线要重连。", "text_label": "websocket 的断线要重连"}
+{"id": "tech3x-websocket-04", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的消息要分帧。", "text_label": "websocket 的消息要分帧"}
+{"id": "tech3x-websocket-05", "term": "websocket", "read_mode": "word", "text_tts": "这条推送走 websocket。", "text_label": "这条推送走 websocket"}
+{"id": "tech3x-websocket-06", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的连接数要压测。", "text_label": "websocket 的连接数要压测"}
+{"id": "tech3x-websocket-07", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的粘包要处理。", "text_label": "websocket 的粘包要处理"}
+{"id": "tech3x-websocket-08", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的关闭码要区分。", "text_label": "websocket 的关闭码要区分"}
+{"id": "tech3x-websocket-09", "term": "websocket", "read_mode": "word", "text_tts": "websocket 在 nginx 后要配头。", "text_label": "websocket 在 nginx 后要配头"}
+{"id": "tech3x-websocket-10", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的版本要固定。", "text_label": "websocket 的版本要固定"}
+{"id": "tech3x-websocket-11", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的延迟比轮询低。", "text_label": "websocket 的延迟比轮询低"}
+{"id": "tech3x-websocket-12", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的带宽占用不高。", "text_label": "websocket 的带宽占用不高"}
+{"id": "tech3x-websocket-13", "term": "websocket", "read_mode": "word", "text_tts": "这条延迟是 websocket 层的。", "text_label": "这条延迟是 websocket 层的"}
+{"id": "tech3x-websocket-14", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的结论写进接口文档。", "text_label": "websocket 的结论写进接口文档"}
+{"id": "tech3x-websocket-15", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的坑在代理。", "text_label": "websocket 的坑在代理"}
+{"id": "tech3x-websocket-16", "term": "websocket", "read_mode": "word", "text_tts": "websocket 适合流式输出。", "text_label": "websocket 适合流式输出"}
+{"id": "tech3x-websocket-17", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的并发看服务。", "text_label": "websocket 的并发看服务"}
+{"id": "tech3x-websocket-18", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的监控要接。", "text_label": "websocket 的监控要接"}
+{"id": "tech3x-websocket-19", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的成本看连接数。", "text_label": "websocket 的成本看连接数"}
+{"id": "tech3x-websocket-20", "term": "websocket", "read_mode": "word", "text_tts": "websocket 的测试要覆盖弱网。", "text_label": "websocket 的测试要覆盖弱网"}
+{"id": "tech3x-nginx-01", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的转发规则要写清。", "text_label": "nginx 的转发规则要写清"}
+{"id": "tech3x-nginx-02", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的证书要定期续。", "text_label": "nginx 的证书要定期续"}
+{"id": "tech3x-nginx-03", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的日志要切割。", "text_label": "nginx 的日志要切割"}
+{"id": "tech3x-nginx-04", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的限流要加。", "text_label": "nginx 的限流要加"}
+{"id": "tech3x-nginx-05", "term": "nginx", "read_mode": "word", "text_tts": "这条请求走了 nginx。", "text_label": "这条请求走了 nginx"}
+{"id": "tech3x-nginx-06", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的 gzip 要开。", "text_label": "nginx 的 gzip 要开"}
+{"id": "tech3x-nginx-07", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的静态文件缓存要配。", "text_label": "nginx 的静态文件缓存要配"}
+{"id": "tech3x-nginx-08", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的超时要调大。", "text_label": "nginx 的超时要调大"}
+{"id": "tech3x-nginx-09", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的 upstream 要健康检查。", "text_label": "nginx 的 upstream 要健康检查"}
+{"id": "tech3x-nginx-10", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的版本要固定。", "text_label": "nginx 的版本要固定"}
+{"id": "tech3x-nginx-11", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的配置要版本化。", "text_label": "nginx 的配置要版本化"}
+{"id": "tech3x-nginx-12", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的 502 要看后端。", "text_label": "nginx 的五零二要看后端"}
+{"id": "tech3x-nginx-13", "term": "nginx", "read_mode": "word", "text_tts": "这条延迟是 nginx 层的。", "text_label": "这条延迟是 nginx 层的"}
+{"id": "tech3x-nginx-14", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的结论写进运维文档。", "text_label": "nginx 的结论写进运维文档"}
+{"id": "tech3x-nginx-15", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的坑在配置。", "text_label": "nginx 的坑在配置"}
+{"id": "tech3x-nginx-16", "term": "nginx", "read_mode": "word", "text_tts": "nginx 适合做网关。", "text_label": "nginx 适合做网关"}
+{"id": "tech3x-nginx-17", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的 reload 要平滑。", "text_label": "nginx 的 reload 要平滑"}
+{"id": "tech3x-nginx-18", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的监控要接。", "text_label": "nginx 的监控要接"}
+{"id": "tech3x-nginx-19", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的成本低。", "text_label": "nginx 的成本低"}
+{"id": "tech3x-nginx-20", "term": "nginx", "read_mode": "word", "text_tts": "nginx 的文档很全。", "text_label": "nginx 的文档很全"}
+{"id": "tech3x-postgresql-01", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的索引要建对。", "text_label": "postgresql 的索引要建对"}
+{"id": "tech3x-postgresql-02", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的连接池要配。", "text_label": "postgresql 的连接池要配"}
+{"id": "tech3x-postgresql-03", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的慢查询要查。", "text_label": "postgresql 的慢查询要查"}
+{"id": "tech3x-postgresql-04", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的备份要异地。", "text_label": "postgresql 的备份要异地"}
+{"id": "tech3x-postgresql-05", "term": "postgresql", "read_mode": "word", "text_tts": "这条数据在 postgresql 里。", "text_label": "这条数据在 postgresql 里"}
+{"id": "tech3x-postgresql-06", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的事务要短。", "text_label": "postgresql 的事务要短"}
+{"id": "tech3x-postgresql-07", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的内存参数要调。", "text_label": "postgresql 的内存参数要调"}
+{"id": "tech3x-postgresql-08", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的版本要固定。", "text_label": "postgresql 的版本要固定"}
+{"id": "tech3x-postgresql-09", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的复制要配。", "text_label": "postgresql 的复制要配"}
+{"id": "tech3x-postgresql-10", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的权限要分。", "text_label": "postgresql 的权限要分"}
+{"id": "tech3x-postgresql-11", "term": "postgresql", "read_mode": "word", "text_tts": "这条查询在 postgresql 上慢。", "text_label": "这条查询在 postgresql 上慢"}
+{"id": "tech3x-postgresql-12", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的结论写进方案。", "text_label": "postgresql 的结论写进方案"}
+{"id": "tech3x-postgresql-13", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的坑在连接数。", "text_label": "postgresql 的坑在连接数"}
+{"id": "tech3x-postgresql-14", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 适合事务场景。", "text_label": "postgresql 适合事务场景"}
+{"id": "tech3x-postgresql-15", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的扩展插件很多。", "text_label": "postgresql 的扩展插件很多"}
+{"id": "tech3x-postgresql-16", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的成本看机器。", "text_label": "postgresql 的成本看机器"}
+{"id": "tech3x-postgresql-17", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的监控要接。", "text_label": "postgresql 的监控要接"}
+{"id": "tech3x-postgresql-18", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的迁移要停机。", "text_label": "postgresql 的迁移要停机"}
+{"id": "tech3x-postgresql-19", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的 json 支持好。", "text_label": "postgresql 的 json 支持好"}
+{"id": "tech3x-postgresql-20", "term": "postgresql", "read_mode": "word", "text_tts": "postgresql 的文档很全。", "text_label": "postgresql 的文档很全"}
+{"id": "tech3x-sqlite-01", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的写入会锁库。", "text_label": "sqlite 的写入会锁库"}
+{"id": "tech3x-sqlite-02", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的文件要定期备份。", "text_label": "sqlite 的文件要定期备份"}
+{"id": "tech3x-sqlite-03", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的并发写有限。", "text_label": "sqlite 的并发写有限"}
+{"id": "tech3x-sqlite-04", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 适合单机工具。", "text_label": "sqlite 适合单机工具"}
+{"id": "tech3x-sqlite-05", "term": "sqlite", "read_mode": "word", "text_tts": "这条数据在 sqlite 里。", "text_label": "这条数据在 sqlite 里"}
+{"id": "tech3x-sqlite-06", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的索引要建。", "text_label": "sqlite 的索引要建"}
+{"id": "tech3x-sqlite-07", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的版本要兼容。", "text_label": "sqlite 的版本要兼容"}
+{"id": "tech3x-sqlite-08", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的事务要显式提交。", "text_label": "sqlite 的事务要显式提交"}
+{"id": "tech3x-sqlite-09", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的迁移要写脚本。", "text_label": "sqlite 的迁移要写脚本"}
+{"id": "tech3x-sqlite-10", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的监控很难做。", "text_label": "sqlite 的监控很难做"}
+{"id": "tech3x-sqlite-11", "term": "sqlite", "read_mode": "word", "text_tts": "这条报错是 sqlite 的锁。", "text_label": "这条报错是 sqlite 的锁"}
+{"id": "tech3x-sqlite-12", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的结论写进文档。", "text_label": "sqlite 的结论写进文档"}
+{"id": "tech3x-sqlite-13", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的坑在并发。", "text_label": "sqlite 的坑在并发"}
+{"id": "tech3x-sqlite-14", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 适合离线场景。", "text_label": "sqlite 适合离线场景"}
+{"id": "tech3x-sqlite-15", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的文件会膨胀。", "text_label": "sqlite 的文件会膨胀"}
+{"id": "tech3x-sqlite-16", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的查询很快。", "text_label": "sqlite 的查询很快"}
+{"id": "tech3x-sqlite-17", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的成本为零。", "text_label": "sqlite 的成本为零"}
+{"id": "tech3x-sqlite-18", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的备份要停写。", "text_label": "sqlite 的备份要停写"}
+{"id": "tech3x-sqlite-19", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的完整性要检查。", "text_label": "sqlite 的完整性要检查"}
+{"id": "tech3x-sqlite-20", "term": "sqlite", "read_mode": "word", "text_tts": "sqlite 的文档很全。", "text_label": "sqlite 的文档很全"}

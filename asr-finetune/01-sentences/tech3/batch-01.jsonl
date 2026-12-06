@@ -1,0 +1,210 @@
+{"id": "tech3-ffmpeg-01", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 是音视频处理的标准工具。", "text_label": "ffmpeg 是音视频处理的标准工具"}
+{"id": "tech3-ffmpeg-02", "term": "ffmpeg", "read_mode": "word", "text_tts": "我用 ffmpeg 把音频转成十六 k。", "text_label": "我用 ffmpeg 把音频转成十六 k"}
+{"id": "tech3-ffmpeg-03", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的命令行参数要记清楚。", "text_label": "ffmpeg 的命令行参数要记清楚"}
+{"id": "tech3-ffmpeg-04", "term": "ffmpeg", "read_mode": "word", "text_tts": "这条报错是 ffmpeg 没装。", "text_label": "这条报错是 ffmpeg 没装"}
+{"id": "tech3-ffmpeg-05", "term": "ffmpeg", "read_mode": "word", "text_tts": "你用 ffmpeg 切一下前三十秒。", "text_label": "你用 ffmpeg 切一下前三十秒"}
+{"id": "tech3-ffmpeg-06", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 转码比预期慢。", "text_label": "ffmpeg 转码比预期慢"}
+{"id": "tech3-ffmpeg-07", "term": "ffmpeg", "read_mode": "word", "text_tts": "我把 ffmpeg 加进部署镜像了。", "text_label": "我把 ffmpeg 加进部署镜像了"}
+{"id": "tech3-ffmpeg-08", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的日志会刷很多行。", "text_label": "ffmpeg 的日志会刷很多行"}
+{"id": "tech3-ffmpeg-09", "term": "ffmpeg", "read_mode": "word", "text_tts": "这个环境没 ffmpeg，要装一下。", "text_label": "这个环境没 ffmpeg 要装一下"}
+{"id": "tech3-ffmpeg-10", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 读 mp 三会多一层解码。", "text_label": "ffmpeg 读 mp 三会多一层解码"}
+{"id": "tech3-ffmpeg-11", "term": "ffmpeg", "read_mode": "word", "text_tts": "用 ffmpeg 批量重采样要写循环。", "text_label": "用 ffmpeg 批量重采样要写循环"}
+{"id": "tech3-ffmpeg-12", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的采样率参数是 ar。", "text_label": "ffmpeg 的采样率参数是 ar"}
+{"id": "tech3-ffmpeg-13", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 处理长音频要分段。", "text_label": "ffmpeg 处理长音频要分段"}
+{"id": "tech3-ffmpeg-14", "term": "ffmpeg", "read_mode": "word", "text_tts": "你先确认 ffmpeg 的版本。", "text_label": "你先确认 ffmpeg 的版本"}
+{"id": "tech3-ffmpeg-15", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的输出格式有讲究。", "text_label": "ffmpeg 的输出格式有讲究"}
+{"id": "tech3-ffmpeg-16", "term": "ffmpeg", "read_mode": "word", "text_tts": "我用 ffmpeg 抽过字幕音轨。", "text_label": "我用 ffmpeg 抽过字幕音轨"}
+{"id": "tech3-ffmpeg-17", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的静音检测能省时间。", "text_label": "ffmpeg 的静音检测能省时间"}
+{"id": "tech3-ffmpeg-18", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 在 windows 上路径要对。", "text_label": "ffmpeg 在 windows 上路径要对"}
+{"id": "tech3-ffmpeg-19", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的线程数可以限制。", "text_label": "ffmpeg 的线程数可以限制"}
+{"id": "tech3-ffmpeg-20", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 转出来的音质会损失。", "text_label": "ffmpeg 转出来的音质会损失"}
+{"id": "tech3-ffmpeg-21", "term": "ffmpeg", "read_mode": "word", "text_tts": "你把 ffmpeg 的完整命令发我。", "text_label": "你把 ffmpeg 的完整命令发我"}
+{"id": "tech3-ffmpeg-22", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 支持很多种编码器。", "text_label": "ffmpeg 支持很多种编码器"}
+{"id": "tech3-ffmpeg-23", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的报错信息不够清楚。", "text_label": "ffmpeg 的报错信息不够清楚"}
+{"id": "tech3-ffmpeg-24", "term": "ffmpeg", "read_mode": "word", "text_tts": "我用 ffmpeg 做了切分和拼接。", "text_label": "我用 ffmpeg 做了切分和拼接"}
+{"id": "tech3-ffmpeg-25", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的吞吐和磁盘有关。", "text_label": "ffmpeg 的吞吐和磁盘有关"}
+{"id": "tech3-ffmpeg-26", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 要加 n 参数防止覆盖。", "text_label": "ffmpeg 要加 n 参数防止覆盖"}
+{"id": "tech3-ffmpeg-27", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 在服务里调用要加超时。", "text_label": "ffmpeg 在服务里调用要加超时"}
+{"id": "tech3-ffmpeg-28", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的滤镜链要小心拼。", "text_label": "ffmpeg 的滤镜链要小心拼"}
+{"id": "tech3-ffmpeg-29", "term": "ffmpeg", "read_mode": "word", "text_tts": "我先用 ffmpeg 统一成 wav。", "text_label": "我先用 ffmpeg 统一成 wav"}
+{"id": "tech3-ffmpeg-30", "term": "ffmpeg", "read_mode": "word", "text_tts": "ffmpeg 的坑主要在参数顺序。", "text_label": "ffmpeg 的坑主要在参数顺序"}
+{"id": "tech3-ffprobe-01", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 用来读音频的元信息。", "text_label": "ffprobe 用来读音频的元信息"}
+{"id": "tech3-ffprobe-02", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 能直接看采样率。", "text_label": "ffprobe 能直接看采样率"}
+{"id": "tech3-ffprobe-03", "term": "ffprobe", "read_mode": "word", "text_tts": "我用 ffprobe 确认了时长。", "text_label": "我用 ffprobe 确认了时长"}
+{"id": "tech3-ffprobe-04", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 的输出是 json 吗。", "text_label": "ffprobe 的输出是 json 吗"}
+{"id": "tech3-ffprobe-05", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 比 ffmpeg 轻。", "text_label": "ffprobe 比 ffmpeg 轻"}
+{"id": "tech3-ffprobe-06", "term": "ffprobe", "read_mode": "word", "text_tts": "你把 ffprobe 的结果贴一下。", "text_label": "你把 ffprobe 的结果贴一下"}
+{"id": "tech3-ffprobe-07", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 能读到声道数。", "text_label": "ffprobe 能读到声道数"}
+{"id": "tech3-ffprobe-08", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 对坏文件会直接报错。", "text_label": "ffprobe 对坏文件会直接报错"}
+{"id": "tech3-ffprobe-09", "term": "ffprobe", "read_mode": "word", "text_tts": "我用 ffprobe 批量统计过时长。", "text_label": "我用 ffprobe 批量统计过时长"}
+{"id": "tech3-ffprobe-10", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 的参数要写对。", "text_label": "ffprobe 的参数要写对"}
+{"id": "tech3-ffprobe-11", "term": "ffprobe", "read_mode": "word", "text_tts": "这条时长是 ffprobe 读出来的。", "text_label": "这条时长是 ffprobe 读出来的"}
+{"id": "tech3-ffprobe-12", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 不重新编码，很快。", "text_label": "ffprobe 不重新编码很快"}
+{"id": "tech3-ffprobe-13", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 能看音频的码率。", "text_label": "ffprobe 能看音频的码率"}
+{"id": "tech3-ffprobe-14", "term": "ffprobe", "read_mode": "word", "text_tts": "你先用 ffprobe 过一遍。", "text_label": "你先用 ffprobe 过一遍"}
+{"id": "tech3-ffprobe-15", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 和 ffmpeg 要一起装。", "text_label": "ffprobe 和 ffmpeg 要一起装"}
+{"id": "tech3-ffprobe-16", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 的输出要解析一下。", "text_label": "ffprobe 的输出要解析一下"}
+{"id": "tech3-ffprobe-17", "term": "ffprobe", "read_mode": "word", "text_tts": "我用 ffprobe 检查过静音段。", "text_label": "我用 ffprobe 检查过静音段"}
+{"id": "tech3-ffprobe-18", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 读不了的文件多半坏了。", "text_label": "ffprobe 读不了的文件多半坏了"}
+{"id": "tech3-ffprobe-19", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 的版本要和 ffmpeg 一致。", "text_label": "ffprobe 的版本要和 ffmpeg 一致"}
+{"id": "tech3-ffprobe-20", "term": "ffprobe", "read_mode": "word", "text_tts": "这条报错是 ffprobe 找不到。", "text_label": "这条报错是 ffprobe 找不到"}
+{"id": "tech3-ffprobe-21", "term": "ffprobe", "read_mode": "word", "text_tts": "你把 ffprobe 的路径配一下。", "text_label": "你把 ffprobe 的路径配一下"}
+{"id": "tech3-ffprobe-22", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 能看多轨的位置。", "text_label": "ffprobe 能看多轨的位置"}
+{"id": "tech3-ffprobe-23", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 的 json 输出方便脚本用。", "text_label": "ffprobe 的 json 输出方便脚本用"}
+{"id": "tech3-ffprobe-24", "term": "ffprobe", "read_mode": "word", "text_tts": "我用 ffprobe 筛过不合格音频。", "text_label": "我用 ffprobe 筛过不合格音频"}
+{"id": "tech3-ffprobe-25", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 很快，适合先跑一遍。", "text_label": "ffprobe 很快适合先跑一遍"}
+{"id": "tech3-ffprobe-26", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 的字段名要记一下。", "text_label": "ffprobe 的字段名要记一下"}
+{"id": "tech3-ffprobe-27", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 对网络流也能读。", "text_label": "ffprobe 对网络流也能读"}
+{"id": "tech3-ffprobe-28", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 的退出码要用上。", "text_label": "ffprobe 的退出码要用上"}
+{"id": "tech3-ffprobe-29", "term": "ffprobe", "read_mode": "word", "text_tts": "我先 ffprobe 再决定处理方式。", "text_label": "我先 ffprobe 再决定处理方式"}
+{"id": "tech3-ffprobe-30", "term": "ffprobe", "read_mode": "word", "text_tts": "ffprobe 的输出会带 bom。", "text_label": "ffprobe 的输出会带 bom"}
+{"id": "tech3-librosa-01", "term": "librosa", "read_mode": "word", "text_tts": "librosa 是常用的音频分析库。", "text_label": "librosa 是常用的音频分析库"}
+{"id": "tech3-librosa-02", "term": "librosa", "read_mode": "word", "text_tts": "我用 librosa 做过重采样。", "text_label": "我用 librosa 做过重采样"}
+{"id": "tech3-librosa-03", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的加载比 soundfile 慢。", "text_label": "librosa 的加载比 soundfile 慢"}
+{"id": "tech3-librosa-04", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的梅尔谱接口很方便。", "text_label": "librosa 的梅尔谱接口很方便"}
+{"id": "tech3-librosa-05", "term": "librosa", "read_mode": "word", "text_tts": "这条报错是 librosa 的版本问题。", "text_label": "这条报错是 librosa 的版本问题"}
+{"id": "tech3-librosa-06", "term": "librosa", "read_mode": "word", "text_tts": "librosa 默认会重采样。", "text_label": "librosa 默认会重采样"}
+{"id": "tech3-librosa-07", "term": "librosa", "read_mode": "word", "text_tts": "你用 librosa 算一下能量。", "text_label": "你用 librosa 算一下能量"}
+{"id": "tech3-librosa-08", "term": "librosa", "read_mode": "word", "text_tts": "librosa 处理大文件很吃内存。", "text_label": "librosa 处理大文件很吃内存"}
+{"id": "tech3-librosa-09", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的静音检测要调参数。", "text_label": "librosa 的静音检测要调参数"}
+{"id": "tech3-librosa-10", "term": "librosa", "read_mode": "word", "text_tts": "我把 librosa 换成了 soundfile。", "text_label": "我把 librosa 换成了 soundfile"}
+{"id": "tech3-librosa-11", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的依赖有 numba。", "text_label": "librosa 的依赖有 numba"}
+{"id": "tech3-librosa-12", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的加载要指定采样率。", "text_label": "librosa 的加载要指定采样率"}
+{"id": "tech3-librosa-13", "term": "librosa", "read_mode": "word", "text_tts": "这条结果是 librosa 算的。", "text_label": "这条结果是 librosa 算的"}
+{"id": "tech3-librosa-14", "term": "librosa", "read_mode": "word", "text_tts": "librosa 在 windows 上要装好依赖。", "text_label": "librosa 在 windows 上要装好依赖"}
+{"id": "tech3-librosa-15", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的谱图参数要统一。", "text_label": "librosa 的谱图参数要统一"}
+{"id": "tech3-librosa-16", "term": "librosa", "read_mode": "word", "text_tts": "你用 librosa 过一遍音频。", "text_label": "你用 librosa 过一遍音频"}
+{"id": "tech3-librosa-17", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的版本差异挺大。", "text_label": "librosa 的版本差异挺大"}
+{"id": "tech3-librosa-18", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的裁剪很方便。", "text_label": "librosa 的裁剪很方便"}
+{"id": "tech3-librosa-19", "term": "librosa", "read_mode": "word", "text_tts": "librosa 读不了部分编码。", "text_label": "librosa 读不了部分编码"}
+{"id": "tech3-librosa-20", "term": "librosa", "read_mode": "word", "text_tts": "我用 librosa 做过特征提取。", "text_label": "我用 librosa 做过特征提取"}
+{"id": "tech3-librosa-21", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的批处理要自己写。", "text_label": "librosa 的批处理要自己写"}
+{"id": "tech3-librosa-22", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的线程数是单线程。", "text_label": "librosa 的线程数是单线程"}
+{"id": "tech3-librosa-23", "term": "librosa", "read_mode": "word", "text_tts": "这条延迟里 librosa 占了大头。", "text_label": "这条延迟里 librosa 占了大头"}
+{"id": "tech3-librosa-24", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的 api 经常改名。", "text_label": "librosa 的 api 经常改名"}
+{"id": "tech3-librosa-25", "term": "librosa", "read_mode": "word", "text_tts": "你先用 librosa 跑个 demo。", "text_label": "你先用 librosa 跑个 demo"}
+{"id": "tech3-librosa-26", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的文档有示例。", "text_label": "librosa 的文档有示例"}
+{"id": "tech3-librosa-27", "term": "librosa", "read_mode": "word", "text_tts": "librosa 适合离线分析。", "text_label": "librosa 适合离线分析"}
+{"id": "tech3-librosa-28", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的缓存要清。", "text_label": "librosa 的缓存要清"}
+{"id": "tech3-librosa-29", "term": "librosa", "read_mode": "word", "text_tts": "我把 librosa 的依赖锁了。", "text_label": "我把 librosa 的依赖锁了"}
+{"id": "tech3-librosa-30", "term": "librosa", "read_mode": "word", "text_tts": "librosa 的结论写进方案了。", "text_label": "librosa 的结论写进方案了"}
+{"id": "tech3-torchaudio-01", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 是 pytorch 的音频库。", "text_label": "torchaudio 是 pytorch 的音频库"}
+{"id": "tech3-torchaudio-02", "term": "torchaudio", "read_mode": "word", "text_tts": "我用 torchaudio 加载 wav。", "text_label": "我用 torchaudio 加载 wav"}
+{"id": "tech3-torchaudio-03", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的重采样很快。", "text_label": "torchaudio 的重采样很快"}
+{"id": "tech3-torchaudio-04", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的版本要和 torch 对齐。", "text_label": "torchaudio 的版本要和 torch 对齐"}
+{"id": "tech3-torchaudio-05", "term": "torchaudio", "read_mode": "word", "text_tts": "这条报错是 torchaudio 缺后端。", "text_label": "这条报错是 torchaudio 缺后端"}
+{"id": "tech3-torchaudio-06", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 读流式音频要小心。", "text_label": "torchaudio 读流式音频要小心"}
+{"id": "tech3-torchaudio-07", "term": "torchaudio", "read_mode": "word", "text_tts": "你把 torchaudio 的版本确认一下。", "text_label": "你把 torchaudio 的版本确认一下"}
+{"id": "tech3-torchaudio-08", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的梅尔谱和 librosa 有差异。", "text_label": "torchaudio 的梅尔谱和 librosa 有差异"}
+{"id": "tech3-torchaudio-09", "term": "torchaudio", "read_mode": "word", "text_tts": "我用 torchaudio 做过批处理。", "text_label": "我用 torchaudio 做过批处理"}
+{"id": "tech3-torchaudio-10", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 在 windows 上偶尔崩。", "text_label": "torchaudio 在 windows 上偶尔崩"}
+{"id": "tech3-torchaudio-11", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的加载要指定格式。", "text_label": "torchaudio 的加载要指定格式"}
+{"id": "tech3-torchaudio-12", "term": "torchaudio", "read_mode": "word", "text_tts": "这条结果是 torchaudio 算的。", "text_label": "这条结果是 torchaudio 算的"}
+{"id": "tech3-torchaudio-13", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的依赖比较重。", "text_label": "torchaudio 的依赖比较重"}
+{"id": "tech3-torchaudio-14", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的 api 变化大。", "text_label": "torchaudio 的 api 变化大"}
+{"id": "tech3-torchaudio-15", "term": "torchaudio", "read_mode": "word", "text_tts": "你先用 torchaudio 读一下。", "text_label": "你先用 torchaudio 读一下"}
+{"id": "tech3-torchaudio-16", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的 resample 参数要写对。", "text_label": "torchaudio 的 resample 参数要写对"}
+{"id": "tech3-torchaudio-17", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 对 mp 三支持一般。", "text_label": "torchaudio 对 mp 三支持一般"}
+{"id": "tech3-torchaudio-18", "term": "torchaudio", "read_mode": "word", "text_tts": "我用 torchaudio 做了数据管线。", "text_label": "我用 torchaudio 做了数据管线"}
+{"id": "tech3-torchaudio-19", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的加载比 soundfile 慢。", "text_label": "torchaudio 的加载比 soundfile 慢"}
+{"id": "tech3-torchaudio-20", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的缓存要设。", "text_label": "torchaudio 的缓存要设"}
+{"id": "tech3-torchaudio-21", "term": "torchaudio", "read_mode": "word", "text_tts": "这条延迟里 torchaudio 不明显。", "text_label": "这条延迟里 torchaudio 不明显"}
+{"id": "tech3-torchaudio-22", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的版本升级要测。", "text_label": "torchaudio 的版本升级要测"}
+{"id": "tech3-torchaudio-23", "term": "torchaudio", "read_mode": "word", "text_tts": "你把 torchaudio 的报错发我。", "text_label": "你把 torchaudio 的报错发我"}
+{"id": "tech3-torchaudio-24", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 和 ffmpeg 可以配合。", "text_label": "torchaudio 和 ffmpeg 可以配合"}
+{"id": "tech3-torchaudio-25", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的批处理要开多进程。", "text_label": "torchaudio 的批处理要开多进程"}
+{"id": "tech3-torchaudio-26", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的文档比较简略。", "text_label": "torchaudio 的文档比较简略"}
+{"id": "tech3-torchaudio-27", "term": "torchaudio", "read_mode": "word", "text_tts": "我用 torchaudio 做过重采样。", "text_label": "我用 torchaudio 做过重采样"}
+{"id": "tech3-torchaudio-28", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的格式转换很方便。", "text_label": "torchaudio 的格式转换很方便"}
+{"id": "tech3-torchaudio-29", "term": "torchaudio", "read_mode": "word", "text_tts": "你先跑通 torchaudio 再说。", "text_label": "你先跑通 torchaudio 再说"}
+{"id": "tech3-torchaudio-30", "term": "torchaudio", "read_mode": "word", "text_tts": "torchaudio 的结论记在环境说明里。", "text_label": "torchaudio 的结论记在环境说明里"}
+{"id": "tech3-sox-01", "term": "sox", "read_mode": "word", "text_tts": "sox 是老牌的音频处理工具。", "text_label": "sox 是老牌的音频处理工具"}
+{"id": "tech3-sox-02", "term": "sox", "read_mode": "word", "text_tts": "我用 sox 做过降噪。", "text_label": "我用 sox 做过降噪"}
+{"id": "tech3-sox-03", "term": "sox", "read_mode": "word", "text_tts": "sox 的命令行很简洁。", "text_label": "sox 的命令行很简洁"}
+{"id": "tech3-sox-04", "term": "sox", "read_mode": "word", "text_tts": "这条报错是 sox 的参数不对。", "text_label": "这条报错是 sox 的参数不对"}
+{"id": "tech3-sox-05", "term": "sox", "read_mode": "word", "text_tts": "sox 能批量改采样率。", "text_label": "sox 能批量改采样率"}
+{"id": "tech3-sox-06", "term": "sox", "read_mode": "word", "text_tts": "你把 sox 的命令发我。", "text_label": "你把 sox 的命令发我"}
+{"id": "tech3-sox-07", "term": "sox", "read_mode": "word", "text_tts": "sox 和 ffmpeg 各有擅长。", "text_label": "sox 和 ffmpeg 各有擅长"}
+{"id": "tech3-sox-08", "term": "sox", "read_mode": "word", "text_tts": "sox 处理长音频也很快。", "text_label": "sox 处理长音频也很快"}
+{"id": "tech3-sox-09", "term": "sox", "read_mode": "word", "text_tts": "我用 sox 切过训练音频。", "text_label": "我用 sox 切过训练音频"}
+{"id": "tech3-sox-10", "term": "sox", "read_mode": "word", "text_tts": "sox 的降噪效果一般。", "text_label": "sox 的降噪效果一般"}
+{"id": "tech3-sox-11", "term": "sox", "read_mode": "word", "text_tts": "这条音频是 sox 处理过的。", "text_label": "这条音频是 sox 处理过的"}
+{"id": "tech3-sox-12", "term": "sox", "read_mode": "word", "text_tts": "sox 在 windows 上要配路径。", "text_label": "sox 在 windows 上要配路径"}
+{"id": "tech3-sox-13", "term": "sox", "read_mode": "word", "text_tts": "sox 的版本差异不大。", "text_label": "sox 的版本差异不大"}
+{"id": "tech3-sox-14", "term": "sox", "read_mode": "word", "text_tts": "你先用 sox 转成十六 k。", "text_label": "你先用 sox 转成十六 k"}
+{"id": "tech3-sox-15", "term": "sox", "read_mode": "word", "text_tts": "sox 的静音裁剪很方便。", "text_label": "sox 的静音裁剪很方便"}
+{"id": "tech3-sox-16", "term": "sox", "read_mode": "word", "text_tts": "sox 的响度归一化要调参数。", "text_label": "sox 的响度归一化要调参数"}
+{"id": "tech3-sox-17", "term": "sox", "read_mode": "word", "text_tts": "我用 sox 做过音量对齐。", "text_label": "我用 sox 做过音量对齐"}
+{"id": "tech3-sox-18", "term": "sox", "read_mode": "word", "text_tts": "sox 的输出格式要指定。", "text_label": "sox 的输出格式要指定"}
+{"id": "tech3-sox-19", "term": "sox", "read_mode": "word", "text_tts": "这条延迟和 sox 无关。", "text_label": "这条延迟和 sox 无关"}
+{"id": "tech3-sox-20", "term": "sox", "read_mode": "word", "text_tts": "sox 的批量脚本要写循环。", "text_label": "sox 的批量脚本要写循环"}
+{"id": "tech3-sox-21", "term": "sox", "read_mode": "word", "text_tts": "sox 的文档有点老。", "text_label": "sox 的文档有点老"}
+{"id": "tech3-sox-22", "term": "sox", "read_mode": "word", "text_tts": "你把 sox 的依赖装上。", "text_label": "你把 sox 的依赖装上"}
+{"id": "tech3-sox-23", "term": "sox", "read_mode": "word", "text_tts": "sox 处理异常文件会中断。", "text_label": "sox 处理异常文件会中断"}
+{"id": "tech3-sox-24", "term": "sox", "read_mode": "word", "text_tts": "我用 sox 做过拼接。", "text_label": "我用 sox 做过拼接"}
+{"id": "tech3-sox-25", "term": "sox", "read_mode": "word", "text_tts": "sox 的声道数能直接改。", "text_label": "sox 的声道数能直接改"}
+{"id": "tech3-sox-26", "term": "sox", "read_mode": "word", "text_tts": "sox 的滤镜链要小心。", "text_label": "sox 的滤镜链要小心"}
+{"id": "tech3-sox-27", "term": "sox", "read_mode": "word", "text_tts": "这条报错是 sox 不支持该格式。", "text_label": "这条报错是 sox 不支持该格式"}
+{"id": "tech3-sox-28", "term": "sox", "read_mode": "word", "text_tts": "sox 很快，适合预处理。", "text_label": "sox 很快适合预处理"}
+{"id": "tech3-sox-29", "term": "sox", "read_mode": "word", "text_tts": "你先跑 sox 再送识别。", "text_label": "你先跑 sox 再送识别"}
+{"id": "tech3-sox-30", "term": "sox", "read_mode": "word", "text_tts": "sox 的结论写进管线文档。", "text_label": "sox 的结论写进管线文档"}
+{"id": "tech3-hotword-01", "term": "hotword", "read_mode": "word", "text_tts": "hotword 是热词，能提升专有名词识别。", "text_label": "hotword 是热词能提升专有名词识别"}
+{"id": "tech3-hotword-02", "term": "hotword", "read_mode": "word", "text_tts": "我给 hotword 配了一份术语表。", "text_label": "我给 hotword 配了一份术语表"}
+{"id": "tech3-hotword-03", "term": "hotword", "read_mode": "word", "text_tts": "hotword 的权重不能调太高。", "text_label": "hotword 的权重不能调太高"}
+{"id": "tech3-hotword-04", "term": "hotword", "read_mode": "word", "text_tts": "这条识别错是因为 hotword 没生效。", "text_label": "这条识别错是因为 hotword 没生效"}
+{"id": "tech3-hotword-05", "term": "hotword", "read_mode": "word", "text_tts": "你把 hotword 列表更新一下。", "text_label": "你把 hotword 列表更新一下"}
+{"id": "tech3-hotword-06", "term": "hotword", "read_mode": "word", "text_tts": "hotword 太多会误触发。", "text_label": "hotword 太多会误触发"}
+{"id": "tech3-hotword-07", "term": "hotword", "read_mode": "word", "text_tts": "我用 hotword 修过一批术语。", "text_label": "我用 hotword 修过一批术语"}
+{"id": "tech3-hotword-08", "term": "hotword", "read_mode": "word", "text_tts": "hotword 要和分词对齐。", "text_label": "hotword 要和分词对齐"}
+{"id": "tech3-hotword-09", "term": "hotword", "read_mode": "word", "text_tts": "这条延迟是 hotword 加载导致的。", "text_label": "这条延迟是 hotword 加载导致的"}
+{"id": "tech3-hotword-10", "term": "hotword", "read_mode": "word", "text_tts": "hotword 的匹配要注意大小写。", "text_label": "hotword 的匹配要注意大小写"}
+{"id": "tech3-hotword-11", "term": "hotword", "read_mode": "word", "text_tts": "我先不加 hotword 看基线。", "text_label": "我先不加 hotword 看基线"}
+{"id": "tech3-hotword-12", "term": "hotword", "read_mode": "word", "text_tts": "hotword 在流式里要动态更新。", "text_label": "hotword 在流式里要动态更新"}
+{"id": "tech3-hotword-13", "term": "hotword", "read_mode": "word", "text_tts": "客户要求 hotword 可配置。", "text_label": "客户要求 hotword 可配置"}
+{"id": "tech3-hotword-14", "term": "hotword", "read_mode": "word", "text_tts": "你把 hotword 的接口留出来。", "text_label": "你把 hotword 的接口留出来"}
+{"id": "tech3-hotword-15", "term": "hotword", "read_mode": "word", "text_tts": "hotword 的效果要看场景。", "text_label": "hotword 的效果要看场景"}
+{"id": "tech3-hotword-16", "term": "hotword", "read_mode": "word", "text_tts": "我用 hotword 做过人名修正。", "text_label": "我用 hotword 做过人名修正"}
+{"id": "tech3-hotword-17", "term": "hotword", "read_mode": "word", "text_tts": "hotword 不能替代微调。", "text_label": "hotword 不能替代微调"}
+{"id": "tech3-hotword-18", "term": "hotword", "read_mode": "word", "text_tts": "这条结果用了 hotword。", "text_label": "这条结果用了 hotword"}
+{"id": "tech3-hotword-19", "term": "hotword", "read_mode": "word", "text_tts": "hotword 的列表要定期维护。", "text_label": "hotword 的列表要定期维护"}
+{"id": "tech3-hotword-20", "term": "hotword", "read_mode": "word", "text_tts": "hotword 的发音要单独标。", "text_label": "hotword 的发音要单独标"}
+{"id": "tech3-hotword-21", "term": "hotword", "read_mode": "word", "text_tts": "我把 hotword 写进配置文件。", "text_label": "我把 hotword 写进配置文件"}
+{"id": "tech3-hotword-22", "term": "hotword", "read_mode": "word", "text_tts": "hotword 的冲突要处理。", "text_label": "hotword 的冲突要处理"}
+{"id": "tech3-hotword-23", "term": "hotword", "read_mode": "word", "text_tts": "这条报错是 hotword 文件格式不对。", "text_label": "这条报错是 hotword 文件格式不对"}
+{"id": "tech3-hotword-24", "term": "hotword", "read_mode": "word", "text_tts": "hotword 对英文更有效。", "text_label": "hotword 对英文更有效"}
+{"id": "tech3-hotword-25", "term": "hotword", "read_mode": "word", "text_tts": "你先试试 hotword 能不能救。", "text_label": "你先试试 hotword 能不能救"}
+{"id": "tech3-hotword-26", "term": "hotword", "read_mode": "word", "text_tts": "hotword 的命中率要统计。", "text_label": "hotword 的命中率要统计"}
+{"id": "tech3-hotword-27", "term": "hotword", "read_mode": "word", "text_tts": "客户现场没有 hotword 能力。", "text_label": "客户现场没有 hotword 能力"}
+{"id": "tech3-hotword-28", "term": "hotword", "read_mode": "word", "text_tts": "我把 hotword 的结论写进方案。", "text_label": "我把 hotword 的结论写进方案"}
+{"id": "tech3-hotword-29", "term": "hotword", "read_mode": "word", "text_tts": "hotword 和语言模型要配合。", "text_label": "hotword 和语言模型要配合"}
+{"id": "tech3-hotword-30", "term": "hotword", "read_mode": "word", "text_tts": "hotword 的维护成本不低。", "text_label": "hotword 的维护成本不低"}
+{"id": "tech3-fbank-01", "term": "fbank", "read_mode": "word", "text_tts": "fbank 是滤波组特征。", "text_label": "fbank 是滤波组特征"}
+{"id": "tech3-fbank-02", "term": "fbank", "read_mode": "word", "text_tts": "模型的输入是 fbank。", "text_label": "模型的输入是 fbank"}
+{"id": "tech3-fbank-03", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的维度要固定。", "text_label": "fbank 的维度要固定"}
+{"id": "tech3-fbank-04", "term": "fbank", "read_mode": "word", "text_tts": "你把 fbank 的提取参数核对一下。", "text_label": "你把 fbank 的提取参数核对一下"}
+{"id": "tech3-fbank-05", "term": "fbank", "read_mode": "word", "text_tts": "fbank 比 mfcc 更常用。", "text_label": "fbank 比 mfcc 更常用"}
+{"id": "tech3-fbank-06", "term": "fbank", "read_mode": "word", "text_tts": "这条特征是按 fbank 算的。", "text_label": "这条特征是按 fbank 算的"}
+{"id": "tech3-fbank-07", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的窗长和帧移要对齐。", "text_label": "fbank 的窗长和帧移要对齐"}
+{"id": "tech3-fbank-08", "term": "fbank", "read_mode": "word", "text_tts": "我用 fbank 复现过论文。", "text_label": "我用 fbank 复现过论文"}
+{"id": "tech3-fbank-09", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的归一化要一致。", "text_label": "fbank 的归一化要一致"}
+{"id": "tech3-fbank-10", "term": "fbank", "read_mode": "word", "text_tts": "这条报错是 fbank 维度不对。", "text_label": "这条报错是 fbank 维度不对"}
+{"id": "tech3-fbank-11", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的提取要用 kaldi 风格。", "text_label": "fbank 的提取要用 kaldi 风格"}
+{"id": "tech3-fbank-12", "term": "fbank", "read_mode": "word", "text_tts": "你先看 fbank 的形状。", "text_label": "你先看 fbank 的形状"}
+{"id": "tech3-fbank-13", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的缓存能省时间。", "text_label": "fbank 的缓存能省时间"}
+{"id": "tech3-fbank-14", "term": "fbank", "read_mode": "word", "text_tts": "fbank 和梅尔谱不是一回事。", "text_label": "fbank 和梅尔谱不是一回事"}
+{"id": "tech3-fbank-15", "term": "fbank", "read_mode": "word", "text_tts": "我用 fbank 做过特征对比。", "text_label": "我用 fbank 做过特征对比"}
+{"id": "tech3-fbank-16", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的输入长度要截断。", "text_label": "fbank 的输入长度要截断"}
+{"id": "tech3-fbank-17", "term": "fbank", "read_mode": "word", "text_tts": "这条结果是 fbank 特征训的。", "text_label": "这条结果是 fbank 特征训的"}
+{"id": "tech3-fbank-18", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的版本差异会影响结果。", "text_label": "fbank 的版本差异会影响结果"}
+{"id": "tech3-fbank-19", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的提取很吃 cpu。", "text_label": "fbank 的提取很吃 cpu"}
+{"id": "tech3-fbank-20", "term": "fbank", "read_mode": "word", "text_tts": "你把 fbank 的脚本整理一下。", "text_label": "你把 fbank 的脚本整理一下"}
+{"id": "tech3-fbank-21", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的均值方差要存。", "text_label": "fbank 的均值方差要存"}
+{"id": "tech3-fbank-22", "term": "fbank", "read_mode": "word", "text_tts": "fbank 在端侧要提前算。", "text_label": "fbank 在端侧要提前算"}
+{"id": "tech3-fbank-23", "term": "fbank", "read_mode": "word", "text_tts": "这条延迟里 fbank 占了一部分。", "text_label": "这条延迟里 fbank 占了一部分"}
+{"id": "tech3-fbank-24", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的参数要写进配置。", "text_label": "fbank 的参数要写进配置"}
+{"id": "tech3-fbank-25", "term": "fbank", "read_mode": "word", "text_tts": "我先用 fbank 跑通流程。", "text_label": "我先用 fbank 跑通流程"}
+{"id": "tech3-fbank-26", "term": "fbank", "read_mode": "word", "text_tts": "fbank 和模型要一起升级。", "text_label": "fbank 和模型要一起升级"}
+{"id": "tech3-fbank-27", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的维度错了训练会崩。", "text_label": "fbank 的维度错了训练会崩"}
+{"id": "tech3-fbank-28", "term": "fbank", "read_mode": "word", "text_tts": "客户不关心 fbank 细节。", "text_label": "客户不关心 fbank 细节"}
+{"id": "tech3-fbank-29", "term": "fbank", "read_mode": "word", "text_tts": "你把 fbank 的结论记下来。", "text_label": "你把 fbank 的结论记下来"}
+{"id": "tech3-fbank-30", "term": "fbank", "read_mode": "word", "text_tts": "fbank 的坑主要在参数不一致。", "text_label": "fbank 的坑主要在参数不一致"}

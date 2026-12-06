@@ -1,0 +1,100 @@
+{"id":"t3test-101","term":"springboot","read_mode":"word","text_tts":"springboot 怎么做优雅停机。","text_label":null}
+{"id":"t3test-102","term":"springboot","read_mode":"word","text_tts":"springboot 的配置能热更新吗。","text_label":null}
+{"id":"t3test-103","term":"rocketmq","read_mode":"word","text_tts":"rocketmq 的顺序消息怎么保证。","text_label":null}
+{"id":"t3test-104","term":"rocketmq","read_mode":"word","text_tts":"rocketmq 的消息怎么重放。","text_label":null}
+{"id":"t3test-105","term":"mybatis","read_mode":"word","text_tts":"mybatis 的插件怎么开发。","text_label":null}
+{"id":"t3test-106","term":"mybatis","read_mode":"word","text_tts":"mybatis 的多数据源怎么配。","text_label":null}
+{"id":"t3test-107","term":"dubbo","read_mode":"word","text_tts":"dubbo 的服务怎么降级。","text_label":null}
+{"id":"t3test-108","term":"dubbo","read_mode":"word","text_tts":"dubbo 的泛化调用怎么用。","text_label":null}
+{"id":"t3test-109","term":"canal","read_mode":"word","text_tts":"canal 的位点怎么重置。","text_label":null}
+{"id":"t3test-110","term":"canal","read_mode":"word","text_tts":"canal 能同步到别的库吗。","text_label":null}
+{"id":"t3test-111","term":"shardingsphere","read_mode":"word","text_tts":"shardingsphere 上线后还能换分片键吗。","text_label":null}
+{"id":"t3test-112","term":"shardingsphere","read_mode":"word","text_tts":"shardingsphere 的广播表怎么配。","text_label":null}
+{"id":"t3test-113","term":"ascend","read_mode":"word","text_tts":"ascend 的卡怎么装驱动。","text_label":null}
+{"id":"t3test-114","term":"ascend","read_mode":"word","text_tts":"ascend 的算力跑识别够吗。","text_label":null}
+{"id":"t3test-115","term":"cann","read_mode":"letters","text_tts":"cann 的版本怎么查。","text_label":null}
+{"id":"t3test-116","term":"cann","read_mode":"letters","text_tts":"cann 装错了会怎样。","text_label":null}
+{"id":"t3test-117","term":"mindspore","read_mode":"word","text_tts":"mindspore 的模型怎么转。","text_label":null}
+{"id":"t3test-118","term":"mindspore","read_mode":"word","text_tts":"mindspore 和 pytorch 差多少。","text_label":null}
+{"id":"t3test-119","term":"rknn","read_mode":"letters","text_tts":"rknn 的模型怎么转。","text_label":null}
+{"id":"t3test-120","term":"rknn","read_mode":"letters","text_tts":"rknn 量化前要准备多少张图。","text_label":null}
+{"id":"t3test-121","term":"rockchip","read_mode":"word","text_tts":"rockchip 的板子性价比怎么样。","text_label":null}
+{"id":"t3test-122","term":"rockchip","read_mode":"word","text_tts":"rockchip 的 sdk 要签协议才能拿吗。","text_label":null}
+{"id":"t3test-123","term":"opencv","read_mode":"word","text_tts":"opencv 的编译要多久。","text_label":null}
+{"id":"t3test-124","term":"opencv","read_mode":"word","text_tts":"opencv 的 dnn 能跑 onnx 吗。","text_label":null}
+{"id":"t3test-125","term":"onnxruntime","read_mode":"word","text_tts":"onnxruntime 的线程怎么设。","text_label":null}
+{"id":"t3test-126","term":"onnxruntime","read_mode":"word","text_tts":"onnxruntime 的 gpu 支持要装什么。","text_label":null}
+{"id":"t3test-127","term":"tensorboard","read_mode":"word","text_tts":"tensorboard 的端口怎么改。","text_label":null}
+{"id":"t3test-128","term":"tensorboard","read_mode":"word","text_tts":"tensorboard 能看多个实验吗。","text_label":null}
+{"id":"t3test-129","term":"accelerate","read_mode":"word","text_tts":"accelerate 怎么启动多卡。","text_label":null}
+{"id":"t3test-130","term":"accelerate","read_mode":"word","text_tts":"accelerate 的配置放在哪。","text_label":null}
+{"id":"t3test-131","term":"megatron","read_mode":"word","text_tts":"megatron 切多少卡合适。","text_label":null}
+{"id":"t3test-132","term":"megatron","read_mode":"word","text_tts":"megatron 的训练成本高吗。","text_label":null}
+{"id":"t3test-133","term":"dvc","read_mode":"letters","text_tts":"dvc 的数据存在哪。","text_label":null}
+{"id":"t3test-134","term":"dvc","read_mode":"letters","text_tts":"dvc 能管大文件吗。","text_label":null}
+{"id":"t3test-135","term":"uos","read_mode":"letters","text_tts":"uos 上能装 docker 吗。","text_label":null}
+{"id":"t3test-136","term":"uos","read_mode":"letters","text_tts":"uos 的包管理是什么。","text_label":null}
+{"id":"t3test-137","term":"soundfile","read_mode":"word","text_tts":"soundfile 读无损格式要装库吗。","text_label":null}
+{"id":"t3test-138","term":"soundfile","read_mode":"word","text_tts":"soundfile 的采样率会变吗。","text_label":null}
+{"id":"t3test-139","term":"npu","read_mode":"letters","text_tts":"npu 的算力怎么算。","text_label":null}
+{"id":"t3test-140","term":"npu","read_mode":"letters","text_tts":"npu 和 gpu 的差别在哪。","text_label":null}
+{"id":"t3test-141","term":"spark","read_mode":"word","text_tts":"spark 的任务怎么调优。","text_label":null}
+{"id":"t3test-142","term":"spark","read_mode":"word","text_tts":"spark 的 shuffle 很慢怎么办。","text_label":null}
+{"id":"t3test-143","term":"flink","read_mode":"word","text_tts":"flink 的窗口怎么设。","text_label":null}
+{"id":"t3test-144","term":"flink","read_mode":"word","text_tts":"flink 的状态怎么存。","text_label":null}
+{"id":"t3test-145","term":"hive","read_mode":"word","text_tts":"hive 的分区怎么建。","text_label":null}
+{"id":"t3test-146","term":"hive","read_mode":"word","text_tts":"hive 的查询为什么慢。","text_label":null}
+{"id":"t3test-147","term":"airflow","read_mode":"word","text_tts":"airflow 的 dag 怎么写。","text_label":null}
+{"id":"t3test-148","term":"airflow","read_mode":"word","text_tts":"airflow 的任务一直排队。","text_label":null}
+{"id":"t3test-149","term":"dbt","read_mode":"letters","text_tts":"dbt 的模型怎么分层。","text_label":null}
+{"id":"t3test-150","term":"dbt","read_mode":"letters","text_tts":"dbt 的测试怎么写。","text_label":null}
+{"id":"t3test-151","term":"doris","read_mode":"word","text_tts":"doris 的建表要注意什么。","text_label":null}
+{"id":"t3test-152","term":"doris","read_mode":"word","text_tts":"doris 的导入怎么调。","text_label":null}
+{"id":"t3test-153","term":"starrocks","read_mode":"word","text_tts":"starrocks 的物化视图怎么用。","text_label":null}
+{"id":"t3test-154","term":"starrocks","read_mode":"word","text_tts":"starrocks 和 doris 怎么选。","text_label":null}
+{"id":"t3test-155","term":"webrtc","read_mode":"word","text_tts":"webrtc 的延迟能压到多少。","text_label":null}
+{"id":"t3test-156","term":"webrtc","read_mode":"word","text_tts":"webrtc 的音频怎么处理。","text_label":null}
+{"id":"t3test-157","term":"rtsp","read_mode":"letters","text_tts":"rtsp 的流怎么拉。","text_label":null}
+{"id":"t3test-158","term":"rtsp","read_mode":"letters","text_tts":"rtsp 的地址格式是什么。","text_label":null}
+{"id":"t3test-159","term":"rtp","read_mode":"letters","text_tts":"rtp 的包怎么解析。","text_label":null}
+{"id":"t3test-160","term":"rtp","read_mode":"letters","text_tts":"rtp 的丢包怎么处理。","text_label":null}
+{"id":"t3test-161","term":"rvc","read_mode":"letters","text_tts":"rvc 的模型要多少数据。","text_label":null}
+{"id":"t3test-162","term":"rvc","read_mode":"letters","text_tts":"rvc 变声的延迟大吗。","text_label":null}
+{"id":"t3test-163","term":"vits","read_mode":"word","text_tts":"vits 的合成质量怎么样。","text_label":null}
+{"id":"t3test-164","term":"vits","read_mode":"word","text_tts":"vits 的训练要多久。","text_label":null}
+{"id":"t3test-165","term":"vocoder","read_mode":"word","text_tts":"vocoder 的作用是什么。","text_label":null}
+{"id":"t3test-166","term":"vocoder","read_mode":"word","text_tts":"vocoder 的采样率影响音质吗。","text_label":null}
+{"id":"t3test-167","term":"kaldi","read_mode":"word","text_tts":"kaldi 的安装很难吗。","text_label":null}
+{"id":"t3test-168","term":"kaldi","read_mode":"word","text_tts":"kaldi 的脚本怎么读。","text_label":null}
+{"id":"t3test-169","term":"jupyter","read_mode":"word","text_tts":"jupyter 的端口怎么开。","text_label":null}
+{"id":"t3test-170","term":"jupyter","read_mode":"word","text_tts":"jupyter 能远程访问吗。","text_label":null}
+{"id":"t3test-171","term":"conda","read_mode":"word","text_tts":"conda 的环境怎么导出。","text_label":null}
+{"id":"t3test-172","term":"conda","read_mode":"word","text_tts":"conda 装包很慢怎么办。","text_label":null}
+{"id":"t3test-173","term":"pip","read_mode":"word","text_tts":"pip 的源怎么换。","text_label":null}
+{"id":"t3test-174","term":"pip","read_mode":"word","text_tts":"pip 的依赖冲突怎么查。","text_label":null}
+{"id":"t3test-175","term":"nodejs","read_mode":"word","text_tts":"nodejs 的版本怎么切。","text_label":null}
+{"id":"t3test-176","term":"nodejs","read_mode":"word","text_tts":"nodejs 的内存怎么调。","text_label":null}
+{"id":"t3test-177","term":"npm","read_mode":"word","text_tts":"npm 的镜像怎么配。","text_label":null}
+{"id":"t3test-178","term":"npm","read_mode":"word","text_tts":"npm 的依赖树怎么看。","text_label":null}
+{"id":"t3test-179","term":"bash","read_mode":"word","text_tts":"bash 的脚本怎么调试。","text_label":null}
+{"id":"t3test-180","term":"bash","read_mode":"word","text_tts":"bash 的数组怎么用。","text_label":null}
+{"id":"t3test-181","term":"wheel","read_mode":"word","text_tts":"wheel 包怎么构建。","text_label":null}
+{"id":"t3test-182","term":"wheel","read_mode":"word","text_tts":"wheel 打包漏了依赖会怎样。","text_label":null}
+{"id":"t3test-183","term":"vim","read_mode":"word","text_tts":"vim 的配置怎么同步。","text_label":null}
+{"id":"t3test-184","term":"vim","read_mode":"word","text_tts":"vim 的快捷键有哪些。","text_label":null}
+{"id":"t3test-185","term":"vscode","read_mode":"word","text_tts":"vscode 的远程开发怎么连。","text_label":null}
+{"id":"t3test-186","term":"vscode","read_mode":"word","text_tts":"vscode 的插件太多会卡吗。","text_label":null}
+{"id":"t3test-187","term":"postman","read_mode":"word","text_tts":"postman 的集合怎么导出。","text_label":null}
+{"id":"t3test-188","term":"postman","read_mode":"word","text_tts":"postman 能测 websocket 吗。","text_label":null}
+{"id":"t3test-189","term":"yapi","read_mode":"word","text_tts":"yapi 的接口文档怎么同步。","text_label":null}
+{"id":"t3test-190","term":"yapi","read_mode":"word","text_tts":"yapi 能私有化部署吗。","text_label":null}
+{"id":"t3test-191","term":"swagger","read_mode":"word","text_tts":"swagger 的注释怎么写。","text_label":null}
+{"id":"t3test-192","term":"swagger","read_mode":"word","text_tts":"swagger 生成的接口能转成 markdown 吗。","text_label":null}
+{"id":"t3test-193","term":"locust","read_mode":"word","text_tts":"locust 的压测脚本怎么写。","text_label":null}
+{"id":"t3test-194","term":"locust","read_mode":"word","text_tts":"locust 的并发怎么调。","text_label":null}
+{"id":"t3test-195","term":"bash","read_mode":"word","text_tts":"bash 的管道怎么用。","text_label":null}
+{"id":"t3test-196","term":"bash","read_mode":"word","text_tts":"bash 的退出码怎么看。","text_label":null}
+{"id":"t3test-197","term":"pip","read_mode":"word","text_tts":"pip 的缓存怎么清。","text_label":null}
+{"id":"t3test-198","term":"pip","read_mode":"word","text_tts":"pip 的版本冲突怎么解。","text_label":null}
+{"id":"t3test-199","term":"opencv","read_mode":"word","text_tts":"opencv 读视频很慢怎么办。","text_label":null}
+{"id":"t3test-200","term":"opencv","read_mode":"word","text_tts":"opencv 的安装包多大。","text_label":null}
