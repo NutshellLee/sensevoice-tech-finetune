@@ -1025,3 +1025,17 @@ eadmode-audit.json）。
 | avg10 | [4,5,7,9,10,11,12,13,14,15] | 2.97 | 5.77 | 3.03 | 6.58 | 7.68 | 4.63 |
 
 判定：四个候选门槛全过；avg3 与 avg5 最差余量都是 0.29，avg3 在 CS 上更好（5.74 对 5.78），推荐 avg3。旧测试集上的技术词数字变差是预期的，因为旧测试音频本身念错；修好的测试集上 4c 远好于第 2、3 档，见上节。依据 tmp	ier4c-results.json。
+
+
+### sensevoice 排查（2026-12-07）
+起因：4c avg3 在测试集的一条上把 sensevoice 认成 senseensevoice，怀疑退步。
+
+排查一，训练数据：训练表里含 sensevoice 的句子 69 条，重做的只有 3 条（同句里还有别的待修词），其余 66 条音频原样，所以不是数据被改坏。
+
+排查二，新合成 24 条不含在训练集的句子：现在在用的模型和 4c avg3 都是 15/24，错的 9 条是合成器把开头的 s 念成 d、b、f，听成 densevoice、beensevoice、fensevoice。
+
+排查三，把 sensevoice 拆成 sense voice 重合成：更差，变成 snvoice、svoice，说明是合成器念这个英文词本身不稳。
+
+排查四，真人录音：真实录音里有 2 条带 sensevoice，两个模型都认对，没有差别。
+
+结论：测试集上 sensevoice 的错是合成音频念不准造成的测试侧问题，不是模型退步；4c avg3 可以换，整体指标更好。依据 tmp\svtest-eval.json、real-voice-labels.jsonl。
