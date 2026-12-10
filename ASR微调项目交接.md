@@ -54,6 +54,9 @@ CS 与场景两套门槛都没过，下一版方向需要用户拍板。
 - 保留项：sensevoice-6 与 sensevoice-6-sherpa；sensevoice-7 的 ep3/ep5/ep6 与 sensevoice-7-avg3-sherpa；四个候选 sherpa int8（single4/avg3/avg5/avg10-sherpa）；tmp 下全部评测 JSON 与日志。
 - 计划 7.1.12 与 7.2 第 1 条要求保留每轮权重，已执行。
 
+- 2026-12-09 续清：删除 sensevoice-tier4b 的 9 个中间快照（23.55GB），D 盘可用到 985.2GB；06-runs 下已无 epN.STEP 形式的快照，各 run 只剩整轮 checkpoint。
+- 2026-12-09 清理 sensevoice-tier4c：删除 90 个中间快照（epN.500 到 epN.3000，235.5GB）与 ._scan_stage（2.6GB），D 盘可用从 726.2GB 升到 961.7GB。保留 model.pt、ep1 到 ep15 的整轮 checkpoint（合计 41.9GB）、config.yaml、configuration.json、._cand_tier4csingle、._cand_tier4cavg3。依据：计划 7.2 第 5、7 条（采用 avg3，single 作回退；中间快照属清理范围）。
+
 ## 7.1 2026-12-03 v7 清理记录
 
 - 清理前 06-runs 234.7G，清理后 92.1G，释放 142.6G。

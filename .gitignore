@@ -18,3 +18,7 @@
 __pycache__/
 *.pyc
 .dsh-scratch/
+
+# 2026-12-10：技术词测试音频（约 185 MB）与训练脚本备份不入库，只保留清单和文档
+/asr-finetune/05-test/tech-terms/wav-*/
+/asr-finetune/tools/run-train-tier4b.ps1.bak
